@@ -526,11 +526,38 @@
       .x-wk__chip { display: inline-flex; align-items: center; gap: 4px; }
       .fp-tr li { align-items: center !important; }
       .fp-nm { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
-      .x-pdet { margin-top: 8px; padding: 8px 12px; border-radius: 14px; background: var(--x-paper-2); font-size: 13px; }
-      .x-pdet[hidden] { display: none; }
-      .x-pdet__l { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
-      .x-pdet__l b { font-weight: 700; }
-      .x-pdet .x-fpl__note { margin: 4px 0 0; }
+      /* player popup */
+      .fp-mod { position: fixed; inset: 0; z-index: 110; display: flex; align-items: center; justify-content: center; padding: 16px; opacity: 0; transition: opacity .24s var(--x-ease); }
+      .fp-mod[hidden] { display: none; }
+      .fp-mod.is-on { opacity: 1; }
+      .fp-mod__bg { position: absolute; inset: 0; background: rgba(10, 12, 11, .5); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+      .fp-mod__card { position: relative; width: 100%; max-width: 360px; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain; background: var(--x-card); color: var(--x-ink); border-radius: 24px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.45); padding: 16px 16px 18px; font-size: 13px; line-height: 1.7; transform: translateY(12px) scale(.94); transition: transform .28s var(--x-ease); }
+      .fp-mod.is-on .fp-mod__card { transform: none; }
+      .fp-mod__card:focus { outline: none; }
+      .fp-mod__x { position: absolute; top: 10px; inset-inline-end: 10px; }
+      .fp-mod__hd { display: flex; align-items: center; gap: 12px; padding-inline-end: 48px; }
+      .fp-shirt--lg { width: 56px; height: 56px; }
+      .fp-mod__nm { margin: 0; font-size: 17px; font-weight: 800; line-height: 1.4; }
+      .fp-mod__sub { margin: 2px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 12px; color: var(--x-ink-2); }
+      .fp-mod__badge { font-size: 11px; font-weight: 800; line-height: 18px; padding: 0 7px; border-radius: 999px; }
+      .fp-mod__news { margin: 10px 0 0; padding: 6px 10px; border-radius: 12px; background: var(--x-paper-2); font-size: 12px; color: var(--x-ink-2); }
+      .fp-mod__tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 12px; }
+      .fp-mod__tile { min-width: 0; padding: 6px 4px; border-radius: 12px; background: var(--x-paper-2); text-align: center; }
+      .fp-mod__tile small { display: block; font-size: 11px; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .fp-mod__tile b { display: block; font-size: 15px; font-weight: 700; }
+      .fp-mod h4 { margin: 14px 0 6px; font-size: 13px; font-weight: 700; color: var(--x-accent); }
+      .fp-mod__fx { display: flex; flex-wrap: wrap; gap: 5px; }
+      .fp-mod__fx .fp-fx { font-size: 12px; line-height: 22px; padding: 0 8px; }
+      .fp-rc { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; align-items: end; }
+      .fp-rc__c { min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .fp-rc__v { font-size: 12px; font-weight: 700; }
+      .fp-rc__bar { width: 70%; max-width: 30px; min-height: 3px; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #3f9a5f, #1f5a3e); }
+      .fp-rc__bar.is-0 { background: var(--x-rule); }
+      .fp-rc__gw { margin-top: 4px; font-size: 11px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+      .fp-rc__op { font-size: 11px; color: var(--x-ink-2); line-height: 1.3; white-space: nowrap; }
+      .fp-rc__ic { min-height: 16px; font-size: 11px; line-height: 1.4; white-space: nowrap; }
+      .fp-rc__mn { font-size: 11px; color: var(--x-ink-2); line-height: 1.3; }
+      @media (prefers-reduced-motion: reduce) { .fp-mod, .fp-mod__card { transition: opacity .15s; transform: none; } }
       .x-fpl__news { list-style: none; margin: 0; padding: 0; }
       .x-fpl__news a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 4px 0; color: var(--x-ink); font-size: 13px; font-weight: 500; }
       .x-fpl__news a:hover { color: var(--x-accent); }
@@ -786,6 +813,13 @@
           <button class="x-icon" type="button" data-iclose aria-label="بستن">✕</button>
         </div>
         <div class="x-info__body" id="x-info-body"></div>
+      </div>
+    </div>
+    <div class="fp-mod" id="fp-mod" hidden>
+      <div class="fp-mod__bg" data-fpclose></div>
+      <div class="fp-mod__card" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel role="dialog" aria-modal="true" aria-labelledby="fp-mod-name" tabindex="-1" lang="fa" dir="rtl">
+        <button class="x-icon fp-mod__x" type="button" data-fpclose aria-label="بستن">✕</button>
+        <div id="fp-mod-body"></div>
       </div>
     </div>
     <script type="application/json" id="prices-fallback">
@@ -10913,7 +10947,7 @@
         "price": 7.7,
         "selected_by": 25.6,
         "mine": true,
-        "count": 37603
+        "count": 38138
       },
       {
         "name": "Tavernier",
@@ -10924,7 +10958,7 @@
         "price": 6.9,
         "selected_by": 36.6,
         "mine": true,
-        "count": 20511
+        "count": 20811
       },
       {
         "name": "Evanilson",
@@ -10935,7 +10969,7 @@
         "price": 6.7,
         "selected_by": 30.5,
         "mine": true,
-        "count": 17769
+        "count": 18014
       },
       {
         "name": "Barnes",
@@ -10946,7 +10980,7 @@
         "price": 6.1,
         "selected_by": 9.0,
         "mine": false,
-        "count": 15519
+        "count": 15721
       },
       {
         "name": "Van Hecke",
@@ -10957,7 +10991,7 @@
         "price": 5.3,
         "selected_by": 24.8,
         "mine": false,
-        "count": 14712
+        "count": 14953
       }
     ],
     "transfers_out": [
@@ -10970,7 +11004,7 @@
         "price": 8.2,
         "selected_by": 52.5,
         "mine": false,
-        "count": 22505
+        "count": 22773
       },
       {
         "name": "Palmer",
@@ -10981,7 +11015,7 @@
         "price": 9.7,
         "selected_by": 23.1,
         "mine": false,
-        "count": 19297
+        "count": 19511
       },
       {
         "name": "Cherki",
@@ -10992,7 +11026,7 @@
         "price": 7.7,
         "selected_by": 25.8,
         "mine": true,
-        "count": 18709
+        "count": 19062
       },
       {
         "name": "Tarkowski",
@@ -11003,7 +11037,7 @@
         "price": 6.1,
         "selected_by": 12.9,
         "mine": false,
-        "count": 17598
+        "count": 17907
       },
       {
         "name": "João Pedro",
@@ -11014,18 +11048,18 @@
         "price": 7.5,
         "selected_by": 24.8,
         "mine": false,
-        "count": 12992
+        "count": 13210
       }
     ]
   },
-  "generated_at": "2026-12-02T18:43:11.700248Z",
+  "generated_at": "2026-12-02T18:52:53.776909Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
   "overall_rank": 9121560,
   "total_points": 526,
   "gw": 13,
   "gw_points": 0,
-  "gw_rank": 10094105,
+  "gw_rank": 10094151,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -11071,6 +11105,18 @@
               "opp": "NEW",
               "home": true,
               "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "IPS",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 18,
+              "opp": "COV",
+              "home": false,
+              "fdr": 2
             }
           ],
           "selected_by": 4.5
@@ -11099,6 +11145,18 @@
               "opp": "FUL",
               "home": true,
               "fdr": 2
+            },
+            {
+              "gw": 17,
+              "opp": "AVL",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "HUL",
+              "home": false,
+              "fdr": 2
             }
           ],
           "selected_by": 0.1
@@ -11126,6 +11184,18 @@
               "gw": 16,
               "opp": "FUL",
               "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 17,
+              "opp": "AVL",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "HUL",
+              "home": false,
               "fdr": 2
             }
           ],
@@ -11170,6 +11240,75 @@
           "opp": "LIV",
           "home": false,
           "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "BHA",
+          "home": true,
+          "fdr": 4
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "CRY",
+          "home": true,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "LEE",
+          "home": false,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "IPS",
+          "home": true,
+          "points": 7,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "SUN",
+          "home": false,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "FUL",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.3,
@@ -11213,6 +11352,75 @@
           "opp": "IPS",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "FUL",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "MCI",
+          "home": false,
+          "points": 9,
+          "minutes": 71,
+          "goals": 0,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 1
+        },
+        {
+          "gw": 10,
+          "opp": "BRE",
+          "home": true,
+          "points": 6,
+          "minutes": 81,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "HUL",
+          "home": false,
+          "points": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "NEW",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "BOU",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 2.3,
@@ -11256,6 +11464,75 @@
           "opp": "MUN",
           "home": true,
           "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opp": "FUL",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LIV",
+          "home": false,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "HUL",
+          "home": true,
+          "points": 6,
+          "minutes": 68,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "NEW",
+          "home": false,
+          "points": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "MCI",
+          "home": true,
+          "points": 0,
+          "minutes": 45,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "BRE",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.0,
@@ -11299,6 +11576,75 @@
           "opp": "MCI",
           "home": false,
           "fdr": 5
+        },
+        {
+          "gw": 17,
+          "opp": "LIV",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 18,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "IPS",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "ARS",
+          "home": false,
+          "points": 6,
+          "minutes": 68,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "BHA",
+          "home": true,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "CRY",
+          "home": false,
+          "points": 3,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "NFO",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 4.0,
@@ -11342,6 +11688,75 @@
           "opp": "COV",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LEE",
+          "home": true,
+          "points": 3,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "IPS",
+          "home": false,
+          "points": 3,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "NFO",
+          "home": true,
+          "points": 8,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 2
+        },
+        {
+          "gw": 12,
+          "opp": "FUL",
+          "home": false,
+          "points": 10,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 3
+        },
+        {
+          "gw": 13,
+          "opp": "BHA",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.0,
@@ -11385,6 +11800,75 @@
           "opp": "HUL",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "NEW",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "EVE",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "BHA",
+          "home": true,
+          "points": 1,
+          "minutes": 35,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "NFO",
+          "home": false,
+          "points": 9,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 2
+        },
+        {
+          "gw": 11,
+          "opp": "FUL",
+          "home": true,
+          "points": 1,
+          "minutes": 20,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "ARS",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "LEE",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.3,
@@ -11428,6 +11912,75 @@
           "opp": "TOT",
           "home": true,
           "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opp": "AVL",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "ARS",
+          "home": true,
+          "points": 2,
+          "minutes": 80,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "CRY",
+          "home": false,
+          "points": 13,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 1,
+          "cs": 0,
+          "bonus": 3
+        },
+        {
+          "gw": 11,
+          "opp": "MUN",
+          "home": true,
+          "points": 14,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 3
+        },
+        {
+          "gw": 12,
+          "opp": "EVE",
+          "home": false,
+          "points": 7,
+          "minutes": 88,
+          "goals": 0,
+          "assists": 1,
+          "cs": 0,
+          "bonus": 2
+        },
+        {
+          "gw": 13,
+          "opp": "SUN",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.3,
@@ -11471,6 +12024,75 @@
           "opp": "IPS",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "FUL",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "MCI",
+          "home": false,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "BRE",
+          "home": true,
+          "points": 10,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 2
+        },
+        {
+          "gw": 11,
+          "opp": "HUL",
+          "home": false,
+          "points": 4,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "NEW",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "BOU",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 2.3,
@@ -11514,6 +12136,75 @@
           "opp": "TOT",
           "home": true,
           "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opp": "AVL",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "ARS",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "CRY",
+          "home": false,
+          "points": 8,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 2
+        },
+        {
+          "gw": 11,
+          "opp": "MUN",
+          "home": true,
+          "points": 5,
+          "minutes": 84,
+          "goals": 0,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "EVE",
+          "home": false,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "SUN",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.3,
@@ -11557,6 +12248,75 @@
           "opp": "COV",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LEE",
+          "home": true,
+          "points": 9,
+          "minutes": 75,
+          "goals": 1,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 3
+        },
+        {
+          "gw": 10,
+          "opp": "IPS",
+          "home": false,
+          "points": 9,
+          "minutes": 84,
+          "goals": 1,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 3
+        },
+        {
+          "gw": 11,
+          "opp": "NFO",
+          "home": true,
+          "points": 6,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "FUL",
+          "home": false,
+          "points": 7,
+          "minutes": 84,
+          "goals": 0,
+          "assists": 1,
+          "cs": 0,
+          "bonus": 2
+        },
+        {
+          "gw": 13,
+          "opp": "BHA",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.0,
@@ -11600,6 +12360,75 @@
           "opp": "HUL",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "NEW",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "EVE",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "BHA",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "NFO",
+          "home": false,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "FUL",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "ARS",
+          "home": false,
+          "points": 9,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 3
+        },
+        {
+          "gw": 13,
+          "opp": "LEE",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.3,
@@ -11643,6 +12472,75 @@
           "opp": "MCI",
           "home": false,
           "fdr": 5
+        },
+        {
+          "gw": 17,
+          "opp": "LIV",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 18,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "IPS",
+          "home": true,
+          "points": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "ARS",
+          "home": false,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 1
+        },
+        {
+          "gw": 11,
+          "opp": "BHA",
+          "home": true,
+          "points": 10,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 2
+        },
+        {
+          "gw": 12,
+          "opp": "CRY",
+          "home": false,
+          "points": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "NFO",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 4.0,
@@ -11686,6 +12584,75 @@
           "opp": "FUL",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "AVL",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "BOU",
+          "home": false,
+          "points": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "TOT",
+          "home": true,
+          "points": 7,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 1
+        },
+        {
+          "gw": 11,
+          "opp": "CHE",
+          "home": false,
+          "points": 4,
+          "minutes": 85,
+          "goals": 0,
+          "assists": 1,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "COV",
+          "home": true,
+          "points": 5,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "MCI",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 2.7,
@@ -11729,6 +12696,75 @@
           "opp": "MUN",
           "home": true,
           "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opp": "FUL",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LIV",
+          "home": false,
+          "points": 3,
+          "minutes": 87,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "HUL",
+          "home": true,
+          "points": 11,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 3
+        },
+        {
+          "gw": 11,
+          "opp": "NEW",
+          "home": false,
+          "points": 5,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "MCI",
+          "home": true,
+          "points": 1,
+          "minutes": 57,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "BRE",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.0,
@@ -11772,6 +12808,75 @@
           "opp": "COV",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LEE",
+          "home": true,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "IPS",
+          "home": false,
+          "points": 4,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "NFO",
+          "home": true,
+          "points": 14,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 3
+        },
+        {
+          "gw": 12,
+          "opp": "FUL",
+          "home": false,
+          "points": 4,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "BHA",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         }
       ],
       "fdr3": 3.0,
@@ -11947,7 +13052,7 @@
   function dropLayer(n) { try { if (history.state && history.state.xLayer === n) { ignorePop++; history.back(); } } catch (e) {} }
   window.addEventListener("popstate", function () {
     if (ignorePop) { ignorePop--; return; }
-    if (iOpen) closeInfo(true); else if (pOpen) closePrefs(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
+    if (fpOpen) closeFp(true); else if (iOpen) closeInfo(true); else if (pOpen) closePrefs(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
     else setTab(location.hash === "#results" ? "results" : "news", { pop: true });
   });
   function lockScroll() { root.style.overflow = "hidden"; doc.body.style.overflow = "hidden"; if (window.lenis && window.lenis.stop) window.lenis.stop(); }
@@ -12466,9 +13571,9 @@
   mPanel.addEventListener("touchend", swEnd, { passive: true });
   mPanel.addEventListener("touchcancel", swEnd, { passive: true });
   doc.addEventListener("keydown", function (e) {
-    var box = iOpen ? iPanel : pOpen ? prPanel : mOpen ? mPanel : aOpen ? arch : null;
+    var box = fpOpen ? fpCard : iOpen ? iPanel : pOpen ? prPanel : mOpen ? mPanel : aOpen ? arch : null;
     if (!box) return;
-    if (e.key === "Escape") { e.preventDefault(); if (iOpen) closeInfo(); else if (pOpen) closePrefs(); else if (mOpen) closeModal(); else closeArchive(); }
+    if (e.key === "Escape") { e.preventDefault(); if (fpOpen) closeFp(); else if (iOpen) closeInfo(); else if (pOpen) closePrefs(); else if (mOpen) closeModal(); else closeArchive(); }
     else if (e.key === "Tab") {
       var f = [].slice.call(box.querySelectorAll("button, a[href]")); if (!f.length) return;
       if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === box)) { e.preventDefault(); f[f.length - 1].focus(); }
@@ -12820,10 +13925,11 @@
   function fxHTML(list) {
     return '<span class="x-fpl__fx">' + (list || []).slice(0, 3).map(function (f) {
       var k = +f.fdr <= 2 ? 2 : +f.fdr >= 5 ? 5 : +f.fdr === 4 ? 4 : 3;
-      return '<span class="x-fpl__f x-fpl__f--' + k + '" dir="ltr" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '">' + esc(f.opp) + " (" + (f.home ? "خ" : "ب") + ")</span>";
+      return '<span class="x-fpl__f x-fpl__f--' + k + '" dir="ltr" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '">' + fxTxt(f) + "</span>";
     }).join("") + "</span>";
   }
   function injured(p) { return (p.status && p.status !== "a") || (p.chance != null && +p.chance < 75); }
+  function fxTxt(f) { return esc(f.opp) + " (" + (f.home ? "H" : "A") + ")"; }
   function fdrK(v) { return +v <= 2 ? 2 : +v >= 5 ? 5 : +v === 4 ? 4 : 3; }
   function pKey(p, i) { return String(p.id != null ? p.id : "i" + i); }
   function playerChip(p, i) {
@@ -12832,10 +13938,10 @@
     var label = esc(p.name) + (p.captain ? "، کاپیتان" : p.vice ? "، کمک‌کاپیتان" : "") + (hurt ? (red ? "، مصدوم" : "، نامطمئن") : "") + "، جزئیات";
     var extra = (hurt ? '<i class="fp-st' + (red ? "" : " fp-st--d") + '" aria-hidden="true"></i>' : "") +
       (p.captain ? '<span class="fp-cv fp-cv--c" aria-hidden="true">C</span>' : p.vice ? '<span class="fp-cv fp-cv--v" aria-hidden="true">V</span>' : "");
-    return '<button type="button" class="fp-pl" data-p="' + esc(key) + '" aria-expanded="' + (fplSel === key) + '" aria-controls="x-pdet" aria-label="' + label + '" title="' + esc(p.name) + '">' +
+    return '<button type="button" class="fp-pl" data-p="' + esc(key) + '" aria-haspopup="dialog" aria-label="' + label + '" title="' + esc(p.name) + '">' +
       shirtHTML(p, "", extra) +
       '<span class="fp-pl__n" dir="ltr">' + esc(p.name) + "</span>" +
-      (f ? '<span class="fp-fx fp-fx--' + fdrK(f.fdr) + '" dir="ltr" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '"><bdi dir="ltr">' + esc(f.opp) + " (<bdi>" + (f.home ? "خ" : "ب") + "</bdi>)</bdi></span>" : "") +
+      (f ? '<span class="fp-fx fp-fx--' + fdrK(f.fdr) + '" dir="ltr" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '"><bdi dir="ltr">' + fxTxt(f) + "</bdi></span>" : "") +
       "</button>";
   }
   /* FPL shirt image; a coloured circle with the team code if it is missing or fails */
@@ -12846,14 +13952,61 @@
       (ok ? '<img src="' + esc(p.shirt) + '" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add(\'fp-noimg\')" />' : "") +
       '<span class="fp-shirt__fb" dir="ltr" style="background:hsl(' + teamHue(p.team) + ',42%,38%)">' + tm + "</span>" + (extra || "") + "</span>";
   }
-  function playerDetail(p) {
+  /* player popup: header, four stat tiles, next five fixtures, last five gameweeks */
+  function playerPop(p) {
     if (!p) return "";
-    return '<div class="x-pdet__l"><span class="fp-pdet">' + shirtHTML(p, "sm") + '<b dir="ltr">' + esc(p.name) + "</b></span>" +
-      (p.pos_fa ? '<span class="x-fpl__tm">' + esc(p.pos_fa) + "</span>" : "") +
-      '<span class="x-fpl__meta">' + gbp(p.price) + " · فرم " + num(p.form, 1) + " · پیش‌بینی " + num(p.ep_next, 1) + "</span>" +
-      fxHTML(p.fixtures) + "</div>" +
-      (p.news_fa ? '<p class="x-fpl__note">' + esc(p.news_fa) + "</p>" : "");
+    var hurt = injured(p), red = p.chance != null ? +p.chance < 50 : p.status !== "d";
+    var POS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
+    var h = '<div class="fp-mod__hd">' + shirtHTML(p, "lg") + '<div><p class="fp-mod__nm" id="fp-mod-name" dir="ltr">' + esc(p.name) + "</p>" +
+      '<p class="fp-mod__sub"><span dir="ltr">' + esc(p.team || "") + "</span><span>" + esc(p.pos_fa || POS[p.pos] || "") + "</span>" + gbp(p.price) +
+      (p.captain ? '<span class="fp-mod__badge fp-cv--c">C · کاپیتان</span>' : p.vice ? '<span class="fp-mod__badge fp-cv--v">V · کمک‌کاپیتان</span>' : "") + "</p></div></div>";
+    if (p.news_fa || hurt) h += '<p class="fp-mod__news"><i class="x-fpl__st' + (red ? "" : " x-fpl__st--d") + '" aria-label="' + (red ? "غایب" : "نامطمئن") + '"></i>' +
+      esc(p.news_fa || (red ? "غایب" : "نامطمئن")) + (p.chance != null ? " (٪" + fa(p.chance) + ")" : "") + "</p>";
+    var tile = function (l, v) { return '<div class="fp-mod__tile"><small>' + l + "</small><b>" + v + "</b></div>"; };
+    h += '<div class="fp-mod__tiles">' + tile("امتیاز کل", num(p.total_points, 0)) + tile("فرم", num(p.form, 1)) + tile("پیش‌بینی", num(p.ep_next, 1)) +
+      tile("مالکیت", "٪" + num(p.selected_by, 1)) + "</div>";
+    var fx = arr(p.fixtures).slice(0, 5);
+    h += "<h4>بازی‌های آینده</h4>" + (fx.length ? '<div class="fp-mod__fx" dir="ltr">' + fx.map(function (f) {
+      return '<span class="fp-fx fp-fx--' + fdrK(f.fdr) + '" title="سختی ' + fa(f.fdr) + '">GW' + esc(f.gw) + " · " + fxTxt(f) + "</span>";
+    }).join("") + "</div>" : '<p class="x-fpl__muted">اطلاعاتی نیست</p>');
+    var rc = arr(p.recent).slice(-5);
+    h += "<h4>عملکرد ۵ هفته اخیر</h4>";
+    if (!rc.length) h += '<p class="x-fpl__muted">اطلاعاتی نیست</p>';
+    else {
+      var mx = Math.max.apply(null, rc.map(function (r) { return +r.points || 0; }).concat([1]));
+      h += '<div class="fp-rc" dir="ltr" role="img" aria-label="امتیاز ۵ هفته اخیر: ' + rc.map(function (r) { return "هفته " + fa(r.gw) + " " + num(r.points, 0); }).join("، ") + '">' + rc.map(function (r) {
+        var pt = +r.points || 0, ic = [];
+        if (+r.goals > 0) ic.push("⚽" + (+r.goals > 1 ? fa(r.goals) : ""));
+        if (+r.assists > 0) ic.push("🅰" + (+r.assists > 1 ? fa(r.assists) : ""));
+        if (+r.cs > 0) ic.push("🧤");
+        return '<div class="fp-rc__c" aria-hidden="true"><span class="fp-rc__v">' + num(r.points, 0) + '</span><span class="fp-rc__bar' + (pt > 0 ? "" : " is-0") + '" style="height:' + Math.round(Math.max(pt, 0) / mx * 64 + 3) + 'px"></span>' +
+          '<span class="fp-rc__gw">GW' + esc(r.gw) + '</span><span class="fp-rc__op">' + fxTxt(r) + "</span>" +
+          '<span class="fp-rc__ic">' + ic.join(" ") + '</span><span class="fp-rc__mn">' + fa(+r.minutes || 0) + "′</span></div>";
+      }).join("") + "</div>";
+    }
+    return h;
   }
+  var fpMod = $("fp-mod"), fpCard = fpMod.querySelector(".fp-mod__card"), fpOpen = false, fpLast = null, fpT = 0;
+  function openFp(key, from) {
+    var p = fplFind(key); if (!p) return;
+    clearTimeout(fpT);
+    $("fp-mod-body").innerHTML = playerPop(p);
+    fpLast = from || doc.activeElement;
+    if (!fpOpen) { fpOpen = true; lockScroll(); pushLayer("fp"); }
+    fpMod.hidden = false; void fpMod.offsetWidth; fpMod.classList.add("is-on");
+    fpCard.scrollTop = 0; fpCard.focus({ preventScroll: true });
+  }
+  function closeFp(fromPop) {
+    if (!fpOpen) return; fpOpen = false;
+    if (fromPop !== true) dropLayer("fp");
+    fpMod.classList.remove("is-on");
+    fpT = setTimeout(function () {
+      fpMod.hidden = true;
+      if (!aOpen && !mOpen && !pOpen && !iOpen) unlockScroll();
+      if (fpLast && fpLast.focus && doc.contains(fpLast)) fpLast.focus({ preventScroll: true });
+    }, reduce ? 150 : 260);
+  }
+  fpMod.addEventListener("click", function (e) { if (e.target.closest("[data-fpclose]")) closeFp(); });
   function fplFind(key) {
     var sq = (FPL && Array.isArray(FPL.squad)) ? FPL.squad : [];
     for (var i = 0; i < sq.length; i++) if (pKey(sq[i], i) === key) return sq[i];
@@ -12954,7 +14107,6 @@
         return row.length ? '<div class="fp-row">' + row.map(chip).join("") + "</div>" : "";
       }).join("") + (odd.length ? '<div class="fp-row">' + odd.map(chip).join("") + "</div>" : "") + "</div>";
       if (bn.length) h += '<div class="fp-bench" role="group" aria-label="نیمکت"><p class="fp-bench__h">نیمکت</p><div class="fp-row">' + bn.map(chip).join("") + "</div></div>";
-      h += '<div class="x-pdet" id="x-pdet" aria-live="polite"' + (fplSel ? "" : " hidden") + ">" + playerDetail(fplFind(fplSel)) + "</div>";
     }
 
     var cp = j.captain_pick;
@@ -12994,13 +14146,8 @@
     var tb = e.target.closest("[data-tab]");
     if (tb) { if (fplTab !== tb.dataset.tab) { fplTab = tb.dataset.tab; renderFpl(); var nb = $("x-fpl").querySelector('[data-tab="' + fplTab + '"]'); if (nb) nb.focus(); } return; }
     if (e.target.closest("[data-inj]")) { fplInjAll = !fplInjAll; renderFpl(); var ib = $("x-fpl").querySelector("[data-inj]"); if (ib) ib.focus(); return; }
-    var b = e.target.closest(".x-pc"); if (!b) return;
-    var key = b.dataset.p;
-    fplSel = fplSel === key ? null : key;
-    [].forEach.call($("x-fpl").querySelectorAll(".x-pc"), function (c) { c.setAttribute("aria-expanded", String(c.dataset.p === fplSel)); });
-    var d = $("x-pdet"); if (!d) return;
-    d.innerHTML = playerDetail(fplFind(fplSel));
-    d.hidden = !fplSel;
+    var b = e.target.closest(".fp-pl"); if (!b) return;
+    openFp(b.dataset.p, b);
   });
   function fplUse(j) { if (!fplOk(j)) return; FPL = j; renderFpl(); }
   function loadFpl() {
