@@ -259,6 +259,15 @@ def main():
     # Time budget so the Action never hits its timeout; unfinished items are
     # enriched on the next run (translations are kept across runs).
     started = time.monotonic()
+    # Pass 1: titles and summaries for every item (cheap), so no card stays English.
+    for item in unique:
+        if time.monotonic() - started > ENRICH_BUDGET_SEC:
+            break
+        if not item.get("title_fa"):
+            item["title_fa"] = translate_fa(item["title"])
+        if not item.get("summary_fa") and item.get("summary"):
+            item["summary_fa"] = translate_fa(item["summary"])
+    # Pass 2: full article bodies with the remaining time.
     for item in unique:
         if time.monotonic() - started > ENRICH_BUDGET_SEC:
             break
