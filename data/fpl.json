@@ -1,0 +1,752 @@
+{
+  "generated_at": "2026-12-02T17:53:56.203152Z",
+  "entry_id": 10441329,
+  "team_name": "Red Devils",
+  "overall_rank": 9121565,
+  "total_points": 526,
+  "gw": 13,
+  "gw_points": 0,
+  "gw_rank": 10093855,
+  "bank": 0.0,
+  "team_value": 102.7,
+  "next_gw": 14,
+  "deadline": "2026-12-05T11:00:00Z",
+  "pending_transfers": 0,
+  "captain_pick": {
+    "name": "Wirtz",
+    "team": "LIV",
+    "reason": "بیشترین امتیاز پیش‌بینی‌شده (8.5) و فرم 8.5؛ بازی بعد با CHE بیرون",
+    "alt": "Evanilson"
+  },
+  "sell": [
+    {
+      "id": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "pos": "DEF",
+      "price": 4.9,
+      "reason": "مصدوم یا محروم",
+      "news_fa": "",
+      "replacements": [
+        {
+          "name": "Ajer",
+          "team": "BRE",
+          "price": 4.5,
+          "form": 5.5,
+          "ep_next": 5.5,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MCI",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 15,
+              "opp": "FUL",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            }
+          ],
+          "selected_by": 4.5
+        },
+        {
+          "name": "Elvedi",
+          "team": "LEE",
+          "price": 4.5,
+          "form": 5.0,
+          "ep_next": 5.0,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "IPS",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 15,
+              "opp": "LIV",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 16,
+              "opp": "FUL",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "selected_by": 0.1
+        },
+        {
+          "name": "Justin",
+          "team": "LEE",
+          "price": 4.6,
+          "form": 4.8,
+          "ep_next": 4.8,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "IPS",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 15,
+              "opp": "LIV",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 16,
+              "opp": "FUL",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "selected_by": 3.1
+        }
+      ]
+    }
+  ],
+  "squad": [
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "team": "TOT",
+      "pos": "GK",
+      "pos_fa": "دروازه‌بان",
+      "price": 4.5,
+      "form": 3.8,
+      "ep_next": 3.8,
+      "total_points": 53,
+      "gw_points": 0,
+      "selected_by": 17.7,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "ARS",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 16,
+          "opp": "LIV",
+          "home": false,
+          "fdr": 4
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 1
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.6,
+      "form": 2.2,
+      "ep_next": 2.2,
+      "total_points": 78,
+      "gw_points": 0,
+      "selected_by": 51.4,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "NFO",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "EVE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "IPS",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 2.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 2
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.8,
+      "form": 1.8,
+      "ep_next": 1.8,
+      "total_points": 58,
+      "gw_points": 0,
+      "selected_by": 45.6,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 15,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MUN",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 3
+    },
+    {
+      "id": 279,
+      "name": "Ajayi",
+      "team": "HUL",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 4.2,
+      "form": 3.8,
+      "ep_next": 3.8,
+      "total_points": 51,
+      "gw_points": 0,
+      "selected_by": 11.8,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BOU",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MCI",
+          "home": false,
+          "fdr": 5
+        }
+      ],
+      "fdr3": 4.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 4
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 6.9,
+      "form": 5.2,
+      "ep_next": 5.2,
+      "total_points": 76,
+      "gw_points": 0,
+      "selected_by": 36.6,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 5
+    },
+    {
+      "id": 399,
+      "name": "Cherki",
+      "team": "MCI",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 7.7,
+      "form": 2.5,
+      "ep_next": 2.5,
+      "total_points": 55,
+      "gw_points": 0,
+      "selected_by": 25.8,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BRE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": true,
+      "slot": 6
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 7.7,
+      "form": 8.5,
+      "ep_next": 8.5,
+      "total_points": 67,
+      "gw_points": 0,
+      "selected_by": 25.6,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "CHE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 7
+    },
+    {
+      "id": 124,
+      "name": "Groß",
+      "team": "BHA",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 6.4,
+      "form": 4.0,
+      "ep_next": 4.0,
+      "total_points": 76,
+      "gw_points": 0,
+      "selected_by": 49.0,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "NFO",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "EVE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "IPS",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 2.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 8
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 9.5,
+      "form": 3.8,
+      "ep_next": 3.8,
+      "total_points": 68,
+      "gw_points": 0,
+      "selected_by": 30.6,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "CHE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 9
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 6.7,
+      "form": 5.5,
+      "ep_next": 5.5,
+      "total_points": 74,
+      "gw_points": 0,
+      "selected_by": 30.5,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 10
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 15.7,
+      "form": 3.2,
+      "ep_next": 3.2,
+      "total_points": 81,
+      "gw_points": 0,
+      "selected_by": 76.0,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BRE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": true,
+      "vice": false,
+      "slot": 11
+    },
+    {
+      "id": 572,
+      "name": "Tzolakis",
+      "team": "HUL",
+      "pos": "GK",
+      "pos_fa": "دروازه‌بان",
+      "price": 4.7,
+      "form": 4.2,
+      "ep_next": 4.2,
+      "total_points": 60,
+      "gw_points": 0,
+      "selected_by": 14.3,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BOU",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MCI",
+          "home": false,
+          "fdr": 5
+        }
+      ],
+      "fdr3": 4.0,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 12
+    },
+    {
+      "id": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 4.9,
+      "form": 4.0,
+      "ep_next": 0.0,
+      "total_points": 67,
+      "gw_points": 0,
+      "selected_by": 11.3,
+      "status": "s",
+      "chance": 0,
+      "news": "Suspended until 5 Dec",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "IPS",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "LIV",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "FUL",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 2.7,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 13
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "team": "ARS",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 6.7,
+      "form": 4.2,
+      "ep_next": 4.2,
+      "total_points": 56,
+      "gw_points": 0,
+      "selected_by": 15.9,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 15,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MUN",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 14
+    },
+    {
+      "id": 60,
+      "name": "Hill",
+      "team": "BOU",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.7,
+      "form": 5.5,
+      "ep_next": 5.5,
+      "total_points": 60,
+      "gw_points": 0,
+      "selected_by": 6.2,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 15
+    }
+  ],
+  "player_news": [],
+  "link": "https://fantasy.premierleague.com/entry/10441329/event/13"
+}
