@@ -205,6 +205,23 @@
       .x-modal__panel h2 { font-size: 24px; line-height: 1.6; font-weight: 800; margin: 12px 0 6px; }
       .x-modal__date { font-size: 13px; color: var(--x-ink-2); margin: 0 0 16px; }
       .x-modal__text p { margin: 0 0 14px; line-height: 2; }
+      .x-seg.x-mlang { margin: 0 0 14px; }
+      .x-seg.x-mlang button { min-width: 64px; padding: 0 16px; font-size: 13px; }
+      .x-seg.x-mlang button[lang="en"], .x-langsw [lang="en"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .x-ml { transition: opacity .14s ease; }
+      .x-ml.is-fading { opacity: 0; }
+      .x-ml[lang="en"] { text-align: left; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      h2.x-ml[lang="en"] { line-height: 1.4; }
+      .x-modal__text.x-ml[lang="en"] p { line-height: 1.7; }
+      .x-card h3[lang="en"], .x-lead h3[lang="en"] { text-align: left; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.45; }
+      .x-langsw { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; margin-top: 20px; padding: 8px 8px 8px 8px; padding-inline-start: 20px; font: inherit; color: var(--x-ink); background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; box-shadow: var(--x-shadow); cursor: pointer; text-align: start; }
+      .x-langsw:hover { border-color: var(--x-accent); }
+      .x-langsw:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
+      .x-langsw > b { font-weight: 700; font-size: 15px; }
+      .x-langsw__opts { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--x-paper-2); }
+      .x-langsw__opts span { min-height: 36px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--x-ink-2); transition: background-color .25s, color .25s; }
+      .x-langsw__opts span.is-on { background: var(--x-card); color: var(--x-ink); box-shadow: var(--x-shadow); }
+      .x-archive__in > .x-langsw + .x-archive__list { padding-top: 12px; }
       .x-modal__src { margin-top: 20px; padding: 16px; border-radius: 16px; background: var(--x-paper-2); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
       .x-modal__src small { display: block; font-size: 12px; color: var(--x-ink-2); }
       .x-modal__src b { font-weight: 700; }
@@ -385,6 +402,10 @@
         </div>
       </div>
       <div class="x-archive__in">
+        <button class="x-langsw" id="x-langsw" type="button" aria-label="زبان خبرهای خارجی">
+          <b>زبان خبرهای خارجی</b>
+          <span class="x-langsw__opts" aria-hidden="true"><span data-l="fa">فارسی</span><span data-l="en" lang="en" dir="ltr">English</span></span>
+        </button>
         <div class="x-archive__list" id="x-archive-list"><p>در حال بارگذاری…</p></div>
         <nav class="x-archive__foot" aria-label="پیوندها">
           <a href="#x-news">همه‌ی خبرها</a>
@@ -2793,7 +2814,7 @@
 }
 </script>
     <script type="application/json" id="scores-fallback"></script>
-    <script type="application/json" id="scores-sample"></script>
+    <script type="application/json" id="scores-sample" ></script>
     <script src="hark.js"></script>
     <script>
 (function () {
@@ -3033,7 +3054,8 @@
       var d = parseDate(it.published_at);
       return {
         id: String(it.id || it.url), title: title, summary: summary, url: it.url || "#", source: src, date: d, ts: d ? d.getTime() : 0,
-        cat: normCat(it.category), img: it.image_url || "", en: !/[\u0600-\u06FF]/.test(title), raw: it
+        cat: normCat(it.category), img: it.image_url || "", en: !/[\u0600-\u06FF]/.test(title), raw: it,
+        foreign: !!(it.title_fa && strip(it.title_fa) !== strip(it.title || "")) && !!strip(it.title || ""), oTitle: strip(it.title || "")
       };
     }).filter(function (x) { return x.title; }).sort(function (a, b) { return b.ts - a.ts; });
 
@@ -3100,24 +3122,50 @@
     var s = TEH ? TEH.format(d) : d.toISOString().slice(11, 16);
     return "ساعت " + fa(s);
   }
-  function topHTML(x) { return '<div class="x-card__top"><span class="x-tag">' + esc(x.cat) + "</span>" + (x.en ? '<span class="x-en" lang="en">EN</span>' : "") + "</div>"; }
+  function topHTML(x) { return '<div class="x-card__top"><span class="x-tag">' + esc(x.cat) + "</span>" + (x.en || x.foreign ? '<span class="x-en" lang="en">EN</span>' : "") + "</div>"; }
+  /* ---------- foreign news language (فارسی / English) ---------- */
+  var newsLang = "fa";
+  try { if (localStorage.getItem("newsLang") === "en") newsLang = "en"; } catch (e) {}
+  function setNewsLang(l) { newsLang = l === "en" ? "en" : "fa"; try { localStorage.setItem("newsLang", newsLang); } catch (e) {} syncLangSw(); }
+  function syncLangSw() {
+    [].forEach.call(doc.querySelectorAll("#x-langsw [data-l]"), function (s) { s.classList.toggle("is-on", s.dataset.l === newsLang); });
+    var b = $("x-langsw"); if (b) b.setAttribute("aria-label", "زبان خبرهای خارجی: " + (newsLang === "en" ? "English" : "فارسی"));
+  }
+  function cardTitleHTML(x) {
+    if (x.foreign && newsLang === "en") return '<h3 dir="ltr" lang="en"><bdi>' + esc(x.oTitle) + "</bdi></h3>";
+    return '<h3 dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</h3>";
+  }
   function makeCard(x) {
     var a = doc.createElement("a");
     a.className = "x-card x-reveal"; a.href = x.url; a.target = "_blank"; a.rel = "noopener"; a.dataset.id = x.id;
     if (x.en) a.setAttribute("lang", "en");
     a.innerHTML =
       '<div class="x-media' + (x.img ? "" : " x-media--tile") + '">' + (x.img ? '<img loading="lazy" decoding="async" alt="" src="' + esc(bigImg(x.img)) + '">' : tileHTML(x.cat)) + "</div>" +
-      '<div class="x-card__body" lang="fa">' + topHTML(x) + '<h3 dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</h3>" +
+      '<div class="x-card__body" lang="fa">' + topHTML(x) + cardTitleHTML(x) +
       (x.summary ? '<p class="x-sum" dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.summary) + "</p>" : "") + metaHTML(x) + "</div>";
     var img = a.querySelector("img"); if (img) wireImg(img, x.img, x.cat);
     return a;
   }
+  function refreshNewsLang() {
+    ITEMS.forEach(function (x) {
+      if (!x.foreign) return;
+      var c = cards[x.id], h = c && c.querySelector("h3");
+      if (h) h.outerHTML = cardTitleHTML(x);
+    });
+    var lead = $("x-lead"), lx = leadId && ITEMS.filter(function (i) { return i.id === leadId; })[0];
+    if (lx && lx.foreign) { var lh = lead.querySelector("h3"); if (lh) lh.outerHTML = cardTitleHTML(lx); }
+  }
+  syncLangSw();
+  $("x-langsw").addEventListener("click", function () {
+    setNewsLang(newsLang === "en" ? "fa" : "en");
+    refreshNewsLang();
+  });
   function renderLead(x) {
     var lead = $("x-lead");
     if (!x) { lead.hidden = true; return; }
     lead.href = x.url; lead.hidden = false;
     lead.innerHTML = '<div class="x-lead__media"><img alt="" decoding="async" src="' + esc(bigImg(x.img)) + '"></div>' +
-      '<div class="x-lead__body"><p class="x-lead__label">تازه‌ترین خبر</p>' + topHTML(x) + '<h3 dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</h3>" +
+      '<div class="x-lead__body"><p class="x-lead__label">تازه‌ترین خبر</p>' + topHTML(x) + cardTitleHTML(x) +
       (x.summary ? '<p dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.summary) + "</p>" : "") + metaHTML(x) + "</div>";
     wireImg(lead.querySelector("img"), x.img, x.cat);
   }
@@ -3132,24 +3180,62 @@
   /* ---------- news modal ---------- */
   var modal = $("x-modal"), mPanel = modal.querySelector(".x-modal__panel"), mBg = modal.querySelector(".x-modal__bg"), mBody = $("x-modal-content");
   var mOpen = false, mLast = null, mScrollY = 0, EASE = "cubic-bezier(.2,.8,.2,1)";
-  function bodyHTML(x) {
-    var r = x.raw || {}, t = r.body_fa || r.body || r.summary_fa || r.summary || "";
+  function bodyHTML(x, lang) {
+    var r = x.raw || {}, t, sum = x.summary;
+    if (lang === "en") {
+      sum = strip(r.summary || "");
+      if (sum && x.oTitle && sum.indexOf(x.oTitle) === 0) sum = "";
+      t = r.body || r.summary || "";
+    } else t = r.body_fa || r.body || r.summary_fa || r.summary || "";
     var parts = String(t).split(/\n\s*\n/).map(strip).filter(Boolean);
-    if (!parts.length && x.summary) parts = [x.summary];
-    return parts.map(function (p) { return '<p dir="auto">' + esc(p) + "</p>"; }).join("");
+    if (!parts.length && sum) parts = [sum];
+    var pd = lang === "en" ? "ltr" : "auto";
+    return parts.map(function (p) { return '<p dir="' + pd + '">' + esc(p) + "</p>"; }).join("");
+  }
+  function applyModalLang(x, lang) {
+    var h = $("x-modal-title"), tx = mBody.querySelector(".x-modal__text");
+    if (!h || !tx) return;
+    var en = lang === "en";
+    h.textContent = en ? x.oTitle : x.title;
+    tx.innerHTML = bodyHTML(x, en ? "en" : "fa");
+    [h, tx].forEach(function (el) {
+      if (en) { el.setAttribute("dir", "ltr"); el.setAttribute("lang", "en"); }
+      else { el.setAttribute("dir", "auto"); if (x.en) el.setAttribute("lang", "en"); else el.removeAttribute("lang"); }
+    });
+    [].forEach.call(mBody.querySelectorAll(".x-mlang button"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === (en ? "en" : "fa"))); });
   }
   function openModal(x, from) {
     mLast = from || doc.activeElement;
+    var lang = x.foreign ? newsLang : "fa";
     mBody.innerHTML =
+      (x.foreign ? '<div class="x-seg x-mlang" role="group" aria-label="زبان خبر"><button type="button" data-lang="fa" aria-pressed="true">فارسی</button><button type="button" data-lang="en" lang="en" aria-pressed="false">English</button></div>' : "") +
       (x.img ? '<img class="x-modal__img" alt="" decoding="async" src="' + esc(bigImg(x.img)) + '">' : "") +
       '<div><span class="x-tag">' + esc(x.cat) + "</span></div>" +
-      '<h2 id="x-modal-title" dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</h2>" +
+      '<h2 id="x-modal-title" class="x-ml" dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</h2>" +
       (x.date ? '<p class="x-modal__date">' + fmt(x.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + " · " + tehTime(x.date) + "</p>" : "") +
-      '<div class="x-modal__text">' + bodyHTML(x) + "</div>" +
+      '<div class="x-modal__text x-ml">' + bodyHTML(x, "fa") + "</div>" +
       '<div class="x-modal__src"><div><small>منبع</small><b dir="auto">' + esc(x.source || "—") + "</b></div>" +
       '<div class="x-modal__acts"><a class="x-modal__go" href="' + esc(x.url) + '" target="_blank" rel="noopener">خواندن در منبع اصلی</a>' +
       '<button class="x-modal__share" type="button">اشتراک‌گذاری</button></div></div>';
     wireShare(x);
+    if (x.foreign) {
+      applyModalLang(x, lang);
+      var mlang = mBody.querySelector(".x-mlang"), fadeT;
+      mlang.addEventListener("click", function (e) {
+        var b = e.target.closest("button[data-lang]"); if (!b) return;
+        var l = b.dataset.lang; if (b.getAttribute("aria-pressed") === "true") return;
+        var els = [].slice.call(mBody.querySelectorAll(".x-ml"));
+        var cardsStale = l !== newsLang;
+        setNewsLang(l);
+        clearTimeout(fadeT);
+        if (reduce) applyModalLang(x, l);
+        else {
+          els.forEach(function (el) { el.classList.add("is-fading"); });
+          fadeT = setTimeout(function () { applyModalLang(x, l); els.forEach(function (el) { el.classList.remove("is-fading"); }); }, 140);
+        }
+        if (cardsStale) refreshNewsLang();
+      });
+    }
     showModal();
   }
   function wireShare(x) {
