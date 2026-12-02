@@ -74,9 +74,19 @@ def main():
         for side, opp, home, diff in (("team_h", "team_a", True, "team_h_difficulty"),
                                       ("team_a", "team_h", False, "team_a_difficulty")):
             lst = upcoming[fx[side]]
-            if len(lst) < 3:
+            if len(lst) < 5:
                 lst.append({"gw": fx["event"], "opp": teams[fx[opp]]["short_name"],
                             "home": home, "fdr": fx[diff]})
+
+    def recent(eid):
+        """Last 5 played gameweeks for a squad player (element-summary)."""
+        try:
+            h = get(f"element-summary/{eid}/").get("history", [])[-5:]
+        except Exception:
+            return []
+        return [{"gw": x["round"], "opp": teams[x["opponent_team"]]["short_name"], "home": x["was_home"],
+                 "points": x["total_points"], "minutes": x["minutes"], "goals": x["goals_scored"],
+                 "assists": x["assists"], "cs": x["clean_sheets"], "bonus": x["bonus"]} for x in h]
 
     def shirt(e):
         code = teams[e["team"]]["code"]
@@ -96,7 +106,7 @@ def main():
             "selected_by": f(e["selected_by_percent"]),
             "status": e["status"], "chance": e.get("chance_of_playing_next_round"),
             "news": news, "news_fa": tr_fa(news) if news else "",
-            "fixtures": fx, "fdr3": round(sum(x["fdr"] for x in fx) / len(fx), 1) if fx else None,
+            "fixtures": fx, "recent": recent(eid), "fdr3": round(sum(x["fdr"] for x in fx[:3]) / len(fx[:3]), 1) if fx else None,
             "starter": (pick or {}).get("position", 99) <= 11,
             "captain": bool((pick or {}).get("is_captain")),
             "vice": bool((pick or {}).get("is_vice_captain")),
