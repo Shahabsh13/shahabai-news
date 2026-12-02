@@ -546,8 +546,8 @@
       .fp-mod__tile small { display: block; font-size: 11px; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .fp-mod__tile b { display: block; font-size: 15px; font-weight: 700; }
       .fp-mod h4 { margin: 14px 0 6px; font-size: 13px; font-weight: 700; color: var(--x-accent); }
-      .fp-mod__fx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
-      .fp-mod__fx .fp-fx { display: block; min-width: 0; font-size: 12px; line-height: 24px; padding: 0 4px; text-align: center; text-overflow: ellipsis; }
+      .fp-mod__fx { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }
+      .fp-mod__fx .fp-fx { display: block; flex: 0 0 calc((100% - 10px) / 3); min-width: 0; box-sizing: border-box; font-size: 12px; letter-spacing: -0.02em; line-height: 24px; padding: 0 2px; text-align: center; text-overflow: ellipsis; }
       /* tappable players in the week overview */
       .fp-tap { position: relative; display: inline-flex; align-items: center; gap: 6px; min-width: 0; margin: -2px -6px; padding: 2px 6px; border: 0; border-radius: 10px; background: none; color: inherit; font: inherit; line-height: inherit; text-align: start; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .2s var(--x-ease), transform .15s var(--x-ease); }
       .fp-tap::after { content: ""; position: absolute; inset: -6px 0; }
@@ -10528,6 +10528,18 @@
             "opp": "FUL",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "AVL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -10623,6 +10635,18 @@
             "opp": "AVL",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -10718,6 +10742,18 @@
             "opp": "NFO",
             "home": false,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
           }
         ],
         "recent": [
@@ -10812,6 +10848,18 @@
             "gw": 16,
             "opp": "MUN",
             "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "FUL",
+            "home": false,
             "fdr": 3
           }
         ],
@@ -10908,6 +10956,18 @@
             "opp": "IPS",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -11003,6 +11063,18 @@
             "opp": "NEW",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -11097,6 +11169,18 @@
             "gw": 16,
             "opp": "TOT",
             "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "AVL",
+            "home": false,
             "fdr": 3
           }
         ],
@@ -11193,6 +11277,18 @@
             "opp": "MUN",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -11288,6 +11384,18 @@
             "opp": "ARS",
             "home": false,
             "fdr": 5
+          },
+          {
+            "gw": 17,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -11383,6 +11491,18 @@
             "opp": "AVL",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -11478,6 +11598,18 @@
             "opp": "CRY",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "EVE",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "MUN",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -11573,6 +11705,18 @@
             "opp": "AVL",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -11668,6 +11812,18 @@
             "opp": "CRY",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "EVE",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "MUN",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -11763,6 +11919,18 @@
             "opp": "IPS",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -11858,6 +12026,18 @@
             "opp": "CRY",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "EVE",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "MUN",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -11956,6 +12136,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12050,6 +12242,18 @@
               "opp": "BHA",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
             }
           ],
           "recent": [
@@ -12143,6 +12347,18 @@
               "gw": 16,
               "opp": "MUN",
               "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "CRY",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 18,
+              "opp": "FUL",
+              "home": false,
               "fdr": 3
             }
           ],
@@ -12240,6 +12456,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12334,6 +12562,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12428,6 +12668,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12524,6 +12776,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12618,6 +12882,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12712,6 +12988,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12808,6 +13096,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -12901,6 +13201,18 @@
               "gw": 16,
               "opp": "BHA",
               "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "CHE",
+              "home": true,
               "fdr": 4
             }
           ],
@@ -12996,6 +13308,18 @@
               "opp": "BOU",
               "home": false,
               "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
@@ -13093,6 +13417,18 @@
             "opp": "EVE",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "MUN",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "NEW",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -13189,6 +13525,18 @@
             "opp": "ARS",
             "home": false,
             "fdr": 5
+          },
+          {
+            "gw": 17,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -13282,6 +13630,18 @@
             "gw": 16,
             "opp": "SUN",
             "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "ARS",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "BOU",
+            "home": true,
             "fdr": 3
           }
         ],
@@ -13377,6 +13737,18 @@
             "opp": "BHA",
             "home": false,
             "fdr": 4
+          },
+          {
+            "gw": 17,
+            "opp": "BRE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "CHE",
+            "home": true,
+            "fdr": 4
           }
         ],
         "recent": [
@@ -13471,6 +13843,18 @@
             "opp": "IPS",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -13565,6 +13949,18 @@
             "opp": "BRE",
             "home": false,
             "fdr": 4
+          },
+          {
+            "gw": 17,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -13659,6 +14055,18 @@
             "opp": "NEW",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -13753,6 +14161,18 @@
             "opp": "LEE",
             "home": false,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "BHA",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "ARS",
+            "home": true,
+            "fdr": 4
           }
         ],
         "recent": [
@@ -13846,6 +14266,18 @@
             "gw": 16,
             "opp": "EVE",
             "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "MUN",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "NEW",
+            "home": false,
             "fdr": 3
           }
         ],
@@ -13943,6 +14375,18 @@
             "opp": "TOT",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "AVL",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -14036,6 +14480,18 @@
             "gw": 16,
             "opp": "COV",
             "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "CRY",
+            "home": false,
             "fdr": 2
           }
         ],
@@ -14131,6 +14587,18 @@
             "opp": "COV",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -14225,6 +14693,18 @@
             "opp": "BRE",
             "home": false,
             "fdr": 4
+          },
+          {
+            "gw": 17,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -14318,6 +14798,18 @@
             "gw": 16,
             "opp": "LIV",
             "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 17,
+            "opp": "BOU",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "BHA",
+            "home": true,
             "fdr": 4
           }
         ],
@@ -14415,6 +14907,18 @@
             "opp": "AVL",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -14509,6 +15013,18 @@
             "opp": "AVL",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -14603,6 +15119,18 @@
             "opp": "HUL",
             "home": true,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "NEW",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "EVE",
+            "home": false,
+            "fdr": 3
           }
         ],
         "recent": [
@@ -14697,6 +15225,18 @@
             "opp": "NFO",
             "home": false,
             "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
           }
         ],
         "recent": [
@@ -14791,6 +15331,18 @@
             "opp": "AVL",
             "home": true,
             "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
           }
         ],
         "recent": [
@@ -14854,7 +15406,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-02T19:07:25.558246Z",
+  "generated_at": "2026-12-02T19:10:58.989762Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
   "overall_rank": 9121558,
@@ -17771,7 +18323,7 @@
     if (has(p.ep_next)) tl.push(tile("پیش‌بینی", num(p.ep_next, 1)));
     if (has(p.selected_by)) tl.push(tile("مالکیت", "٪" + num(p.selected_by, 1)));
     if (tl.length) h += '<div class="fp-mod__tiles" style="grid-template-columns:repeat(' + tl.length + ',1fr)">' + tl.join("") + "</div>";
-    var fx = arr(p.fixtures).filter(function (f) { return f && f.opp; }).slice(0, 3);
+    var fx = arr(p.fixtures).filter(function (f) { return f && f.opp; }).slice(0, 5);
     if (fx.length) h += '<h4>بازی‌های آینده</h4><div class="fp-mod__fx" dir="ltr">' + fx.map(function (f) {
       return '<span class="fp-fx fp-fx--' + fdrK(f.fdr) + '" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '">' + (f.gw != null ? "GW" + esc(f.gw) + " · " : "") + fxTxt(f) + "</span>";
     }).join("") + "</div>";
