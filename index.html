@@ -364,6 +364,14 @@
         .x-prefs .x-modal__panel { height: auto; max-height: 90vh; max-height: 90dvh; padding: 10px 16px calc(20px + env(safe-area-inset-bottom)); }
       }
       @media (min-width: 640px) { .x-prefs__grab { display: none; } }
+      /* ---------- unread markers ---------- */
+      .x-card, .x-lead, .x-chip, .x-archive__row { position: relative; }
+      .x-udot { position: absolute; z-index: 3; top: 12px; inset-inline-end: 12px; width: 8px; height: 8px; border-radius: 50%; background: var(--x-accent); box-shadow: 0 0 0 2px var(--x-card); opacity: .9; pointer-events: none; transition: opacity .3s var(--x-ease), transform .3s var(--x-ease); }
+      .x-chip .x-udot { top: 4px; inset-inline-end: 4px; width: 7px; height: 7px; }
+      .x-chip[aria-pressed="true"] .x-udot { box-shadow: 0 0 0 2px var(--x-ink); }
+      .x-archive__row .x-udot { top: 14px; inset-inline-end: 14px; }
+      .x-udot.is-read { opacity: 0; transform: scale(.4); }
+      @media (prefers-reduced-motion: reduce) { .x-udot { transition: opacity .2s linear; } .x-udot.is-read { transform: none; } }
     </style>
   </head>
   <body>
@@ -510,6 +518,10 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
           <span><b>شخصی‌سازی خبرها</b><small>نمایش، پنهان‌کردن و ترتیب دسته‌ها</small></span>
           <svg class="x-prefsbtn__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+        </button>
+        <button class="x-prefsbtn" id="x-readall" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 12 5 5L18 6M12 16l1 1 9-11"/></svg>
+          <span><b>همه را خوانده‌شده کن</b><small id="x-readall-note">خبر خوانده‌نشده‌ای نیست</small></span>
         </button>
         <div class="x-archive__list" id="x-archive-list"><p>در حال بارگذاری…</p></div>
         <nav class="x-archive__foot" aria-label="پیوندها">
@@ -3180,7 +3192,7 @@
     if (!DAYS.length || !ITEMS.length) { list.innerHTML = "<p>هنوز خبری بارگذاری نشده است.</p>"; return; }
     list.innerHTML = DAYS.map(function (d) {
       var vis = ITEMS.filter(function (x) { return x.day === d.key && !isHidden(x.cat); }), top = vis.slice(0, 2), sel = d.key === state.day;
-      return '<button class="x-archive__row" type="button" data-day="' + esc(d.key) + '" aria-current="' + sel + '">' +
+      return '<button class="x-archive__row" type="button" data-day="' + esc(d.key) + '" aria-current="' + sel + '">' + (unreadIn(vis) ? UDOT : "") +
         '<span class="x-archive__top"><b>' + esc(dayName(d)) + "</b>" + (sel ? '<span class="x-archive__sel">انتخاب‌شده</span>' : "") +
         '<span class="x-archive__n">' + fa(vis.length) + " خبر</span></span>" +
         (d.date ? '<span class="x-archive__date">' + fmt(d.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</span>" : "") +
@@ -3223,6 +3235,88 @@
     scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + 8);
   });
 
+  /* ---------- unread markers: read ids in localStorage "newsRead" (memory fallback) ---------- */
+  var READ_KEY = "newsRead", READ_INIT = "newsReadInit", readList = [], readSet = {}, readInit = false, fromSample = false;
+  var UDOT = '<i class="x-udot" aria-hidden="true"></i>';
+  try {
+    readInit = localStorage.getItem(READ_INIT) === "1";
+    var rr = JSON.parse(localStorage.getItem(READ_KEY) || "[]");
+    if (Array.isArray(rr)) rr.forEach(function (id) { id = String(id); if (!readSet[id]) { readSet[id] = 1; readList.push(id); } });
+  } catch (e) {}
+  function isUnread(x) { return !readSet[x.id]; }
+  function unreadIn(list) { for (var i = 0; i < list.length; i++) if (isUnread(list[i])) return true; return false; }
+  function saveRead() {
+    var have = {}; ITEMS.forEach(function (x) { have[x.id] = 1; });
+    readList = readList.filter(function (id) { return have[id]; }).slice(-1000);
+    readSet = {}; readList.forEach(function (id) { readSet[id] = 1; });
+    try { localStorage.setItem(READ_KEY, JSON.stringify(readList)); localStorage.setItem(READ_INIT, "1"); } catch (e) {}
+  }
+  function initRead() {
+    if (!readInit) {
+      /* first visit: everything present counts as read; the embedded preview sample keeps every other item unread */
+      ITEMS.forEach(function (x, i) { if (!fromSample || i % 2 === 1) { if (!readSet[x.id]) { readSet[x.id] = 1; readList.push(x.id); } } });
+      readInit = true;
+    }
+    saveRead();
+  }
+  function setDot(el, on) {
+    if (!el) return;
+    var d = el.querySelector(":scope > .x-udot");
+    if (on) { if (d && d.classList.contains("is-read")) { d.remove(); d = null; } if (!d) el.insertAdjacentHTML("afterbegin", UDOT); return; }
+    if (!d || d.classList.contains("is-read")) return;
+    d.classList.add("is-read");
+    setTimeout(function () { if (d.parentNode) d.remove(); }, 320);
+  }
+  function updateChipDots() {
+    var items = dayItems(), un = {}, any = false;
+    items.forEach(function (x) { if (isUnread(x)) { un[x.cat] = 1; any = true; } });
+    [].forEach.call($("x-chips").querySelectorAll(".x-chip"), function (b) { setDot(b, b.dataset.cat === "همه" ? any : !!un[b.dataset.cat]); });
+  }
+  function updateReadAll() {
+    var n = ITEMS.filter(function (x) { return !isHidden(x.cat) && isUnread(x); }).length;
+    $("x-readall-note").textContent = n ? fa(n) + " خبر خوانده‌نشده" : "خبر خوانده‌نشده‌ای نیست";
+  }
+  function afterRead() {
+    updateChipDots(); updateReadAll();
+    if (aOpen) [].forEach.call($("x-archive-list").querySelectorAll(".x-archive__row"), function (r) {
+      setDot(r, unreadIn(ITEMS.filter(function (x) { return x.day === r.dataset.day && !isHidden(x.cat); })));
+    });
+  }
+  function markRead(id, quiet) {
+    if (!id || readSet[id]) return;
+    readSet[id] = 1; readList.push(id);
+    stopSeen(id);
+    setDot(cards[id], false);
+    var lead = $("x-lead"); if (lead.dataset.id === id) setDot(lead, false);
+    if (!quiet) { saveRead(); afterRead(); }
+  }
+  function markAllRead() {
+    ITEMS.forEach(function (x) { if (!isHidden(x.cat)) markRead(x.id, true); });
+    saveRead(); afterRead();
+  }
+  $("x-readall").addEventListener("click", markAllRead);
+  /* seen: a card at least ~60% on screen for 2 continuous seconds */
+  var seenT = {};
+  function stopSeen(id) { if (seenT[id]) { clearTimeout(seenT[id]); delete seenT[id]; } }
+  function blocked() { return mOpen || aOpen || pOpen || curTab === "results" || doc.hidden; }
+  function startSeen(id) {
+    if (seenT[id] || readSet[id]) return;
+    seenT[id] = setTimeout(function tick() {
+      if (blocked()) { seenT[id] = setTimeout(tick, 2000); return; }
+      delete seenT[id]; markRead(id);
+    }, 2000);
+  }
+  var seenIO = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      var id = en.target.dataset.id; if (!id) return;
+      if (readSet[id]) { stopSeen(id); if (en.target !== $("x-lead")) seenIO.unobserve(en.target); return; }
+      var vh = en.rootBounds ? en.rootBounds.height : window.innerHeight;
+      var on = en.isIntersecting && (en.intersectionRatio >= .6 || en.intersectionRect.height >= vh * .6);
+      if (on) startSeen(id); else stopSeen(id);
+    });
+  }, { threshold: [0, .2, .4, .6, .8, 1] }) : null;
+  function watchSeen(el) { if (seenIO && el) seenIO.observe(el); }
+
   function prep(data) {
     var items = (data && data.items) || [];
     ITEMS = items.map(function (it) {
@@ -3242,17 +3336,19 @@
     var gen = parseDate(data.generated_at);
     $("x-updated").textContent = gen ? fmt(gen, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : (data.generated_at || "—");
     if (data.feed_errors && data.feed_errors.length) { var er = $("x-errors"); er.hidden = false; er.textContent = fa(data.feed_errors.length) + " منبع در آخرین به‌روزرسانی در دسترس نبود."; }
-    buildDays(); buildChips(); render(true);
+    initRead();
+    buildDays(); buildChips(); render(true); updateReadAll();
   }
 
   function buildChips() {
     var items = dayItems(), counts = {}; items.forEach(function (x) { counts[x.cat] = (counts[x.cat] || 0) + 1; });
     if (state.cat !== "همه" && !counts[state.cat]) state.cat = "همه";
     var cats = catOrder(Object.keys(counts)).filter(function (c) { return counts[c]; });
+    var un = {}; items.forEach(function (x) { if (isUnread(x)) { un[x.cat] = 1; un["همه"] = 1; } });
     var html = chip("همه", items.length);
     cats.forEach(function (c) { html += chip(c, counts[c]); });
     $("x-chips").innerHTML = html;
-    function chip(c, n) { return '<button class="x-chip" type="button" data-cat="' + esc(c) + '" aria-pressed="' + (c === state.cat) + '">' + esc(c) + "<span>" + fa(n) + "</span></button>"; }
+    function chip(c, n) { return '<button class="x-chip" type="button" data-cat="' + esc(c) + '" aria-pressed="' + (c === state.cat) + '">' + (un[c] ? UDOT : "") + esc(c) + "<span>" + fa(n) + "</span></button>"; }
   }
   $("x-chips").addEventListener("click", function (e) {
     var b = e.target.closest(".x-chip"); if (!b) return;
@@ -3322,6 +3418,7 @@
       '<div class="x-media' + (x.img ? "" : " x-media--tile") + '">' + (x.img ? '<img loading="lazy" decoding="async" alt="" src="' + esc(bigImg(x.img)) + '">' : tileHTML(x.cat)) + "</div>" +
       '<div class="x-card__body" lang="fa">' + topHTML(x) + cardTitleHTML(x) +
       (x.summary ? '<p class="x-sum" dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.summary) + "</p>" : "") + metaHTML(x) + "</div>";
+    if (isUnread(x)) { setDot(a, true); watchSeen(a); }
     var img = a.querySelector("img"); if (img) wireImg(img, x.img, x.cat);
     return a;
   }
@@ -3346,6 +3443,10 @@
     lead.innerHTML = '<div class="x-lead__media"><img alt="" decoding="async" src="' + esc(bigImg(x.img)) + '"></div>' +
       '<div class="x-lead__body"><p class="x-lead__label">تازه‌ترین خبر</p>' + topHTML(x) + cardTitleHTML(x) +
       (x.summary ? '<p dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.summary) + "</p>" : "") + metaHTML(x) + "</div>";
+    if (lead.dataset.id && lead.dataset.id !== x.id) stopSeen(lead.dataset.id);
+    lead.dataset.id = x.id;
+    if (isUnread(x)) setDot(lead, true);
+    if (seenIO) { seenIO.unobserve(lead); seenIO.observe(lead); }
     wireImg(lead.querySelector("img"), x.img, x.cat);
   }
   /* ---------- hero: day headline ---------- */
@@ -3511,7 +3612,7 @@
     var a = e.target.closest("#x-grid .x-card, #x-lead"); if (!a) return;
     var id = a.id === "x-lead" ? leadId : a.dataset.id;
     var x = ITEMS.filter(function (i) { return i.id === id; })[0]; if (!x) return;
-    e.preventDefault(); openModal(x, a);
+    e.preventDefault(); markRead(x.id); openModal(x, a);
   });
 
   function colCount() { var w = window.innerWidth; return w >= 1024 ? 3 : w >= 640 ? 2 : 1; }
@@ -3606,7 +3707,7 @@
   function applyPrefs() {
     savePrefs();
     var els = [$("x-chips"), $("x-newsbody")];
-    function redo() { buildChips(); render(false); if (aOpen) buildArchive(); }
+    function redo() { buildChips(); render(false); if (aOpen) buildArchive(); updateReadAll(); }
     if (reduce || !els[0].animate) { redo(); return; }
     clearTimeout(dimT);
     els.forEach(function (el) { el.classList.add("x-soft", "is-dim"); });
@@ -3885,6 +3986,7 @@
           var o = Object.assign({}, it); o.published_at = new Date(base - (it.ago || 60) * 60000).toISOString(); delete o.ago; return o;
         }));
       } catch (e2) {}
+      fromSample = true;
       prep(data);
     } catch (e) {
       $("x-status").textContent = "بارگذاری خبرها ممکن نشد.";
