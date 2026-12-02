@@ -6,10 +6,9 @@
     <title>شاهبایی نیوز — خبرهای امروز، آرام و مرتب</title>
     <meta name="description" content="شاهبایی نیوز: خلاصه‌ی روزانه‌ی خبرهای ورزش، هوش مصنوعی، بازی و اقتصاد." />
     <meta name="theme-color" content="#f6f4ef" />
-    <link rel="manifest" href="manifest.webmanifest" />
     <script>
-      /* icon-192.png is uploaded next to the page on GitHub Pages; added here so the build does not require it */
-      try { if (/^https?:$/.test(location.protocol) && !/amazonaws\.com$|(^|\.)hark\.com$/i.test(location.hostname)) { var x_ati = document.createElement("link"); x_ati.rel = "apple-touch-icon"; x_ati.href = "icon-192.png"; document.head.appendChild(x_ati); } } catch (e) {}
+      /* the manifest and icon-192.png live next to the page on GitHub Pages; added here so previews do not request them */
+      try { if (/^https?:$/.test(location.protocol) && !/amazonaws\.com$|(^|\.)hark\.com$/i.test(location.hostname)) { var x_mf = document.createElement("link"); x_mf.rel = "manifest"; x_mf.href = "manifest" + ".webmanifest"; document.head.appendChild(x_mf); var x_ati = document.createElement("link"); x_ati.rel = "apple-touch-icon"; x_ati.href = "icon-192.png"; document.head.appendChild(x_ati); } } catch (e) {}
     </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -54,11 +53,38 @@
       .x-icon svg { width: 19px; height: 19px; }
       .x-moon { display: none; } :root[data-theme="dark"] .x-moon { display: block; } :root[data-theme="dark"] .x-sun { display: none; }
       .x-menu-btn { display: none; }
-      .x-menu { position: fixed; z-index: 49; inset: var(--x-hdr) 0 auto 0; background: var(--x-paper); border-bottom: 1px solid var(--x-rule); padding: 8px 20px 20px; display: none; }
-      .x-menu.is-open { display: block; animation: x-drop .35s var(--x-ease); }
-      .x-menu a { display: block; padding: 14px 4px; border-bottom: 1px solid var(--x-rule); font-size: 17px; font-weight: 500; }
-      .x-menu p { color: var(--x-ink-2); font-size: 13px; padding-top: 14px; }
-      @keyframes x-drop { from { opacity: 0; transform: translateY(-8px); } }
+
+      /* archive screen */
+      .x-archive { position: fixed; inset: 0; z-index: 90; background: var(--x-paper); color: var(--x-ink); height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; outline: none; transform: translateX(100%); visibility: hidden; transition: transform .38s var(--x-ease), visibility 0s linear .38s; }
+      .x-archive.is-open { transform: none; visibility: visible; transition: transform .38s var(--x-ease); }
+      .x-archive__in { width: min(720px, 100% - 32px); margin-inline: auto; }
+      .x-archive__bar { position: sticky; top: 0; z-index: 2; background: rgba(var(--x-fog), .92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--x-rule); padding-top: env(safe-area-inset-top); }
+      .x-archive__bar .x-archive__in { display: flex; align-items: center; gap: 12px; height: var(--x-hdr); }
+      .x-archive__bar h2 { font-size: 20px; font-weight: 800; }
+      .x-archive__bar p { margin-inline-start: auto; font-size: 13px; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .x-archive__list { display: flex; flex-direction: column; gap: 12px; padding: 20px 0; }
+      .x-archive__list > p { color: var(--x-ink-2); text-align: center; padding: 40px 0; }
+      .x-archive__row { display: block; width: 100%; text-align: start; font: inherit; color: inherit; background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; padding: 18px 20px; box-shadow: var(--x-shadow); cursor: pointer; transition: border-color .25s, box-shadow .25s, transform .2s; }
+      .x-archive__row:hover { border-color: var(--x-accent); }
+      .x-archive__row:active { transform: scale(.985); }
+      .x-archive__row:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
+      .x-archive__row[aria-current="true"] { border-color: var(--x-accent); box-shadow: 0 0 0 3px var(--x-accent-soft); }
+      .x-archive__top { display: flex; align-items: center; gap: 10px; }
+      .x-archive__top b { font-size: 22px; font-weight: 800; line-height: 1.5; }
+      .x-archive__sel { font-size: 12px; font-weight: 500; color: var(--x-ink-2); }
+      .x-archive__n { margin-inline-start: auto; font-size: 13px; font-weight: 700; color: var(--x-accent); background: var(--x-accent-soft); border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+      .x-archive__date { display: block; color: var(--x-ink-2); font-size: 14px; }
+      .x-archive__prev { display: block; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--x-rule); }
+      .x-archive__prev span { display: block; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; color: var(--x-ink-2); }
+      .x-archive__prev span + span { margin-top: 4px; }
+      .x-archive[hidden] { display: none; }
+      .x-archive__foot { display: flex; gap: 10px; padding: 8px 0 calc(32px + env(safe-area-inset-bottom)); }
+      .x-archive__foot a { flex: 1; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-card); color: var(--x-ink); font-weight: 700; font-size: 15px; transition: background-color .25s; }
+      .x-archive__foot a:hover { background: var(--x-paper-2); }
+      .x-statusline { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0; }
+      .x-dayline { color: var(--x-ink); font-weight: 500; }
+      .x-dayline:not(:empty)::after { content: "·"; margin-inline: 6px; color: var(--x-ink-2); }
+      .x-daylink { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-inline-start: 2px; font-size: 13px; font-weight: 700; color: var(--x-accent); text-decoration: underline !important; text-underline-offset: 3px; }
 
       /* hero */
       .x-hero { position: relative; min-height: min(78vh, 680px); display: flex; align-items: flex-end; overflow: hidden; padding-top: var(--x-hdr); }
@@ -84,8 +110,6 @@
       .x-hdr-hidden .x-chips { top: 0; }
       .x-chips__row { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
       .x-chips__row::-webkit-scrollbar { display: none; }
-      .x-chips__row.x-days { padding-bottom: 0; }
-      .x-days:empty { display: none; }
       .x-chip { flex: none; scroll-snap-align: start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-card); color: var(--x-ink); font: 500 14px var(--x-font); cursor: pointer; transition: background-color .25s, color .25s, border-color .25s, transform .2s; white-space: nowrap; }
       .x-chip:hover { border-color: var(--x-accent); }
       .x-chip:active { transform: scale(.97); }
@@ -168,7 +192,7 @@
       .x-modal { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 24px; }
       .x-modal[hidden] { display: none; }
       .x-modal__bg { position: absolute; inset: 0; background: rgba(10, 12, 11, .55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-      .x-modal__panel { position: relative; width: 100%; max-width: 720px; max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); overflow-y: auto; overscroll-behavior: contain; background: var(--x-card); color: var(--x-ink); border-radius: 24px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.45); padding: 20px 24px 28px; }
+      .x-modal__panel { position: relative; width: 100%; max-width: 720px; max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; background: var(--x-card); color: var(--x-ink); border-radius: 24px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.45); padding: 20px 24px 28px; }
       .x-modal__close { position: sticky; top: 0; float: left; z-index: 2; background: var(--x-card); }
       .x-modal__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; display: block; margin-bottom: 16px; background: var(--x-paper-2); }
       .x-modal__panel h2 { font-size: 24px; line-height: 1.6; font-weight: 800; margin: 12px 0 6px; }
@@ -186,7 +210,7 @@
       .x-modal__go { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--x-accent); color: var(--x-paper); font-weight: 700; font-size: 14px; }
       @media (max-width: 639px) {
         .x-modal { padding: 0; align-items: flex-end; }
-        .x-modal__panel { max-height: 94vh; max-height: 94dvh; height: 94dvh; border-radius: 24px 24px 0 0; padding: 16px 18px 28px; }
+        .x-modal__panel { height: 94vh; max-height: 94vh; height: 94dvh; max-height: 94dvh; border-radius: 24px 24px 0 0; padding: 16px 18px 28px; }
         .x-modal__panel h2 { font-size: 20px; }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -205,24 +229,18 @@
           <nav class="x-nav" aria-label="پیوندهای اصلی">
             <a href="#x-news">خبرها</a>
             <a href="#x-search-box">جستجو</a>
-            <a href="#x-days">آرشیو ۵ روز</a>
+            <a href="#x-archive">آرشیو ۵ روز</a>
           </nav>
           <button class="x-install" id="x-install" type="button" hidden>نصب روی گوشی</button>
           <button class="x-icon x-theme" id="x-theme" type="button" aria-label="حالت تیره">
             <svg class="x-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
             <svg class="x-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           </button>
-          <button class="x-icon x-menu-btn" id="x-menu-btn" type="button" aria-label="منو" aria-expanded="false" aria-controls="x-menu">
+          <button class="x-icon x-menu-btn" id="x-menu-btn" type="button" aria-label="آرشیو" aria-expanded="false" aria-controls="x-archive">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
           </button>
         </div>
       </header>
-      <div class="x-menu" id="x-menu">
-        <a href="#x-news">همه‌ی خبرها</a>
-        <a href="#x-search-box">جستجو</a>
-        <a href="#x-days">آرشیو ۵ روز</a>
-        <p id="x-today-m"></p>
-      </div>
 
       <section class="x-hero" aria-label="معرفی">
         <img class="x-hero__img" id="x-hero-img" src="image-c2508d99.png" alt="تپه‌های آرام در مه صبحگاهی" />
@@ -242,7 +260,7 @@
         <div class="x-wrap x-tools">
           <div>
             <h2>همه‌ی خبرها</h2>
-            <p id="x-status">در حال بارگذاری…</p>
+            <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span><a class="x-daylink" href="#x-archive">تغییر روز</a></p>
           </div>
           <label class="x-search" id="x-search-box">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -250,7 +268,6 @@
           </label>
         </div>
         <div class="x-chips">
-          <div class="x-wrap x-chips__row x-days" id="x-days" role="toolbar" aria-label="آرشیو ۵ روز" tabindex="-1"></div>
           <div class="x-wrap x-chips__row" id="x-chips" role="toolbar" aria-label="دسته‌بندی‌ها"></div>
         </div>
         <div class="x-wrap">
@@ -268,16 +285,35 @@
               <p>منابع: BBC Sport، Google News</p>
               <p class="x-note" id="x-errors" hidden></p>
             </div>
-            <a class="x-arch" href="#x-days">آرشیو ۵ روز</a>
+            <a class="x-arch" href="#x-archive">آرشیو ۵ روز</a>
           </div>
           <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
         </div>
       </footer>
     </div>
 
+    <div class="x-archive" id="x-archive" role="dialog" aria-modal="true" aria-labelledby="x-archive-title" hidden tabindex="-1" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel>
+      <div class="x-archive__bar">
+        <div class="x-archive__in">
+          <button class="x-icon" type="button" data-archive-close aria-label="بازگشت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <h2 id="x-archive-title">آرشیو</h2>
+          <p id="x-today-m"></p>
+        </div>
+      </div>
+      <div class="x-archive__in">
+        <div class="x-archive__list" id="x-archive-list"><p>در حال بارگذاری…</p></div>
+        <nav class="x-archive__foot" aria-label="پیوندها">
+          <a href="#x-news">همه‌ی خبرها</a>
+          <a href="#x-search-box">جستجو</a>
+        </nav>
+      </div>
+    </div>
+
     <div class="x-modal" id="x-modal" hidden>
       <div class="x-modal__bg" data-close></div>
-      <div class="x-modal__panel" role="dialog" aria-modal="true" aria-labelledby="x-modal-title" tabindex="-1" lang="fa" dir="rtl">
+      <div class="x-modal__panel" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel role="dialog" aria-modal="true" aria-labelledby="x-modal-title" tabindex="-1" lang="fa" dir="rtl">
         <button class="x-icon x-modal__close" type="button" data-close aria-label="بستن">✕</button>
         <div class="x-modal__content" id="x-modal-content"></div>
       </div>
@@ -1961,17 +1997,27 @@
   /* ---------- header date + menu ---------- */
   var today = fmt(new Date(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   $("x-today").textContent = today; $("x-today-m").textContent = today;
-  var menu = $("x-menu"), menuBtn = $("x-menu-btn");
-  function setMenu(open) { menu.classList.toggle("is-open", open); menuBtn.setAttribute("aria-expanded", open ? "true" : "false"); }
-  menuBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("is-open")); });
-  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  var menuBtn = $("x-menu-btn"), arch = $("x-archive"), aOpen = false, aLast = null, aScrollY = 0;
+  menuBtn.addEventListener("click", function () { if (aOpen) closeArchive(); else openArchive(menuBtn); });
+
+  /* ---------- history layers (Android back closes the archive / modal) ---------- */
+  var ignorePop = 0;
+  try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+  function pushLayer(n) { try { history.pushState({ xLayer: n }, ""); } catch (e) {} }
+  function dropLayer(n) { try { if (history.state && history.state.xLayer === n) { ignorePop++; history.back(); } } catch (e) {} }
+  window.addEventListener("popstate", function () {
+    if (ignorePop) { ignorePop--; return; }
+    if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
+  });
+  function lockScroll() { root.style.overflow = "hidden"; doc.body.style.overflow = "hidden"; if (window.lenis && window.lenis.stop) window.lenis.stop(); }
+  function unlockScroll() { root.style.overflow = ""; doc.body.style.overflow = ""; if (window.lenis && window.lenis.start) window.lenis.start(); }
 
   /* ---------- scroll: progress, header, parallax ---------- */
   var bar = $("x-progress"), heroImg = $("x-hero-img"), lastY = window.pageYOffset, ticking = false;
   function onScroll() {
     var y = window.pageYOffset, max = doc.documentElement.scrollHeight - window.innerHeight;
     bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
-    if (y > 160 && y > lastY + 4 && !menu.classList.contains("is-open")) root.classList.add("x-hdr-hidden");
+    if (y > 160 && y > lastY + 4 && !aOpen) root.classList.add("x-hdr-hidden");
     else if (y < lastY - 4 || y < 160) root.classList.remove("x-hdr-hidden");
     if (!reduce && y < window.innerHeight * 1.2) heroImg.style.transform = "translate3d(0," + (y * 0.25).toFixed(1) + "px,0) scale(1.02)";
     lastY = y; ticking = false;
@@ -1992,12 +2038,9 @@
     var id = a.getAttribute("href").slice(1);
     var el = id === "top" ? doc.body : $(id); if (!el) return;
     e.preventDefault();
+    if (id === "x-archive") { openArchive(a); return; }
+    if (aOpen && arch.contains(a)) closeArchive(false, true);
     if (id === "top") { if (lenis) lenis.scrollTo(0); else window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); return; }
-    if (id === "x-days") {
-      scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + 8);
-      setTimeout(function () { var p = el.querySelector('[aria-pressed="true"]') || el; p.focus({ preventScroll: true }); }, 700);
-      return;
-    }
     scrollToEl(el, 130);
     if (id === "x-search-box") setTimeout(function () { $("x-q").focus({ preventScroll: true }); }, 500);
   });
@@ -2034,23 +2077,66 @@
     ITEMS.forEach(function (x) { x.day = x.date ? dayKey(x.date) : newest; map[x.day].n++; });
     DAYS = (order.length ? order : [newest]).slice(0, 5).map(function (k) { return map[k]; });
     state.day = DAYS[0].key;
+    if (aOpen) buildArchive();
+  }
+  function dayName(d) {
     var now = new Date(), tk = dayKey(now), yk = dayKey(new Date(now.getTime() - 864e5));
-    $("x-days").innerHTML = DAYS.map(function (d) {
-      var label = d.key === tk || !d.date ? "امروز" : d.key === yk ? "دیروز" : fmt(d.date, { weekday: "long", day: "numeric", month: "long" });
-      return '<button class="x-chip" type="button" data-day="' + esc(d.key) + '" aria-pressed="' + (d.key === state.day) + '">' + esc(label) + "<span>" + fa(d.n) + "</span></button>";
+    return !d.date || d.key === tk ? "امروز" : d.key === yk ? "دیروز" : fmt(d.date, { weekday: "long" });
+  }
+  function curDay() { return DAYS.filter(function (d) { return d.key === state.day; })[0] || null; }
+  function updateDayline() {
+    var d = curDay(), el = $("x-dayline");
+    if (!d) { el.textContent = ""; return; }
+    var name = dayName(d), full = d.date ? fmt(d.date, { weekday: "long", day: "numeric", month: "long" }) : "";
+    el.textContent = (name === "امروز" || name === "دیروز") ? "خبرهای " + name + (full ? "، " + full : "") : "خبرهای " + full;
+  }
+
+  /* ---------- archive screen ---------- */
+  function buildArchive() {
+    var list = $("x-archive-list");
+    if (!DAYS.length || !ITEMS.length) { list.innerHTML = "<p>هنوز خبری بارگذاری نشده است.</p>"; return; }
+    list.innerHTML = DAYS.map(function (d) {
+      var top = ITEMS.filter(function (x) { return x.day === d.key; }).slice(0, 2), sel = d.key === state.day;
+      return '<button class="x-archive__row" type="button" data-day="' + esc(d.key) + '" aria-current="' + sel + '">' +
+        '<span class="x-archive__top"><b>' + esc(dayName(d)) + "</b>" + (sel ? '<span class="x-archive__sel">انتخاب‌شده</span>' : "") +
+        '<span class="x-archive__n">' + fa(d.n) + " خبر</span></span>" +
+        (d.date ? '<span class="x-archive__date">' + fmt(d.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</span>" : "") +
+        (top.length ? '<span class="x-archive__prev">' + top.map(function (x) { return '<span dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</span>"; }).join("") + "</span>" : "") +
+        "</button>";
     }).join("");
   }
-  $("x-days").addEventListener("click", function (e) {
-    var b = e.target.closest(".x-chip"); if (!b) return;
-    var same = b.dataset.day === state.day;
-    state.day = b.dataset.day;
-    if (same) { state.cat = "همه"; state.q = ""; $("x-q").value = ""; }
-    [].forEach.call(this.querySelectorAll(".x-chip"), function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
-    var row = this, l = b.offsetLeft, r = l + b.offsetWidth;
-    if (l < row.scrollLeft || r > row.scrollLeft + row.clientWidth) row.scrollTo({ left: l - 40, behavior: reduce ? "auto" : "smooth" });
+  var aHideT;
+  function openArchive(from) {
+    if (aOpen) return;
+    if (mOpen) closeModal();
+    aLast = from || doc.activeElement;
+    buildArchive();
+    aScrollY = window.scrollY; lockScroll();
+    clearTimeout(aHideT); arch.hidden = false; void arch.offsetWidth;
+    arch.scrollTop = 0; arch.classList.add("is-open");
+    aOpen = true; menuBtn.setAttribute("aria-expanded", "true");
+    root.classList.remove("x-hdr-hidden");
+    pushLayer("archive");
+    arch.focus({ preventScroll: true });
+  }
+  function closeArchive(fromPop, noFocus) {
+    if (!aOpen) return; aOpen = false;
+    arch.classList.remove("is-open");
+    clearTimeout(aHideT); aHideT = setTimeout(function () { if (!aOpen) arch.hidden = true; }, reduce ? 0 : 400);
+    menuBtn.setAttribute("aria-expanded", "false");
+    unlockScroll();
+    if (Math.abs(window.scrollY - aScrollY) > 2) window.scrollTo(0, aScrollY);
+    if (!fromPop) dropLayer("archive");
+    if (!noFocus && aLast && aLast.focus) aLast.focus({ preventScroll: true });
+  }
+  arch.addEventListener("click", function (e) {
+    if (e.target.closest("[data-archive-close]")) { closeArchive(); return; }
+    var b = e.target.closest(".x-archive__row"); if (!b) return;
+    state.day = b.dataset.day; state.cat = "همه"; state.q = ""; $("x-q").value = "";
     buildChips(); render(false);
-    var bar = doc.querySelector(".x-chips"), content = $("x-grid").parentNode;
-    if (same || content.getBoundingClientRect().top < bar.offsetHeight) scrollToEl(content, bar.offsetHeight + doc.querySelector(".x-hdr").offsetHeight + 8);
+    closeArchive(false, true);
+    $("x-chips").scrollTo({ left: 0 });
+    scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + 8);
   });
 
   function prep(data) {
@@ -2183,9 +2269,10 @@
     var im = mBody.querySelector(".x-modal__img");
     if (im) im.addEventListener("error", function () { if (im.dataset.tried !== "1" && x.img) { im.dataset.tried = "1"; im.src = x.img; } else im.remove(); });
     mScrollY = window.scrollY;
-    root.style.overflow = "hidden"; doc.body.style.overflow = "hidden";
-    if (window.lenis && window.lenis.stop) window.lenis.stop();
+    lockScroll();
+    mPanel.style.transform = "";
     modal.hidden = false; mOpen = true; mPanel.scrollTop = 0;
+    pushLayer("modal");
     mPanel.focus({ preventScroll: true });
     if (!mPanel.animate) return;
     var kids = [].slice.call(mBody.children);
@@ -2200,19 +2287,21 @@
       k.animate([{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }], { duration: 420, delay: 80 + i * 60, easing: EASE, fill: "backwards" });
     });
   }
-  function closeModal() {
+  function closeModal(fromPop) {
     if (!mOpen) return; mOpen = false;
+    if (fromPop !== true) dropLayer("modal");
+    var from = mPanel.style.transform || "none"; mPanel.style.transform = ""; mPanel.style.transition = "";
     function done() {
-      modal.hidden = true; mBody.innerHTML = "";
-      root.style.overflow = ""; doc.body.style.overflow = "";
+      modal.hidden = true; mBody.innerHTML = ""; mPanel.style.transform = "";
+      unlockScroll();
       if (Math.abs(window.scrollY - mScrollY) > 2) window.scrollTo(0, mScrollY);
-      if (window.lenis && window.lenis.start) window.lenis.start();
       if (mLast && mLast.focus) mLast.focus({ preventScroll: true });
     }
     if (!mPanel.animate) return done();
     var d = reduce ? 180 : 320, anim;
     mBg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, easing: EASE, fill: "forwards" });
     if (reduce) anim = mPanel.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, fill: "forwards" });
+    else if (from !== "none") anim = mPanel.animate([{ transform: from }, { transform: "translateY(100%)" }], { duration: 260, easing: EASE, fill: "forwards" });
     else {
       [].slice.call(mBody.children).reverse().forEach(function (k, i) {
         k.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(12px)" }], { duration: 200, delay: i * 30, easing: EASE, fill: "forwards" });
@@ -2222,12 +2311,38 @@
     anim.onfinish = function () { mPanel.getAnimations && mPanel.getAnimations().forEach(function (a) { a.cancel(); }); mBg.getAnimations && mBg.getAnimations().forEach(function (a) { a.cancel(); }); done(); };
   }
   modal.addEventListener("click", function (e) { if (e.target.closest("[data-close]")) closeModal(); });
+  /* swipe down to close (phones): only when the panel is scrolled to the top; passive, so scrolling is never blocked */
+  var sw = null;
+  mPanel.addEventListener("touchstart", function (e) {
+    sw = null;
+    if (!mOpen || reduce || e.touches.length !== 1 || mPanel.scrollTop > 0 || window.innerWidth >= 640) return;
+    sw = { y: e.touches[0].clientY, dy: 0, on: true };
+  }, { passive: true });
+  mPanel.addEventListener("touchmove", function (e) {
+    if (!sw || !sw.on) return;
+    var dy = e.touches[0].clientY - sw.y;
+    if (dy < 0 || mPanel.scrollTop > 0) { sw.on = false; sw.dy = 0; mPanel.style.transform = ""; return; }
+    sw.dy = dy;
+    if (dy > 10) mPanel.style.transform = "translateY(" + (dy - 10).toFixed(0) + "px)";
+  }, { passive: true });
+  function swEnd() {
+    if (!sw) return;
+    var dy = sw.on ? sw.dy : 0; sw = null;
+    if (dy > 120) { closeModal(); return; }
+    if (mPanel.style.transform) {
+      mPanel.style.transition = "transform .25s " + EASE; mPanel.style.transform = "";
+      setTimeout(function () { mPanel.style.transition = ""; }, 260);
+    }
+  }
+  mPanel.addEventListener("touchend", swEnd, { passive: true });
+  mPanel.addEventListener("touchcancel", swEnd, { passive: true });
   doc.addEventListener("keydown", function (e) {
-    if (!mOpen) return;
-    if (e.key === "Escape") { e.preventDefault(); closeModal(); }
+    var box = mOpen ? mPanel : aOpen ? arch : null;
+    if (!box) return;
+    if (e.key === "Escape") { e.preventDefault(); if (mOpen) closeModal(); else closeArchive(); }
     else if (e.key === "Tab") {
-      var f = [].slice.call(mPanel.querySelectorAll("button, a[href]")); if (!f.length) return;
-      if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === mPanel)) { e.preventDefault(); f[f.length - 1].focus(); }
+      var f = [].slice.call(box.querySelectorAll("button, a[href]")); if (!f.length) return;
+      if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === box)) { e.preventDefault(); f[f.length - 1].focus(); }
       else if (!e.shiftKey && doc.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
     }
   });
@@ -2258,6 +2373,7 @@
     }
     var gridList = list.filter(function (x) { return !leadItem || x.id !== leadItem.id; });
 
+    updateDayline();
     $("x-status").textContent = (state.cat === "همه" && !state.q) ? "مرتب‌شده از تازه‌ترین · " + fa(dItems.length) + " خبر" : fa(list.length) + " خبر" + (state.cat !== "همه" ? " در «" + state.cat + "»" : "") + (state.q ? " برای جستجوی شما" : "");
 
     var before = {};
