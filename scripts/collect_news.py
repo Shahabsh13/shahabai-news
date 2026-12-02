@@ -16,6 +16,7 @@ SOURCES_FILE = ROOT / "sources.json"
 OUTPUT_FILE = ROOT / "data" / "news.json"
 WINDOW_HOURS = 120  # keep up to 5 days
 MAX_PER_SOURCE = 20
+ENRICH_BUDGET_SEC = 14 * 60
 USER_AGENT = "ShahabNewsCollector/1.1"
 
 def clean(value):
@@ -151,8 +152,9 @@ def fetch_body(url):
         return ""
 
 def enrich(item):
-    if not item.get("body"):
+    if not item.get("body") and not item.get("body_tried"):
         item["body"] = fetch_body(item["url"])
+        item["body_tried"] = True
     if not item.get("title_fa"):
         item["title_fa"] = translate_fa(item["title"])
     if not item.get("summary_fa") and item.get("summary"):
@@ -226,7 +228,7 @@ def main():
     merged = {}
     for item in list(previous.values()) + collected:
         old = merged.get(item["url"]) or previous.get(item["url"]) or {}
-        for key in ("title_fa", "summary_fa", "body", "body_fa"):
+        for key in ("title_fa", "summary_fa", "body", "body_fa", "body_tried"):
             if old.get(key) and not item.get(key):
                 item[key] = old[key]
         merged[item["url"]] = item
@@ -254,7 +256,12 @@ def main():
             seen_titles.add(title_key)
         unique.append(item)
 
+    # Time budget so the Action never hits its timeout; unfinished items are
+    # enriched on the next run (translations are kept across runs).
+    started = time.monotonic()
     for item in unique:
+        if time.monotonic() - started > ENRICH_BUDGET_SEC:
+            break
         enrich(item)
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
