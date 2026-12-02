@@ -546,8 +546,22 @@
       .fp-mod__tile small { display: block; font-size: 11px; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .fp-mod__tile b { display: block; font-size: 15px; font-weight: 700; }
       .fp-mod h4 { margin: 14px 0 6px; font-size: 13px; font-weight: 700; color: var(--x-accent); }
-      .fp-mod__fx { display: flex; flex-wrap: wrap; gap: 5px; }
-      .fp-mod__fx .fp-fx { font-size: 12px; line-height: 22px; padding: 0 8px; }
+      .fp-mod__fx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+      .fp-mod__fx .fp-fx { display: block; min-width: 0; font-size: 12px; line-height: 24px; padding: 0 4px; text-align: center; text-overflow: ellipsis; }
+      /* tappable players in the week overview */
+      .fp-tap { position: relative; display: inline-flex; align-items: center; gap: 6px; min-width: 0; margin: -2px -6px; padding: 2px 6px; border: 0; border-radius: 10px; background: none; color: inherit; font: inherit; line-height: inherit; text-align: start; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .2s var(--x-ease), transform .15s var(--x-ease); }
+      .fp-tap::after { content: ""; position: absolute; inset: -6px 0; }
+      .fp-tap:hover { background: var(--x-paper-2); }
+      .x-wk__list > li.is-mine .fp-tap:hover { background: rgba(255,255,255,.35); }
+      .fp-tap:active { transform: scale(.96); background: var(--x-paper-2); }
+      .fp-tap:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 1px; }
+      .fp-tap b { text-decoration: underline dotted; text-decoration-color: var(--x-rule); text-underline-offset: 3px; }
+      .fp-tap:hover b { text-decoration-color: currentColor; }
+      .fp-tap--rest { margin: 0 -4px; padding: 0 4px; color: inherit; }
+      .fp-tap--chip { margin: 0 -10px; padding: 0 10px; border-radius: 999px; gap: 0; white-space: nowrap; }
+      .fp-tap--chip:hover, .fp-tap--chip:active { background: rgba(0,0,0,.05); }
+      :root[data-theme="dark"] .fp-tap--chip:hover, :root[data-theme="dark"] .fp-tap--chip:active { background: rgba(255,255,255,.08); }
+      @media (prefers-reduced-motion: reduce) { .fp-tap:active { transform: none; } }
       .fp-rc { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; align-items: end; }
       .fp-rc__c { min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
       .fp-rc__v { font-size: 12px; font-weight: 700; }
@@ -10490,8 +10504,89 @@
         "price": 4.9,
         "selected_by": 11.3,
         "mine": true,
+        "id": 330,
+        "form": 4.0,
+        "ep_next": 0.0,
+        "total_points": 67,
         "status": "s",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "LIV",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "FUL",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BOU",
+            "home": false,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "TOT",
+            "home": true,
+            "points": 7,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 1
+          },
+          {
+            "gw": 11,
+            "opp": "CHE",
+            "home": false,
+            "points": 4,
+            "minutes": 85,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "COV",
+            "home": true,
+            "points": 5,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "MCI",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Suspended until 5 Dec",
         "news_fa": "تعلیق تا 5 دسامبر"
       },
@@ -10504,8 +10599,89 @@
         "price": 7.5,
         "selected_by": 24.8,
         "mine": false,
+        "id": 165,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 47,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "AVL",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "SUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LEE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NFO",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CRY",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Thigh injury - Unknown return date",
         "news_fa": "آسیب دیدگی ران - تاریخ بازگشت نامشخص"
       },
@@ -10518,8 +10694,89 @@
         "price": 6.1,
         "selected_by": 12.9,
         "mine": false,
+        "id": 229,
+        "form": 0.8,
+        "ep_next": 0.0,
+        "total_points": 52,
         "status": "s",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "FUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "BHA",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "NFO",
+            "home": false,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "NEW",
+            "home": false,
+            "points": 6,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "COV",
+            "home": true,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "BRE",
+            "home": false,
+            "points": -4,
+            "minutes": 39,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "LIV",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "AVL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Suspended until 13 Dec",
         "news_fa": "تعلیق تا 13 دسامبر"
       },
@@ -10532,8 +10789,89 @@
         "price": 7.5,
         "selected_by": 12.2,
         "mine": false,
+        "id": 13,
+        "form": 1.5,
+        "ep_next": 1.1,
+        "total_points": 53,
         "status": "d",
         "chance": 75,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "BOU",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LIV",
+            "home": false,
+            "points": 8,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 1,
+            "bonus": 2
+          },
+          {
+            "gw": 10,
+            "opp": "HUL",
+            "home": true,
+            "points": 3,
+            "minutes": 62,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "NEW",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MCI",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BRE",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Leg injury - 75% chance of playing",
         "news_fa": "آسیب پا - 75٪ احتمال بازی"
       },
@@ -10546,8 +10884,89 @@
         "price": 5.4,
         "selected_by": 10.9,
         "mine": false,
+        "id": 504,
+        "form": 3.2,
+        "ep_next": 2.4,
+        "total_points": 71,
         "status": "d",
         "chance": 75,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NFO",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MCI",
+            "home": false,
+            "points": 6,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "BRE",
+            "home": true,
+            "points": 12,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 11,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NEW",
+            "home": true,
+            "points": 1,
+            "minutes": 43,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BOU",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Ankle injury - 75% chance of playing",
         "news_fa": "آسیب مچ پا - 75٪ احتمال بازی"
       },
@@ -10560,8 +10979,89 @@
         "price": 7.7,
         "selected_by": 5.9,
         "mine": false,
+        "id": 106,
+        "form": -0.5,
+        "ep_next": 0.0,
+        "total_points": 30,
         "status": "s",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "NEW",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "NFO",
+            "home": true,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 10,
+            "opp": "BHA",
+            "home": false,
+            "points": -2,
+            "minutes": 22,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "EVE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "ARS",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Suspended until 5 Dec",
         "news_fa": "تعلیق تا 5 دسامبر"
       },
@@ -10574,8 +11074,89 @@
         "price": 7.1,
         "selected_by": 5.2,
         "mine": false,
+        "id": 367,
+        "form": 0.8,
+        "ep_next": 0.0,
+        "total_points": 40,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "CHE",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "LEE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "TOT",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "ARS",
+            "home": true,
+            "points": 2,
+            "minutes": 66,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "CRY",
+            "home": false,
+            "points": 3,
+            "minutes": 75,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "EVE",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "SUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Calf injury - Expected back 5 Dec",
         "news_fa": "آسیب ساق پا - انتظار می رود تا 5 دسامبر برگردد"
       },
@@ -10588,8 +11169,89 @@
         "price": 9.4,
         "selected_by": 4.9,
         "mine": false,
+        "id": 12,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 37,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "BOU",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LIV",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "HUL",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "NEW",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MCI",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BRE",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Thigh injury - Expected back 20 Dec",
         "news_fa": "آسیب ران - انتظار می رود 20 دسامبر برگردد"
       },
@@ -10602,8 +11264,89 @@
         "price": 4.5,
         "selected_by": 4.2,
         "mine": false,
+        "id": 418,
+        "form": 0.5,
+        "ep_next": 0.0,
+        "total_points": 18,
         "status": "s",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "COV",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "CHE",
+            "home": false,
+            "points": 0,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "AVL",
+            "home": true,
+            "points": 0,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LIV",
+            "home": false,
+            "points": 3,
+            "minutes": 68,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "BRE",
+            "home": true,
+            "points": -1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "NEW",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Suspended until 5 Dec",
         "news_fa": "تعلیق تا 5 دسامبر"
       },
@@ -10616,8 +11359,89 @@
         "price": 5.8,
         "selected_by": 3.9,
         "mine": false,
+        "id": 200,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 24,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "AVL",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "SUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LEE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NFO",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CRY",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Hamstring injury - Unknown return date",
         "news_fa": "آسیب همسترینگ - تاریخ بازگشت نامشخص"
       },
@@ -10630,8 +11454,89 @@
         "price": 5.6,
         "selected_by": 3.5,
         "mine": false,
+        "id": 552,
+        "form": 1.0,
+        "ep_next": 0.0,
+        "total_points": 32,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NEW",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "CRY",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "COV",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "CHE",
+            "home": true,
+            "points": 4,
+            "minutes": 66,
+            "goals": 0,
+            "assists": 1,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "AVL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "TOT",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "LIV",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Muscular injury - Unknown return date",
         "news_fa": "آسیب عضلانی - تاریخ بازگشت نامشخص"
       },
@@ -10644,8 +11549,89 @@
         "price": 5.2,
         "selected_by": 3.0,
         "mine": false,
+        "id": 142,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 3,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "AVL",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "SUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LEE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NFO",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CRY",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Knee injury - Unknown return date",
         "news_fa": "آسیب زانو - تاریخ بازگشت نامشخص"
       },
@@ -10658,8 +11644,89 @@
         "price": 5.7,
         "selected_by": 2.5,
         "mine": false,
+        "id": 542,
+        "form": 3.8,
+        "ep_next": 0.0,
+        "total_points": 50,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NEW",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "CRY",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "COV",
+            "home": false,
+            "points": 8,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 1
+          },
+          {
+            "gw": 10,
+            "opp": "CHE",
+            "home": true,
+            "points": 11,
+            "minutes": 87,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 11,
+            "opp": "AVL",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "TOT",
+            "home": true,
+            "points": 1,
+            "minutes": 68,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "LIV",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Knee injury - Expected back 13 Dec",
         "news_fa": "آسیب زانو - انتظار می رود 13 دسامبر برگردد"
       },
@@ -10672,8 +11739,89 @@
         "price": 4.3,
         "selected_by": 1.9,
         "mine": false,
+        "id": 605,
+        "form": 0.2,
+        "ep_next": 0.0,
+        "total_points": 25,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NFO",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MCI",
+            "home": false,
+            "points": 1,
+            "minutes": 18,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "BRE",
+            "home": true,
+            "points": 1,
+            "minutes": 1,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NEW",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BOU",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Unspecified injury - Unknown return date",
         "news_fa": "آسیب نامشخص - تاریخ بازگشت نامشخص"
       },
@@ -10686,8 +11834,89 @@
         "price": 5.3,
         "selected_by": 1.9,
         "mine": false,
+        "id": 544,
+        "form": 0.2,
+        "ep_next": 0.0,
+        "total_points": 33,
         "status": "i",
         "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NEW",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "CRY",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "COV",
+            "home": false,
+            "points": 4,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "CHE",
+            "home": true,
+            "points": 1,
+            "minutes": 3,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "AVL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "TOT",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "LIV",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "news": "Calf injury - Unknown return date",
         "news_fa": "آسیب ساق پا - تاریخ بازگشت نامشخص"
       }
@@ -10703,6 +11932,89 @@
           "price": 4.5,
           "selected_by": 0.8,
           "mine": false,
+          "id": 110,
+          "form": 3.0,
+          "ep_next": 3.0,
+          "total_points": 36,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            }
+          ],
           "points": 6
         },
         {
@@ -10714,6 +12026,89 @@
           "price": 4.4,
           "selected_by": 0.5,
           "mine": false,
+          "id": 300,
+          "form": 2.8,
+          "ep_next": 2.8,
+          "total_points": 21,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "LEE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BHA",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "HUL",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "BOU",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "TOT",
+              "home": false,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "AVL",
+              "home": true,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "COV",
+              "home": false,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
           "points": 3
         },
         {
@@ -10725,6 +12120,89 @@
           "price": 6.2,
           "selected_by": 42.8,
           "mine": false,
+          "id": 1,
+          "form": 2.2,
+          "ep_next": 2.2,
+          "total_points": 63,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "TOT",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "BOU",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "MUN",
+              "home": true,
+              "fdr": 3
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "LIV",
+              "home": false,
+              "points": 5,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "HUL",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "NEW",
+              "home": false,
+              "points": 1,
+              "minutes": 69,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "MCI",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "BRE",
+              "home": false,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
           "points": 0
         }
       ],
@@ -10738,6 +12216,89 @@
           "price": 4.0,
           "selected_by": 0.2,
           "mine": false,
+          "id": 656,
+          "form": 4.0,
+          "ep_next": 4.0,
+          "total_points": 34,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 4,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 9,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 1
+            }
+          ],
           "points": 9
         },
         {
@@ -10749,6 +12310,89 @@
           "price": 4.0,
           "selected_by": 6.6,
           "mine": false,
+          "id": 173,
+          "form": 3.0,
+          "ep_next": 3.0,
+          "total_points": 44,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 8,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            }
+          ],
           "points": 8
         },
         {
@@ -10760,6 +12404,89 @@
           "price": 3.9,
           "selected_by": 6.4,
           "mine": false,
+          "id": 175,
+          "form": 2.8,
+          "ep_next": 2.8,
+          "total_points": 30,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 4,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 8,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            }
+          ],
           "points": 8
         }
       ],
@@ -10773,6 +12500,89 @@
           "price": 5.0,
           "selected_by": 2.6,
           "mine": false,
+          "id": 183,
+          "form": 6.0,
+          "ep_next": 6.0,
+          "total_points": 61,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 9,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 2
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 2,
+              "minutes": 85,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 10,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 2,
+              "cs": 0,
+              "bonus": 2
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 2,
+              "minutes": 62,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 10,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 1,
+              "cs": 1,
+              "bonus": 2
+            }
+          ],
           "points": 10
         },
         {
@@ -10784,6 +12594,89 @@
           "price": 4.7,
           "selected_by": 0.1,
           "mine": false,
+          "id": 184,
+          "form": 1.5,
+          "ep_next": 1.5,
+          "total_points": 24,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 1,
+              "minutes": 7,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 1,
+              "minutes": 4,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 1,
+              "minutes": 70,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 1,
+              "minutes": 27,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 3,
+              "minutes": 84,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            }
+          ],
           "points": 3
         },
         {
@@ -10795,6 +12688,89 @@
           "price": 4.8,
           "selected_by": 0.1,
           "mine": false,
+          "id": 185,
+          "form": 3.5,
+          "ep_next": 3.5,
+          "total_points": 26,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 2,
+              "minutes": 86,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 7,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 2,
+              "minutes": 63,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            }
+          ],
           "points": 3
         }
       ],
@@ -10808,6 +12784,89 @@
           "price": 5.0,
           "selected_by": 0.8,
           "mine": false,
+          "id": 194,
+          "form": 4.8,
+          "ep_next": 4.8,
+          "total_points": 41,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 1,
+              "minutes": 18,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 1,
+              "minutes": 17,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 4,
+              "minutes": 20,
+              "goals": 0,
+              "assists": 1,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 1,
+              "minutes": 26,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 13,
+              "minutes": 90,
+              "goals": 2,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 3
+            }
+          ],
           "points": 13
         },
         {
@@ -10819,6 +12878,89 @@
           "price": 5.4,
           "selected_by": 2.5,
           "mine": false,
+          "id": 316,
+          "form": 2.2,
+          "ep_next": 2.2,
+          "total_points": 42,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "LEE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BHA",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "HUL",
+              "home": false,
+              "points": 2,
+              "minutes": 76,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "BOU",
+              "home": true,
+              "points": 1,
+              "minutes": 53,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "TOT",
+              "home": false,
+              "points": 1,
+              "minutes": 16,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "AVL",
+              "home": true,
+              "points": 5,
+              "minutes": 73,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "COV",
+              "home": false,
+              "points": 2,
+              "minutes": 70,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
           "points": 2
         },
         {
@@ -10830,6 +12972,89 @@
           "price": 5.0,
           "selected_by": 0.3,
           "mine": false,
+          "id": 599,
+          "form": 1.2,
+          "ep_next": 1.2,
+          "total_points": 22,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "SUN",
+              "home": true,
+              "points": 1,
+              "minutes": 18,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "EVE",
+              "home": false,
+              "points": 1,
+              "minutes": 3,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "CRY",
+              "home": true,
+              "points": 1,
+              "minutes": 45,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "LEE",
+              "home": false,
+              "points": 2,
+              "minutes": 62,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "IPS",
+              "home": true,
+              "points": 1,
+              "minutes": 1,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
           "points": 1
         }
       ]
@@ -10844,6 +13069,89 @@
         "price": 7.9,
         "selected_by": 11.6,
         "mine": false,
+        "id": 480,
+        "form": 5.0,
+        "ep_next": 5.0,
+        "total_points": 54,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "BHA",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "SUN",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BRE",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "MCI",
+            "home": true,
+            "points": 5,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "BOU",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "CHE",
+            "home": true,
+            "points": 13,
+            "minutes": 90,
+            "goals": 2,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 1
+          },
+          {
+            "gw": 13,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": 0.1
       }
     ],
@@ -10857,6 +13165,89 @@
         "price": 7.7,
         "selected_by": 5.1,
         "mine": false,
+        "id": 428,
+        "form": 1.8,
+        "ep_next": 1.8,
+        "total_points": 47,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "COV",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "CHE",
+            "home": false,
+            "points": 2,
+            "minutes": 65,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "AVL",
+            "home": true,
+            "points": 5,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LIV",
+            "home": false,
+            "points": 1,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "BRE",
+            "home": true,
+            "points": 1,
+            "minutes": 27,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "NEW",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10868,6 +13259,89 @@
         "price": 4.3,
         "selected_by": 4.0,
         "mine": false,
+        "id": 204,
+        "form": 0.8,
+        "ep_next": 0.8,
+        "total_points": 35,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "AVL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "SUN",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "TOT",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "LIV",
+            "home": true,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "COV",
+            "home": false,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "HUL",
+            "home": true,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CHE",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10879,6 +13353,89 @@
         "price": 4.3,
         "selected_by": 2.2,
         "mine": false,
+        "id": 321,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 2,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LEE",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "NEW",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "BHA",
+            "home": false,
+            "fdr": 4
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "BOU",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "TOT",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "AVL",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "COV",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10890,6 +13447,89 @@
         "price": 4.3,
         "selected_by": 1.9,
         "mine": false,
+        "id": 605,
+        "form": 0.2,
+        "ep_next": 0.0,
+        "total_points": 25,
+        "status": "i",
+        "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NFO",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MCI",
+            "home": false,
+            "points": 1,
+            "minutes": 18,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "BRE",
+            "home": true,
+            "points": 1,
+            "minutes": 1,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NEW",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BOU",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10901,6 +13541,89 @@
         "price": 4.3,
         "selected_by": 0.9,
         "mine": false,
+        "id": 593,
+        "form": 1.2,
+        "ep_next": 1.2,
+        "total_points": 30,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "BRE",
+            "home": false,
+            "fdr": 4
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "EVE",
+            "home": true,
+            "points": 2,
+            "minutes": 86,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "FUL",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "ARS",
+            "home": true,
+            "points": 0,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "BHA",
+            "home": false,
+            "points": 1,
+            "minutes": 6,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10912,6 +13635,89 @@
         "price": 4.4,
         "selected_by": 0.1,
         "mine": false,
+        "id": 90,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 9,
+        "status": "i",
+        "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "NEW",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "NFO",
+            "home": true,
+            "points": 1,
+            "minutes": 28,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "BHA",
+            "home": false,
+            "points": 0,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "EVE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "ARS",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10923,6 +13729,89 @@
         "price": 5.1,
         "selected_by": 0.0,
         "mine": false,
+        "id": 263,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 5,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "EVE",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "BRE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "LEE",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "AVL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "NEW",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "MCI",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "BOU",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "TOT",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       },
       {
@@ -10934,6 +13823,89 @@
         "price": 5.3,
         "selected_by": 0.0,
         "mine": false,
+        "id": 493,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 4,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "BHA",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "SUN",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BRE",
+            "home": false,
+            "points": 1,
+            "minutes": 25,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "MCI",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "BOU",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "CHE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
         "change": -0.1
       }
     ],
@@ -10947,7 +13919,90 @@
         "price": 7.7,
         "selected_by": 25.6,
         "mine": true,
-        "count": 38138
+        "id": 366,
+        "form": 8.5,
+        "ep_next": 8.5,
+        "total_points": 67,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "CHE",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "LEE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "TOT",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "ARS",
+            "home": true,
+            "points": 2,
+            "minutes": 80,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "CRY",
+            "home": false,
+            "points": 13,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 11,
+            "opp": "MUN",
+            "home": true,
+            "points": 14,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 1,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 12,
+            "opp": "EVE",
+            "home": false,
+            "points": 7,
+            "minutes": 88,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 2
+          },
+          {
+            "gw": 13,
+            "opp": "SUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 38746
       },
       {
         "name": "Tavernier",
@@ -10958,7 +14013,90 @@
         "price": 6.9,
         "selected_by": 36.6,
         "mine": true,
-        "count": 20811
+        "id": 68,
+        "form": 5.2,
+        "ep_next": 5.2,
+        "total_points": 76,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "HUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "COV",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LEE",
+            "home": true,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "IPS",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "NFO",
+            "home": true,
+            "points": 8,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 1,
+            "bonus": 2
+          },
+          {
+            "gw": 12,
+            "opp": "FUL",
+            "home": false,
+            "points": 10,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 13,
+            "opp": "BHA",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 21157
       },
       {
         "name": "Evanilson",
@@ -10969,7 +14107,90 @@
         "price": 6.7,
         "selected_by": 30.5,
         "mine": true,
-        "count": 18014
+        "id": 79,
+        "form": 5.5,
+        "ep_next": 5.5,
+        "total_points": 74,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "HUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "COV",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LEE",
+            "home": true,
+            "points": 9,
+            "minutes": 75,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 10,
+            "opp": "IPS",
+            "home": false,
+            "points": 9,
+            "minutes": 84,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 11,
+            "opp": "NFO",
+            "home": true,
+            "points": 6,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "FUL",
+            "home": false,
+            "points": 7,
+            "minutes": 84,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 2
+          },
+          {
+            "gw": 13,
+            "opp": "BHA",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 18309
       },
       {
         "name": "Barnes",
@@ -10980,7 +14201,90 @@
         "price": 6.1,
         "selected_by": 9.0,
         "mine": false,
-        "count": 15721
+        "id": 453,
+        "form": 4.0,
+        "ep_next": 4.0,
+        "total_points": 60,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "BRE",
+            "home": false,
+            "fdr": 4
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "EVE",
+            "home": true,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "FUL",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "ARS",
+            "home": true,
+            "points": 7,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 1
+          },
+          {
+            "gw": 12,
+            "opp": "BHA",
+            "home": false,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 1
+          },
+          {
+            "gw": 13,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 15914
       },
       {
         "name": "Van Hecke",
@@ -10991,7 +14295,90 @@
         "price": 5.3,
         "selected_by": 24.8,
         "mine": false,
-        "count": 14953
+        "id": 112,
+        "form": 4.2,
+        "ep_next": 4.2,
+        "total_points": 70,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "ARS",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "LIV",
+            "home": false,
+            "fdr": 4
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "CRY",
+            "home": true,
+            "points": 15,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 10,
+            "opp": "LEE",
+            "home": false,
+            "points": 4,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "IPS",
+            "home": true,
+            "points": 6,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "SUN",
+            "home": false,
+            "points": 7,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 1
+          },
+          {
+            "gw": 13,
+            "opp": "FUL",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 15198
       }
     ],
     "transfers_out": [
@@ -11004,7 +14391,90 @@
         "price": 8.2,
         "selected_by": 52.5,
         "mine": false,
-        "count": 22773
+        "id": 40,
+        "form": 2.2,
+        "ep_next": 2.2,
+        "total_points": 59,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "AVL",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MUN",
+            "home": true,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 1
+          },
+          {
+            "gw": 10,
+            "opp": "SUN",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LEE",
+            "home": true,
+            "points": 5,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NFO",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CRY",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 23091
       },
       {
         "name": "Palmer",
@@ -11015,7 +14485,90 @@
         "price": 9.7,
         "selected_by": 23.1,
         "mine": false,
-        "count": 19511
+        "id": 154,
+        "form": 1.5,
+        "ep_next": 1.5,
+        "total_points": 51,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "AVL",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MUN",
+            "home": true,
+            "points": 8,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "SUN",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LEE",
+            "home": true,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NFO",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CRY",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 19735
       },
       {
         "name": "Cherki",
@@ -11026,7 +14579,90 @@
         "price": 7.7,
         "selected_by": 25.8,
         "mine": true,
-        "count": 19062
+        "id": 399,
+        "form": 2.5,
+        "ep_next": 2.5,
+        "total_points": 55,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "BRE",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "CHE",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "HUL",
+            "home": true,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BHA",
+            "home": true,
+            "points": 1,
+            "minutes": 35,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "NFO",
+            "home": false,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 2
+          },
+          {
+            "gw": 11,
+            "opp": "FUL",
+            "home": true,
+            "points": 1,
+            "minutes": 20,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "ARS",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "LEE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 19461
       },
       {
         "name": "Tarkowski",
@@ -11037,7 +14673,90 @@
         "price": 6.1,
         "selected_by": 12.9,
         "mine": false,
-        "count": 17907
+        "id": 229,
+        "form": 0.8,
+        "ep_next": 0.0,
+        "total_points": 52,
+        "status": "s",
+        "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "FUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "BHA",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "NFO",
+            "home": false,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "NEW",
+            "home": false,
+            "points": 6,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "COV",
+            "home": true,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "BRE",
+            "home": false,
+            "points": -4,
+            "minutes": 39,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "LIV",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "AVL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 18226
       },
       {
         "name": "João Pedro",
@@ -11048,18 +14767,101 @@
         "price": 7.5,
         "selected_by": 24.8,
         "mine": false,
-        "count": 13210
+        "id": 165,
+        "form": 0.0,
+        "ep_next": 0.0,
+        "total_points": 47,
+        "status": "i",
+        "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
+            "opp": "AVL",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MUN",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "SUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LEE",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NFO",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "CRY",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 13465
       }
     ]
   },
-  "generated_at": "2026-12-02T18:52:53.776909Z",
+  "generated_at": "2026-12-02T19:07:25.558246Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 9121560,
+  "overall_rank": 9121558,
   "total_points": 526,
   "gw": 13,
   "gw_points": 0,
-  "gw_rank": 10094151,
+  "gw_rank": 10094240,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -13929,7 +17731,7 @@
     }).join("") + "</span>";
   }
   function injured(p) { return (p.status && p.status !== "a") || (p.chance != null && +p.chance < 75); }
-  function fxTxt(f) { return esc(f.opp) + " (" + (f.home ? "H" : "A") + ")"; }
+  function fxTxt(f) { return f && f.opp ? esc(f.opp) + (f.home != null ? " (" + (f.home ? "H" : "A") + ")" : "") : ""; }
   function fdrK(v) { return +v <= 2 ? 2 : +v >= 5 ? 5 : +v === 4 ? 4 : 3; }
   function pKey(p, i) { return String(p.id != null ? p.id : "i" + i); }
   function playerChip(p, i) {
@@ -13958,21 +17760,24 @@
     var hurt = injured(p), red = p.chance != null ? +p.chance < 50 : p.status !== "d";
     var POS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
     var h = '<div class="fp-mod__hd">' + shirtHTML(p, "lg") + '<div><p class="fp-mod__nm" id="fp-mod-name" dir="ltr">' + esc(p.name) + "</p>" +
-      '<p class="fp-mod__sub"><span dir="ltr">' + esc(p.team || "") + "</span><span>" + esc(p.pos_fa || POS[p.pos] || "") + "</span>" + gbp(p.price) +
+      '<p class="fp-mod__sub">' + (p.team ? '<span dir="ltr">' + esc(p.team) + "</span>" : "") + ((p.pos_fa || POS[p.pos]) ? "<span>" + esc(p.pos_fa || POS[p.pos]) + "</span>" : "") + (has(p.price) ? gbp(p.price) : "") +
       (p.captain ? '<span class="fp-mod__badge fp-cv--c">C · کاپیتان</span>' : p.vice ? '<span class="fp-mod__badge fp-cv--v">V · کمک‌کاپیتان</span>' : "") + "</p></div></div>";
     if (p.news_fa || hurt) h += '<p class="fp-mod__news"><i class="x-fpl__st' + (red ? "" : " x-fpl__st--d") + '" aria-label="' + (red ? "غایب" : "نامطمئن") + '"></i>' +
       esc(p.news_fa || (red ? "غایب" : "نامطمئن")) + (p.chance != null ? " (٪" + fa(p.chance) + ")" : "") + "</p>";
     var tile = function (l, v) { return '<div class="fp-mod__tile"><small>' + l + "</small><b>" + v + "</b></div>"; };
-    h += '<div class="fp-mod__tiles">' + tile("امتیاز کل", num(p.total_points, 0)) + tile("فرم", num(p.form, 1)) + tile("پیش‌بینی", num(p.ep_next, 1)) +
-      tile("مالکیت", "٪" + num(p.selected_by, 1)) + "</div>";
-    var fx = arr(p.fixtures).slice(0, 5);
-    h += "<h4>بازی‌های آینده</h4>" + (fx.length ? '<div class="fp-mod__fx" dir="ltr">' + fx.map(function (f) {
-      return '<span class="fp-fx fp-fx--' + fdrK(f.fdr) + '" title="سختی ' + fa(f.fdr) + '">GW' + esc(f.gw) + " · " + fxTxt(f) + "</span>";
-    }).join("") + "</div>" : '<p class="x-fpl__muted">اطلاعاتی نیست</p>');
-    var rc = arr(p.recent).slice(-5);
-    h += "<h4>عملکرد ۵ هفته اخیر</h4>";
-    if (!rc.length) h += '<p class="x-fpl__muted">اطلاعاتی نیست</p>';
-    else {
+    var tl = [];
+    if (has(p.total_points)) tl.push(tile("امتیاز کل", num(p.total_points, 0)));
+    if (has(p.form)) tl.push(tile("فرم", num(p.form, 1)));
+    if (has(p.ep_next)) tl.push(tile("پیش‌بینی", num(p.ep_next, 1)));
+    if (has(p.selected_by)) tl.push(tile("مالکیت", "٪" + num(p.selected_by, 1)));
+    if (tl.length) h += '<div class="fp-mod__tiles" style="grid-template-columns:repeat(' + tl.length + ',1fr)">' + tl.join("") + "</div>";
+    var fx = arr(p.fixtures).filter(function (f) { return f && f.opp; }).slice(0, 3);
+    if (fx.length) h += '<h4>بازی‌های آینده</h4><div class="fp-mod__fx" dir="ltr">' + fx.map(function (f) {
+      return '<span class="fp-fx fp-fx--' + fdrK(f.fdr) + '" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '">' + (f.gw != null ? "GW" + esc(f.gw) + " · " : "") + fxTxt(f) + "</span>";
+    }).join("") + "</div>";
+    var rc = arr(p.recent).filter(function (r) { return r && typeof r === "object"; }).slice(-5);
+    if (rc.length) {
+      h += "<h4>عملکرد " + fa(rc.length) + " هفته اخیر</h4>";
       var mx = Math.max.apply(null, rc.map(function (r) { return +r.points || 0; }).concat([1]));
       h += '<div class="fp-rc" dir="ltr" role="img" aria-label="امتیاز ۵ هفته اخیر: ' + rc.map(function (r) { return "هفته " + fa(r.gw) + " " + num(r.points, 0); }).join("، ") + '">' + rc.map(function (r) {
         var pt = +r.points || 0, ic = [];
@@ -14007,16 +17812,30 @@
     }, reduce ? 150 : 260);
   }
   fpMod.addEventListener("click", function (e) { if (e.target.closest("[data-fpclose]")) closeFp(); });
+  function has(v) { return v != null && v !== "" && isFinite(+v); }
   function fplFind(key) {
     var sq = (FPL && Array.isArray(FPL.squad)) ? FPL.squad : [];
+    if (key && key.charAt(0) === "w" && FPW[key]) {
+      /* week-overview player: C/V only when the same player is in the squad */
+      var o = FPW[key], c = {}, k;
+      for (k in o) if (k !== "captain" && k !== "vice") c[k] = o[k];
+      if (o.id != null) for (var j = 0; j < sq.length; j++) if (sq[j].id != null && String(sq[j].id) === String(o.id)) { c.captain = !!sq[j].captain; c.vice = !!sq[j].vice; break; }
+      return c;
+    }
     for (var i = 0; i < sq.length; i++) if (pKey(sq[i], i) === key) return sq[i];
     return null;
+  }
+  var FPW = {}, fpwN = 0;
+  function wTap(p, inner, cls) {
+    var key = "w" + (fpwN++); FPW[key] = p;
+    return '<button type="button" class="fp-tap' + (cls ? " " + cls : "") + '" data-w="' + key + '" aria-haspopup="dialog" aria-label="' + esc(p.name) + '، جزئیات">' + inner + "</button>";
   }
   var fplTab = "team", fplInjAll = false;
   function arr(v) { return Array.isArray(v) ? v : []; }
   function fplWeek(o) {
     var h = "", mineTag = ' <span class="x-wk__mine">در تیم تو</span>';
-    var nm = function (p) { return '<span class="fp-nm">' + shirtHTML(p, "xs") + '<b dir="ltr">' + esc(p.name) + '</b> <span class="x-fpl__tm" dir="ltr">' + esc(p.team || "") + "</span></span>"; };
+    FPW = {}; fpwN = 0;
+    var nm = function (p) { return wTap(p, shirtHTML(p, "xs") + '<b dir="ltr">' + esc(p.name) + '</b> <span class="x-fpl__tm" dir="ltr">' + esc(p.team || "") + "</span>", "fp-nm"); };
     var sum = [];
     if (o.average != null) sum.push("میانگین <b>" + num(o.average, 0) + "</b>");
     if (o.highest != null) sum.push("بیشترین <b>" + num(o.highest, 0) + "</b>");
@@ -14031,7 +17850,7 @@
         return '<li class="' + (t.mine ? "is-mine" : "") + '"><div class="x-wk__row"><span class="x-wk__pos">' + POS[k] + "</span>" + nm(t) +
           '<span class="fp-pts">' + num(t.points, 0) + " امتیاز</span>" + (t.mine ? mineTag : "") +
           (rest.length ? '<span class="x-wk__rest">' + rest.map(function (p) {
-            return '<span' + (p.mine ? ' class="is-mine"' : "") + '><bdi dir="ltr">' + esc(p.name) + "</bdi> " + num(p.points, 0) + "</span>";
+            return '<span' + (p.mine ? ' class="is-mine"' : "") + ">" + wTap(p, '<bdi dir="ltr">' + esc(p.name) + "</bdi> " + num(p.points, 0), "fp-tap--rest") + "</span>";
           }).join(" · ") + "</span>" : "") + "</div></li>";
       }).join("") + "</ul></div>";
     }
@@ -14052,7 +17871,7 @@
     var chg = function (l, up) {
       if (!l.length) return '<p class="x-fpl__muted">تغییری نبود</p>';
       return '<ul class="x-wk__chips">' + l.map(function (p) {
-        return '<li class="x-wk__chip x-wk__chip--' + (up ? "up" : "down") + (p.mine ? " is-mine" : "") + '"' + (p.mine ? ' title="در تیم تو"' : "") + '>' + shirtHTML(p, "xs") + '<bdi dir="ltr">' + esc(p.name) + "</bdi> " + gbp(p.price) + " " + (up ? "▲" : "▼") + num(Math.abs(+p.change || 0), 1) + "</li>";
+        return '<li class="x-wk__chip x-wk__chip--' + (up ? "up" : "down") + (p.mine ? " is-mine" : "") + '"' + (p.mine ? ' title="در تیم تو"' : "") + '>' + wTap(p, shirtHTML(p, "xs") + '<bdi dir="ltr">' + esc(p.name) + "</bdi>&nbsp;" + gbp(p.price) + "&nbsp;" + (up ? "▲" : "▼") + num(Math.abs(+p.change || 0), 1), "fp-tap--chip") + "</li>";
       }).join("") + "</ul>";
     };
     if (o.risers || o.fallers) {
@@ -14146,6 +17965,7 @@
     var tb = e.target.closest("[data-tab]");
     if (tb) { if (fplTab !== tb.dataset.tab) { fplTab = tb.dataset.tab; renderFpl(); var nb = $("x-fpl").querySelector('[data-tab="' + fplTab + '"]'); if (nb) nb.focus(); } return; }
     if (e.target.closest("[data-inj]")) { fplInjAll = !fplInjAll; renderFpl(); var ib = $("x-fpl").querySelector("[data-inj]"); if (ib) ib.focus(); return; }
+    var w = e.target.closest("[data-w]"); if (w) { openFp(w.dataset.w, w); return; }
     var b = e.target.closest(".fp-pl"); if (!b) return;
     openFp(b.dataset.p, b);
   });
