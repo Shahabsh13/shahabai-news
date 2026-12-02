@@ -200,7 +200,7 @@ def main():
              "selected_by": f(e["selected_by_percent"]), "mine": e["id"] in owned,
              "id": e["id"], "pos_fa": POS_FA[e["element_type"]], "form": f(e["form"]), "ep_next": f(e["ep_next"]),
              "total_points": e["total_points"], "status": e["status"],
-             "chance": e.get("chance_of_playing_next_round"), "fixtures": upcoming.get(e["team"], [])[:3],
+             "chance": e.get("chance_of_playing_next_round"), "fixtures": upcoming.get(e["team"], []),
              "recent": recent_cached(e["id"])}
         d.update(extra or {})
         return d
