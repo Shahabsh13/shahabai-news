@@ -309,6 +309,61 @@
       .x-vid button { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-align: start; }
       .x-vid button::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 30px; color: #fff; background: rgba(0,0,0,.28); border-radius: 14px; }
       .x-vid p { font-size: 13px; margin: 6px 0 0; line-height: 1.7; }
+      /* ---------- category header (shown when one category is picked) ---------- */
+      .x-cathead { margin-top: 28px; display: flex; align-items: center; gap: 12px; }
+      .x-cathead[hidden] { display: none; }
+      .x-cathead i { width: 12px; height: 12px; border-radius: 50%; flex: none; background: linear-gradient(135deg, var(--x-g1), var(--x-g2)); box-shadow: 0 0 0 1px var(--x-rule); }
+      .x-cathead h3 { font-size: 20px; font-weight: 800; line-height: 1.5; }
+      .x-cathead p { font-size: 13px; color: var(--x-ink-2); line-height: 1.6; }
+      .x-cathead:not([hidden]) + .x-lead[hidden] + .x-grid { padding-top: 18px; }
+      /* ---------- personalise entry in the menu ---------- */
+      .x-prefsbtn { display: flex; width: 100%; align-items: center; gap: 12px; min-height: 52px; margin-top: 12px; padding: 8px 20px; font: inherit; color: var(--x-ink); background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; box-shadow: var(--x-shadow); cursor: pointer; text-align: start; transition: border-color .25s, transform .2s; }
+      .x-prefsbtn:hover { border-color: var(--x-accent); }
+      .x-prefsbtn:active { transform: scale(.985); }
+      .x-prefsbtn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
+      .x-prefsbtn b { font-weight: 700; font-size: 15px; }
+      .x-prefsbtn small { display: block; font-size: 12px; color: var(--x-ink-2); font-weight: 400; }
+      .x-prefsbtn svg { width: 20px; height: 20px; flex: none; color: var(--x-accent); }
+      .x-prefsbtn .x-prefsbtn__go { margin-inline-start: auto; width: 18px; height: 18px; color: var(--x-ink-2); }
+      .x-archive__in > .x-prefsbtn + .x-archive__list { padding-top: 12px; }
+      /* ---------- personalise sheet ---------- */
+      .x-prefs .x-modal__panel { max-width: 560px; padding: 12px 20px 24px; }
+      .x-prefs__grab { width: 40px; height: 4px; border-radius: 4px; background: var(--x-rule); margin: 0 auto 6px; }
+      .x-prefs__head { display: flex; align-items: center; gap: 12px; }
+      .x-prefs__head h2 { margin: 0 !important; font-size: 20px !important; }
+      .x-prefs__head .x-icon { margin-inline-start: auto; }
+      .x-prefs__sub { font-size: 13px; color: var(--x-ink-2); line-height: 1.8; margin: 4px 0 14px; }
+      .x-prefs__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+      .x-pr { display: flex; align-items: center; gap: 10px; padding: 6px 8px; padding-inline-start: 14px; border-radius: 18px; background: var(--x-paper-2); border: 1px solid transparent; transition: opacity .25s, background-color .25s; }
+      .x-pr i { width: 12px; height: 12px; border-radius: 50%; flex: none; background: linear-gradient(135deg, var(--x-g1), var(--x-g2)); box-shadow: 0 0 0 1px var(--x-rule); }
+      .x-pr__name { flex: 1; min-width: 0; line-height: 1.5; }
+      .x-pr__name b { display: block; font-size: 15px; font-weight: 700; transition: color .25s; }
+      .x-pr__name small { display: block; font-size: 12px; color: var(--x-ink-2); }
+      .x-pr.is-off .x-pr__name b { color: var(--x-ink-2); }
+      .x-pr.is-off i { opacity: .4; }
+      .x-pr__mv { display: inline-flex; gap: 2px; flex: none; }
+      .x-pr__mv button { width: 44px; height: 44px; border-radius: 50%; border: 0; background: transparent; color: var(--x-ink); display: grid; place-items: center; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: background-color .2s, opacity .2s; }
+      .x-pr__mv button:hover:not(:disabled) { background: var(--x-card); }
+      .x-pr__mv button:active:not(:disabled) { background: var(--x-accent-soft); }
+      .x-pr__mv button:disabled { opacity: .25; cursor: default; }
+      .x-pr__mv svg { width: 18px; height: 18px; }
+      .x-pr button:focus-visible, .x-prefs__reset:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-sw { position: relative; flex: none; width: 52px; height: 44px; border: 0; background: transparent; cursor: pointer; padding: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+      .x-sw::before { content: ""; position: absolute; inset-inline: 0; top: 50%; height: 30px; margin-top: -15px; border-radius: 999px; background: var(--x-rule); transition: background-color .25s; }
+      .x-sw::after { content: ""; position: absolute; top: 50%; margin-top: -12px; inset-inline-start: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--x-card); box-shadow: 0 1px 3px rgba(0,0,0,.2); transition: inset-inline-start .25s var(--x-ease); }
+      .x-sw[aria-checked="true"]::before { background: var(--x-accent); }
+      .x-sw[aria-checked="true"]::after { inset-inline-start: 25px; }
+      .x-prefs__foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+      .x-prefs__foot p { font-size: 12px; color: var(--x-ink-2); }
+      .x-prefs__reset { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--x-rule); background: transparent; color: var(--x-ink); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; transition: background-color .25s; }
+      .x-prefs__reset:hover:not(:disabled) { background: var(--x-paper-2); }
+      .x-prefs__reset:disabled { opacity: .45; cursor: default; }
+      .x-soft { transition: opacity .18s ease; }
+      .x-soft.is-dim { opacity: .25; }
+      @media (max-width: 639px) {
+        .x-prefs .x-modal__panel { height: auto; max-height: 90vh; max-height: 90dvh; padding: 10px 16px calc(20px + env(safe-area-inset-bottom)); }
+      }
+      @media (min-width: 640px) { .x-prefs__grab { display: none; } }
     </style>
   </head>
   <body>
@@ -395,7 +450,8 @@
         <div class="x-chips">
           <div class="x-wrap x-chips__row" id="x-chips" role="toolbar" aria-label="دسته‌بندی‌ها"></div>
         </div>
-        <div class="x-wrap">
+        <div class="x-wrap x-soft" id="x-newsbody">
+          <div class="x-cathead" id="x-cathead" hidden><i aria-hidden="true"></i><div><h3></h3><p hidden></p></div></div>
           <a class="x-lead x-reveal" id="x-lead" target="_blank" rel="noopener" hidden></a>
           <div class="x-grid" id="x-grid" aria-live="polite"></div>
           <noscript><p class="x-empty">برای دیدن خبرها جاوااسکریپت را روشن کنید.</p></noscript>
@@ -450,6 +506,11 @@
           <b>زبان خبرهای خارجی</b>
           <span class="x-langsw__opts" aria-hidden="true"><span data-l="fa">فارسی</span><span data-l="en" lang="en" dir="ltr">English</span></span>
         </button>
+        <button class="x-prefsbtn" id="x-prefs-open" type="button" aria-haspopup="dialog" aria-controls="x-prefs">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+          <span><b>شخصی‌سازی خبرها</b><small>نمایش، پنهان‌کردن و ترتیب دسته‌ها</small></span>
+          <svg class="x-prefsbtn__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+        </button>
         <div class="x-archive__list" id="x-archive-list"><p>در حال بارگذاری…</p></div>
         <nav class="x-archive__foot" aria-label="پیوندها">
           <a href="#x-news">همه‌ی خبرها</a>
@@ -464,6 +525,22 @@
       <div class="x-modal__panel" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel role="dialog" aria-modal="true" aria-labelledby="x-modal-title" tabindex="-1" lang="fa" dir="rtl">
         <button class="x-icon x-modal__close" type="button" data-close aria-label="بستن">✕</button>
         <div class="x-modal__content" id="x-modal-content"></div>
+      </div>
+    </div>
+    <div class="x-modal x-prefs" id="x-prefs" hidden>
+      <div class="x-modal__bg" data-pclose></div>
+      <div class="x-modal__panel" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel role="dialog" aria-modal="true" aria-labelledby="x-prefs-title" tabindex="-1" lang="fa" dir="rtl">
+        <div class="x-prefs__grab" aria-hidden="true"></div>
+        <div class="x-prefs__head">
+          <h2 id="x-prefs-title">شخصی‌سازی خبرها</h2>
+          <button class="x-icon" type="button" data-pclose aria-label="بستن">✕</button>
+        </div>
+        <p class="x-prefs__sub">هر دسته را روشن یا خاموش کنید و با پیکان‌ها جابه‌جا کنید. تغییرها همین حالا روی فهرست خبرها اعمال می‌شوند.</p>
+        <ol class="x-prefs__list" id="x-prefs-list"></ol>
+        <div class="x-prefs__foot">
+          <p id="x-prefs-note" aria-live="polite"></p>
+          <button class="x-prefs__reset" id="x-prefs-reset" type="button">بازگشت به پیش‌فرض</button>
+        </div>
       </div>
     </div>
     <script type="application/json" id="fallback-data">{
@@ -2837,8 +2914,26 @@
   ]
 }
 </script>
+    <script type="application/json" id="sample-extra">
+      {"items": [
+        {"id": "sample-tax-1", "ago": 35, "category": "مالیات و حسابداری", "source": "سازمان امور مالیاتی", "url": "https://www.intamedia.ir/", "title": "مهلت ارسال اظهارنامه مالیات بر ارزش افزوده پاییز اعلام شد", "summary": "مؤدیان مشمول ارزش افزوده تا پایان مهلت اعلام‌شده فرصت دارند اظهارنامه دوره پاییز را از درگاه ملی خدمات مالیاتی ارسال کنند."},
+        {"id": "sample-tax-2", "ago": 140, "category": "accounting_tax", "source": "دنیای اقتصاد", "url": "https://donya-e-eqtesad.com/", "title": "صدور صورتحساب الکترونیکی در سامانه مودیان برای گروه جدیدی از کسب‌وکارها الزامی شد", "summary": "حسابداران باید پیش از پایان ماه، اتصال نرم‌افزار حسابداری مشتریان به سامانه مودیان را بررسی کنند."},
+        {"id": "sample-tax-3", "ago": 260, "category": "حسابداری و مالیات", "source": "ایسنا", "url": "https://www.isna.ir/", "title": "بخشنامه تازه درباره بخشودگی جرایم مالیاتی منتشر شد", "summary": "بر اساس این بخشنامه، مؤدیانی که بدهی قطعی خود را تا مهلت تعیین‌شده بپردازند، از بخشی از جرایم معاف می‌شوند."},
+        {"id": "sample-eco-1", "ago": 50, "category": "طلا و ارز", "source": "اکوایران", "url": "https://ecoiran.com/", "title": "قیمت سکه و طلای ۱۸ عیار در بازار امروز تهران", "summary": "بازار طلا امروز با نوسان محدود همراه بود و معامله‌گران منتظر تحولات بازار ارز ماندند."},
+        {"id": "sample-eco-2", "ago": 190, "category": "gold_currency", "source": "دنیای اقتصاد", "url": "https://donya-e-eqtesad.com/", "title": "نرخ تورم نقطه‌به‌نقطه ماه گذشته اعلام شد", "summary": "مرکز آمار گزارش تازه‌ای از تغییرات شاخص قیمت مصرف‌کننده منتشر کرد."},
+        {"id": "sample-tech-1", "ago": 70, "category": "تکنولوژی و گوشی", "source": "زومیت", "url": "https://www.zoomit.ir/", "title": "بررسی گوشی‌های میان‌رده تازه سامسونگ؛ باتری بزرگ‌تر و دوربین بهتر", "summary": "نسل تازه گوشی‌های میان‌رده با شارژ سریع‌تر و صفحه‌نمایش روشن‌تر به بازار ایران می‌رسد."},
+        {"id": "sample-tech-2", "ago": 160, "category": "تکنولوژی و گوشی", "source": "دیجیاتو", "url": "https://digiato.com/", "title": "به‌روزرسانی تازه اندروید با قابلیت‌های امنیتی بیشتر منتشر شد", "summary": "این به‌روزرسانی ابتدا برای گوشی‌های پیکسل و سپس برای سایر برندها عرضه می‌شود."},
+        {"id": "sample-tech-3", "ago": 300, "category": "تکنولوژی و گوشی", "source": "زومیت", "url": "https://www.zoomit.ir/", "title": "راهنمای خرید هدفون بی‌سیم با بودجه محدود", "summary": "چند گزینه خوش‌قیمت با کیفیت صدای مناسب و عمر باتری طولانی."},
+        {"id": "sample-sci-1", "ago": 85, "category": "علم و فضا", "source": "NASA", "url": "https://www.nasa.gov/", "title": "NASA telescope captures new images of a distant star-forming region", "title_fa": "تلسکوپ ناسا تصاویر تازه‌ای از یک منطقه ستاره‌زای دوردست ثبت کرد", "summary": "The new infrared images reveal young stars hidden behind clouds of dust.", "summary_fa": "تصاویر فروسرخ تازه، ستاره‌های جوانی را نشان می‌دهد که پشت ابرهای غبار پنهان بوده‌اند."},
+        {"id": "sample-sci-2", "ago": 210, "category": "علم و فضا", "source": "BBC Science", "url": "https://www.bbc.com/news/science_and_environment", "title": "Scientists map ocean currents in unprecedented detail", "title_fa": "دانشمندان جریان‌های اقیانوسی را با جزئیاتی بی‌سابقه نقشه‌برداری کردند", "summary": "Satellite data helps researchers understand how heat moves around the planet.", "summary_fa": "داده‌های ماهواره‌ای به پژوهشگران کمک می‌کند حرکت گرما در کره زمین را بهتر بشناسند."},
+        {"id": "sample-sci-3", "ago": 330, "category": "علم و فضا", "source": "ایسنا", "url": "https://www.isna.ir/", "title": "بارش شهابی این هفته در آسمان ایران دیده می‌شود", "summary": "بهترین زمان رصد، ساعت‌های پس از نیمه‌شب و دور از نور شهر است."},
+        {"id": "sample-cin-1", "ago": 95, "category": "سینما و سریال", "source": "Variety", "url": "https://variety.com/", "title": "Streaming hit returns for a second season next spring", "title_fa": "سریال پرطرفدار پلتفرم‌های پخش آنلاین بهار آینده با فصل دوم برمی‌گردد", "summary": "The cast returns alongside several new faces.", "summary_fa": "بازیگران اصلی همراه چند چهره تازه در فصل دوم حضور دارند."},
+        {"id": "sample-cin-2", "ago": 230, "category": "سینما و سریال", "source": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/", "title": "Festival lineup announced with a strong slate of international films", "title_fa": "فهرست فیلم‌های جشنواره با حضور پررنگ آثار بین‌المللی اعلام شد", "summary": "Directors from more than thirty countries are in the lineup.", "summary_fa": "کارگردانانی از بیش از سی کشور در فهرست امسال حضور دارند."},
+        {"id": "sample-cin-3", "ago": 350, "category": "سینما و سریال", "source": "سینماتیکت", "url": "https://cinematicket.org/", "title": "پرفروش‌ترین فیلم‌های هفته در سینماهای کشور", "summary": "یک کمدی خانوادگی همچنان در صدر جدول فروش هفتگی قرار دارد."}
+      ]}
+    </script>
     <script type="application/json" id="scores-fallback"></script>
-    <script type="application/json" id="scores-sample" ></script>
+    <script type="application/json" id="scores-sample"></script>
     <script src="hark.js"></script>
     <script>
 (function () {
@@ -2889,12 +2984,23 @@
   }
 
   /* ---------- categories ---------- */
-  var ORDER = ["فوتبال جهان", "فوتبال ایران", "سایر ورزش‌ها", "هوش مصنوعی", "صنعت بازی", "بازی‌های اندروید", "حسابداری و مالیات", "طلا و ارز", "سایر"];
-  var KEYMAP = { world_football: "فوتبال جهان", iran_football: "فوتبال ایران", other_sports: "سایر ورزش‌ها", ai: "هوش مصنوعی", gaming: "صنعت بازی", android_games: "بازی‌های اندروید", accounting_tax: "حسابداری و مالیات", gold_currency: "طلا و ارز", fpl: "فوتبال جهان", other: "سایر" };
+  var ORDER = ["مالیات و حسابداری", "فوتبال ایران", "فوتبال جهان", "سایر ورزش‌ها", "هوش مصنوعی", "تکنولوژی و گوشی", "اقتصاد، طلا و ارز", "صنعت بازی", "بازی‌های اندروید", "علم و فضا", "سینما و سریال", "سایر"];
+  var KEYMAP = {
+    world_football: "فوتبال جهان", iran_football: "فوتبال ایران", other_sports: "سایر ورزش‌ها", ai: "هوش مصنوعی", gaming: "صنعت بازی", android_games: "بازی‌های اندروید",
+    accounting_tax: "مالیات و حسابداری", gold_currency: "اقتصاد، طلا و ارز", economy: "اقتصاد، طلا و ارز",
+    tech: "تکنولوژی و گوشی", technology: "تکنولوژی و گوشی", tech_phones: "تکنولوژی و گوشی", phones: "تکنولوژی و گوشی",
+    science: "علم و فضا", science_space: "علم و فضا", space: "علم و فضا",
+    cinema: "سینما و سریال", cinema_tv: "سینما و سریال", movies: "سینما و سریال", tv: "سینما و سریال",
+    fpl: "فوتبال جهان", other: "سایر"
+  };
+  /* old labels that older items may still carry */
+  var LEGACY = { "حسابداری و مالیات": "مالیات و حسابداری", "طلا و ارز": "اقتصاد، طلا و ارز" };
+  var SUBTITLE = { "مالیات و حسابداری": "اخبار مالیاتی داخل کشور" };
   var TINT = {
-    "فوتبال جهان": ["#dfe8d6", "#c9d8bd"], "فوتبال ایران": ["#e6efe3", "#cfdcc6"], "سایر ورزش‌ها": ["#e9e4d4", "#d9d0b6"],
-    "هوش مصنوعی": ["#dfe3ea", "#cdd3df"], "صنعت بازی": ["#ebe0e4", "#dccbd2"], "بازی‌های اندروید": ["#e2ebe6", "#c8dacf"],
-    "حسابداری و مالیات": ["#ece6db", "#ddd2bf"], "طلا و ارز": ["#f0e6cf", "#e2d1a8"], "سایر": ["#e8e5df", "#d8d3ca"]
+    "مالیات و حسابداری": ["#ece6db", "#ddd2bf"], "فوتبال ایران": ["#e6efe3", "#cfdcc6"], "فوتبال جهان": ["#dfe8d6", "#c9d8bd"], "سایر ورزش‌ها": ["#e9e4d4", "#d9d0b6"],
+    "هوش مصنوعی": ["#dfe3ea", "#cdd3df"], "تکنولوژی و گوشی": ["#dde7ea", "#c6d7dc"], "اقتصاد، طلا و ارز": ["#f0e6cf", "#e2d1a8"],
+    "صنعت بازی": ["#ebe0e4", "#dccbd2"], "بازی‌های اندروید": ["#e2ebe6", "#c8dacf"], "علم و فضا": ["#e3e2ee", "#cfcde2"],
+    "سینما و سریال": ["#efe2dd", "#e0cdc5"], "سایر": ["#e8e5df", "#d8d3ca"]
   };
   var TINT_DARK = ["#242b25", "#2d362c"];
   function normCat(c) {
@@ -2902,7 +3008,35 @@
     if (KEYMAP[c.toLowerCase()]) return KEYMAP[c.toLowerCase()];
     var n = norm(c);
     for (var i = 0; i < ORDER.length; i++) if (norm(ORDER[i]) === n) return ORDER[i];
+    for (var k in LEGACY) if (norm(k) === n) return LEGACY[k];
     return c ? c : "سایر";
+  }
+
+  /* ---------- news preferences: order + hidden, in localStorage "newsPrefs" (memory fallback) ---------- */
+  var PREF_KEY = "newsPrefs", prefs = null, memPrefs = null;
+  function cleanPrefs(p) {
+    if (!p || typeof p !== "object") return null;
+    var seen = {}, order = [], hidden = [];
+    (Array.isArray(p.order) ? p.order : []).forEach(function (c) { c = normCat(c); if (c && !seen[c]) { seen[c] = 1; order.push(c); } });
+    var hs = {};
+    (Array.isArray(p.hidden) ? p.hidden : []).forEach(function (c) { c = normCat(c); if (c && !hs[c]) { hs[c] = 1; hidden.push(c); } });
+    return { order: order, hidden: hidden };
+  }
+  try { var rawP = localStorage.getItem(PREF_KEY); if (rawP) prefs = cleanPrefs(JSON.parse(rawP)); } catch (e) { prefs = null; }
+  function savePrefs() {
+    memPrefs = prefs ? { order: prefs.order.slice(), hidden: prefs.hidden.slice() } : null;
+    try { if (prefs) localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); else localStorage.removeItem(PREF_KEY); }
+    catch (e) { /* storage unavailable: keep the choice in memory for this visit */ }
+  }
+  function isHidden(c) { return !!(prefs && prefs.hidden.indexOf(c) > -1); }
+  /* saved order first, then default categories not in it, then categories only found in the data */
+  function catOrder(extra) {
+    var seen = {}, out = [];
+    function add(c) { if (c && !seen[c]) { seen[c] = 1; out.push(c); } }
+    if (prefs) prefs.order.forEach(add);
+    ORDER.forEach(add);
+    (extra || []).forEach(add);
+    return out;
   }
 
   /* ---------- theme (memory, storage best effort) ---------- */
@@ -2917,7 +3051,7 @@
   $("x-theme").addEventListener("click", function () {
     theme = theme === "dark" ? "light" : "dark";
     try { localStorage.setItem("shahab-theme", theme); } catch (e) {}
-    applyTheme(); refreshTiles();
+    applyTheme(); refreshTiles(); renderCathead();
   });
 
   /* ---------- header date + menu ---------- */
@@ -2933,7 +3067,7 @@
   function dropLayer(n) { try { if (history.state && history.state.xLayer === n) { ignorePop++; history.back(); } } catch (e) {} }
   window.addEventListener("popstate", function () {
     if (ignorePop) { ignorePop--; return; }
-    if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
+    if (pOpen) closePrefs(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
     else setTab(location.hash === "#results" ? "results" : "news", { pop: true });
   });
   function lockScroll() { root.style.overflow = "hidden"; doc.body.style.overflow = "hidden"; if (window.lenis && window.lenis.stop) window.lenis.stop(); }
@@ -2999,7 +3133,8 @@
     if (DAYKEY) { var p = {}; DAYKEY.formatToParts(d).forEach(function (x) { p[x.type] = x.value; }); return p.year + "-" + p.month + "-" + p.day; }
     return new Date(d.getTime() + 210 * 60000).toISOString().slice(0, 10);
   }
-  function dayItems() { return ITEMS.filter(function (x) { return x.day === state.day; }); }
+  function dayItems() { return ITEMS.filter(function (x) { return x.day === state.day && !isHidden(x.cat); }); }
+  function dataCats() { var s = {}, out = []; ITEMS.forEach(function (x) { if (!s[x.cat]) { s[x.cat] = 1; out.push(x.cat); } }); return out; }
   function buildDays() {
     var map = {}, order = [];
     ITEMS.forEach(function (x) { if (x.date) { var k = dayKey(x.date); if (!map[k]) { map[k] = { key: k, date: x.date, n: 0 }; order.push(k); } } });
@@ -3044,10 +3179,10 @@
     var list = $("x-archive-list");
     if (!DAYS.length || !ITEMS.length) { list.innerHTML = "<p>هنوز خبری بارگذاری نشده است.</p>"; return; }
     list.innerHTML = DAYS.map(function (d) {
-      var top = ITEMS.filter(function (x) { return x.day === d.key; }).slice(0, 2), sel = d.key === state.day;
+      var vis = ITEMS.filter(function (x) { return x.day === d.key && !isHidden(x.cat); }), top = vis.slice(0, 2), sel = d.key === state.day;
       return '<button class="x-archive__row" type="button" data-day="' + esc(d.key) + '" aria-current="' + sel + '">' +
         '<span class="x-archive__top"><b>' + esc(dayName(d)) + "</b>" + (sel ? '<span class="x-archive__sel">انتخاب‌شده</span>' : "") +
-        '<span class="x-archive__n">' + fa(d.n) + " خبر</span></span>" +
+        '<span class="x-archive__n">' + fa(vis.length) + " خبر</span></span>" +
         (d.date ? '<span class="x-archive__date">' + fmt(d.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</span>" : "") +
         (top.length ? '<span class="x-archive__prev">' + top.map(function (x) { return '<span dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</span>"; }).join("") + "</span>" : "") +
         "</button>";
@@ -3113,8 +3248,7 @@
   function buildChips() {
     var items = dayItems(), counts = {}; items.forEach(function (x) { counts[x.cat] = (counts[x.cat] || 0) + 1; });
     if (state.cat !== "همه" && !counts[state.cat]) state.cat = "همه";
-    var cats = ORDER.filter(function (c) { return counts[c]; });
-    Object.keys(counts).forEach(function (c) { if (cats.indexOf(c) < 0) cats.push(c); });
+    var cats = catOrder(Object.keys(counts)).filter(function (c) { return counts[c]; });
     var html = chip("همه", items.length);
     cats.forEach(function (c) { html += chip(c, counts[c]); });
     $("x-chips").innerHTML = html;
@@ -3363,9 +3497,9 @@
   mPanel.addEventListener("touchend", swEnd, { passive: true });
   mPanel.addEventListener("touchcancel", swEnd, { passive: true });
   doc.addEventListener("keydown", function (e) {
-    var box = mOpen ? mPanel : aOpen ? arch : null;
+    var box = pOpen ? prPanel : mOpen ? mPanel : aOpen ? arch : null;
     if (!box) return;
-    if (e.key === "Escape") { e.preventDefault(); if (mOpen) closeModal(); else closeArchive(); }
+    if (e.key === "Escape") { e.preventDefault(); if (pOpen) closePrefs(); else if (mOpen) closeModal(); else closeArchive(); }
     else if (e.key === "Tab") {
       var f = [].slice.call(box.querySelectorAll("button, a[href]")); if (!f.length) return;
       if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === box)) { e.preventDefault(); f[f.length - 1].focus(); }
@@ -3401,6 +3535,7 @@
 
     updateDayline();
     updateHero();
+    renderCathead();
     $("x-status").textContent = "";
 
     var before = {};
@@ -3408,7 +3543,9 @@
 
     grid.innerHTML = "";
     if (!gridList.length && !leadItem) {
-      grid.innerHTML = '<p class="x-empty"><b>خبری پیدا نشد</b>عبارت دیگری را امتحان کنید یا دسته‌ی «همه» را بزنید.</p>';
+      grid.innerHTML = !dItems.length && prefs && prefs.hidden.length
+        ? '<p class="x-empty"><b>همه‌ی دسته‌های این روز پنهان شده‌اند</b>از منو، «شخصی‌سازی خبرها» را باز کنید و دسته‌ای را روشن کنید.</p>'
+        : '<p class="x-empty"><b>خبری پیدا نشد</b>عبارت دیگری را امتحان کنید یا دسته‌ی «همه» را بزنید.</p>';
       return;
     }
     cols = colCount();
@@ -3433,6 +3570,128 @@
       }
     });
   }
+  function renderCathead() {
+    var el = $("x-cathead"), on = state.cat !== "همه";
+    el.hidden = !on; if (!on) return;
+    var t = tint(state.cat), sub = SUBTITLE[state.cat] || "", p = el.querySelector("p");
+    el.style.setProperty("--x-g1", t[0]); el.style.setProperty("--x-g2", t[1]);
+    el.querySelector("h3").textContent = state.cat;
+    p.textContent = sub; p.hidden = !sub;
+  }
+
+  /* ---------- personalise sheet ---------- */
+  var pr = $("x-prefs"), prPanel = pr.querySelector(".x-modal__panel"), prBg = pr.querySelector(".x-modal__bg"), prList = $("x-prefs-list");
+  var pOpen = false, pLast = null, pScrollY = 0, dimT;
+  var UP = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>';
+  var DOWN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  function prefsCats() { return catOrder(dataCats()); }
+  function buildPrefs() {
+    var cats = prefsCats(), counts = {};
+    ITEMS.forEach(function (x) { if (x.day === state.day) counts[x.cat] = (counts[x.cat] || 0) + 1; });
+    prList.innerHTML = cats.map(function (c, i) {
+      var off = isHidden(c), t = tint(c), n = counts[c] || 0, sub = SUBTITLE[c];
+      var info = (sub ? sub + " · " : "") + (n ? fa(n) + " خبر در این روز" : "بدون خبر در این روز");
+      return '<li class="x-pr' + (off ? " is-off" : "") + '" data-cat="' + esc(c) + '">' +
+        '<i aria-hidden="true" style="--x-g1:' + t[0] + ";--x-g2:" + t[1] + '"></i>' +
+        '<span class="x-pr__name"><b>' + esc(c) + "</b><small>" + esc(info) + "</small></span>" +
+        '<span class="x-pr__mv"><button type="button" data-move="-1" aria-label="بالاتر بردن ' + esc(c) + '"' + (i === 0 ? " disabled" : "") + ">" + UP + "</button>" +
+        '<button type="button" data-move="1" aria-label="پایین‌تر بردن ' + esc(c) + '"' + (i === cats.length - 1 ? " disabled" : "") + ">" + DOWN + "</button></span>" +
+        '<button class="x-sw" type="button" role="switch" aria-checked="' + !off + '" aria-label="نمایش ' + esc(c) + '"></button></li>';
+    }).join("");
+    var shown = cats.filter(function (c) { return !isHidden(c); }).length;
+    $("x-prefs-note").textContent = fa(shown) + " از " + fa(cats.length) + " دسته نمایش داده می‌شود";
+    $("x-prefs-reset").disabled = !prefs;
+  }
+  /* rebuild chips + list with a soft fade */
+  function applyPrefs() {
+    savePrefs();
+    var els = [$("x-chips"), $("x-newsbody")];
+    function redo() { buildChips(); render(false); if (aOpen) buildArchive(); }
+    if (reduce || !els[0].animate) { redo(); return; }
+    clearTimeout(dimT);
+    els.forEach(function (el) { el.classList.add("x-soft", "is-dim"); });
+    dimT = setTimeout(function () { redo(); els.forEach(function (el) { el.classList.remove("is-dim"); }); }, 180);
+  }
+  function ensurePrefs() { if (!prefs) prefs = { order: prefsCats(), hidden: [] }; else prefs.order = prefsCats(); }
+  function rowRects() { var r = {}; [].forEach.call(prList.children, function (li) { r[li.dataset.cat] = li.getBoundingClientRect().top; }); return r; }
+  function flipRows(before) {
+    if (reduce || !prList.animate) return;
+    [].forEach.call(prList.children, function (li) {
+      var was = before[li.dataset.cat]; if (was == null) return;
+      var dy = was - li.getBoundingClientRect().top; if (Math.abs(dy) < 1) return;
+      li.animate([{ transform: "translateY(" + dy + "px)" }, { transform: "none" }], { duration: 280, easing: EASE });
+    });
+  }
+  prList.addEventListener("click", function (e) {
+    var li = e.target.closest(".x-pr"); if (!li) return;
+    var c = li.dataset.cat, mv = e.target.closest("[data-move]"), sw = e.target.closest(".x-sw");
+    if (!mv && !sw) return;
+    ensurePrefs();
+    if (sw) {
+      var h = prefs.hidden.indexOf(c);
+      if (h > -1) prefs.hidden.splice(h, 1); else prefs.hidden.push(c);
+      li.classList.toggle("is-off", h < 0); sw.setAttribute("aria-checked", String(h > -1));
+      var shown = prefs.order.filter(function (x) { return !isHidden(x); }).length;
+      $("x-prefs-note").textContent = fa(shown) + " از " + fa(prefs.order.length) + " دسته نمایش داده می‌شود";
+      $("x-prefs-reset").disabled = false;
+    } else {
+      var dir = +mv.dataset.move, i = prefs.order.indexOf(c), j = i + dir;
+      if (i < 0 || j < 0 || j >= prefs.order.length) return;
+      prefs.order.splice(i, 1); prefs.order.splice(j, 0, c);
+      var before = rowRects();
+      buildPrefs(); flipRows(before);
+      var nli = prList.querySelector('.x-pr[data-cat="' + c.replace(/"/g, '\\"') + '"]');
+      if (nli) { var b = nli.querySelector('[data-move="' + dir + '"]'); if (b.disabled) b = nli.querySelector('[data-move="' + -dir + '"]'); b.focus({ preventScroll: true }); }
+    }
+    applyPrefs();
+  });
+  $("x-prefs-reset").addEventListener("click", function () {
+    var before = rowRects();
+    prefs = null; buildPrefs(); flipRows(before); applyPrefs();
+    $("x-prefs-note").textContent = "ترتیب و نمایش پیش‌فرض برگشت";
+    prPanel.focus({ preventScroll: true });
+  });
+  function openPrefs(from) {
+    if (pOpen) return;
+    if (mOpen) closeModal();
+    pLast = from || doc.activeElement;
+    buildPrefs();
+    pScrollY = window.scrollY;
+    if (!aOpen) lockScroll();
+    pr.hidden = false; pOpen = true; prPanel.scrollTop = 0;
+    pushLayer("prefs");
+    prPanel.focus({ preventScroll: true });
+    if (!prPanel.animate) return;
+    if (reduce) {
+      prBg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 });
+      prPanel.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 });
+      return;
+    }
+    prBg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: EASE });
+    prPanel.animate([{ opacity: 0, transform: "translateY(24px) scale(.92)" }, { opacity: 1, transform: "none" }], { duration: 420, easing: EASE });
+    [].slice.call(prList.children).forEach(function (k, i) {
+      k.animate([{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }], { duration: 420, delay: 80 + Math.min(i, 12) * 35, easing: EASE, fill: "backwards" });
+    });
+  }
+  function closePrefs(fromPop) {
+    if (!pOpen) return; pOpen = false;
+    if (fromPop !== true) dropLayer("prefs");
+    function done() {
+      pr.hidden = true;
+      if (!aOpen && !mOpen) unlockScroll();
+      if (!aOpen && Math.abs(window.scrollY - pScrollY) > 2) window.scrollTo(0, pScrollY);
+      if (pLast && pLast.focus) pLast.focus({ preventScroll: true });
+    }
+    if (!prPanel.animate) return done();
+    var d = reduce ? 180 : 320, anim;
+    prBg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, easing: EASE, fill: "forwards" });
+    anim = reduce ? prPanel.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, fill: "forwards" })
+      : prPanel.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(24px) scale(.92)" }], { duration: d, easing: EASE, fill: "forwards" });
+    anim.onfinish = function () { [prPanel, prBg].forEach(function (el) { el.getAnimations && el.getAnimations().forEach(function (a) { a.cancel(); }); }); done(); };
+  }
+  pr.addEventListener("click", function (e) { if (e.target.closest("[data-pclose]")) closePrefs(); });
+  $("x-prefs-open").addEventListener("click", function () { openPrefs(this); });
+
   var rt;
   window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { if (ITEMS.length && colCount() !== cols) render(false); }, 150); });
   setInterval(function () {
@@ -3616,8 +3875,17 @@
   /* ---------- load: live file first, embedded copy as fallback ---------- */
   function fallback() {
     try {
-      var raw = $("fallback-data").textContent;
-      prep(JSON.parse(raw));
+      var raw = $("fallback-data").textContent, data = JSON.parse(raw);
+      /* preview samples for the newer categories, dated just before the embedded copy */
+      try {
+        var ex = JSON.parse($("sample-extra").textContent), base = parseDate(data.generated_at), have = {};
+        base = base ? base.getTime() : Date.now();
+        (data.items || []).forEach(function (it) { have[it.id] = 1; });
+        data.items = (data.items || []).concat((ex.items || []).filter(function (it) { return !have[it.id]; }).map(function (it) {
+          var o = Object.assign({}, it); o.published_at = new Date(base - (it.ago || 60) * 60000).toISOString(); delete o.ago; return o;
+        }));
+      } catch (e2) {}
+      prep(data);
     } catch (e) {
       $("x-status").textContent = "بارگذاری خبرها ممکن نشد.";
       $("x-grid").innerHTML = '<p class="x-empty"><b>خبرها بارگذاری نشد</b>چند دقیقه‌ی دیگر دوباره سر بزنید.</p>';
