@@ -3413,13 +3413,13 @@
     else {
       who = bdi(e.player || "—", en);
       if (t === "own_goal" || t === "penalty_missed") sub = ic[1];
-      else if ((t === "goal" || t === "penalty") && e.assist) sub = "پاس گل: " + bdi(e.assist, en);
+      else if ((t === "goal" || t === "penalty") && e.assist) sub = en ? '<bdi lang="en" dir="ltr">Assist: ' + esc(e.assist) + "</bdi>" : "پاس گل: " + bdi(e.assist, en);
     }
     return '<li class="' + (e.team === "away" ? "is-away" : "is-home") + '"><b>' + esc(fa(e.minute || "")) + '</b><span role="img" aria-label="' + ic[1] + '">' + ic[0] + "</span><span>" + who + (sub ? "<small>" + sub + "</small>" : "") + "</span></li>";
   }
   function openMatch(m, from) {
     mLast = from || doc.activeElement;
-    var L = m._L, en = L._en, h = m.home || {}, a = m.away || {}, d = m._d;
+    var L = m._L, en = m.lang ? m.lang === "en" : L._en, h = m.home || {}, a = m.away || {}, d = m._d;
     var ev = (m.events || []).map(function (e, i) { return [e, i]; }).sort(function (x, y) { return mnum(x[0].minute) - mnum(y[0].minute) || x[1] - y[1]; }).map(function (x) { return x[0]; });
     var imgs = (m.images || []).filter(function (x) { return x && x.url; }), vids = (m.videos || []).filter(function (x) { return x && x.url; });
     var place = [m.venue ? "ورزشگاه: " + bdi(m.venue, en) : "", m.round ? "هفته " + esc(fa(m.round)) : "", m.attendance ? "تماشاگر: " + esc(fa(m.attendance)) : ""].filter(Boolean).join(" · ");

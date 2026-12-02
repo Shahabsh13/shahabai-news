@@ -20,11 +20,21 @@ IRAN = {"id": "irn", "name": "لیگ برتر ایران", "trend": "93187c91-9b
         "logo": "https://static.football360.ir/nesta2/media/uploads/competitions/2022/12/20/%D9%84%DB%8C%DA%AF_%D8%A8%D8%B1_E1ywpuF.png?width=72&q=75"}
 # Foreign leagues in order of popularity.
 ESPN = [
+    # Big national-team tournaments first (they only show up while they are being played).
+    ("fifa.world", "FIFA World Cup"), ("uefa.euro", "UEFA European Championship"), ("conmebol.america", "Copa América"),
+    # Club football by popularity.
     ("eng.1", "Premier League"), ("esp.1", "LaLiga"), ("uefa.champions", "UEFA Champions League"),
     ("ita.1", "Serie A"), ("ger.1", "Bundesliga"), ("fra.1", "Ligue 1"),
-    ("uefa.europa", "UEFA Europa League"), ("ksa.1", "Saudi Pro League"), ("por.1", "Primeira Liga"),
-    ("ned.1", "Eredivisie"), ("tur.1", "Süper Lig"), ("uefa.europa.conf", "UEFA Conference League"),
-    ("eng.fa", "FA Cup"), ("esp.copa_del_rey", "Copa del Rey"), ("afc.champions", "AFC Champions League Elite"),
+    # Other national-team competitions.
+    ("afc.asian.cup", "AFC Asian Cup"), ("uefa.nations", "UEFA Nations League"), ("fifa.worldq.afc", "FIFA World Cup Qualifying - AFC"),
+    ("fifa.worldq.uefa", "FIFA World Cup Qualifying - UEFA"), ("fifa.worldq.conmebol", "FIFA World Cup Qualifying - CONMEBOL"),
+    ("caf.nations", "Africa Cup of Nations"), ("concacaf.gold", "Concacaf Gold Cup"), ("uefa.euroq", "UEFA Euro Qualifying"),
+    ("afc.cupq", "AFC Asian Cup Qualifiers"), ("fifa.friendly", "International Friendly"),
+    # More clubs and cups.
+    ("uefa.europa", "UEFA Europa League"), ("afc.champions", "AFC Champions League Elite"), ("ksa.1", "Saudi Pro League"),
+    ("por.1", "Primeira Liga"), ("ned.1", "Eredivisie"), ("tur.1", "Süper Lig"), ("uefa.europa.conf", "UEFA Conference League"),
+    ("eng.fa", "FA Cup"), ("esp.copa_del_rey", "Copa del Rey"), ("ita.coppa_italia", "Coppa Italia"), ("ger.dfb_pokal", "DFB-Pokal"),
+    ("fifa.cwc", "FIFA Club World Cup"), ("fifa.intercontinental_cup", "FIFA Intercontinental Cup"),
 ]
 
 
