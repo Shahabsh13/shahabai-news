@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>شاهبایی نیوز — خبرهای امروز</title>
-    <meta name="description" content="شاهبایی نیوز: خلاصه‌ی روزانه‌ی خبرهای ورزش، هوش مصنوعی، بازی و اقتصاد." />
+    <title>شهاب نیوز — خبرهای امروز</title>
+    <meta name="description" content="شهاب نیوز (Shahab News): خلاصه‌ی روزانه‌ی خبرهای ورزش، هوش مصنوعی، بازی و اقتصاد." />
     <meta name="theme-color" content="#f6f4ef" />
     <script>
       /* the manifest and icon-192.png live next to the page on GitHub Pages; added here so previews do not request them */
@@ -82,7 +82,7 @@
       .x-archive__foot a { flex: 1; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-card); color: var(--x-ink); font-weight: 700; font-size: 15px; transition: background-color .25s; }
       .x-archive__foot a:hover { background: var(--x-paper-2); }
       .x-statusline { display: flex; flex-wrap: nowrap; align-items: center; column-gap: 0; font-size: 14px; color: var(--x-ink-2); white-space: nowrap; }
-      .x-dayline { color: var(--x-ink-2); font-weight: 400; }
+      .x-dayline { color: color-mix(in srgb, var(--x-ink-2) 55%, var(--x-ink)); font-weight: 600; }
       .x-foot .x-updated { font-size: 12px; color: var(--x-ink-2); margin-top: 4px; }
       .x-daylink { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-inline-start: 2px; font-size: 13px; font-weight: 700; color: var(--x-accent); text-decoration: underline !important; text-underline-offset: 3px; }
 
@@ -633,7 +633,7 @@
       <div class="x-progress" id="x-progress" aria-hidden="true"></div>
       <header class="x-hdr">
         <div class="x-wrap x-hdr__in">
-          <a class="x-logo" href="#top"><i aria-hidden="true"></i>شاهبایی نیوز</a>
+          <a class="x-logo" href="#top"><i aria-hidden="true"></i>شهاب نیوز</a>
           <span class="x-date" id="x-today"></span>
           <nav class="x-nav" aria-label="پیوندهای اصلی">
             <a href="#x-news">خبرها</a>
@@ -690,9 +690,7 @@
             fb.alt = ""; fb.setAttribute("aria-hidden", "true");
           })();
         </script>
-        <div class="x-wrap x-hero__copy">
-          <h1 id="x-hero-title">خبرهای امروز</h1>
-        </div>
+        <div class="x-wrap x-hero__copy" aria-hidden="true"></div>
       </section>
 
       <main id="x-news">
@@ -701,7 +699,6 @@
         <div class="x-view" id="x-pane-news">
         <div class="x-wrap x-tools">
           <div>
-            <h2>همه‌ی خبرها</h2>
             <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span></p>
             <div class="x-px" id="x-px" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="x-info" aria-label="قیمت طلا و ارز؛ برای فهرست کامل بزنید" hidden></div>
           </div>
@@ -744,7 +741,7 @@
         <div class="x-wrap">
           <div class="x-foot__in">
             <div>
-              <p class="x-logo" style="font-size:18px"><i aria-hidden="true"></i>شاهبایی نیوز</p>
+              <p class="x-logo" style="font-size:18px"><i aria-hidden="true"></i>شهاب نیوز</p>
               <p>منابع: BBC Sport، Google News</p>
               <p class="x-updated">به‌روزرسانی: <span id="x-updated">—</span></p>
               <p class="x-note" id="x-errors" hidden></p>
@@ -17779,6 +17776,7 @@
   /* ---------- hero: day headline ---------- */
   function updateHeroTitle() {
     var d = curDay(), el = $("x-hero-title"), name = d ? dayName(d) : "امروز";
+    if (!el) return;
     var t = name === "امروز" || name === "دیروز" || !d.date ? "خبرهای " + name : "خبرهای " + fmt(d.date, { weekday: "long", day: "numeric", month: "long" });
     if (el.textContent !== t) el.textContent = t;
   }
