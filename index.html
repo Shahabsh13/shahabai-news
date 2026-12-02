@@ -465,6 +465,35 @@
       .x-fpl__p .x-fpl__note { flex-basis: 100%; margin: 0; }
       .x-fpl__bench { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--x-ink-2); padding: 4px 0; }
       .x-fpl__bench::before, .x-fpl__bench::after { content: ""; flex: 1; height: 1px; background: var(--x-rule); }
+      .x-fpl-soon { text-align: center; color: var(--x-ink-2); font-size: 14px; padding: 36px 0; margin: 0; flex: 1; }
+      /* lineup pitch */
+      :root { --x-pitch: #e4eee0; --x-pitch-line: rgba(63, 122, 79, .22); }
+      :root[data-theme="dark"] { --x-pitch: #1f2b22; --x-pitch-line: rgba(140, 194, 154, .18); }
+      .x-pitch { position: relative; margin-top: 12px; padding: 12px 6px; border-radius: 18px; background: var(--x-pitch); display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+      .x-pitch::before { content: ""; position: absolute; inset: 50% 8px auto; border-top: 1px solid var(--x-pitch-line); pointer-events: none; }
+      .x-pitch::after { content: ""; position: absolute; left: 50%; top: 50%; width: 74px; height: 74px; margin: -37px 0 0 -37px; border: 1px solid var(--x-pitch-line); border-radius: 50%; pointer-events: none; }
+      .x-pitch__row { position: relative; z-index: 1; display: flex; justify-content: center; gap: 5px; }
+      .x-bench { margin-top: 8px; padding: 8px 6px 10px; border-radius: 18px; background: var(--x-paper-2); }
+      .x-bench__h { margin: 0 0 6px; text-align: center; font-size: 12px; font-weight: 700; color: var(--x-ink-2); }
+      .x-pc { position: relative; flex: 0 1 72px; min-width: 44px; min-height: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 5px 4px; border: 1px solid var(--x-rule); border-radius: 12px; background: var(--x-card); color: var(--x-ink); font: inherit; line-height: 1.3; cursor: pointer; transition: border-color .2s, box-shadow .2s; }
+      .x-pc:hover { border-color: var(--x-accent); }
+      .x-pc[aria-expanded="true"] { border-color: var(--x-accent); box-shadow: 0 0 0 1px var(--x-accent); }
+      .x-pc:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-pc__n { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; font-weight: 700; }
+      .x-pc__s { display: inline-flex; align-items: center; gap: 3px; max-width: 100%; overflow: hidden; white-space: nowrap; font-size: 10px; color: var(--x-ink-2); }
+      .x-pc__d { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--x-ink-2); opacity: .5; }
+      .x-pc__d--2 { background: var(--x-up); opacity: 1; }
+      .x-pc__d--4 { background: var(--x-amber); opacity: 1; }
+      .x-pc__d--5 { background: var(--x-red); opacity: 1; }
+      .x-pc__cv { position: absolute; top: -6px; inset-inline-end: -4px; min-width: 16px; height: 16px; padding: 0 3px; border-radius: 8px; background: var(--x-ink); color: var(--x-paper); font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; }
+      .x-pc__cv--v { background: var(--x-paper-2); color: var(--x-ink); border: 1px solid var(--x-rule); line-height: 14px; }
+      .x-pc__st { position: absolute; top: 4px; inset-inline-start: 4px; width: 7px; height: 7px; border-radius: 50%; background: var(--x-red); }
+      .x-pc__st--d { background: var(--x-amber); }
+      .x-pdet { margin-top: 8px; padding: 8px 12px; border-radius: 14px; background: var(--x-paper-2); font-size: 13px; }
+      .x-pdet[hidden] { display: none; }
+      .x-pdet__l { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+      .x-pdet__l b { font-weight: 700; }
+      .x-pdet .x-fpl__note { margin: 4px 0 0; }
       .x-fpl__news { list-style: none; margin: 0; padding: 0; }
       .x-fpl__news a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 4px 0; color: var(--x-ink); font-size: 13px; font-weight: 500; }
       .x-fpl__news a:hover { color: var(--x-accent); }
@@ -7487,7 +7516,9 @@
 
     grid.innerHTML = "";
     if (!gridList.length && !leadItem) {
-      grid.innerHTML = !dItems.length && prefs && prefs.hidden.length
+      grid.innerHTML = state.cat === "فانتزی لیگ برتر" && !state.q
+        ? '<p class="x-fpl-soon">خبرهای فانتزی در به‌روزرسانی بعدی می‌رسند</p>'
+        : !dItems.length && prefs && prefs.hidden.length
         ? '<p class="x-empty"><b>همه‌ی دسته‌های این روز پنهان شده‌اند</b>از منو، «شخصی‌سازی خبرها» را باز کنید و دسته‌ای را روشن کنید.</p>'
         : '<p class="x-empty"><b>خبری پیدا نشد</b>عبارت دیگری را امتحان کنید یا دسته‌ی «همه» را بزنید.</p>';
       return;
@@ -7775,7 +7806,7 @@
   setInterval(function () { if (TAX) renderTax(); }, 600000);
 
   /* ---------- my FPL team: data/fpl.json, embedded copy as fallback, refreshed every 5 minutes ---------- */
-  var FPL = null, fplAt = 0, fplBusy = false, fplOpen = false, FPLCAT = "فانتزی لیگ برتر";
+  var FPL = null, fplAt = 0, fplBusy = false, fplSel = null, FPLCAT = "فانتزی لیگ برتر";
   function fplOk(j) { return j && typeof j === "object" && (j.team_name || Array.isArray(j.squad)); }
   function fplInline() { try { var t = $("fpl-fallback").textContent.trim(); var j = t ? JSON.parse(t) : null; return fplOk(j) ? j : null; } catch (e) { return null; } }
   function gbp(v) { return '<bdi dir="ltr">£' + num(v, 1) + "</bdi>"; }
@@ -7795,17 +7826,32 @@
     }).join("") + "</span>";
   }
   function injured(p) { return (p.status && p.status !== "a") || (p.chance != null && +p.chance < 75); }
-  function playerRow(p) {
+  function fdrK(v) { return +v <= 2 ? 2 : +v >= 5 ? 5 : +v === 4 ? 4 : 3; }
+  function pKey(p, i) { return String(p.id != null ? p.id : "i" + i); }
+  function playerChip(p, i) {
     var hurt = injured(p), red = p.chance != null ? +p.chance < 50 : p.status !== "d";
-    var label = esc(p.name) + (p.captain ? "، کاپیتان" : p.vice ? "، کمک‌کاپیتان" : "") + (hurt ? "، مصدوم یا نامطمئن" : "");
-    return '<li class="x-fpl__p" aria-label="' + label + '"><span class="x-fpl__who">' +
-      (hurt ? '<i class="x-fpl__st' + (red ? "" : " x-fpl__st--d") + '" aria-hidden="true"></i>' : "") +
-      "<b>" + esc(p.name) + "</b>" +
-      (p.captain ? '<span class="x-fpl__cv">C</span>' : p.vice ? '<span class="x-fpl__cv x-fpl__cv--v">V</span>' : "") +
-      ' <span class="x-fpl__tm">' + esc(p.team) + "</span>" +
-      (p.pos_fa ? '<span class="x-fpl__pos">' + esc(p.pos_fa) + "</span>" : "") + "</span>" +
-      '<span class="x-fpl__meta">' + gbp(p.price) + " · فرم " + num(p.form, 1) + "</span>" + fxHTML(p.fixtures) +
-      (hurt && p.news_fa ? '<p class="x-fpl__note">' + esc(p.news_fa) + "</p>" : "") + "</li>";
+    var f = (p.fixtures || [])[0], key = pKey(p, i);
+    var label = esc(p.name) + (p.captain ? "، کاپیتان" : p.vice ? "، کمک‌کاپیتان" : "") + (hurt ? (red ? "، مصدوم" : "، نامطمئن") : "") + "، جزئیات";
+    return '<button type="button" class="x-pc" data-p="' + esc(key) + '" aria-expanded="' + (fplSel === key) + '" aria-controls="x-pdet" aria-label="' + label + '" title="' + esc(p.name) + '">' +
+      (hurt ? '<i class="x-pc__st' + (red ? "" : " x-pc__st--d") + '" aria-hidden="true"></i>' : "") +
+      (p.captain ? '<span class="x-pc__cv" aria-hidden="true">C</span>' : p.vice ? '<span class="x-pc__cv x-pc__cv--v" aria-hidden="true">V</span>' : "") +
+      '<span class="x-pc__n" dir="ltr">' + esc(p.name) + "</span>" +
+      '<span class="x-pc__s"><bdi dir="ltr">' + esc(p.team || "") + "</bdi>" +
+      (f ? '<i class="x-pc__d x-pc__d--' + fdrK(f.fdr) + '" aria-hidden="true"></i><bdi dir="ltr">' + esc(f.opp) + "</bdi>(" + (f.home ? "خ" : "ب") + ")" : "") +
+      "</span></button>";
+  }
+  function playerDetail(p) {
+    if (!p) return "";
+    return '<div class="x-pdet__l"><b dir="ltr">' + esc(p.name) + "</b>" +
+      (p.pos_fa ? '<span class="x-fpl__tm">' + esc(p.pos_fa) + "</span>" : "") +
+      '<span class="x-fpl__meta">' + gbp(p.price) + " · فرم " + num(p.form, 1) + " · پیش‌بینی " + num(p.ep_next, 1) + "</span>" +
+      fxHTML(p.fixtures) + "</div>" +
+      (p.news_fa ? '<p class="x-fpl__note">' + esc(p.news_fa) + "</p>" : "");
+  }
+  function fplFind(key) {
+    var sq = (FPL && Array.isArray(FPL.squad)) ? FPL.squad : [];
+    for (var i = 0; i < sq.length; i++) if (pKey(sq[i], i) === key) return sq[i];
+    return null;
   }
   function renderFpl() {
     var el = $("x-fpl");
@@ -7820,6 +7866,21 @@
     h += '<div class="x-fpl__top"><span class="x-fpl__name" dir="ltr">' + esc(j.team_name || "My team") + "</span>" +
       (stats.length ? '<span class="x-fpl__sub">' + stats.join(" · ") + "</span>" : "") + fplCd() + "</div>";
     if (dl) h += '<p class="x-fpl__when">ددلاین هفته ' + fa(j.next_gw || "") + ": " + esc(fmt(dl, { weekday: "long", day: "numeric", month: "long" })) + "، ساعت " + fa(TEH ? TEH.format(dl) : dl.toISOString().slice(11, 16)) + " (تهران)</p>";
+
+    if (squad.length) {
+      var idx = squad.map(function (p, i) { return { p: p, i: i }; });
+      var st = idx.filter(function (o) { return o.p.starter; }), bn = idx.filter(function (o) { return !o.p.starter; });
+      var chip = function (o) { return playerChip(o.p, o.i); };
+      if (fplSel && !fplFind(fplSel)) fplSel = null;
+      h += '<div class="x-pitch" role="group" aria-label="ترکیب اصلی">' + ["GK", "DEF", "MID", "FWD"].map(function (pos) {
+        var row = st.filter(function (o) { return o.p.pos === pos; });
+        return row.length ? '<div class="x-pitch__row">' + row.map(chip).join("") + "</div>" : "";
+      }).join("") + "</div>";
+      var odd = st.filter(function (o) { return ["GK", "DEF", "MID", "FWD"].indexOf(o.p.pos) < 0; });
+      if (odd.length) h = h.replace(/<\/div>$/, '<div class="x-pitch__row">' + odd.map(chip).join("") + "</div></div>");
+      if (bn.length) h += '<div class="x-bench" role="group" aria-label="نیمکت"><p class="x-bench__h">نیمکت</p><div class="x-pitch__row">' + bn.map(chip).join("") + "</div></div>";
+      h += '<div class="x-pdet" id="x-pdet" aria-live="polite"' + (fplSel ? "" : " hidden") + ">" + playerDetail(fplFind(fplSel)) + "</div>";
+    }
 
     var cp = j.captain_pick;
     if (cp && cp.name) {
@@ -7841,14 +7902,6 @@
       }).join("") + "</div>";
     }
 
-    if (squad.length) {
-      var st = squad.filter(function (p) { return p.starter; }), bn = squad.filter(function (p) { return !p.starter; });
-      h += '<div class="x-fpl__sec"><h4>بازیکنان من</h4><button class="x-fpl__tog" type="button" aria-expanded="' + fplOpen + '" aria-controls="x-fpl-sq">' +
-        '<span>' + (fplOpen ? "بستن فهرست" : "نمایش " + fa(squad.length) + " بازیکن") + '</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
-        '<ul class="x-fpl__sq" id="x-fpl-sq"' + (fplOpen ? "" : " hidden") + ">" + st.map(playerRow).join("") +
-        (bn.length ? '<li class="x-fpl__bench" aria-hidden="true">نیمکت</li>' + bn.map(playerRow).join("") : "") + "</ul></div>";
-    }
-
     var pn = (Array.isArray(j.player_news) ? j.player_news : []).filter(function (n) { return n && n.title; }).slice(0, 5);
     if (pn.length) {
       h += '<div class="x-fpl__sec"><h4>خبرهای بازیکنان تو</h4><ul class="x-fpl__news">' + pn.map(function (n) {
@@ -7862,11 +7915,13 @@
     el.innerHTML = h;
   }
   $("x-fpl").addEventListener("click", function (e) {
-    var b = e.target.closest(".x-fpl__tog"); if (!b) return;
-    fplOpen = !fplOpen;
-    b.setAttribute("aria-expanded", String(fplOpen));
-    $("x-fpl-sq").hidden = !fplOpen;
-    b.querySelector("span").textContent = fplOpen ? "بستن فهرست" : "نمایش " + fa(((FPL && FPL.squad) || []).length) + " بازیکن";
+    var b = e.target.closest(".x-pc"); if (!b) return;
+    var key = b.dataset.p;
+    fplSel = fplSel === key ? null : key;
+    [].forEach.call($("x-fpl").querySelectorAll(".x-pc"), function (c) { c.setAttribute("aria-expanded", String(c.dataset.p === fplSel)); });
+    var d = $("x-pdet"); if (!d) return;
+    d.innerHTML = playerDetail(fplFind(fplSel));
+    d.hidden = !fplSel;
   });
   function fplUse(j) { if (!fplOk(j)) return; FPL = j; renderFpl(); }
   function loadFpl() {
