@@ -245,6 +245,14 @@
       .x-seg { display: inline-flex; gap: 4px; padding: 4px; margin-top: 24px; border-radius: 999px; background: var(--x-paper-2); border: 1px solid var(--x-rule); }
       .x-seg button { min-height: 44px; min-width: 72px; padding: 0 20px; border: 0; border-radius: 999px; background: transparent; color: var(--x-ink-2); font: 700 14px var(--x-font); cursor: pointer; transition: background-color .25s, color .25s; }
       .x-seg button[aria-pressed="true"] { background: var(--x-card); color: var(--x-ink); box-shadow: var(--x-shadow); }
+      /* main page tabs: full-width segmented control under the hero */
+      .x-segwrap { display: flex; justify-content: center; padding-top: 16px; }
+      .x-segwrap #x-seg { display: flex; width: min(360px, 100%); margin: 0; }
+      .x-segwrap #x-seg button { flex: 1 1 0; min-width: 0; padding: 0 12px; font-size: 15px; }
+      .x-segwrap + .x-tools { padding-top: 20px; }
+      @media (max-width: 860px) { .x-segwrap #x-seg { width: 100%; } }
+      .x-statusline { flex-wrap: wrap; white-space: normal; }
+      .x-dayline bdi { white-space: nowrap; }
       .x-rdays { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 4px; scrollbar-width: none; }
       .x-rdays::-webkit-scrollbar { display: none; }
       .x-lg { background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; box-shadow: var(--x-shadow); overflow: hidden; }
@@ -354,11 +362,11 @@
       </section>
 
       <main id="x-news">
-        <div class="x-wrap"><div class="x-seg" id="x-seg" role="group" aria-label="نمایش"><button type="button" aria-pressed="true" data-seg="news">خبرها</button><button type="button" aria-pressed="false" data-seg="results">نتایج</button></div></div>
+        <div class="x-wrap x-segwrap"><div class="x-seg" id="x-seg" role="group" aria-label="نمایش"><button type="button" aria-pressed="true" data-seg="news">خبرها</button><button type="button" aria-pressed="false" data-seg="results">نتایج</button></div></div>
         <div class="x-wrap x-tools">
           <div>
             <h2>همه‌ی خبرها</h2>
-            <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span><a class="x-daylink" href="#x-archive">تغییر روز</a></p>
+            <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span></p>
           </div>
           <label class="x-search" id="x-search-box">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -2991,9 +2999,25 @@
   function updateDayline() {
     var d = curDay(), el = $("x-dayline");
     if (!d) { el.textContent = ""; return; }
-    var name = dayName(d), full = d.date ? fmt(d.date, { weekday: "long", day: "numeric", month: "long" }) : "";
-    el.textContent = (name === "امروز" || name === "دیروز") ? name + (full ? " · " + full : "") : full;
+    var isDefault = d === DAYS[0], when = isDefault || !d.date ? new Date() : d.date;
+    var name = isDefault ? "امروز" : dayName(d);
+    el.innerHTML = esc(name) + " · " + twoDates(when);
   }
+  function partsOf(locale, d) {
+    var p = {};
+    new Intl.DateTimeFormat(locale, { timeZone: "Asia/Tehran", weekday: locale === "en-GB" ? "short" : "long", day: "numeric", month: "long", year: "numeric" })
+      .formatToParts(d).forEach(function (x) { p[x.type] = x.value; });
+    return p;
+  }
+  function twoDates(d) {
+    var f, g;
+    try { f = partsOf("fa-IR-u-ca-persian", d); f = f.weekday + " " + f.day + " " + f.month + " " + f.year.replace(/\s*ه‍?\.?\s*ش\.?$/, ""); }
+    catch (e) { f = fmt(d, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+    try { g = partsOf("en-GB", d); g = g.weekday + ", " + g.day + " " + g.month + " " + g.year; }
+    catch (e) { g = d.toDateString(); }
+    return esc(f) + ' · <bdi lang="en" dir="ltr">' + esc(g) + "</bdi>";
+  }
+  setInterval(function () { if (DAYS.length) updateDayline(); }, 60000);
 
   /* ---------- archive screen ---------- */
   function buildArchive() {
