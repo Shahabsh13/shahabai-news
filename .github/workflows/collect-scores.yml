@@ -1,4 +1,4 @@
-name: Collect football results
+name: Collect football results and prices
 
 on:
   workflow_dispatch:
@@ -24,15 +24,18 @@ jobs:
           python-version: '3.12'
       - name: Collect results
         run: python scripts/collect_scores.py
+      - name: Collect gold and currency prices
+        continue-on-error: true
+        run: python scripts/collect_prices.py
       - name: Commit updated results
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/scores.json
+          git add data/scores.json data/prices.json
           if git diff --cached --quiet; then
             echo 'No changes in results.'
           else
-            git commit -m 'Update football results'
+            git commit -m 'Update football results and prices'
             git pull --rebase --autostash || true
             git push
           fi
