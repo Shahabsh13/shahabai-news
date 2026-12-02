@@ -80,8 +80,8 @@ def canonical_url(url):
 def category_for(title, summary, fallback="other"):
     value = (title + " " + summary).lower()
     rules = [
+        ("accounting_tax", ["مالیات", "حسابداری", "تامین اجتماعی", "تأمین اجتماعی", "حق بیمه", "مؤدیان", "حسابرسی", "فرار مالیاتی", "حقوق و دستمزد", "سامانه مودیان", "ارزش افزوده", "اظهارنامه"]),
         ("gold_currency", ["قیمت طلا", "قیمت دلار", "نرخ ارز", "سکه", "gold price", "currency rates"]),
-        ("accounting_tax", ["مالیات", "حسابداری", "تامین اجتماعی", "تأمین اجتماعی", "بیمه", "حقوق و دستمزد", "سامانه مودیان", "ارزش افزوده", "اظهارنامه"]),
         ("android_games", ["android game", "android games", "google play", "play store", "بازی اندروید", "بازی موبایل"]),
         ("ai", ["artificial intelligence", "generative ai", "openai", "chatgpt", "هوش مصنوعی", "مدل زبانی"]),
         ("fpl", ["fantasy premier league", " fpl ", "فانتزی لیگ برتر"]),
@@ -90,7 +90,7 @@ def category_for(title, summary, fallback="other"):
         ("gaming", ["playstation", "xbox", "nintendo", "steam", "gaming industry", "بازی ویدیویی", "صنعت بازی", "گیمینگ"]),
         ("other_sports", ["tennis", "basketball", "formula 1", "olympics", "تنیس", "بسکتبال", "فرمول یک"]),
     ]
-    labels = {"gold_currency": "طلا و ارز", "accounting_tax": "حسابداری و مالیات", "android_games": "بازی‌های اندروید",
+    labels = {"gold_currency": "اقتصاد، طلا و ارز", "accounting_tax": "مالیات و حسابداری", "android_games": "بازی‌های اندروید",
               "ai": "هوش مصنوعی", "fpl": "فانتزی لیگ برتر", "iran_football": "فوتبال ایران", "world_football": "فوتبال جهان",
               "gaming": "صنعت بازی", "other_sports": "سایر ورزش‌ها"}
     padded = " " + value + " "
@@ -173,6 +173,8 @@ def main():
         feed_url = source.get("url", "")
         source_name = source.get("name") or source.get("title") or feed_url
         fallback = source.get("category", "other")
+        only_kw = source.get("only_keywords") or []
+        limit = int(source.get("max_items", MAX_PER_SOURCE))
         try:
             request = Request(feed_url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
             with urlopen(request, timeout=20) as response:
@@ -198,15 +200,17 @@ def main():
                 if published and (published < cutoff or published > now + timedelta(hours=2)):
                     continue
                 summary = first_text(entry, {"description", "summary", "encoded", "content"})
+                if only_kw and not any(k in title + " " + summary for k in only_kw):
+                    continue
                 collected.append({
                     "id": hashlib.sha256(link.encode("utf-8")).hexdigest()[:16],
                     "title": title, "url": link, "source": source_name,
                     "published_at": published.isoformat().replace("+00:00", "Z") if published else None,
-                    "summary": summary[:1200], "category": category_for(title, summary, fallback),
+                    "summary": summary[:1200], "category": fallback if only_kw else category_for(title, summary, fallback),
                     "image_url": find_image(entry), "status": "needs_review"
                 })
                 added += 1
-                if added >= MAX_PER_SOURCE:
+                if added >= min(limit, MAX_PER_SOURCE):
                     break
         except Exception as exc:
             errors.append({"source": source_name, "error": str(exc)[:300]})
@@ -226,6 +230,9 @@ def main():
             if old.get(key) and not item.get(key):
                 item[key] = old[key]
         merged[item["url"]] = item
+    renamed = {"حسابداری و مالیات": "مالیات و حسابداری", "طلا و ارز": "اقتصاد، طلا و ارز"}
+    for item in merged.values():
+        item["category"] = renamed.get(item.get("category"), item.get("category"))
     collected = []
     for item in merged.values():
         ts = item.get("published_at")
