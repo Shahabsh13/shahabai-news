@@ -385,9 +385,10 @@
       .x-px:hover .x-pp { background: var(--x-accent-soft); }
       .x-pp__l { font-size: 12px; font-weight: 400; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .x-pp__row { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; min-width: 0; }
-      .x-pp__v { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-      .x-pp__v b { font-size: 15px; font-weight: 500; color: var(--x-ink); }
-      .x-pp__v small { font-size: 12px; font-weight: 400; color: var(--x-ink-2); margin-inline-start: 4px; }
+      .x-pp__row .x-pp__l { min-width: 0; }
+      .x-pp__v { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 4px; min-width: 0; overflow: visible; }
+      .x-pp__v b { font-size: clamp(13px, 3.8vw, 15px); font-weight: 500; color: var(--x-ink); white-space: nowrap; }
+      .x-pp__v small { font-size: 12px; font-weight: 400; color: var(--x-ink-2); white-space: nowrap; }
       .x-pp .x-chg { flex: none; font-size: 12px; font-weight: 500; }
       :root:not([data-theme="dark"]) .x-pp .x-chg.is-up { color: #33663f; }
       :root:not([data-theme="dark"]) .x-pp .x-chg.is-down { color: #9a3b33; }
@@ -6544,7 +6545,7 @@
   function renderPx() {
     px.innerHTML = pxPick().map(function (it) {
       var fx = function (s) { return String(s).replace(/,/g, "٬"); };
-      return '<span class="x-pp"><span class="x-pp__l">' + esc(PX_SHORT[it.key] || it.label) + '</span><span class="x-pp__row"><span class="x-pp__v"><b>' + fx(priceTxt(it)) + "</b><small>" + unitTxt(it) + "</small></span>" + fx(chgHTML(it, false)) + "</span></span>";
+      return '<span class="x-pp"><span class="x-pp__row"><span class="x-pp__l">' + esc(PX_SHORT[it.key] || it.label) + "</span>" + fx(chgHTML(it, false)) + '</span><span class="x-pp__v"><b>' + fx(priceTxt(it)) + "</b><small>" + unitTxt(it) + "</small></span></span>";
     }).join("");
     syncPx();
     if (iOpen && iKind === "prices") iBody.innerHTML = pricesHTML();
