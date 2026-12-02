@@ -417,7 +417,61 @@
       .x-tax:hover { border-color: var(--x-rule); }
       .x-tax:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
       .x-cathead:not([hidden]) + .x-tax { margin-top: 14px; }
-      .x-cathead:not([hidden]) + .x-tax[hidden] + .x-lead[hidden] + .x-grid, .x-tax:not([hidden]) + .x-lead[hidden] + .x-grid { padding-top: 18px; }
+      .x-cathead:not([hidden]) + .x-tax[hidden] + .x-fpl[hidden] + .x-lead[hidden] + .x-grid, .x-tax:not([hidden]) + .x-fpl[hidden] + .x-lead[hidden] + .x-grid, .x-fpl:not([hidden]) + .x-lead[hidden] + .x-grid { padding-top: 18px; }
+      /* ---------- my FPL team card ---------- */
+      :root { --x-green-bg: #e2ecdd; }
+      :root[data-theme="dark"] { --x-green-bg: #243326; }
+      .x-fpl { margin-top: 28px; background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; box-shadow: var(--x-shadow); padding: 16px 18px 6px; font-size: 14px; line-height: 1.8; transition: background-color .4s; }
+      .x-fpl[hidden] { display: none; }
+      .x-cathead:not([hidden]) + .x-tax[hidden] + .x-fpl, .x-tax:not([hidden]) + .x-fpl { margin-top: 14px; }
+      .x-fpl__top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+      .x-fpl__name { font-size: 17px; font-weight: 800; }
+      .x-fpl__sub { font-size: 12px; color: var(--x-ink-2); }
+      .x-fpl__top .x-cd { margin-inline-start: auto; }
+      .x-fpl__when { font-size: 12px; color: var(--x-ink-2); margin-top: 2px; }
+      .x-fpl__sec { border-top: 1px solid var(--x-rule); margin-top: 12px; padding-top: 10px; }
+      .x-fpl__sec h4 { margin: 0 0 4px; font-size: 13px; font-weight: 700; color: var(--x-accent); }
+      .x-fpl__muted { font-size: 13px; color: var(--x-ink-2); margin: 0; }
+      .x-fpl__note { font-size: 12px; color: var(--x-ink-2); margin: 2px 0 0; }
+      .x-fpl__line { margin: 0; font-weight: 600; }
+      .x-fpl__line small, .x-fpl__tm { font-size: 12px; font-weight: 500; color: var(--x-ink-2); }
+      .x-fpl__sell + .x-fpl__sell { margin-top: 10px; }
+      .x-fpl__reps { list-style: none; margin: 6px 0 0; padding: 0; border-radius: 14px; background: var(--x-paper-2); }
+      .x-fpl__reps li { display: flex; align-items: center; gap: 10px; padding: 6px 12px; font-size: 13px; }
+      .x-fpl__reps li + li { border-top: 1px solid var(--x-rule); }
+      .x-fpl__reps b { font-weight: 600; }
+      .x-fpl__reps .x-fpl__v { margin-inline-start: auto; color: var(--x-ink-2); font-size: 12px; white-space: nowrap; }
+      .x-fpl__tog { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0; background: none; border: 0; font: inherit; font-size: 13px; font-weight: 700; color: var(--x-accent); cursor: pointer; }
+      .x-fpl__tog svg { width: 14px; height: 14px; transition: transform .3s var(--x-ease); }
+      .x-fpl__tog[aria-expanded="true"] svg { transform: rotate(180deg); }
+      .x-fpl__tog:focus-visible, .x-fpl a:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 6px; }
+      .x-fpl__sq { list-style: none; margin: 0 0 6px; padding: 0; }
+      .x-fpl__sq[hidden] { display: none; }
+      .x-fpl__p { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; padding: 7px 0; }
+      .x-fpl__p + .x-fpl__p { border-top: 1px solid var(--x-rule); }
+      .x-fpl__who { flex: 1 1 180px; min-width: 0; }
+      .x-fpl__who b { font-weight: 600; }
+      .x-fpl__cv { font-size: 11px; font-weight: 700; margin-inline-start: 4px; padding: 0 5px; border-radius: 6px; background: var(--x-ink); color: var(--x-paper); }
+      .x-fpl__cv--v { background: var(--x-paper-2); color: var(--x-ink); }
+      .x-fpl__pos { font-size: 11px; color: var(--x-ink-2); background: var(--x-paper-2); border-radius: 999px; padding: 0 7px; margin-inline-start: 6px; white-space: nowrap; }
+      .x-fpl__st { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-inline-end: 6px; vertical-align: middle; background: var(--x-red); }
+      .x-fpl__st--d { background: var(--x-amber); }
+      .x-fpl__meta { font-size: 12px; color: var(--x-ink-2); white-space: nowrap; }
+      .x-fpl__fx { display: flex; gap: 4px; flex-wrap: wrap; }
+      .x-fpl__f { font-size: 11px; line-height: 20px; padding: 0 7px; border-radius: 999px; background: var(--x-paper-2); color: var(--x-ink-2); white-space: nowrap; }
+      .x-fpl__f--2 { background: var(--x-green-bg); color: var(--x-up); }
+      .x-fpl__f--4 { background: var(--x-amber-bg); color: var(--x-amber); }
+      .x-fpl__f--5 { background: var(--x-red-bg); color: var(--x-red); }
+      .x-fpl__p .x-fpl__note { flex-basis: 100%; margin: 0; }
+      .x-fpl__bench { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--x-ink-2); padding: 4px 0; }
+      .x-fpl__bench::before, .x-fpl__bench::after { content: ""; flex: 1; height: 1px; background: var(--x-rule); }
+      .x-fpl__news { list-style: none; margin: 0; padding: 0; }
+      .x-fpl__news a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 4px 0; color: var(--x-ink); font-size: 13px; font-weight: 500; }
+      .x-fpl__news a:hover { color: var(--x-accent); }
+      .x-fpl__news li + li { border-top: 1px solid var(--x-rule); }
+      .x-fpl__news small { font-size: 12px; color: var(--x-ink-2); }
+      .x-fpl__foot { border-top: 1px solid var(--x-rule); margin-top: 10px; }
+      .x-fpl__foot a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; font-weight: 700; color: var(--x-accent); text-decoration: underline !important; text-underline-offset: 3px; }
       .x-tax > svg { width: 16px; height: 16px; flex: none; color: var(--x-ink-2); }
       .x-tax__t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
       .x-tax__more { flex: none; font-size: 12px; color: var(--x-ink-2); }
@@ -525,6 +579,7 @@
         <div class="x-wrap x-soft" id="x-newsbody">
           <div class="x-cathead" id="x-cathead" hidden><i aria-hidden="true"></i><div><h3></h3><p hidden></p></div></div>
           <button class="x-tax" id="x-tax" type="button" aria-haspopup="dialog" aria-controls="x-info" hidden></button>
+          <div class="x-fpl" id="x-fpl" role="region" aria-label="تیم فانتزی من" hidden></div>
           <a class="x-lead x-reveal" id="x-lead" target="_blank" rel="noopener" hidden></a>
           <div class="x-grid" id="x-grid" aria-live="polite"></div>
           <noscript><p class="x-empty">برای دیدن خبرها جاوااسکریپت را روشن کنید.</p></noscript>
@@ -5950,6 +6005,759 @@
   ]
 }
 </script>
+    <script type="application/json" id="fpl-fallback">{
+  "generated_at": "2026-12-02T17:53:56.203152Z",
+  "entry_id": 10441329,
+  "team_name": "Red Devils",
+  "overall_rank": 9121565,
+  "total_points": 526,
+  "gw": 13,
+  "gw_points": 0,
+  "gw_rank": 10093855,
+  "bank": 0.0,
+  "team_value": 102.7,
+  "next_gw": 14,
+  "deadline": "2026-12-05T11:00:00Z",
+  "pending_transfers": 0,
+  "captain_pick": {
+    "name": "Wirtz",
+    "team": "LIV",
+    "reason": "بیشترین امتیاز پیش‌بینی‌شده (8.5) و فرم 8.5؛ بازی بعد با CHE بیرون",
+    "alt": "Evanilson"
+  },
+  "sell": [
+    {
+      "id": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "pos": "DEF",
+      "price": 4.9,
+      "reason": "مصدوم یا محروم",
+      "news_fa": "",
+      "replacements": [
+        {
+          "name": "Ajer",
+          "team": "BRE",
+          "price": 4.5,
+          "form": 5.5,
+          "ep_next": 5.5,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "MCI",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 15,
+              "opp": "FUL",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            }
+          ],
+          "selected_by": 4.5
+        },
+        {
+          "name": "Elvedi",
+          "team": "LEE",
+          "price": 4.5,
+          "form": 5.0,
+          "ep_next": 5.0,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "IPS",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 15,
+              "opp": "LIV",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 16,
+              "opp": "FUL",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "selected_by": 0.1
+        },
+        {
+          "name": "Justin",
+          "team": "LEE",
+          "price": 4.6,
+          "form": 4.8,
+          "ep_next": 4.8,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "IPS",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 15,
+              "opp": "LIV",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 16,
+              "opp": "FUL",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "selected_by": 3.1
+        }
+      ]
+    }
+  ],
+  "squad": [
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "team": "TOT",
+      "pos": "GK",
+      "pos_fa": "دروازه‌بان",
+      "price": 4.5,
+      "form": 3.8,
+      "ep_next": 3.8,
+      "total_points": 53,
+      "gw_points": 0,
+      "selected_by": 17.7,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "ARS",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 16,
+          "opp": "LIV",
+          "home": false,
+          "fdr": 4
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 1
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.6,
+      "form": 2.2,
+      "ep_next": 2.2,
+      "total_points": 78,
+      "gw_points": 0,
+      "selected_by": 51.4,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "NFO",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "EVE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "IPS",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 2.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 2
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.8,
+      "form": 1.8,
+      "ep_next": 1.8,
+      "total_points": 58,
+      "gw_points": 0,
+      "selected_by": 45.6,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 15,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MUN",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 3
+    },
+    {
+      "id": 279,
+      "name": "Ajayi",
+      "team": "HUL",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 4.2,
+      "form": 3.8,
+      "ep_next": 3.8,
+      "total_points": 51,
+      "gw_points": 0,
+      "selected_by": 11.8,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BOU",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MCI",
+          "home": false,
+          "fdr": 5
+        }
+      ],
+      "fdr3": 4.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 4
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 6.9,
+      "form": 5.2,
+      "ep_next": 5.2,
+      "total_points": 76,
+      "gw_points": 0,
+      "selected_by": 36.6,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 5
+    },
+    {
+      "id": 399,
+      "name": "Cherki",
+      "team": "MCI",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 7.7,
+      "form": 2.5,
+      "ep_next": 2.5,
+      "total_points": 55,
+      "gw_points": 0,
+      "selected_by": 25.8,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BRE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": true,
+      "slot": 6
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 7.7,
+      "form": 8.5,
+      "ep_next": 8.5,
+      "total_points": 67,
+      "gw_points": 0,
+      "selected_by": 25.6,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "CHE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 7
+    },
+    {
+      "id": 124,
+      "name": "Groß",
+      "team": "BHA",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 6.4,
+      "form": 4.0,
+      "ep_next": 4.0,
+      "total_points": 76,
+      "gw_points": 0,
+      "selected_by": 49.0,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "NFO",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "EVE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "IPS",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 2.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 8
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 9.5,
+      "form": 3.8,
+      "ep_next": 3.8,
+      "total_points": 68,
+      "gw_points": 0,
+      "selected_by": 30.6,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "CHE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 9
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 6.7,
+      "form": 5.5,
+      "ep_next": 5.5,
+      "total_points": 74,
+      "gw_points": 0,
+      "selected_by": 30.5,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 10
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 15.7,
+      "form": 3.2,
+      "ep_next": 3.2,
+      "total_points": 81,
+      "gw_points": 0,
+      "selected_by": 76.0,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BRE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": true,
+      "vice": false,
+      "slot": 11
+    },
+    {
+      "id": 572,
+      "name": "Tzolakis",
+      "team": "HUL",
+      "pos": "GK",
+      "pos_fa": "دروازه‌بان",
+      "price": 4.7,
+      "form": 4.2,
+      "ep_next": 4.2,
+      "total_points": 60,
+      "gw_points": 0,
+      "selected_by": 14.3,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BOU",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MCI",
+          "home": false,
+          "fdr": 5
+        }
+      ],
+      "fdr3": 4.0,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 12
+    },
+    {
+      "id": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 4.9,
+      "form": 4.0,
+      "ep_next": 0.0,
+      "total_points": 67,
+      "gw_points": 0,
+      "selected_by": 11.3,
+      "status": "s",
+      "chance": 0,
+      "news": "Suspended until 5 Dec",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "IPS",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "LIV",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "FUL",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 2.7,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 13
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "team": "ARS",
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 6.7,
+      "form": 4.2,
+      "ep_next": 4.2,
+      "total_points": 56,
+      "gw_points": 0,
+      "selected_by": 15.9,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 15,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "MUN",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 14
+    },
+    {
+      "id": 60,
+      "name": "Hill",
+      "team": "BOU",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.7,
+      "form": 5.5,
+      "ep_next": 5.5,
+      "total_points": 60,
+      "gw_points": 0,
+      "selected_by": 6.2,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": false,
+      "captain": false,
+      "vice": false,
+      "slot": 15
+    }
+  ],
+  "player_news": [],
+  "link": "https://fantasy.premierleague.com/entry/10441329/event/13"
+}
+</script>
     <script type="application/json" id="sample-extra">
       {"items": [
         {"id": "sample-tax-1", "ago": 35, "category": "مالیات و حسابداری", "source": "سازمان امور مالیاتی", "url": "https://www.intamedia.ir/", "title": "مهلت ارسال اظهارنامه مالیات بر ارزش افزوده پاییز اعلام شد", "summary": "مؤدیان مشمول ارزش افزوده تا پایان مهلت اعلام‌شده فرصت دارند اظهارنامه دوره پاییز را از درگاه ملی خدمات مالیاتی ارسال کنند."},
@@ -6671,6 +7479,7 @@
     updateHero();
     renderCathead();
     renderTax();
+    renderFpl();
     $("x-status").textContent = "";
 
     var before = {};
@@ -6965,6 +7774,115 @@
   $("x-tax").addEventListener("click", function () { openInfo("tax", this); });
   setInterval(function () { if (TAX) renderTax(); }, 600000);
 
+  /* ---------- my FPL team: data/fpl.json, embedded copy as fallback, refreshed every 5 minutes ---------- */
+  var FPL = null, fplAt = 0, fplBusy = false, fplOpen = false, FPLCAT = "فانتزی لیگ برتر";
+  function fplOk(j) { return j && typeof j === "object" && (j.team_name || Array.isArray(j.squad)); }
+  function fplInline() { try { var t = $("fpl-fallback").textContent.trim(); var j = t ? JSON.parse(t) : null; return fplOk(j) ? j : null; } catch (e) { return null; } }
+  function gbp(v) { return '<bdi dir="ltr">£' + num(v, 1) + "</bdi>"; }
+  function fplCd() {
+    var d = FPL && parseDate(FPL.deadline);
+    if (!d) return "";
+    var ms = d.getTime() - Date.now();
+    if (ms <= 0) return '<span class="x-cd" id="x-fpl-cd">ددلاین گذشت</span>';
+    var mins = Math.floor(ms / 60000), days = Math.floor(mins / 1440), hrs = Math.floor((mins % 1440) / 60), m = mins % 60;
+    var t = days ? fa(days) + " روز و " + fa(hrs) + " ساعت" : hrs ? fa(hrs) + " ساعت و " + fa(m) + " دقیقه" : fa(Math.max(m, 1)) + " دقیقه";
+    return '<span class="x-cd' + (ms < 108e5 ? " is-near" : ms < 864e5 ? " is-soon" : "") + '" id="x-fpl-cd">ددلاین: ' + t + "</span>";
+  }
+  function fxHTML(list) {
+    return '<span class="x-fpl__fx">' + (list || []).slice(0, 3).map(function (f) {
+      var k = +f.fdr <= 2 ? 2 : +f.fdr >= 5 ? 5 : +f.fdr === 4 ? 4 : 3;
+      return '<span class="x-fpl__f x-fpl__f--' + k + '" dir="ltr" title="هفته ' + fa(f.gw) + " · سختی " + fa(f.fdr) + '">' + esc(f.opp) + " (" + (f.home ? "خ" : "ب") + ")</span>";
+    }).join("") + "</span>";
+  }
+  function injured(p) { return (p.status && p.status !== "a") || (p.chance != null && +p.chance < 75); }
+  function playerRow(p) {
+    var hurt = injured(p), red = p.chance != null ? +p.chance < 50 : p.status !== "d";
+    var label = esc(p.name) + (p.captain ? "، کاپیتان" : p.vice ? "، کمک‌کاپیتان" : "") + (hurt ? "، مصدوم یا نامطمئن" : "");
+    return '<li class="x-fpl__p" aria-label="' + label + '"><span class="x-fpl__who">' +
+      (hurt ? '<i class="x-fpl__st' + (red ? "" : " x-fpl__st--d") + '" aria-hidden="true"></i>' : "") +
+      "<b>" + esc(p.name) + "</b>" +
+      (p.captain ? '<span class="x-fpl__cv">C</span>' : p.vice ? '<span class="x-fpl__cv x-fpl__cv--v">V</span>' : "") +
+      ' <span class="x-fpl__tm">' + esc(p.team) + "</span>" +
+      (p.pos_fa ? '<span class="x-fpl__pos">' + esc(p.pos_fa) + "</span>" : "") + "</span>" +
+      '<span class="x-fpl__meta">' + gbp(p.price) + " · فرم " + num(p.form, 1) + "</span>" + fxHTML(p.fixtures) +
+      (hurt && p.news_fa ? '<p class="x-fpl__note">' + esc(p.news_fa) + "</p>" : "") + "</li>";
+  }
+  function renderFpl() {
+    var el = $("x-fpl");
+    if (!el) return;
+    var on = !!FPL && state.cat === FPLCAT && !isHidden(FPLCAT);
+    el.hidden = !on;
+    if (!on) return;
+    var j = FPL, h = "", dl = parseDate(j.deadline), squad = Array.isArray(j.squad) ? j.squad : [];
+    var stats = [];
+    if (j.overall_rank != null) stats.push("رتبه کل " + num(j.overall_rank, 0));
+    if (j.total_points != null) stats.push(num(j.total_points, 0) + " امتیاز");
+    h += '<div class="x-fpl__top"><span class="x-fpl__name" dir="ltr">' + esc(j.team_name || "My team") + "</span>" +
+      (stats.length ? '<span class="x-fpl__sub">' + stats.join(" · ") + "</span>" : "") + fplCd() + "</div>";
+    if (dl) h += '<p class="x-fpl__when">ددلاین هفته ' + fa(j.next_gw || "") + ": " + esc(fmt(dl, { weekday: "long", day: "numeric", month: "long" })) + "، ساعت " + fa(TEH ? TEH.format(dl) : dl.toISOString().slice(11, 16)) + " (تهران)</p>";
+
+    var cp = j.captain_pick;
+    if (cp && cp.name) {
+      var cur = squad.filter(function (p) { return p.captain; })[0];
+      h += '<div class="x-fpl__sec"><h4>پیشنهاد کاپیتان</h4><p class="x-fpl__line">' + esc(cp.name) + (cp.team ? " <small>(" + esc(cp.team) + ")</small>" : "") + "</p>" +
+        (cp.reason ? '<p class="x-fpl__muted">' + esc(cp.reason) + "</p>" : "") +
+        (cur && cur.name !== cp.name ? '<p class="x-fpl__note">کاپیتان فعلی: ' + esc(cur.name) + "</p>" : "") + "</div>";
+    }
+
+    var sell = Array.isArray(j.sell) ? j.sell : [];
+    if (sell.length) {
+      h += '<div class="x-fpl__sec"><h4>پیشنهاد تعویض</h4>' + sell.map(function (s) {
+        var reps = (s.replacements || []).slice(0, 3);
+        return '<div class="x-fpl__sell"><p class="x-fpl__line">' + esc(s.name) + " <small>(" + esc(s.team) + ")</small> ← <small>" + esc(s.reason || "") + "</small></p>" +
+          (s.news_fa ? '<p class="x-fpl__note">' + esc(s.news_fa) + "</p>" : "") +
+          (reps.length ? '<ul class="x-fpl__reps">' + reps.map(function (r) {
+            return "<li><b>" + esc(r.name) + '</b><span class="x-fpl__tm">' + esc(r.team) + '</span><span class="x-fpl__v">' + gbp(r.price) + " · پیش‌بینی " + num(r.ep_next, 1) + "</span></li>";
+          }).join("") + "</ul>" : "") + "</div>";
+      }).join("") + "</div>";
+    }
+
+    if (squad.length) {
+      var st = squad.filter(function (p) { return p.starter; }), bn = squad.filter(function (p) { return !p.starter; });
+      h += '<div class="x-fpl__sec"><h4>بازیکنان من</h4><button class="x-fpl__tog" type="button" aria-expanded="' + fplOpen + '" aria-controls="x-fpl-sq">' +
+        '<span>' + (fplOpen ? "بستن فهرست" : "نمایش " + fa(squad.length) + " بازیکن") + '</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
+        '<ul class="x-fpl__sq" id="x-fpl-sq"' + (fplOpen ? "" : " hidden") + ">" + st.map(playerRow).join("") +
+        (bn.length ? '<li class="x-fpl__bench" aria-hidden="true">نیمکت</li>' + bn.map(playerRow).join("") : "") + "</ul></div>";
+    }
+
+    var pn = (Array.isArray(j.player_news) ? j.player_news : []).filter(function (n) { return n && n.title; }).slice(0, 5);
+    if (pn.length) {
+      h += '<div class="x-fpl__sec"><h4>خبرهای بازیکنان تو</h4><ul class="x-fpl__news">' + pn.map(function (n) {
+        var who = Array.isArray(n.players) ? n.players.join("، ") : n.players || "";
+        var inner = "<span>" + esc(n.title) + "</span>" + (who ? '<small dir="auto">' + esc(who) + "</small>" : "");
+        return "<li>" + (n.url ? '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + inner + "</a>" : '<a>' + inner + "</a>") + "</li>";
+      }).join("") + "</ul></div>";
+    }
+
+    if (j.link) h += '<div class="x-fpl__foot"><a href="' + esc(j.link) + '" target="_blank" rel="noopener">باز کردن در سایت فانتزی</a></div>';
+    el.innerHTML = h;
+  }
+  $("x-fpl").addEventListener("click", function (e) {
+    var b = e.target.closest(".x-fpl__tog"); if (!b) return;
+    fplOpen = !fplOpen;
+    b.setAttribute("aria-expanded", String(fplOpen));
+    $("x-fpl-sq").hidden = !fplOpen;
+    b.querySelector("span").textContent = fplOpen ? "بستن فهرست" : "نمایش " + fa(((FPL && FPL.squad) || []).length) + " بازیکن";
+  });
+  function fplUse(j) { if (!fplOk(j)) return; FPL = j; renderFpl(); }
+  function loadFpl() {
+    if (!LIVE_OK) { if (!FPL) fplUse(fplInline()); return; }
+    if (fplBusy) return; fplBusy = true; fplAt = Date.now();
+    var t = setTimeout(function () { if (!FPL) fplUse(fplInline()); }, 6000);
+    fetch("data/fpl.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { if (!fplOk(j)) throw new Error("shape"); clearTimeout(t); fplBusy = false; fplUse(j); })
+      .catch(function () { clearTimeout(t); fplBusy = false; if (!FPL) fplUse(fplInline()); });
+  }
+  setInterval(function () { if (LIVE_OK && !doc.hidden) loadFpl(); }, 300000);
+  doc.addEventListener("visibilitychange", function () { if (LIVE_OK && !doc.hidden && Date.now() - fplAt >= 300000) loadFpl(); });
+  /* keep the deadline countdown current */
+  setInterval(function () { var c = $("x-fpl-cd"); if (c && !$("x-fpl").hidden) c.outerHTML = fplCd(); }, 60000);
+
   /* ---------- info sheet (prices / deadlines), same look and motion as the personalise sheet ---------- */
   var info = $("x-info"), iPanel = info.querySelector(".x-modal__panel"), iBg = info.querySelector(".x-modal__bg"), iBody = $("x-info-body");
   var iOpen = false, iKind = null, iLast = null, iScrollY = 0;
@@ -7013,6 +7931,7 @@
 
   /* start both loads now; neither waits for the news */
   loadPx();
+  loadFpl();
   if (LIVE_OK) getJSON("data/tax-deadlines.json").then(taxUse).catch(function () { taxUse(inlineJSON("deadlines-fallback")); });
   else taxUse(inlineJSON("deadlines-fallback"));
 
