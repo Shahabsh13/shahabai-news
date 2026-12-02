@@ -372,6 +372,61 @@
       .x-archive__row .x-udot { top: 14px; inset-inline-end: 14px; }
       .x-udot.is-read { opacity: 0; transform: scale(.4); }
       @media (prefers-reduced-motion: reduce) { .x-udot { transition: opacity .2s linear; } .x-udot.is-read { transform: none; } }
+      /* ---------- calm status colours (prices, deadlines) ---------- */
+      :root { --x-up: #3f7a4f; --x-down: #b0473f; --x-amber-bg: #f6ead2; --x-amber: #85570f; --x-red-bg: #f6dfdb; --x-red: #a43d33; }
+      :root[data-theme="dark"] { --x-up: #8cc29a; --x-down: #e3968d; --x-amber-bg: #3a301d; --x-amber: #e6c07e; --x-red-bg: #3d2522; --x-red: #eda79e; }
+      /* ---------- gold & currency strip ---------- */
+      .x-tools > div:first-child { min-width: 0; flex: 1 1 auto; }
+      .x-px { display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y; cursor: pointer; border-radius: 999px; outline: none; }
+      .x-px::-webkit-scrollbar { display: none; }
+      .x-px[hidden] { display: none; }
+      .x-px:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
+      .x-pp { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-card); white-space: nowrap; line-height: 1.6; transition: border-color .25s; }
+      .x-px:hover .x-pp { border-color: var(--x-accent-soft); }
+      .x-pp__l { font-size: 12px; color: var(--x-ink-2); }
+      .x-pp b { font-size: 14px; font-weight: 700; color: var(--x-ink); }
+      .x-pp small { font-size: 12px; color: var(--x-ink-2); }
+      .x-chg { font-size: 12px; font-weight: 500; color: var(--x-ink-2); white-space: nowrap; }
+      .x-chg.is-up { color: var(--x-up); }
+      .x-chg.is-down { color: var(--x-down); }
+      .x-chg i { font-style: normal; font-size: 12px; margin-inline-end: 2px; display: inline-block; transform: scale(.75); }
+      /* ---------- info sheet (prices, deadlines) ---------- */
+      .x-info__body { margin-top: 10px; }
+      .x-pg + .x-pg { margin-top: 16px; }
+      .x-pg h3 { font-size: 13px; font-weight: 700; color: var(--x-accent); margin: 0 0 6px; }
+      .x-pg ul, .x-dl { list-style: none; margin: 0; padding: 0; border-radius: 18px; background: var(--x-paper-2); }
+      .x-pl { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 16px; }
+      .x-pl + .x-pl { border-top: 1px solid var(--x-rule); }
+      .x-pl__l { flex: 1; min-width: 0; font-size: 14px; font-weight: 500; }
+      .x-pl__v { text-align: end; line-height: 1.5; }
+      .x-pl__v b { font-size: 15px; font-weight: 700; }
+      .x-pl__v small { font-size: 12px; color: var(--x-ink-2); margin-inline-start: 4px; }
+      .x-pl__v .x-chg { display: block; }
+      .x-info__foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; margin-top: 14px; font-size: 12px; color: var(--x-ink-2); line-height: 1.8; }
+      .x-info__foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--x-accent); font-weight: 700; text-decoration: underline !important; text-underline-offset: 3px; }
+      .x-info__note { font-size: 12px; color: var(--x-ink-2); line-height: 1.9; margin-top: 14px; }
+      /* ---------- tax deadlines card ---------- */
+      .x-tax { margin-top: 28px; background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; box-shadow: var(--x-shadow); padding: 14px 18px 16px; }
+      .x-tax[hidden] { display: none; }
+      .x-cathead:not([hidden]) + .x-tax { margin-top: 18px; }
+      .x-cathead:not([hidden]) + .x-tax[hidden] + .x-lead[hidden] + .x-grid, .x-tax:not([hidden]) + .x-lead[hidden] + .x-grid { padding-top: 18px; }
+      .x-tax__h { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+      .x-tax__h h3 { font-size: 17px; font-weight: 800; line-height: 1.5; }
+      .x-tax__all { margin-inline-start: auto; display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; border: 0; background: none; font: inherit; font-size: 13px; font-weight: 700; color: var(--x-accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+      .x-tax__all:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 8px; }
+      .x-dl > li { padding: 10px 16px; }
+      .x-dl > li + li { border-top: 1px solid var(--x-rule); }
+      .x-tax .x-dl { background: transparent; border-radius: 0; }
+      .x-tax .x-dl > li { padding-inline: 0; }
+      .x-dd { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--x-ink-2); font-weight: 500; }
+      .x-cd { margin-inline-start: auto; flex: none; font-size: 12px; font-weight: 700; line-height: 24px; padding: 0 10px; border-radius: 999px; background: var(--x-paper-2); color: var(--x-ink-2); white-space: nowrap; }
+      .x-info__body .x-cd:not(.is-soon):not(.is-near) { background: var(--x-card); }
+      .x-cd.is-soon { background: var(--x-amber-bg); color: var(--x-amber); }
+      .x-cd.is-near { background: var(--x-red-bg); color: var(--x-red); }
+      .x-dt { margin-top: 6px; }
+      .x-dt b { display: block; font-size: 15px; font-weight: 700; line-height: 1.7; }
+      .x-dt small { display: block; font-size: 12px; color: var(--x-ink-2); line-height: 1.7; }
+      .x-dt small + small { opacity: .85; }
     </style>
   </head>
   <body>
@@ -449,6 +504,7 @@
           <div>
             <h2>همه‌ی خبرها</h2>
             <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span></p>
+            <div class="x-px" id="x-px" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="x-info" aria-label="قیمت طلا و ارز؛ برای فهرست کامل بزنید" hidden></div>
           </div>
           <label class="x-search" id="x-search-box">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -460,6 +516,10 @@
         </div>
         <div class="x-wrap x-soft" id="x-newsbody">
           <div class="x-cathead" id="x-cathead" hidden><i aria-hidden="true"></i><div><h3></h3><p hidden></p></div></div>
+          <section class="x-tax" id="x-tax" aria-labelledby="x-tax-title" hidden>
+            <div class="x-tax__h"><h3 id="x-tax-title">مهلت‌های مالیاتی</h3><button class="x-tax__all" id="x-tax-all" type="button" aria-haspopup="dialog" aria-controls="x-info">همه مهلت‌ها</button></div>
+            <ul class="x-dl" id="x-tax-list"></ul>
+          </section>
           <a class="x-lead x-reveal" id="x-lead" target="_blank" rel="noopener" hidden></a>
           <div class="x-grid" id="x-grid" aria-live="polite"></div>
           <noscript><p class="x-empty">برای دیدن خبرها جاوااسکریپت را روشن کنید.</p></noscript>
@@ -519,6 +579,11 @@
           <span><b>شخصی‌سازی خبرها</b><small>نمایش، پنهان‌کردن و ترتیب دسته‌ها</small></span>
           <svg class="x-prefsbtn__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
         </button>
+        <button class="x-prefsbtn" id="x-prices-open" type="button" aria-haspopup="dialog" aria-controls="x-info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg>
+          <span><b>قیمت طلا و ارز</b><small>دلار، سکه، طلا و ارزهای دیگر</small></span>
+          <svg class="x-prefsbtn__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+        </button>
         <button class="x-prefsbtn" id="x-readall" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 12 5 5L18 6M12 16l1 1 9-11"/></svg>
           <span><b>همه را خوانده‌شده کن</b><small id="x-readall-note">خبر خوانده‌نشده‌ای نیست</small></span>
@@ -548,6 +613,7 @@
           <button class="x-icon" type="button" data-pclose aria-label="بستن">✕</button>
         </div>
         <p class="x-prefs__sub">هر دسته را روشن یا خاموش کنید و با پیکان‌ها جابه‌جا کنید. تغییرها همین حالا روی فهرست خبرها اعمال می‌شوند.</p>
+        <div class="x-pr" style="margin-bottom:8px"><span class="x-pr__name"><b>نمایش نوار قیمت‌ها</b><small>قیمت طلا و ارز زیر تاریخ</small></span><button class="x-sw" id="x-pp-sw" type="button" role="switch" aria-checked="true" aria-label="نمایش نوار قیمت‌ها"></button></div>
         <ol class="x-prefs__list" id="x-prefs-list"></ol>
         <div class="x-prefs__foot">
           <p id="x-prefs-note" aria-live="polite"></p>
@@ -555,6 +621,23 @@
         </div>
       </div>
     </div>
+    <div class="x-modal x-prefs x-info" id="x-info" hidden>
+      <div class="x-modal__bg" data-iclose></div>
+      <div class="x-modal__panel" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel role="dialog" aria-modal="true" aria-labelledby="x-info-title" tabindex="-1" lang="fa" dir="rtl">
+        <div class="x-prefs__grab" aria-hidden="true"></div>
+        <div class="x-prefs__head">
+          <h2 id="x-info-title">قیمت طلا و ارز</h2>
+          <button class="x-icon" type="button" data-iclose aria-label="بستن">✕</button>
+        </div>
+        <div class="x-info__body" id="x-info-body"></div>
+      </div>
+    </div>
+    <script type="application/json" id="prices-fallback">
+{"generated_at":"2026-12-02T16:06:00Z","source":"tgju.org","source_url":"https://www.tgju.org/","items":[{"key":"price_dollar_rl","label":"دلار آمریکا","group":"ارز","unit":"toman","price":297660,"change":2639,"change_pct":0.89},{"key":"price_eur","label":"یورو","group":"ارز","unit":"toman","price":324820,"change":2950,"change_pct":0.92},{"key":"price_gbp","label":"پوند انگلیس","group":"ارز","unit":"toman","price":389110,"change":4110,"change_pct":1.07},{"key":"price_aed","label":"درهم امارات","group":"ارز","unit":"toman","price":81471,"change":891,"change_pct":1.11},{"key":"price_try","label":"لیر ترکیه","group":"ارز","unit":"toman","price":5880,"change":50,"change_pct":0.86},{"key":"crypto-tether-irr","label":"تتر","group":"ارز","unit":"toman","price":300807,"change":3809,"change_pct":1.28},{"key":"sekee","label":"سکه امامی","group":"سکه","unit":"toman","price":265085000,"change":3670000,"change_pct":1.4},{"key":"sekeb","label":"سکه بهار آزادی","group":"سکه","unit":"toman","price":257840000,"change":3850000,"change_pct":1.52},{"key":"nim","label":"نیم سکه","group":"سکه","unit":"toman","price":140400000,"change":1750000,"change_pct":1.26},{"key":"rob","label":"ربع سکه","group":"سکه","unit":"toman","price":76320000,"change":1250000,"change_pct":1.67},{"key":"geram18","label":"طلای ۱۸ عیار (گرم)","group":"طلا","unit":"toman","price":26334100,"change":524500,"change_pct":2.03},{"key":"geram24","label":"طلای ۲۴ عیار (گرم)","group":"طلا","unit":"toman","price":35111700,"change":699300,"change_pct":2.03},{"key":"mesghal","label":"مثقال طلا","group":"طلا","unit":"toman","price":114066000,"change":2271000,"change_pct":2.03},{"key":"ons","label":"انس طلا","group":"جهانی","unit":"usd","price":3646.42,"change":31.91,"change_pct":0.88},{"key":"silver","label":"انس نقره","group":"جهانی","unit":"usd","price":44.29,"change":0.95,"change_pct":2.19},{"key":"crypto-bitcoin","label":"بیت‌کوین","group":"جهانی","unit":"usd","price":59601.08,"change":-981.1,"change_pct":-1.65}]}
+    </script>
+    <script type="application/json" id="deadlines-fallback">
+{"updated":"2026-12-02","note":"موعد پایه قانونی است؛ تمدیدها با اطلاعیه سازمان امور مالیاتی و تأمین اجتماعی اعلام می‌شوند.","source":"https://www.maliano.ir/tax-calendar/1405","items":[{"title":"مالیات حقوق آبان","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آبان","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق آذر","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آذر","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده پاییز ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق دی","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه دی","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق بهمن","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه بهمن","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده زمستان ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق اسفند","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه اسفند","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"اظهارنامه عملکرد ۱۴۰۵ صاحبان مشاغل","kind":"اظهارنامه و پرداخت","who":"صاحبان مشاغل","date":"2027-06-21","date_fa":"۳۱ خرداد ۱۴۰۶","basis":"ماده ۱۰۰ ق.م.م"},{"title":"اظهارنامه عملکرد اشخاص حقوقی (سال مالی منتهی به اسفند ۱۴۰۵)","kind":"اظهارنامه و پرداخت","who":"اشخاص حقوقی","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۱۱۰ ق.م.م"},{"title":"اظهارنامه درآمد اجاره املاک ۱۴۰۵","kind":"اظهارنامه","who":"موجران","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۸۰ ق.م.م"}]}
+    </script>
     <script type="application/json" id="fallback-data">{
   "generated_at": "2026-12-02T14:31:10.604416Z",
   "window_hours": 120,
@@ -3032,7 +3115,9 @@
     (Array.isArray(p.order) ? p.order : []).forEach(function (c) { c = normCat(c); if (c && !seen[c]) { seen[c] = 1; order.push(c); } });
     var hs = {};
     (Array.isArray(p.hidden) ? p.hidden : []).forEach(function (c) { c = normCat(c); if (c && !hs[c]) { hs[c] = 1; hidden.push(c); } });
-    return { order: order, hidden: hidden };
+    var out = { order: order, hidden: hidden };
+    if (p.showPrices === false) out.showPrices = false;
+    return out;
   }
   try { var rawP = localStorage.getItem(PREF_KEY); if (rawP) prefs = cleanPrefs(JSON.parse(rawP)); } catch (e) { prefs = null; }
   function savePrefs() {
@@ -3079,7 +3164,7 @@
   function dropLayer(n) { try { if (history.state && history.state.xLayer === n) { ignorePop++; history.back(); } } catch (e) {} }
   window.addEventListener("popstate", function () {
     if (ignorePop) { ignorePop--; return; }
-    if (pOpen) closePrefs(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
+    if (iOpen) closeInfo(true); else if (pOpen) closePrefs(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
     else setTab(location.hash === "#results" ? "results" : "news", { pop: true });
   });
   function lockScroll() { root.style.overflow = "hidden"; doc.body.style.overflow = "hidden"; if (window.lenis && window.lenis.stop) window.lenis.stop(); }
@@ -3298,7 +3383,7 @@
   /* seen: a card at least ~60% on screen for 2 continuous seconds */
   var seenT = {};
   function stopSeen(id) { if (seenT[id]) { clearTimeout(seenT[id]); delete seenT[id]; } }
-  function blocked() { return mOpen || aOpen || pOpen || curTab === "results" || doc.hidden; }
+  function blocked() { return mOpen || aOpen || pOpen || iOpen || curTab === "results" || doc.hidden; }
   function startSeen(id) {
     if (seenT[id] || readSet[id]) return;
     seenT[id] = setTimeout(function tick() {
@@ -3598,9 +3683,9 @@
   mPanel.addEventListener("touchend", swEnd, { passive: true });
   mPanel.addEventListener("touchcancel", swEnd, { passive: true });
   doc.addEventListener("keydown", function (e) {
-    var box = pOpen ? prPanel : mOpen ? mPanel : aOpen ? arch : null;
+    var box = iOpen ? iPanel : pOpen ? prPanel : mOpen ? mPanel : aOpen ? arch : null;
     if (!box) return;
-    if (e.key === "Escape") { e.preventDefault(); if (pOpen) closePrefs(); else if (mOpen) closeModal(); else closeArchive(); }
+    if (e.key === "Escape") { e.preventDefault(); if (iOpen) closeInfo(); else if (pOpen) closePrefs(); else if (mOpen) closeModal(); else closeArchive(); }
     else if (e.key === "Tab") {
       var f = [].slice.call(box.querySelectorAll("button, a[href]")); if (!f.length) return;
       if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === box)) { e.preventDefault(); f[f.length - 1].focus(); }
@@ -3637,6 +3722,7 @@
     updateDayline();
     updateHero();
     renderCathead();
+    renderTax();
     $("x-status").textContent = "";
 
     var before = {};
@@ -3702,12 +3788,13 @@
     var shown = cats.filter(function (c) { return !isHidden(c); }).length;
     $("x-prefs-note").textContent = fa(shown) + " از " + fa(cats.length) + " دسته نمایش داده می‌شود";
     $("x-prefs-reset").disabled = !prefs;
+    $("x-pp-sw").setAttribute("aria-checked", String(showPx()));
   }
   /* rebuild chips + list with a soft fade */
   function applyPrefs() {
     savePrefs();
     var els = [$("x-chips"), $("x-newsbody")];
-    function redo() { buildChips(); render(false); if (aOpen) buildArchive(); updateReadAll(); }
+    function redo() { buildChips(); render(false); if (aOpen) buildArchive(); updateReadAll(); syncPx(); }
     if (reduce || !els[0].animate) { redo(); return; }
     clearTimeout(dimT);
     els.forEach(function (el) { el.classList.add("x-soft", "is-dim"); });
@@ -3792,6 +3879,180 @@
   }
   pr.addEventListener("click", function (e) { if (e.target.closest("[data-pclose]")) closePrefs(); });
   $("x-prefs-open").addEventListener("click", function () { openPrefs(this); });
+
+  /* ---------- shared helpers for prices + deadlines ---------- */
+  /* live files exist only on the site's own host, not in previews */
+  var LIVE_OK = !!window.fetch && location.protocol !== "file:" && !/amazonaws\.com$|(^|\.)hark\.com$/i.test(location.hostname);
+  function inlineJSON(id) { try { var t = $(id).textContent.trim(); var j = t ? JSON.parse(t) : null; return j && Array.isArray(j.items) ? j : null; } catch (e) { return null; } }
+  function getJSON(u) { return fetch(u, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { if (!j || !Array.isArray(j.items)) throw new Error("shape"); return j; }); }
+  var NF = {};
+  function nf(d) { if (!(d in NF)) { try { NF[d] = new Intl.NumberFormat("fa-IR", { minimumFractionDigits: d, maximumFractionDigits: d }); } catch (e) { NF[d] = null; } } return NF[d]; }
+  function num(v, d) { v = +v; if (!isFinite(v)) return "—"; var f = nf(d); return f ? f.format(v) : fa(v.toFixed(d).replace(/\B(?=(\d{3})+(?!\d))/g, "٬")); }
+
+  /* ---------- gold & currency prices: data/prices.json, embedded copy as fallback, refreshed every 5 minutes ---------- */
+  var PX = null, pxAt = 0, pxBusy = false, px = $("x-px");
+  var PX_KEYS = ["price_dollar_rl", "sekee", "geram18", "crypto-tether-irr", "price_eur", "ons"];
+  var PX_GROUPS = ["ارز", "سکه", "طلا", "جهانی"];
+  function isUsd(it) { return it.unit === "usd"; }
+  function unitTxt(it) { return isUsd(it) ? "دلار" : "تومان"; }
+  function priceTxt(it) { return num(it.price, isUsd(it) ? 2 : 0); }
+  function chgHTML(it, withAmt) {
+    var p = it.change_pct == null ? NaN : +it.change_pct, c = it.change == null ? NaN : +it.change;
+    var s = isFinite(p) && p !== 0 ? p : isFinite(c) ? c : 0, dir = s > 0 ? 1 : s < 0 ? -1 : 0, parts = [];
+    if (withAmt && isFinite(c)) parts.push(num(Math.abs(c), isUsd(it) ? 2 : 0));
+    if (isFinite(p)) parts.push(withAmt && parts.length ? "(" + num(Math.abs(p), 2) + "٪)" : num(Math.abs(p), 2) + "٪");
+    if (!parts.length) return "";
+    var arrow = dir ? '<i role="img" aria-label="' + (dir > 0 ? "افزایش" : "کاهش") + '">' + (dir > 0 ? "▲" : "▼") + "</i>" : "";
+    return '<span class="x-chg' + (dir > 0 ? " is-up" : dir < 0 ? " is-down" : "") + '">' + arrow + parts.join(" ") + "</span>";
+  }
+  function showPx() { return !(prefs && prefs.showPrices === false); }
+  function syncPx() { px.hidden = !PX || !showPx(); }
+  function pxPick() {
+    var items = (PX && PX.items) || [], by = {};
+    items.forEach(function (it) { by[it.key] = it; });
+    var out = PX_KEYS.map(function (k) { return by[k]; }).filter(Boolean);
+    return out.length ? out : items.slice(0, 6);
+  }
+  function renderPx() {
+    px.innerHTML = pxPick().map(function (it) {
+      return '<span class="x-pp"><span class="x-pp__l">' + esc(it.label) + "</span><b>" + priceTxt(it) + "</b><small>" + unitTxt(it) + "</small>" + chgHTML(it) + "</span>";
+    }).join("");
+    syncPx();
+    if (iOpen && iKind === "prices") iBody.innerHTML = pricesHTML();
+  }
+  function tehStamp(d) {
+    var t = "ساعت " + fa(TEH ? TEH.format(d) : d.toISOString().slice(11, 16));
+    return dayKey(d) === dayKey(new Date()) ? t : fmt(d, { day: "numeric", month: "long" }) + "، " + t;
+  }
+  function pricesHTML() {
+    if (!PX) return '<p class="x-info__note">در حال بارگذاری…</p>';
+    var items = PX.items || [], groups = PX_GROUPS.slice();
+    items.forEach(function (it) { var g = it.group || "سایر"; if (groups.indexOf(g) < 0) groups.push(g); });
+    var html = groups.map(function (g) {
+      var rows = items.filter(function (it) { return (it.group || "سایر") === g; });
+      if (!rows.length) return "";
+      return '<section class="x-pg"><h3>' + esc(g) + "</h3><ul>" + rows.map(function (it) {
+        return '<li class="x-pl"><span class="x-pl__l">' + esc(it.label) + '</span><span class="x-pl__v"><b>' + priceTxt(it) + "</b><small>" + unitTxt(it) + "</small>" + chgHTML(it, true) + "</span></li>";
+      }).join("") + "</ul></section>";
+    }).join("");
+    var g = parseDate(PX.generated_at), src = PX.source_url || "https://www.tgju.org/";
+    return html + '<div class="x-info__foot"><span>به‌روزرسانی: ' + (g ? esc(tehStamp(g)) : "—") + '</span><a href="' + esc(src) + '" target="_blank" rel="noopener">منبع: ' + esc(PX.source || "tgju.org") + "</a></div>";
+  }
+  function pxUse(j) { if (!j) return; PX = j; renderPx(); }
+  function loadPx() {
+    if (!LIVE_OK) { if (!PX) pxUse(inlineJSON("prices-fallback")); return; }
+    if (pxBusy) return; pxBusy = true; pxAt = Date.now();
+    var t = setTimeout(function () { if (!PX) pxUse(inlineJSON("prices-fallback")); }, 6000);
+    getJSON("data/prices.json")
+      .then(function (j) { if (!j.items.length) throw new Error("empty"); clearTimeout(t); pxBusy = false; pxUse(j); })
+      .catch(function () { clearTimeout(t); pxBusy = false; if (!PX) pxUse(inlineJSON("prices-fallback")); });
+  }
+  setInterval(function () { if (LIVE_OK && !doc.hidden) loadPx(); }, 300000);
+  doc.addEventListener("visibilitychange", function () { if (LIVE_OK && !doc.hidden && Date.now() - pxAt >= 300000) loadPx(); });
+  px.addEventListener("click", function () { openInfo("prices", px); });
+  px.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openInfo("prices", px); } });
+  $("x-prices-open").addEventListener("click", function () { openInfo("prices", this); });
+  $("x-pp-sw").addEventListener("click", function () {
+    ensurePrefs();
+    if (showPx()) prefs.showPrices = false; else delete prefs.showPrices;
+    savePrefs(); syncPx();
+    this.setAttribute("aria-checked", String(showPx()));
+    $("x-prefs-reset").disabled = false;
+  });
+
+  /* ---------- tax deadlines: data/tax-deadlines.json, embedded copy as fallback ---------- */
+  var TAX = null, TAXCAT = "مالیات و حسابداری";
+  function dayDiff(k) {
+    var a = k.split("-"), b = dayKey(new Date()).split("-");
+    return Math.round((Date.UTC(+a[0], +a[1] - 1, +a[2]) - Date.UTC(+b[0], +b[1] - 1, +b[2])) / 864e5);
+  }
+  function upcoming() {
+    return ((TAX && TAX.items) || [])
+      .map(function (it, i) { return { it: it, i: i }; })
+      .filter(function (x) { return /^\d{4}-\d{2}-\d{2}$/.test(x.it.date || "") && dayDiff(x.it.date) >= 0; })
+      .sort(function (a, b) { return a.it.date < b.it.date ? -1 : a.it.date > b.it.date ? 1 : a.i - b.i; })
+      .map(function (x) { return x.it; });
+  }
+  function cdHTML(n) {
+    return '<span class="x-cd' + (n <= 2 ? " is-near" : n <= 7 ? " is-soon" : "") + '">' + (n === 0 ? "امروز" : n === 1 ? "فردا" : fa(n) + " روز مانده") + "</span>";
+  }
+  function dlHTML(list, full) {
+    var groups = [], last = null;
+    list.forEach(function (it) { if (!last || last.date !== it.date) { last = { date: it.date, fa: it.date_fa, items: [] }; groups.push(last); } last.items.push(it); });
+    return groups.map(function (g) {
+      return '<li><div class="x-dd"><span>' + esc(g.fa || fa(g.date)) + "</span>" + cdHTML(dayDiff(g.date)) + "</div>" + g.items.map(function (it) {
+        return '<div class="x-dt"><b>' + esc(it.title) + "</b><small>" + esc([it.kind, it.who].filter(Boolean).join(" · ")) + "</small>" +
+          (full && it.basis ? "<small>" + esc(it.basis) + "</small>" : "") + "</div>";
+      }).join("") + "</li>";
+    }).join("");
+  }
+  function renderTax() {
+    var el = $("x-tax"), list = upcoming();
+    var on = !!list.length && (state.cat === "همه" || state.cat === TAXCAT) && !isHidden(TAXCAT);
+    el.hidden = !on;
+    if (on) $("x-tax-list").innerHTML = dlHTML(list.slice(0, 3), false);
+    if (iOpen && iKind === "tax") iBody.innerHTML = taxSheetHTML();
+  }
+  function taxSheetHTML() {
+    var list = upcoming();
+    return (list.length ? '<ul class="x-dl">' + dlHTML(list, true) + "</ul>" : '<p class="x-info__note">مهلت پیش‌رویی ثبت نشده است.</p>') +
+      (TAX && TAX.note ? '<p class="x-info__note">' + esc(TAX.note) + "</p>" : "") +
+      '<div class="x-info__foot"><a href="' + esc((TAX && TAX.source) || "https://www.maliano.ir/") + '" target="_blank" rel="noopener">منبع موعدها: مالیانو</a></div>';
+  }
+  function taxUse(j) { if (!j) return; TAX = j; renderTax(); }
+  $("x-tax-all").addEventListener("click", function () { openInfo("tax", this); });
+  setInterval(function () { if (TAX) renderTax(); }, 600000);
+
+  /* ---------- info sheet (prices / deadlines), same look and motion as the personalise sheet ---------- */
+  var info = $("x-info"), iPanel = info.querySelector(".x-modal__panel"), iBg = info.querySelector(".x-modal__bg"), iBody = $("x-info-body");
+  var iOpen = false, iKind = null, iLast = null, iScrollY = 0;
+  function openInfo(kind, from) {
+    if (iOpen) return;
+    if (mOpen) closeModal();
+    iLast = from || doc.activeElement; iKind = kind;
+    $("x-info-title").textContent = kind === "prices" ? "قیمت طلا و ارز" : "مهلت‌های مالیاتی";
+    iBody.innerHTML = kind === "prices" ? pricesHTML() : taxSheetHTML();
+    iScrollY = window.scrollY;
+    if (!aOpen) lockScroll();
+    [iPanel, iBg].forEach(function (el) { el.getAnimations && el.getAnimations().forEach(function (a) { a.cancel(); }); });
+    info.hidden = false; iOpen = true; iPanel.scrollTop = 0;
+    pushLayer("info");
+    iPanel.focus({ preventScroll: true });
+    if (!iPanel.animate) return;
+    if (reduce) {
+      iBg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 });
+      iPanel.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 });
+      return;
+    }
+    iBg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: EASE });
+    iPanel.animate([{ opacity: 0, transform: "translateY(24px) scale(.92)" }, { opacity: 1, transform: "none" }], { duration: 420, easing: EASE });
+    [].slice.call(iBody.children).forEach(function (k, i) {
+      k.animate([{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }], { duration: 420, delay: 80 + Math.min(i, 12) * 35, easing: EASE, fill: "backwards" });
+    });
+  }
+  function closeInfo(fromPop) {
+    if (!iOpen) return; iOpen = false;
+    if (fromPop !== true) dropLayer("info");
+    function done() {
+      if (iOpen) return;
+      info.hidden = true;
+      if (!aOpen && !mOpen && !pOpen) unlockScroll();
+      if (!aOpen && Math.abs(window.scrollY - iScrollY) > 2) window.scrollTo(0, iScrollY);
+      if (iLast && iLast.focus) iLast.focus({ preventScroll: true });
+    }
+    if (!iPanel.animate) return done();
+    var d = reduce ? 180 : 320, anim;
+    iBg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, easing: EASE, fill: "forwards" });
+    anim = reduce ? iPanel.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, fill: "forwards" })
+      : iPanel.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(24px) scale(.92)" }], { duration: d, easing: EASE, fill: "forwards" });
+    anim.onfinish = function () { if (iOpen) return; [iPanel, iBg].forEach(function (el) { el.getAnimations && el.getAnimations().forEach(function (a) { a.cancel(); }); }); done(); };
+  }
+  info.addEventListener("click", function (e) { if (e.target.closest("[data-iclose]")) closeInfo(); });
+
+  /* start both loads now; neither waits for the news */
+  loadPx();
+  if (LIVE_OK) getJSON("data/tax-deadlines.json").then(taxUse).catch(function () { taxUse(inlineJSON("deadlines-fallback")); });
+  else taxUse(inlineJSON("deadlines-fallback"));
 
   var rt;
   window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { if (ITEMS.length && colCount() !== cols) render(false); }, 150); });
