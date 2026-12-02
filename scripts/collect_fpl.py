@@ -78,12 +78,18 @@ def main():
                 lst.append({"gw": fx["event"], "opp": teams[fx[opp]]["short_name"],
                             "home": home, "fdr": fx[diff]})
 
+    def shirt(e):
+        code = teams[e["team"]]["code"]
+        gk = "_1" if e["element_type"] == 1 else ""
+        return f"https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_{code}{gk}-66.webp"
+
     def player(eid, pick=None):
         e = els[eid]
         news = e.get("news") or ""
         fx = upcoming.get(e["team"], [])
         return {
             "id": eid, "name": e["web_name"], "team": teams[e["team"]]["short_name"],
+            "shirt": shirt(e),
             "pos": POS[e["element_type"]], "pos_fa": POS_FA[e["element_type"]],
             "price": e["now_cost"] / 10, "form": f(e["form"]), "ep_next": f(e["ep_next"]),
             "total_points": e["total_points"], "gw_points": e.get("event_points", 0),
@@ -173,7 +179,7 @@ def main():
 
     # Gameweek overview for everyone (not only Shahab's squad).
     def brief(e, extra=None):
-        d = {"name": e["web_name"], "team": teams[e["team"]]["short_name"], "pos": POS[e["element_type"]],
+        d = {"name": e["web_name"], "team": teams[e["team"]]["short_name"], "shirt": shirt(e), "pos": POS[e["element_type"]],
              "pos_fa": POS_FA[e["element_type"]], "price": e["now_cost"] / 10,
              "selected_by": f(e["selected_by_percent"]), "mine": e["id"] in owned}
         d.update(extra or {})
