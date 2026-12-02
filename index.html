@@ -249,8 +249,25 @@
       .x-segwrap { display: flex; justify-content: center; padding-top: 16px; }
       .x-segwrap #x-seg { display: flex; width: min(360px, 100%); margin: 0; }
       .x-segwrap #x-seg button { flex: 1 1 0; min-width: 0; padding: 0 12px; font-size: 15px; }
-      .x-segwrap + .x-tools { padding-top: 20px; }
+      .x-segwrap + .x-tools, .x-view > .x-tools:first-child { padding-top: 20px; }
       @media (max-width: 860px) { .x-segwrap #x-seg { width: 100%; } }
+      /* sliding white indicator between the two halves (RTL: خبرها right, نتایج left) */
+      .x-segwrap #x-seg { position: relative; gap: 0; isolation: isolate; }
+      .x-segwrap #x-seg::before { content: ""; position: absolute; top: 4px; bottom: 4px; inset-inline-start: 4px; width: calc(50% - 4px); border-radius: 999px; background: var(--x-card); box-shadow: var(--x-shadow); z-index: -1; transition: transform .25s var(--x-ease); }
+      .x-segwrap #x-seg.is-r::before { transform: translateX(-100%); }
+      @keyframes x-nudge { 50% { box-shadow: 0 0 0 3px var(--x-accent-soft), var(--x-shadow); } }
+      .x-segwrap #x-seg.is-nudge::before { animation: x-nudge .3s var(--x-ease); }
+      .x-segwrap #x-seg button, .x-segwrap #x-seg button[aria-pressed="true"] { background: transparent; box-shadow: none; }
+      .x-segwrap #x-seg button[aria-pressed="true"] { color: var(--x-ink); }
+      /* in-place tab panes */
+      .x-views { position: relative; }
+      .x-views.is-swap { overflow: hidden; }
+      @supports (overflow: clip) { .x-views.is-swap { overflow: clip; } }
+      .x-view--out { position: absolute; top: 0; left: 0; right: 0; pointer-events: none; }
+      .x-view[hidden] { display: none; }
+      .x-rpane .x-rdays { padding: 10px 0; }
+      .x-rpane .x-archive__list { max-width: 720px; margin-inline: auto; }
+      .x-rpane .x-rnote:last-child { padding-bottom: 24px; }
       .x-statusline { flex-wrap: wrap; white-space: normal; }
       .x-dayline bdi { white-space: nowrap; }
       .x-rdays { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 4px; scrollbar-width: none; }
@@ -363,6 +380,8 @@
 
       <main id="x-news">
         <div class="x-wrap x-segwrap"><div class="x-seg" id="x-seg" role="group" aria-label="نمایش"><button type="button" aria-pressed="true" data-seg="news">خبرها</button><button type="button" aria-pressed="false" data-seg="results">نتایج</button></div></div>
+        <div class="x-views" id="x-views">
+        <div class="x-view" id="x-pane-news">
         <div class="x-wrap x-tools">
           <div>
             <h2>همه‌ی خبرها</h2>
@@ -380,6 +399,23 @@
           <a class="x-lead x-reveal" id="x-lead" target="_blank" rel="noopener" hidden></a>
           <div class="x-grid" id="x-grid" aria-live="polite"></div>
           <noscript><p class="x-empty">برای دیدن خبرها جاوااسکریپت را روشن کنید.</p></noscript>
+        </div>
+        </div>
+        <section class="x-view x-rpane" id="x-results" aria-labelledby="x-results-title" hidden>
+          <div class="x-wrap x-tools">
+            <div>
+              <h2 id="x-results-title">نتایج بازی‌ها</h2>
+              <p class="x-statusline" id="x-r-upd"></p>
+            </div>
+          </div>
+          <div class="x-chips">
+            <div class="x-wrap"><div class="x-rdays" id="x-rdays" role="toolbar" aria-label="روزها"></div></div>
+          </div>
+          <div class="x-wrap">
+            <div class="x-archive__list" id="x-r-list"><p>در حال بارگذاری…</p></div>
+            <p class="x-rnote">منبع نتایج: football360 و ESPN</p>
+          </div>
+        </section>
         </div>
       </main>
 
@@ -419,26 +455,6 @@
           <a href="#x-news">همه‌ی خبرها</a>
           <a href="#x-results">نتایج بازی‌ها</a>
           <a href="#x-search-box">جستجو</a>
-        </nav>
-      </div>
-    </div>
-
-    <div class="x-archive" id="x-results" role="dialog" aria-modal="true" aria-labelledby="x-results-title" hidden tabindex="-1" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel>
-      <div class="x-archive__bar">
-        <div class="x-archive__in">
-          <button class="x-icon" type="button" data-results-close aria-label="بازگشت به خبرها">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
-          <h2 id="x-results-title">نتایج بازی‌ها</h2>
-        </div>
-        <div class="x-archive__in"><div class="x-rdays" id="x-rdays" role="toolbar" aria-label="روزها"></div></div>
-      </div>
-      <div class="x-archive__in">
-        <div class="x-archive__list" id="x-r-list"><p>در حال بارگذاری…</p></div>
-        <p class="x-rnote" id="x-r-upd"></p>
-        <p class="x-rnote">منبع نتایج: football360 و ESPN</p>
-        <nav class="x-archive__foot" aria-label="پیوندها">
-          <a href="#x-news">بازگشت به خبرها</a>
         </nav>
       </div>
     </div>
@@ -2917,7 +2933,8 @@
   function dropLayer(n) { try { if (history.state && history.state.xLayer === n) { ignorePop++; history.back(); } } catch (e) {} }
   window.addEventListener("popstate", function () {
     if (ignorePop) { ignorePop--; return; }
-    if (mOpen) closeModal(true); else if (rOpen) closeResults(true); else if (aOpen) closeArchive(true);
+    if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
+    else setTab(location.hash === "#results" ? "results" : "news", { pop: true });
   });
   function lockScroll() { root.style.overflow = "hidden"; doc.body.style.overflow = "hidden"; if (window.lenis && window.lenis.stop) window.lenis.stop(); }
   function unlockScroll() { root.style.overflow = ""; doc.body.style.overflow = ""; if (window.lenis && window.lenis.start) window.lenis.start(); }
@@ -2949,8 +2966,11 @@
     var el = id === "top" ? doc.body : $(id); if (!el) return;
     e.preventDefault();
     if (id === "x-archive") { openArchive(a); return; }
-    if (id === "x-results") { openResults(a); return; }
-    if (rOpen && $("x-results").contains(a)) closeResults(false, true);
+    if (id === "x-results") {
+      if (!setTab("results", { scroll: true })) { if (aOpen) closeArchive(false, true); scrollToTabs(); }
+      return;
+    }
+    if (curTab === "results" && (id === "x-news" || $("x-pane-news").contains(el))) setTab("news", { noScroll: true });
     if (aOpen && arch.contains(a)) closeArchive(false, true);
     if (id === "top") { if (lenis) lenis.scrollTo(0); else window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); return; }
     scrollToEl(el, 130);
@@ -3062,6 +3082,7 @@
     var b = e.target.closest(".x-archive__row"); if (!b) return;
     state.day = b.dataset.day; state.cat = "همه"; state.q = ""; $("x-q").value = "";
     buildChips(); render(false);
+    if (curTab === "results") setTab("news", { noScroll: true });
     closeArchive(false, true);
     $("x-chips").scrollTo({ left: 0 });
     scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + 8);
@@ -3298,7 +3319,7 @@
     var from = mPanel.style.transform || "none"; mPanel.style.transform = ""; mPanel.style.transition = "";
     function done() {
       modal.hidden = true; mBody.innerHTML = ""; mPanel.style.transform = "";
-      if (!rOpen && !aOpen) unlockScroll();
+      if (!aOpen) unlockScroll();
       if (Math.abs(window.scrollY - mScrollY) > 2) window.scrollTo(0, mScrollY);
       if (mLast && mLast.focus) mLast.focus({ preventScroll: true });
     }
@@ -3342,9 +3363,9 @@
   mPanel.addEventListener("touchend", swEnd, { passive: true });
   mPanel.addEventListener("touchcancel", swEnd, { passive: true });
   doc.addEventListener("keydown", function (e) {
-    var box = mOpen ? mPanel : rOpen ? $("x-results") : aOpen ? arch : null;
+    var box = mOpen ? mPanel : aOpen ? arch : null;
     if (!box) return;
-    if (e.key === "Escape") { e.preventDefault(); if (mOpen) closeModal(); else if (rOpen) closeResults(); else closeArchive(); }
+    if (e.key === "Escape") { e.preventDefault(); if (mOpen) closeModal(); else closeArchive(); }
     else if (e.key === "Tab") {
       var f = [].slice.call(box.querySelectorAll("button, a[href]")); if (!f.length) return;
       if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === box)) { e.preventDefault(); f[f.length - 1].focus(); }
@@ -3419,15 +3440,67 @@
   }, 60000);
 
   /* ---------- football results ---------- */
-  var res = $("x-results"), rOpen = false, rLast = null, rScrollY = 0, rHideT, SC = null, sLoading = false, RDAYS = [], rDay = null, MATCH = {};
+  var res = $("x-results"), SC = null, sLoading = false, RDAYS = [], rDay = null, MATCH = {};
   var STXT = { finished: "پایان", live: "زنده", scheduled: "", postponed: "به تعویق افتاد" };
   var IC = { goal: ["⚽", "گل"], penalty: ["⚽(پ)", "گل پنالتی"], own_goal: ["⚽", "گل به خودی"], penalty_missed: ["❌", "پنالتی از دست رفته"], yellow: ["🟨", "کارت زرد"], second_yellow: ["🟨🟥", "کارت زرد دوم"], red: ["🟥", "کارت قرمز"], sub: ["🔁", "تعویض"] };
   var seg = $("x-seg");
-  function setSeg(r) { [].forEach.call(seg.children, function (b) { b.setAttribute("aria-pressed", String((b.dataset.seg === "results") === r)); }); }
+  function setSeg(r) { seg.classList.toggle("is-r", r); [].forEach.call(seg.children, function (b) { b.setAttribute("aria-pressed", String((b.dataset.seg === "results") === r)); }); }
   seg.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.seg === "results") openResults(b);
-    else { setSeg(false); scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + 8); }
+    if (setTab(b.dataset.seg === "results" ? "results" : "news")) return;
+    /* active tab pressed again: bring the tabs under the header and nudge the indicator */
+    scrollToTabs();
+    seg.classList.remove("is-nudge"); void seg.offsetWidth; seg.classList.add("is-nudge");
+    clearTimeout(seg._nt); seg._nt = setTimeout(function () { seg.classList.remove("is-nudge"); }, 320);
+    var pane = curTab === "results" ? res : paneN;
+    if (pane.animate && !reduce) pane.animate([{ opacity: 1 }, { opacity: .6 }, { opacity: 1 }], { duration: 300, easing: EASE });
   });
+
+  /* ---------- in-place tabs: news / results, synced with #news / #results ---------- */
+  var views = $("x-views"), paneN = $("x-pane-news"), segWrap = doc.querySelector(".x-segwrap"), curTab = "news", tabPushed = false, swapEnd = null;
+  function tabsOffset() { return doc.querySelector(".x-hdr").offsetHeight + 8; }
+  function scrollToTabs() { scrollToEl(segWrap, tabsOffset()); }
+  function swapPanes(from, to, dir, anim) {
+    if (swapEnd) swapEnd();
+    var h0 = views.offsetHeight;
+    to.hidden = false;
+    if (!anim || !views.animate) { from.hidden = true; return; }
+    from.classList.add("x-view--out"); views.classList.add("is-swap");
+    var h1 = to.offsetHeight, D = 250, dx = reduce ? 0 : 36, anims = [], finished = false;
+    anims.push(from.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateX(" + (-dir * dx) + "px)" }], { duration: D, easing: EASE, fill: "forwards" }));
+    anims.push(to.animate([{ opacity: 0, transform: "translateX(" + (dir * dx) + "px)" }, { opacity: 1, transform: "none" }], { duration: D, easing: EASE }));
+    if (!reduce && Math.abs(h1 - h0) > 1) anims.push(views.animate([{ height: h0 + "px" }, { height: h1 + "px" }], { duration: D + 60, easing: EASE }));
+    swapEnd = function () {
+      if (finished) return; finished = true; swapEnd = null;
+      from.hidden = true; from.classList.remove("x-view--out"); views.classList.remove("is-swap");
+      anims.forEach(function (a) { try { a.cancel(); } catch (e) {} });
+    };
+    anims[anims.length - 1].onfinish = function () { if (swapEnd) swapEnd(); };
+  }
+  function setTab(t, o) {
+    o = o || {};
+    if (t === curTab) return false;
+    var r = t === "results";
+    if (!o.pop) {
+      try {
+        if (r) {
+          if (aOpen) { closeArchive(true, true); history.replaceState({ xTab: "results" }, "", "#results"); }
+          else history.pushState({ xTab: "results" }, "", "#results");
+          tabPushed = true;
+        } else {
+          var n = (aOpen ? 1 : 0) + (tabPushed ? 1 : 0);
+          if (aOpen) closeArchive(true, true);
+          if (n) { ignorePop++; history.go(-n); } else history.replaceState(null, "", "#news");
+          tabPushed = false;
+        }
+      } catch (e) {}
+    } else tabPushed = r;
+    curTab = t; setSeg(r);
+    if (r) loadScores();
+    swapPanes(r ? paneN : res, r ? res : paneN, r ? -1 : 1, o.anim !== false);
+    if (o.scroll) scrollToTabs();
+    else if (!o.noScroll && segWrap.getBoundingClientRect().top < tabsOffset() - 8) scrollToTabs();
+    return true;
+  }
   function bdi(s, en) { return en ? '<bdi lang="en" dir="ltr">' + esc(s) + "</bdi>" : esc(s); }
   function logo(u, cls) { return u ? '<img class="' + cls + '" loading="lazy" decoding="async" alt="" src="' + esc(u) + '">' : ""; }
   function teamHTML(t, en, cls) { t = t || {}; return '<span class="x-m__t' + (cls || "") + '">' + logo(t.logo, "x-logo-i") + "<span>" + bdi(t.name || "—", en) + "</span></span>"; }
@@ -3475,7 +3548,7 @@
     });
     $("x-r-list").innerHTML = html || "<p>برای این روز بازی‌ای ثبت نشده است.</p>";
   }
-  $("x-rdays").addEventListener("click", function (e) { var b = e.target.closest("[data-rday]"); if (!b) return; rDay = b.dataset.rday; renderResults(); res.scrollTop = 0; });
+  $("x-rdays").addEventListener("click", function (e) { var b = e.target.closest("[data-rday]"); if (!b) return; rDay = b.dataset.rday; renderResults(); });
   $("x-r-list").addEventListener("click", function (e) { var b = e.target.closest(".x-m"); if (b && MATCH[b.dataset.mid]) openMatch(MATCH[b.dataset.mid], b); });
   /* broken logos and photos hide quietly */
   function imgFail(e) { var t = e.target; if (t.tagName !== "IMG") return; var f = t.closest(".x-gal figure"); if (f) f.remove(); else if (!t.closest(".x-vid")) t.style.visibility = "hidden"; }
@@ -3493,29 +3566,13 @@
     function use(j) { sLoading = false; if (j) prepScores(j); else $("x-r-list").innerHTML = "<p>نتایج بارگذاری نشد. چند دقیقه‌ی دیگر دوباره سر بزنید.</p>"; }
     if (p) p.catch(inline).then(use); else use(inline());
   }
-  function openResults(from) {
-    if (rOpen) return;
-    var swap = aOpen;
-    if (swap) closeArchive(true, true);
-    rLast = swap ? menuBtn : from || doc.activeElement;
-    rScrollY = window.scrollY; lockScroll();
-    clearTimeout(rHideT); res.hidden = false; void res.offsetWidth;
-    res.scrollTop = 0; res.classList.add("is-open"); rOpen = true; setSeg(true);
-    root.classList.remove("x-hdr-hidden");
-    if (swap) { try { history.replaceState({ xLayer: "results" }, ""); } catch (e) {} } else pushLayer("results");
-    res.focus({ preventScroll: true });
-    loadScores();
-  }
-  function closeResults(fromPop, noFocus) {
-    if (!rOpen) return; rOpen = false;
-    res.classList.remove("is-open");
-    clearTimeout(rHideT); rHideT = setTimeout(function () { if (!rOpen) res.hidden = true; }, reduce ? 0 : 400);
-    setSeg(false); unlockScroll();
-    if (Math.abs(window.scrollY - rScrollY) > 2) window.scrollTo(0, rScrollY);
-    if (!fromPop) dropLayer("results");
-    if (!noFocus && rLast && rLast.focus) rLast.focus({ preventScroll: true });
-  }
-  res.addEventListener("click", function (e) { if (e.target.closest("[data-results-close]")) closeResults(); });
+  /* opening on #results: news stays underneath in history, so back returns to it */
+  (function () {
+    var wantR = location.hash === "#results";
+    var kept = wantR && history.state && history.state.xTab === "results";
+    try { if (!kept) { history.replaceState(null, "", "#news"); if (wantR) history.pushState({ xTab: "results" }, "", "#results"); } } catch (e) {}
+    if (wantR) setTab("results", { pop: true, anim: false, noScroll: true });
+  })();
   function mnum(s) { var p = String(s || "").match(/\d+/g) || ["0"]; return +p[0] + (p[1] ? +p[1] / 100 : 0); }
   function evHTML(e, en) {
     var t = e.type, ic = IC[t] || ["•", ""], who, sub = "";
