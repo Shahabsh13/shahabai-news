@@ -1,6 +1,6 @@
 // Shahab AI News service worker: page shell cached, news.json network-first with offline fallback.
 const CACHE = 'shahab-news-v5';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hark.css', './hark.js', './image-c2508d99.png', './data/news.json'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hark.css', './hark.js', './hero-mist.jpg', './data/news.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))));
   self.skipWaiting();
