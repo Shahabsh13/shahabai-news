@@ -96,6 +96,10 @@
       .x-hero__day { display: none; }
       .x-hero__day.is-on { display: block; }
       .x-hero__copy { z-index: 2; }
+      /* colorful daily photos (all but Saturday's mist): white headline over a dark bottom scrim, in both themes */
+      .x-hero--vivid { background-color: #1f2421; }
+      .x-hero--vivid::after { background: linear-gradient(to top, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, 0) 60%); }
+      .x-hero--vivid h1 { color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 2px 18px rgba(0, 0, 0, .35); }
       @media (max-width: 639px) {
         .x-hero { min-height: 0; height: 40vh; max-height: 40vh; }
         .x-hero__copy { padding: 0 0 20px; }
@@ -247,13 +251,13 @@
 
       <section class="x-hero" aria-label="معرفی">
         <img class="x-hero__img" id="x-hero-img" src="hero-mist.jpg" alt="تپه‌های آرام در مه صبحگاهی" />
-        <img class="x-hero__img x-hero__day" data-wd="6" data-src="hero-mist.jpg" alt="مه صبحگاهی" decoding="async" />
-        <img class="x-hero__img x-hero__day" data-wd="0" data-src="hero-forest.jpg" alt="جنگل مه‌آلود" decoding="async" />
-        <img class="x-hero__img x-hero__day" data-wd="1" data-src="hero-lake.jpg" alt="دریاچه در مه" decoding="async" />
-        <img class="x-hero__img x-hero__day" data-wd="2" data-src="hero-mountains.jpg" alt="کوه‌های مه‌آلود" decoding="async" />
-        <img class="x-hero__img x-hero__day" data-wd="3" data-src="hero-sea.jpg" alt="ساحل مه‌آلود" decoding="async" />
-        <img class="x-hero__img x-hero__day" data-wd="4" data-src="hero-autumn.jpg" alt="جنگل پاییزی در مه" decoding="async" />
-        <img class="x-hero__img x-hero__day" data-wd="5" data-src="hero-desert.jpg" alt="تپه‌های شنی در مه" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="6" data-src="hero-mist.jpg" alt="تپه‌های مه‌آلود" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="0" data-src="hero-forest.jpg" alt="کوه‌های برفی" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="1" data-src="hero-lake.jpg" alt="شالیزارهای سبز شمال" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="2" data-src="hero-mountains.jpg" alt="مزرعه‌ی اسطوخودوس در غروب" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="3" data-src="hero-sea.jpg" alt="صخره‌های ساحلی و دریای فیروزه‌ای" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="4" data-src="hero-autumn.jpg" alt="جنگل پاییزی قرمز" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="5" data-src="hero-desert.jpg" alt="آبشار در جنگل" decoding="async" />
         <script>
           (function () {
             /* daily misty photo, by today's weekday in Tehran (0 = Sunday ... 6 = Saturday) */
@@ -269,14 +273,17 @@
               if (+imgs[k].getAttribute("data-wd") === wd) pick = imgs[k];
             }
             if (!pick) return;
+            var hero = pick.parentNode, vivid = pick.getAttribute("data-src") !== "hero-mist.jpg";
             if (!pick.getAttribute("src") && pick.getAttribute("data-src")) pick.setAttribute("src", pick.getAttribute("data-src"));
             function fail() {
+              hero.classList.remove("x-hero--vivid");
               pick.classList.remove("is-on"); pick.setAttribute("aria-hidden", "true");
               fb.removeAttribute("aria-hidden"); fb.alt = "تپه‌های آرام در مه صبحگاهی";
             }
             if (pick.complete && pick.naturalWidth === 0 && pick.getAttribute("src")) { fail(); return; }
             pick.addEventListener("error", fail);
             pick.classList.add("is-on"); pick.removeAttribute("aria-hidden");
+            if (vivid) hero.classList.add("x-hero--vivid");
             fb.alt = ""; fb.setAttribute("aria-hidden", "true");
           })();
         </script>
