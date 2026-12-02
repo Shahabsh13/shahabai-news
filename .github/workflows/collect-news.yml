@@ -37,5 +37,6 @@ jobs:
             echo 'No changes in news data.'
           else
             git commit -m 'Update collected news data'
+            git pull --rebase --autostash || true
             git push
           fi

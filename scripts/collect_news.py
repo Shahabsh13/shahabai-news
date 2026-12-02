@@ -90,10 +90,13 @@ def category_for(title, summary, fallback="other"):
         ("gaming", ["playstation", "xbox", "nintendo", "steam", "gaming industry", "بازی ویدیویی", "صنعت بازی", "گیمینگ"]),
         ("other_sports", ["tennis", "basketball", "formula 1", "olympics", "تنیس", "بسکتبال", "فرمول یک"]),
     ]
+    labels = {"gold_currency": "طلا و ارز", "accounting_tax": "حسابداری و مالیات", "android_games": "بازی‌های اندروید",
+              "ai": "هوش مصنوعی", "fpl": "فانتزی لیگ برتر", "iran_football": "فوتبال ایران", "world_football": "فوتبال جهان",
+              "gaming": "صنعت بازی", "other_sports": "سایر ورزش‌ها"}
     padded = " " + value + " "
     for category, keywords in rules:
         if any(k in padded for k in keywords):
-            return category
+            return labels.get(category, category)
     return fallback or "other"
 
 FA_RE = re.compile(r"[\u0600-\u06FF]")
