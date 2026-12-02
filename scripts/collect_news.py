@@ -9,11 +9,12 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
+import time, urllib.parse
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES_FILE = ROOT / "sources.json"
 OUTPUT_FILE = ROOT / "data" / "news.json"
-WINDOW_HOURS = 48
+WINDOW_HOURS = 120  # keep up to 5 days
 MAX_PER_SOURCE = 20
 USER_AGENT = "ShahabNewsCollector/1.1"
 
@@ -95,6 +96,68 @@ def category_for(title, summary, fallback="other"):
             return category
     return fallback or "other"
 
+FA_RE = re.compile(r"[\u0600-\u06FF]")
+MAX_BODY_CHARS = 4000
+
+def is_persian(text):
+    return bool(text) and len(FA_RE.findall(text)) > len(text) * 0.3
+
+def translate_fa(text):
+    """Translate to Persian with Google's free web endpoint; return '' on failure."""
+    text = (text or "").strip()
+    if not text:
+        return ""
+    if is_persian(text):
+        return text
+    out = []
+    chunks, buf = [], ""
+    for para in text.split("\n"):
+        if len(buf) + len(para) > 1500 and buf:
+            chunks.append(buf); buf = ""
+        buf += para + "\n"
+    if buf.strip():
+        chunks.append(buf)
+    for chunk in chunks:
+        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fa&dt=t&q="
+               + urllib.parse.quote(chunk))
+        for attempt in range(3):
+            try:
+                with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                out.append("".join(seg[0] for seg in data[0] if seg and seg[0]))
+                break
+            except Exception:
+                time.sleep(2 * (attempt + 1))
+        else:
+            return ""
+        time.sleep(0.4)
+    return "".join(out).strip()
+
+def fetch_body(url):
+    """Fetch the article's main text (BBC and other direct links). Google News links are skipped."""
+    if "news.google.com" in url:
+        return ""
+    try:
+        import trafilatura
+        html = trafilatura.fetch_url(url)
+        if not html:
+            return ""
+        text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
+        return text[:MAX_BODY_CHARS].strip()
+    except Exception:
+        return ""
+
+def enrich(item):
+    if not item.get("body"):
+        item["body"] = fetch_body(item["url"])
+    if not item.get("title_fa"):
+        item["title_fa"] = translate_fa(item["title"])
+    if not item.get("summary_fa") and item.get("summary"):
+        item["summary_fa"] = translate_fa(item["summary"])
+    if not item.get("body_fa") and item.get("body"):
+        item["body_fa"] = translate_fa(item["body"]).replace("\n", "\n\n")
+    return item
+
 def main():
     sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
     if isinstance(sources, dict):
@@ -145,6 +208,32 @@ def main():
         except Exception as exc:
             errors.append({"source": source_name, "error": str(exc)[:300]})
 
+    # Merge with the previous run so stories stay up to WINDOW_HOURS (5 days).
+    previous = {}
+    if OUTPUT_FILE.exists():
+        try:
+            for old in json.loads(OUTPUT_FILE.read_text(encoding="utf-8")).get("items", []):
+                previous[old.get("url")] = old
+        except Exception:
+            pass
+    merged = {}
+    for item in list(previous.values()) + collected:
+        old = merged.get(item["url"]) or previous.get(item["url"]) or {}
+        for key in ("title_fa", "summary_fa", "body", "body_fa"):
+            if old.get(key) and not item.get(key):
+                item[key] = old[key]
+        merged[item["url"]] = item
+    collected = []
+    for item in merged.values():
+        ts = item.get("published_at")
+        try:
+            dt = datetime.fromisoformat(ts.replace("Z", "+00:00")) if ts else None
+        except Exception:
+            dt = None
+        if dt and dt < cutoff:
+            continue
+        collected.append(item)
+
     unique, seen_urls, seen_titles = [], set(), set()
     for item in sorted(collected, key=lambda x: x.get("published_at") or "", reverse=True):
         title_key = re.sub(r"[^\w\u0600-\u06FF]+", "", item["title"].lower())
@@ -154,6 +243,9 @@ def main():
         if title_key:
             seen_titles.add(title_key)
         unique.append(item)
+
+    for item in unique:
+        enrich(item)
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps({
