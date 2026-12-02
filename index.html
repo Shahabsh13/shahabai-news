@@ -92,15 +92,9 @@
       .x-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(var(--x-fog), .25) 0%, rgba(var(--x-fog), .15) 35%, rgba(var(--x-fog), .78) 72%, rgb(var(--x-fog)) 100%); }
       .x-hero__copy { position: relative; z-index: 1; padding: 120px 0 44px; }
       .x-hero h1 { font-size: clamp(34px, 7.2vw, 68px); line-height: 1.25; font-weight: 800; letter-spacing: -.02em; margin: 0; max-width: 14ch; transition: color .6s ease, text-shadow .6s ease; }
-      .x-hero__photo { object-position: center; opacity: 0; transition: opacity .6s ease; }
       .x-hero__img { object-position: center; }
-      .x-hero__shade { position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .6s ease; background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,.08) 35%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.62) calc(100% - 16px), rgb(var(--x-fog)) 100%); }
-      .x-hero::after { transition: opacity .6s ease; }
-      .x-hero.has-photo .x-hero__photo, .x-hero.has-photo .x-hero__shade { opacity: 1; }
-      .x-hero.has-photo::after { opacity: 0; }
-      .x-hero.has-photo { background-color: #141414; }
-      .x-hero.has-photo .x-hero__copy { padding-bottom: max(44px, 8%); }
-      .x-hero.has-photo h1 { color: #fff; text-shadow: 0 1px 18px rgba(0,0,0,.35); }
+      .x-hero__day { display: none; }
+      .x-hero__day.is-on { display: block; }
       .x-hero__copy { z-index: 2; }
       @media (max-width: 639px) {
         .x-hero { min-height: 0; height: 40vh; max-height: 40vh; }
@@ -253,8 +247,39 @@
 
       <section class="x-hero" aria-label="معرفی">
         <img class="x-hero__img" id="x-hero-img" src="image-c2508d99.png" alt="تپه‌های آرام در مه صبحگاهی" />
-        <img class="x-hero__img x-hero__photo" id="x-hero-photo" alt="" aria-hidden="true" decoding="async" />
-        <div class="x-hero__shade" aria-hidden="true"></div>
+        <img class="x-hero__img x-hero__day" data-wd="6" data-src="hero-mist.jpg" alt="مه صبحگاهی" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="0" data-src="hero-forest.jpg" alt="جنگل مه‌آلود" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="1" data-src="hero-lake.jpg" alt="دریاچه در مه" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="2" data-src="hero-mountains.jpg" alt="کوه‌های مه‌آلود" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="3" data-src="hero-sea.jpg" alt="ساحل مه‌آلود" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="4" data-src="hero-autumn.jpg" alt="جنگل پاییزی در مه" decoding="async" />
+        <img class="x-hero__img x-hero__day" data-wd="5" data-src="hero-desert.jpg" alt="تپه‌های شنی در مه" decoding="async" />
+        <script>
+          (function () {
+            /* daily misty photo, by today's weekday in Tehran (0 = Sunday ... 6 = Saturday) */
+            var fb = document.getElementById("x-hero-img"), wd = new Date().getDay();
+            try {
+              var n = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Tehran", weekday: "short" }).format(new Date());
+              var i = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(n);
+              if (i >= 0) wd = i;
+            } catch (e) {}
+            var imgs = document.querySelectorAll(".x-hero__day"), pick = null;
+            for (var k = 0; k < imgs.length; k++) {
+              imgs[k].setAttribute("aria-hidden", "true");
+              if (+imgs[k].getAttribute("data-wd") === wd) pick = imgs[k];
+            }
+            if (!pick) return;
+            if (!pick.getAttribute("src") && pick.getAttribute("data-src")) pick.setAttribute("src", pick.getAttribute("data-src"));
+            function fail() {
+              pick.classList.remove("is-on"); pick.setAttribute("aria-hidden", "true");
+              fb.removeAttribute("aria-hidden"); fb.alt = "تپه‌های آرام در مه صبحگاهی";
+            }
+            if (pick.complete && pick.naturalWidth === 0 && pick.getAttribute("src")) { fail(); return; }
+            pick.addEventListener("error", fail);
+            pick.classList.add("is-on"); pick.removeAttribute("aria-hidden");
+            fb.alt = ""; fb.setAttribute("aria-hidden", "true");
+          })();
+        </script>
         <div class="x-wrap x-hero__copy">
           <h1 id="x-hero-title">خبرهای امروز</h1>
         </div>
@@ -2018,13 +2043,13 @@
   function unlockScroll() { root.style.overflow = ""; doc.body.style.overflow = ""; if (window.lenis && window.lenis.start) window.lenis.start(); }
 
   /* ---------- scroll: progress, header, parallax ---------- */
-  var bar = $("x-progress"), heroImg = $("x-hero-img"), heroPhoto = $("x-hero-photo"), lastY = window.pageYOffset, ticking = false;
+  var bar = $("x-progress"), heroImgs = doc.querySelectorAll(".x-hero__img"), lastY = window.pageYOffset, ticking = false;
   function onScroll() {
     var y = window.pageYOffset, max = doc.documentElement.scrollHeight - window.innerHeight;
     bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
     if (y > 160 && y > lastY + 4 && !aOpen) root.classList.add("x-hdr-hidden");
     else if (y < lastY - 4 || y < 160) root.classList.remove("x-hdr-hidden");
-    if (!reduce && y < window.innerHeight * 1.2) { heroImg.style.transform = heroPhoto.style.transform = "translate3d(0," + (y * 0.25).toFixed(1) + "px,0) scale(1.02)"; }
+    if (!reduce && y < window.innerHeight * 1.2) { var tf = "translate3d(0," + (y * 0.25).toFixed(1) + "px,0) scale(1.02)"; for (var hi = 0; hi < heroImgs.length; hi++) heroImgs[hi].style.transform = tf; }
     lastY = y; ticking = false;
   }
   window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
@@ -2243,48 +2268,14 @@
       (x.summary ? '<p dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.summary) + "</p>" : "") + metaHTML(x) + "</div>";
     wireImg(lead.querySelector("img"), x.img, x.cat);
   }
-  /* ---------- hero: day headline + top story photo ---------- */
-  var hero = doc.querySelector(".x-hero"), MIST = heroImg.getAttribute("src"), MIST_ALT = heroImg.getAttribute("alt"), heroTok = 0, heroUrl = "";
-  function isHttp(u) { return /^https?:\/\/\S+$/i.test(String(u || "").trim()); }
-  function looksThumb(u) {
-    return /thumb|favicon|avatar|icon|sprite|pixel|\/(\d{1,3})x(\d{1,3})\/|[?&](w|width|h|height|size)=(\d{1,2}|1\d\d)(&|$)|[-_]\d{2,3}x\d{2,3}\.|\/standard\/(\d{1,2}|1\d\d)\//i.test(u);
-  }
+  /* ---------- hero: day headline ---------- */
   function updateHeroTitle() {
     var d = curDay(), el = $("x-hero-title"), name = d ? dayName(d) : "امروز";
     var t = name === "امروز" || name === "دیروز" || !d.date ? "خبرهای " + name : "خبرهای " + fmt(d.date, { weekday: "long", day: "numeric", month: "long" });
     if (el.textContent !== t) el.textContent = t;
   }
-  function heroFallback() {
-    heroUrl = "";
-    hero.classList.remove("has-photo");
-    heroImg.src = MIST; heroImg.alt = MIST_ALT; heroImg.removeAttribute("aria-hidden");
-    heroPhoto.alt = ""; heroPhoto.setAttribute("aria-hidden", "true");
-  }
-  function heroShow(src, title) {
-    if (hero.classList.contains("has-photo") && heroPhoto.src) { heroImg.src = heroPhoto.src; }
-    heroImg.alt = ""; heroImg.setAttribute("aria-hidden", "true");
-    heroPhoto.style.transition = "none"; heroPhoto.style.opacity = "0";
-    heroPhoto.src = src; heroPhoto.alt = title; heroPhoto.removeAttribute("aria-hidden");
-    void heroPhoto.offsetWidth;
-    requestAnimationFrame(function () { heroPhoto.style.transition = ""; heroPhoto.style.opacity = ""; hero.classList.add("has-photo"); });
-  }
-  function updateHero() {
-    updateHeroTitle();
-    var withImg = dayItems().filter(function (x) { return isHttp(x.img); });
-    var pick = withImg.filter(function (x) { return !looksThumb(bigImg(x.img.trim())); })[0] || withImg[0];
-    if (!pick) { heroTok++; heroFallback(); return; }
-    var orig = pick.img.trim(), big = bigImg(orig);
-    if (big === heroUrl) return;
-    heroUrl = big;
-    var tok = ++heroTok, tried = false, pre = new Image();
-    pre.onload = function () { if (tok === heroTok) heroShow(pre.src, pick.title); };
-    pre.onerror = function () {
-      if (tok !== heroTok) return;
-      if (!tried && big !== orig) { tried = true; pre.src = orig; return; }
-      heroFallback();
-    };
-    pre.src = big;
-  }
+  /* the hero photo is the daily misty scene set inline in the hero; only the headline follows the archive day */
+  function updateHero() { updateHeroTitle(); }
   /* ---------- news modal ---------- */
   var modal = $("x-modal"), mPanel = modal.querySelector(".x-modal__panel"), mBg = modal.querySelector(".x-modal__bg"), mBody = $("x-modal-content");
   var mOpen = false, mLast = null, mScrollY = 0, EASE = "cubic-bezier(.2,.8,.2,1)";
