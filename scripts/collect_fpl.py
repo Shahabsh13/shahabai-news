@@ -20,16 +20,13 @@ def get(path):
     with urlopen(req, timeout=30) as r:
         return json.loads(r.read().decode("utf-8"))
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from collect_news import translate_fa as _tr
+
 def tr_fa(text):
-    text = (text or "").strip()
-    if not text:
-        return ""
     try:
-        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=fa&dt=t&q="
-               + urllib.parse.quote(text))
-        with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as r:
-            data = json.loads(r.read().decode("utf-8"))
-        return "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
+        return _tr(text)
     except Exception:
         return ""
 
@@ -174,7 +171,42 @@ def main():
     except Exception:
         pass
 
+    # Gameweek overview for everyone (not only Shahab's squad).
+    def brief(e, extra=None):
+        d = {"name": e["web_name"], "team": teams[e["team"]]["short_name"], "pos": POS[e["element_type"]],
+             "pos_fa": POS_FA[e["element_type"]], "price": e["now_cost"] / 10,
+             "selected_by": f(e["selected_by_percent"]), "mine": e["id"] in owned}
+        d.update(extra or {})
+        return d
+    all_el = list(els.values())
+    injuries = [e for e in all_el if e["status"] in ("i", "d", "s") and f(e["selected_by_percent"]) >= 1.0]
+    injuries.sort(key=lambda e: (-1 if e["id"] in owned else 0, -f(e["selected_by_percent"])))
+    injuries = [brief(e, {"status": e["status"], "chance": e.get("chance_of_playing_next_round"),
+                          "news": e.get("news") or "", "news_fa": tr_fa(e.get("news") or "")})
+                for e in injuries[:15]]
+    top_by_pos = {}
+    for t, label in POS.items():
+        best = sorted([e for e in all_el if e["element_type"] == t], key=lambda e: -e.get("event_points", 0))[:3]
+        top_by_pos[label] = [brief(e, {"points": e.get("event_points", 0)}) for e in best]
+    risers = sorted([e for e in all_el if e.get("cost_change_event", 0) > 0],
+                    key=lambda e: (-e["cost_change_event"], -f(e["selected_by_percent"])))[:8]
+    fallers = sorted([e for e in all_el if e.get("cost_change_event", 0) < 0],
+                     key=lambda e: (e["cost_change_event"], -f(e["selected_by_percent"])))[:8]
+    t_in = sorted(all_el, key=lambda e: -e.get("transfers_in_event", 0))[:5]
+    t_out = sorted(all_el, key=lambda e: -e.get("transfers_out_event", 0))[:5]
+    ev = next((e for e in events if e["id"] == cur_id), {})
+    overview = {
+        "gw": cur_id, "finished": ev.get("finished"), "data_checked": ev.get("data_checked"),
+        "average": ev.get("average_entry_score"), "highest": ev.get("highest_score"),
+        "injuries": injuries, "top_by_pos": top_by_pos,
+        "risers": [brief(e, {"change": e["cost_change_event"] / 10}) for e in risers],
+        "fallers": [brief(e, {"change": e["cost_change_event"] / 10}) for e in fallers],
+        "transfers_in": [brief(e, {"count": e.get("transfers_in_event", 0)}) for e in t_in],
+        "transfers_out": [brief(e, {"count": e.get("transfers_out_event", 0)}) for e in t_out],
+    }
+
     out = {
+        "overview": overview,
         "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "entry_id": ENTRY_ID,
         "team_name": entry.get("name"),

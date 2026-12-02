@@ -106,6 +106,30 @@ MAX_BODY_CHARS = 4000
 def is_persian(text):
     return bool(text) and len(FA_RE.findall(text)) > len(text) * 0.3
 
+_GTX_DEAD = {"v": False}
+
+def _translate_chunk(chunk):
+    """Google gtx endpoint first; if Google blocks it (429/captcha), use the dict-chrome-ex endpoint."""
+    q = urllib.parse.quote(chunk)
+    for attempt in range(2):
+        if not _GTX_DEAD["v"]:
+            try:
+                url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fa&dt=t&q=" + q
+                with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                return "".join(seg[0] for seg in data[0] if seg and seg[0])
+            except Exception:
+                _GTX_DEAD["v"] = True
+        try:
+            url = "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=fa&q=" + q
+            with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            first = data[0]
+            return first[0] if isinstance(first, list) else str(first)
+        except Exception:
+            time.sleep(2 * (attempt + 1))
+    return None
+
 def translate_fa(text):
     """Translate to Persian with Google's free web endpoint; return '' on failure."""
     text = (text or "").strip()
@@ -122,20 +146,40 @@ def translate_fa(text):
     if buf.strip():
         chunks.append(buf)
     for chunk in chunks:
-        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fa&dt=t&q="
-               + urllib.parse.quote(chunk))
-        for attempt in range(3):
-            try:
-                with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
-                    data = json.loads(r.read().decode("utf-8"))
-                out.append("".join(seg[0] for seg in data[0] if seg and seg[0]))
-                break
-            except Exception:
-                time.sleep(2 * (attempt + 1))
-        else:
+        piece = _translate_chunk(chunk)
+        if piece is None:
             return ""
-        time.sleep(0.4)
+        out.append(piece)
+        time.sleep(0.3)
     return "".join(out).strip()
+
+def translate_batch(texts):
+    """Translate many short texts in few requests (joined by newlines). Returns list."""
+    out = [""] * len(texts)
+    idx = [i for i, t in enumerate(texts) if t and t.strip()]
+    for i in list(idx):
+        if is_persian(texts[i]):
+            out[i] = texts[i]; idx.remove(i)
+    group, size = [], 0
+    def flush(g):
+        if not g:
+            return
+        joined = "\n".join(texts[i].replace("\n", " ").strip() for i in g)
+        res = translate_fa(joined).split("\n")
+        res = [r.strip() for r in res if r.strip()]
+        if len(res) == len(g):
+            for i, r in zip(g, res):
+                out[i] = r
+        else:
+            for i in g:
+                out[i] = translate_fa(texts[i])
+    for i in idx:
+        t = texts[i].replace("\n", " ").strip()
+        if size + len(t) > 1400 and group:
+            flush(group); group, size = [], 0
+        group.append(i); size += len(t) + 1
+    flush(group)
+    return out
 
 def fetch_body(url):
     """Fetch the article's main text (BBC and other direct links). Google News links are skipped."""
@@ -259,14 +303,14 @@ def main():
     # Time budget so the Action never hits its timeout; unfinished items are
     # enriched on the next run (translations are kept across runs).
     started = time.monotonic()
-    # Pass 1: titles and summaries for every item (cheap), so no card stays English.
-    for item in unique:
-        if time.monotonic() - started > ENRICH_BUDGET_SEC:
-            break
-        if not item.get("title_fa"):
-            item["title_fa"] = translate_fa(item["title"])
-        if not item.get("summary_fa") and item.get("summary"):
-            item["summary_fa"] = translate_fa(item["summary"])
+    # Pass 1: titles and summaries for every item, batched, so no card stays English.
+    need = [it for it in unique if not it.get("title_fa")]
+    for it, tr in zip(need, translate_batch([it["title"] for it in need])):
+        it["title_fa"] = tr
+    need = [it for it in unique if not it.get("summary_fa") and it.get("summary")]
+    for it, tr in zip(need, translate_batch([re.sub(r"<[^>]+>", " ", it["summary"])[:400] for it in need])):
+        it["summary_fa"] = tr
+    print(f"Pass 1 done in {int(time.monotonic() - started)}s")
     # Pass 2: full article bodies with the remaining time.
     for item in unique:
         if time.monotonic() - started > ENRICH_BUDGET_SEC:

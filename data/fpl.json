@@ -1,12 +1,544 @@
 {
-  "generated_at": "2026-12-02T17:53:56.203152Z",
+  "overview": {
+    "gw": 13,
+    "finished": false,
+    "data_checked": false,
+    "average": 0,
+    "highest": 55,
+    "injuries": [
+      {
+        "name": "Bogle",
+        "team": "LEE",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.9,
+        "selected_by": 11.3,
+        "mine": true,
+        "status": "s",
+        "chance": 0,
+        "news": "Suspended until 5 Dec",
+        "news_fa": "تعلیق تا 5 دسامبر"
+      },
+      {
+        "name": "João Pedro",
+        "team": "CHE",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 7.5,
+        "selected_by": 24.8,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Thigh injury - Unknown return date",
+        "news_fa": "آسیب دیدگی ران - تاریخ بازگشت نامشخص"
+      },
+      {
+        "name": "Tarkowski",
+        "team": "EVE",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 6.1,
+        "selected_by": 12.9,
+        "mine": false,
+        "status": "s",
+        "chance": 0,
+        "news": "Suspended until 13 Dec",
+        "news_fa": "تعلیق تا 13 دسامبر"
+      },
+      {
+        "name": "Rice",
+        "team": "ARS",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 7.5,
+        "selected_by": 12.2,
+        "mine": false,
+        "status": "d",
+        "chance": 75,
+        "news": "Leg injury - 75% chance of playing",
+        "news_fa": "آسیب پا - 75٪ احتمال بازی"
+      },
+      {
+        "name": "Vuskovic",
+        "team": "BHA",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 5.4,
+        "selected_by": 10.9,
+        "mine": false,
+        "status": "d",
+        "chance": 75,
+        "news": "Ankle injury - 75% chance of playing",
+        "news_fa": "آسیب مچ پا - 75٪ احتمال بازی"
+      },
+      {
+        "name": "Thiago",
+        "team": "BRE",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 7.7,
+        "selected_by": 5.9,
+        "mine": false,
+        "status": "s",
+        "chance": 0,
+        "news": "Suspended until 5 Dec",
+        "news_fa": "تعلیق تا 5 دسامبر"
+      },
+      {
+        "name": "Gakpo",
+        "team": "LIV",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 7.1,
+        "selected_by": 5.2,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Calf injury - Expected back 5 Dec",
+        "news_fa": "آسیب ساق پا - انتظار می رود تا 5 دسامبر برگردد"
+      },
+      {
+        "name": "Semenyo",
+        "team": "MCI",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 8.1,
+        "selected_by": 5.0,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Knee injury - Expected back 2 Dec",
+        "news_fa": "آسیب زانو - انتظار می رود در 2 دسامبر"
+      },
+      {
+        "name": "Saka",
+        "team": "ARS",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 9.4,
+        "selected_by": 4.9,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Thigh injury - Expected back 20 Dec",
+        "news_fa": "آسیب ران - انتظار می رود 20 دسامبر برگردد"
+      },
+      {
+        "name": "Maguire",
+        "team": "MUN",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.5,
+        "selected_by": 4.2,
+        "mine": false,
+        "status": "s",
+        "chance": 0,
+        "news": "Suspended until 5 Dec",
+        "news_fa": "تعلیق تا 5 دسامبر"
+      },
+      {
+        "name": "Lacroix",
+        "team": "CHE",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 5.8,
+        "selected_by": 3.9,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Hamstring injury - Unknown return date",
+        "news_fa": "آسیب همسترینگ - تاریخ بازگشت نامشخص"
+      },
+      {
+        "name": "Brobbey",
+        "team": "SUN",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 5.6,
+        "selected_by": 3.5,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Muscular injury - Unknown return date",
+        "news_fa": "آسیب عضلانی - تاریخ بازگشت نامشخص"
+      },
+      {
+        "name": "James",
+        "team": "CHE",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 5.2,
+        "selected_by": 3.0,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Knee injury - Unknown return date",
+        "news_fa": "آسیب زانو - تاریخ بازگشت نامشخص"
+      },
+      {
+        "name": "E.Le Fée",
+        "team": "SUN",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 5.7,
+        "selected_by": 2.5,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Knee injury - Expected back 13 Dec",
+        "news_fa": "آسیب زانو - انتظار می رود 13 دسامبر برگردد"
+      },
+      {
+        "name": "Yalcouyé",
+        "team": "BHA",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 4.3,
+        "selected_by": 1.9,
+        "mine": false,
+        "status": "i",
+        "chance": 0,
+        "news": "Unspecified injury - Unknown return date",
+        "news_fa": "آسیب نامشخص - تاریخ بازگشت نامشخص"
+      }
+    ],
+    "top_by_pos": {
+      "GK": [
+        {
+          "name": "Rushworth",
+          "team": "COV",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 4.5,
+          "selected_by": 0.8,
+          "mine": false,
+          "points": 6
+        },
+        {
+          "name": "Walton",
+          "team": "IPS",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 4.4,
+          "selected_by": 0.5,
+          "mine": false,
+          "points": 3
+        },
+        {
+          "name": "Raya",
+          "team": "ARS",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 6.2,
+          "selected_by": 42.8,
+          "mine": false,
+          "points": 0
+        }
+      ],
+      "DEF": [
+        {
+          "name": "Mfuni",
+          "team": "COV",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 4.0,
+          "selected_by": 0.2,
+          "mine": false,
+          "points": 9
+        },
+        {
+          "name": "Thomas",
+          "team": "COV",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 4.0,
+          "selected_by": 6.6,
+          "mine": false,
+          "points": 8
+        },
+        {
+          "name": "van Ewijk",
+          "team": "COV",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 3.9,
+          "selected_by": 6.4,
+          "mine": false,
+          "points": 8
+        }
+      ],
+      "MID": [
+        {
+          "name": "Rudoni",
+          "team": "COV",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 5.0,
+          "selected_by": 2.6,
+          "mine": false,
+          "points": 10
+        },
+        {
+          "name": "Grimes",
+          "team": "COV",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 4.7,
+          "selected_by": 0.1,
+          "mine": false,
+          "points": 3
+        },
+        {
+          "name": "Sakamoto",
+          "team": "COV",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 4.8,
+          "selected_by": 0.1,
+          "mine": false,
+          "points": 3
+        }
+      ],
+      "FWD": [
+        {
+          "name": "Thomas-Asante",
+          "team": "COV",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 5.0,
+          "selected_by": 0.8,
+          "mine": false,
+          "points": 13
+        },
+        {
+          "name": "Emersonn",
+          "team": "IPS",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 5.4,
+          "selected_by": 2.5,
+          "mine": false,
+          "points": 2
+        },
+        {
+          "name": "Cherif",
+          "team": "COV",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 5.0,
+          "selected_by": 0.3,
+          "mine": false,
+          "points": 1
+        }
+      ]
+    },
+    "risers": [
+      {
+        "name": "Gibbs-White",
+        "team": "NFO",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 7.9,
+        "selected_by": 11.6,
+        "mine": false,
+        "change": 0.1
+      }
+    ],
+    "fallers": [
+      {
+        "name": "Cunha",
+        "team": "MUN",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 7.7,
+        "selected_by": 5.1,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Mitchell",
+        "team": "CRY",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.3,
+        "selected_by": 4.0,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Walle Egeli",
+        "team": "IPS",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 4.3,
+        "selected_by": 2.2,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Yalcouyé",
+        "team": "BHA",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 4.3,
+        "selected_by": 1.9,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Dedić",
+        "team": "NEW",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.3,
+        "selected_by": 0.9,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Hickey",
+        "team": "BRE",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.4,
+        "selected_by": 0.1,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Kevin",
+        "team": "FUL",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 5.1,
+        "selected_by": 0.0,
+        "mine": false,
+        "change": -0.1
+      },
+      {
+        "name": "Kalimuendo",
+        "team": "NFO",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 5.3,
+        "selected_by": 0.0,
+        "mine": false,
+        "change": -0.1
+      }
+    ],
+    "transfers_in": [
+      {
+        "name": "Wirtz",
+        "team": "LIV",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 7.7,
+        "selected_by": 25.6,
+        "mine": true,
+        "count": 36877
+      },
+      {
+        "name": "Tavernier",
+        "team": "BOU",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 6.9,
+        "selected_by": 36.6,
+        "mine": true,
+        "count": 20136
+      },
+      {
+        "name": "Evanilson",
+        "team": "BOU",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 6.7,
+        "selected_by": 30.5,
+        "mine": true,
+        "count": 17428
+      },
+      {
+        "name": "Barnes",
+        "team": "NEW",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 6.1,
+        "selected_by": 9.0,
+        "mine": false,
+        "count": 15308
+      },
+      {
+        "name": "Van Hecke",
+        "team": "TOT",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 5.3,
+        "selected_by": 24.8,
+        "mine": false,
+        "count": 14441
+      }
+    ],
+    "transfers_out": [
+      {
+        "name": "Rogers",
+        "team": "CHE",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 8.2,
+        "selected_by": 52.5,
+        "mine": false,
+        "count": 22125
+      },
+      {
+        "name": "Palmer",
+        "team": "CHE",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 9.7,
+        "selected_by": 23.1,
+        "mine": false,
+        "count": 19018
+      },
+      {
+        "name": "Cherki",
+        "team": "MCI",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 7.7,
+        "selected_by": 25.8,
+        "mine": true,
+        "count": 18290
+      },
+      {
+        "name": "Tarkowski",
+        "team": "EVE",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 6.1,
+        "selected_by": 12.9,
+        "mine": false,
+        "count": 17212
+      },
+      {
+        "name": "João Pedro",
+        "team": "CHE",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 7.5,
+        "selected_by": 24.8,
+        "mine": false,
+        "count": 12691
+      }
+    ]
+  },
+  "generated_at": "2026-12-02T18:20:41.850495Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 9121565,
+  "overall_rank": 9121563,
   "total_points": 526,
   "gw": 13,
   "gw_points": 0,
-  "gw_rank": 10093855,
+  "gw_rank": 10093984,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -26,7 +558,7 @@
       "pos": "DEF",
       "price": 4.9,
       "reason": "مصدوم یا محروم",
-      "news_fa": "",
+      "news_fa": "تعلیق تا 5 دسامبر",
       "replacements": [
         {
           "name": "Ajer",
@@ -635,7 +1167,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 5 Dec",
-      "news_fa": "",
+      "news_fa": "تعلیق تا 5 دسامبر",
       "fixtures": [
         {
           "gw": 14,
