@@ -88,6 +88,12 @@ def main():
                  "points": x["total_points"], "minutes": x["minutes"], "goals": x["goals_scored"],
                  "assists": x["assists"], "cs": x["clean_sheets"], "bonus": x["bonus"]} for x in h]
 
+    _rc = {}
+    def recent_cached(eid):
+        if eid not in _rc:
+            _rc[eid] = recent(eid)
+        return _rc[eid]
+
     def shirt(e):
         code = teams[e["team"]]["code"]
         gk = "_1" if e["element_type"] == 1 else ""
@@ -191,7 +197,11 @@ def main():
     def brief(e, extra=None):
         d = {"name": e["web_name"], "team": teams[e["team"]]["short_name"], "shirt": shirt(e), "pos": POS[e["element_type"]],
              "pos_fa": POS_FA[e["element_type"]], "price": e["now_cost"] / 10,
-             "selected_by": f(e["selected_by_percent"]), "mine": e["id"] in owned}
+             "selected_by": f(e["selected_by_percent"]), "mine": e["id"] in owned,
+             "id": e["id"], "pos_fa": POS_FA[e["element_type"]], "form": f(e["form"]), "ep_next": f(e["ep_next"]),
+             "total_points": e["total_points"], "status": e["status"],
+             "chance": e.get("chance_of_playing_next_round"), "fixtures": upcoming.get(e["team"], [])[:3],
+             "recent": recent_cached(e["id"])}
         d.update(extra or {})
         return d
     all_el = list(els.values())
