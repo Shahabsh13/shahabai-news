@@ -112,6 +112,21 @@ def iran_details(m, home_id):
     return events, videos
 
 
+def iran_lineups(m, home_id, away_id):
+    raw = get_json(f"{F360}/matches/{m['id']}/lineups/") or {}
+    out = {}
+    for tid, side in ((home_id, "home"), (away_id, "away")):
+        rows = raw.get(tid) or []
+        start, subs = [], []
+        for x in rows:
+            pl = x.get("player") or {}
+            r = {"name": pl.get("fullname"), "num": x.get("number") or pl.get("kit_number"), "pos": x.get("post") or ((pl.get("position") or {}).get("key"))}
+            (start if str(x.get("main_player")) == "1" else subs).append(r)
+        if start:
+            out[side] = {"formation": None, "start": start, "subs": subs}
+    return out or None
+
+
 def collect_iran(start, end, previous):
     data = get_json(f"{F360}/base/v2/competition-trends/{IRAN['trend']}/fixtures/")["data"]
     matches = []
@@ -133,11 +148,16 @@ def collect_iran(start, end, previous):
             "lang": "fa",
         }
         old = previous.get(mid)
-        if status == "finished" and old and old.get("status") == "finished" and old.get("detail_ok"):
-            item.update({k: old.get(k) for k in ("events", "images", "videos", "venue", "detail_ok")})
+        if status == "finished" and old and old.get("status") == "finished" and old.get("detail_ok") and "lineups" in old:
+            item.update({k: old.get(k) for k in ("events", "images", "videos", "venue", "detail_ok", "lineups")})
         elif status in ("finished", "live"):
             try:
                 item["events"], item["videos"] = iran_details(m, h.get("id"))
+                try:
+                    item["lineups"] = iran_lineups(m, h.get("id"), a.get("id"))
+                except Exception as exc:
+                    item["lineups"] = None
+                    print("iran lineups failed", mid, exc)
                 item["images"] = [{"url": v["image"], "caption": v["title"]} for v in item["videos"] if v.get("image")][:8]
                 item["detail_ok"] = True
             except Exception as exc:
@@ -220,9 +240,25 @@ def espn_details(league, eid, home_name):
         if u and u not in seen:
             seen.add(u)
             images.append({"url": u, "caption": v.get("headline") or ""})
+    lineups = {}
+    for t in s.get("rosters") or []:
+        side = "home" if ((t.get("team") or {}).get("displayName")) == home_name else "away"
+        if t.get("homeAway") in ("home", "away"):
+            side = t["homeAway"]
+        start, subs = [], []
+        for p in t.get("roster") or []:
+            r = {"name": (p.get("athlete") or {}).get("displayName"), "num": p.get("jersey"),
+                 "pos": (p.get("position") or {}).get("abbreviation"),
+                 "place": int(p["formationPlace"]) if str(p.get("formationPlace") or "").isdigit() else None}
+            if p.get("subbedIn"): r["in"] = True
+            if p.get("subbedOut"): r["out"] = True
+            (start if p.get("starter") else subs).append(r)
+        start.sort(key=lambda r: r.get("place") or 99)
+        if start:
+            lineups[side] = {"formation": t.get("formation"), "start": start, "subs": subs}
     venue = (((s.get("gameInfo") or {}).get("venue") or {}).get("fullName"))
     attendance = (s.get("gameInfo") or {}).get("attendance")
-    return events, images[:8], venue, attendance, (art.get("headline") or None)
+    return events, images[:8], venue, attendance, (art.get("headline") or None), (lineups or None)
 
 
 def collect_espn(league, name, start, end, previous):
@@ -261,13 +297,13 @@ def collect_espn(league, name, start, end, previous):
             "link": f"https://www.espn.com/soccer/match/_/gameId/{e['id']}", "lang": "en",
         }
         old = previous.get(mid)
-        if status == "finished" and old and old.get("status") == "finished" and old.get("detail_ok"):
-            item.update({k: old.get(k) for k in ("events", "images", "venue", "attendance", "headline", "detail_ok")})
+        if status == "finished" and old and old.get("status") == "finished" and old.get("detail_ok") and "lineups" in old:
+            item.update({k: old.get(k) for k in ("events", "images", "venue", "attendance", "headline", "detail_ok", "lineups")})
         elif status in ("finished", "live"):
             try:
-                ev, ims, venue, att, head = espn_details(league, e["id"], item["home"]["name"])
+                ev, ims, venue, att, head, lu = espn_details(league, e["id"], item["home"]["name"])
                 item.update({"events": ev, "images": ims, "venue": venue or item["venue"],
-                             "attendance": att, "headline": head, "detail_ok": True})
+                             "attendance": att, "headline": head, "detail_ok": True, "lineups": lu})
             except Exception as exc:
                 print("espn details failed", mid, exc)
             time.sleep(0.3)
