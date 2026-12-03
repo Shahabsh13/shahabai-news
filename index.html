@@ -721,8 +721,8 @@
       .x-dt small + small { opacity: .85; }
       /* ---------- calm news navigation: تازه‌ها / همه / دسته‌ها ---------- */
       /* four equal pills on one line: same shape, height and hairline; the active view filled */
-      .x-vrow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; gap: 8px; padding: 8px 0; }
-      .x-vbtn { box-sizing: border-box; width: 100%; min-width: 0; height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0 6px; border-radius: 999px; border: 1px solid var(--x-rule); background: transparent; color: var(--x-ink-2); font: 500 14px var(--x-font); cursor: pointer; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s; }
+      .x-vrow { display: grid; grid-template-columns: auto auto 1fr auto; align-items: center; gap: 8px; padding: 8px 0; }
+      .x-vbtn { box-sizing: border-box; width: 100%; min-width: max-content; height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--x-rule); background: transparent; color: var(--x-ink-2); font: 500 14px var(--x-font); cursor: pointer; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s; }
       .x-vbtn { position: relative; }
       .x-vbtn::after { content: ""; position: absolute; inset: 0 -4px; }
       .x-vbtn:hover { color: var(--x-ink); }
@@ -739,6 +739,8 @@
       .x-newlist.is-fading { opacity: 0; }
       .x-vbtn--read { gap: 4px; }
       .x-vbtn--read svg { flex: none; width: 14px; height: 14px; }
+      .x-vbtn--read[aria-disabled="true"] { opacity: .45; cursor: default; }
+      .x-vbtn--read[aria-disabled="true"]:hover { color: var(--x-ink-2); }
       .x-linkbtn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 6px; }
       .x-ggrid { display: flex; gap: 22px; align-items: flex-start; }
       .x-gsec + .x-gsec { margin-top: 22px; }
@@ -768,8 +770,8 @@
       .x-sheet__foot .x-linkbtn { font-size: 13px; color: var(--x-ink-2); }
       @media (max-width: 860px) { .x-ggrid { gap: 16px; } }
       @media (max-width: 480px) { .x-gsec + .x-gsec { margin-top: 16px; } }
-      @media (max-width: 400px) { .x-vbtn { font-size: 13px; gap: 4px; padding: 0 4px; } .x-vbtn .x-count { min-width: 18px; height: 18px; line-height: 18px; padding: 0 4px; } }
-      @media (max-width: 340px) { .x-vrow { gap: 6px; } .x-vbtn { font-size: 12px; gap: 3px; padding: 0 3px; } .x-vbtn--read svg { width: 12px; height: 12px; } }
+      @media (max-width: 400px) { .x-vrow { gap: 6px; } .x-vbtn { font-size: 13px; gap: 4px; padding: 0 10px; } .x-vbtn .x-count { min-width: 18px; height: 18px; line-height: 18px; padding: 0 4px; } }
+      @media (max-width: 340px) { .x-vrow { gap: 6px; } .x-vbtn { font-size: 12px; gap: 3px; padding: 0 8px; } .x-vbtn--read svg { width: 12px; height: 12px; } }
 
       /* offline: header button (dot / ring / check), sheet figures, status pill */
       .x-off { position: relative; }
@@ -8852,8 +8854,12 @@
   function isUnread(x) { return !readSet[x.id]; }
   function unreadIn(list) { for (var i = 0; i < list.length; i++) if (isUnread(list[i])) return true; return false; }
   function saveRead() {
-    var have = {}; ITEMS.forEach(function (x) { have[x.id] = 1; });
-    readList = readList.filter(function (id) { return have[id]; }).slice(-1000);
+    /* prune ids missing from ITEMS only on a fresh network copy; the embedded fallback or a cached copy is partial */
+    if (NEWS_SRC === "net") {
+      var have = {}; ITEMS.forEach(function (x) { have[x.id] = 1; });
+      readList = readList.filter(function (id) { return have[id]; });
+    }
+    readList = readList.slice(-5000);
     readSet = {}; readList.forEach(function (id) { readSet[id] = 1; });
     try { localStorage.setItem(READ_KEY, JSON.stringify(readList)); localStorage.setItem(READ_INIT, "1"); } catch (e) {}
   }
@@ -8884,6 +8890,7 @@
   function updateReadAll() {
     var n = ITEMS.filter(function (x) { return !isHidden(x.cat) && isUnread(x); }).length;
     $("x-readall-note").textContent = n ? fa(n) + " خبر خوانده‌نشده" : "خبر خوانده‌نشده‌ای نیست";
+    var rb = $("x-chips").querySelector(".x-vbtn--read"); if (rb) rb.setAttribute("aria-disabled", String(!n));
     updateUpd();
   }
   function afterRead() {
@@ -9053,10 +9060,11 @@
   function buildChips() {
     if (state.view === "cat" && sheetCats().indexOf(state.cat) < 0 && !(state.cat === FPLCAT && !isHidden(FPLCAT))) { state.view = "all"; state.cat = "همه"; }
     var n = freshItems().length, isCat = state.view === "cat";
+    var nUn = ITEMS.filter(function (x) { return !isHidden(x.cat) && isUnread(x); }).length;
     $("x-chips").innerHTML =
       '<button class="x-vbtn" type="button" data-view="new" aria-pressed="' + (state.view === "new") + '">تازه‌ها<span class="x-count"' + (n ? "" : " hidden") + ">" + fa(n) + "</span></button>" +
       '<button class="x-vbtn" type="button" data-view="all" aria-pressed="' + (state.view === "all") + '">همه</button>' +
-      '<button class="x-vbtn x-vbtn--read" type="button" data-readall aria-label="همه رو خوندم" title="همه رو خوندم"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>خوندم</button>' +
+      '<button class="x-vbtn x-vbtn--read" type="button" data-readall aria-disabled="' + !nUn + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>همه رو خوندم</button>' +
       '<button class="x-vbtn x-vbtn--cats" type="button" data-view="cats" aria-haspopup="dialog" aria-controls="x-cats" aria-pressed="' + isCat + '"' + (isCat ? ' aria-label="دسته‌ها: ' + esc(state.cat) + '" title="' + esc(state.cat) + '"' : "") + ">" +
       '<span class="x-vlabel">دسته‌ها</span><span class="x-caret" aria-hidden="true">▾</span></button>';
   }
@@ -9083,6 +9091,9 @@
     if (e.target.closest("[data-view='all']")) { setView("all", "همه", true); return; }
   });
   function readAllNow() {
+    var rb = $("x-chips").querySelector(".x-vbtn--read");
+    if (rb && rb.getAttribute("aria-disabled") === "true") return;
+    toast("همه‌ی خبرها خوانده شد ✓");
     var box = $("x-newlist");
     if (reduce || state.view !== "new" || box.hidden) { markAllRead(); return; }
     box.classList.add("is-fading");
