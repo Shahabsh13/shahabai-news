@@ -902,20 +902,25 @@
       @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
       /* results tab: gliding highlight pill (day row, league row, نتایج|جدول) */
       .x-hlrow { position: relative; isolation: isolate; }
-      .x-hl { position: absolute; left: 0; top: 0; width: 0; height: 0; border-radius: 999px; z-index: 0; pointer-events: none; scroll-snap-align: none !important; will-change: transform; transition: transform 300ms var(--ios-spring), width 300ms var(--ios-spring), height 300ms var(--ios-spring); }
+      .x-hl { position: absolute; left: 0; top: 0; width: 0; height: 0; border-radius: 999px; z-index: 0; pointer-events: none; scroll-snap-align: none !important; transition: transform 300ms var(--ios-spring), width 300ms var(--ios-spring); }
       .x-rdays > .x-hl { background: var(--x-ink); }
       .x-rseg > .x-hl { background: var(--x-card); box-shadow: var(--x-shadow); }
       .x-hlrow > button { position: relative; }
       .x-rdays.x-hlrow { scroll-snap-type: none; }
-      .x-hlrow > .x-hl { opacity: 0; }
-      .x-hlrow.is-glide > .x-hl { opacity: 1; }
-      .x-hlrow.is-glide .x-chip, .x-hlrow.is-glide .x-chip[aria-pressed="true"] { background: transparent; border-color: transparent; }
-      .x-hlrow.is-glide .x-chip::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; border: 1px solid var(--x-rule); background: var(--x-card); z-index: -1; pointer-events: none; }
-      .x-hlrow.is-glide .x-chip[aria-pressed="true"]::before { opacity: 0; }
-      .x-hlrow.is-glide.x-seg button, .x-hlrow.is-glide.x-seg button[aria-pressed="true"] { background: transparent; box-shadow: none; }
-      /* inner content swap: height held, clipped while it settles */
-      .x-isw { overflow: hidden; }
+      /* the pill is the only selected fill, always: chips draw their own surface on ::before, beneath it */
+      .x-hlrow .x-chip, .x-hlrow .x-chip[aria-pressed="true"] { background: transparent; border-color: transparent; transition: color 200ms ease, transform .2s; }
+      .x-hlrow .x-chip::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; border: 1px solid var(--x-rule); background: var(--x-card); z-index: -1; pointer-events: none; transition: opacity 0s; }
+      .x-hlrow .x-chip[aria-pressed="true"]::before { opacity: 0; transition: opacity 0s linear 300ms; }
+      /* same ink as the pill, filled in only once the pill sits under it, so the two never differ on screen */
+      .x-rdays.x-hlrow .x-chip[aria-pressed="true"] { background-color: var(--x-ink); transition: color 200ms ease, transform .2s, background-color 0s linear 300ms; }
+      .x-rseg.x-hlrow button[aria-pressed="true"] { background-color: var(--x-card); transition: color 200ms ease, background-color 0s linear 300ms; }
+      @media (prefers-reduced-motion: reduce) { .x-rdays.x-hlrow .x-chip[aria-pressed="true"], .x-rseg.x-hlrow button[aria-pressed="true"] { transition: none; } }
+      @media (hover: hover) { .x-hlrow .x-chip:hover::before { border-color: var(--x-accent); } }
+      .x-hlrow .x-chip span { transition: background-color 200ms ease, color 200ms ease; }
+      .x-hlrow.x-seg button, .x-hlrow.x-seg button[aria-pressed="true"] { background: transparent; box-shadow: none; transition: color 200ms ease; }
+      /* inner content swap: clipped while the old copy fades over the new (overflow: clip keeps sticky rows working) */
       @supports (overflow: clip) { .x-isw { overflow: clip; overflow-clip-margin: 24px; } }
+      .x-isw { overflow-anchor: none; }
       #x-r-list { touch-action: pan-y pinch-zoom; }
       @media (prefers-reduced-motion: reduce) { .x-hl { transition: none; } }
     </style>
@@ -10486,76 +10491,106 @@
   function xInSpring() { return xIosVar("--ios-spring", "cubic-bezier(.32,.72,0,1)"); }
   function xInFinishAll() { xInLive.slice().forEach(function (s) { s.finish(); }); }
   function xInCancel(a) { try { a.cancel(); } catch (e) {} }
-  /* box holds its height; the old content fades out (120ms), the new one renders, then fades in with an 8px slide
-     (dir 1 = later: enters from the left in RTL) while the height settles, 260ms --ios-spring. Reduced motion: fade only. */
+  /* put the window back where it was, instantly (the page's smooth scroll-behavior must not animate it) */
+  function xKeepY(y) {
+    if (Math.abs(window.pageYOffset - y) < 1) return;
+    var rs = doc.documentElement.style, sb = rs.scrollBehavior;
+    rs.scrollBehavior = "auto"; window.scrollTo(window.pageXOffset, y); rs.scrollBehavior = sb;
+  }
+  /* overlapping crossfade: a copy of the old content sits absolutely on top and fades out (160ms) while the new
+     content renders underneath and fades/slides in 8px (240ms --ios-spring; dir 1 = later: enters from the left in RTL).
+     The box keeps min-height = its old height until then, released with no animation; the window never moves.
+     Reduced motion: fade only. */
   function xInSwap(box, run, dir, o) {
     o = o || {};
     var parts = o.parts || function () { return [box]; };
-    var st = box._xs;
-    if (st && st.phase === "out") { st.run = run; st.dir = dir; return; }
-    var ops = st ? parts().map(function (el) { return getComputedStyle(el).opacity; }) : null;
-    var h0 = box.offsetParent ? box.offsetHeight : 0;
-    if (st) st.finish();
-    box.style.transform = "";
-    if (!box.animate || !box.offsetParent) { run(); return; }
-    var E = xInSpring(), dx = reduce ? 0 : 8, outs, ins = [], done = false, from = reduce ? 0 : o.fromX || 0;
-    st = box._xs = { phase: "out", run: run, dir: dir };
+    if (box._xs) box._xs.finish();
+    var from = reduce ? 0 : o.fromX || 0;
+    if (!box.animate || !box.offsetParent) { box.style.transform = ""; run(); return; }
+    /* read everything first */
+    var y0 = window.pageYOffset, h0 = box.offsetHeight, hosts = [];
+    var olds = parts().map(function (el) {
+      var p = el.parentNode, pr = p.getBoundingClientRect(), r = el.getBoundingClientRect(), cs = getComputedStyle(el);
+      if (hosts.indexOf(p) < 0) { hosts.push(p); p._xsStatic = getComputedStyle(p).position === "static"; }
+      return { el: el, p: p, x: r.left - pr.left - p.clientLeft - (el === box ? from : 0), y: r.top - pr.top - p.clientTop, w: el.offsetWidth,
+        z: cs.zIndex, op: +cs.opacity, sl: [].map.call(el.querySelectorAll(".x-rdays"), function (s) { return s.scrollLeft; }) };
+    });
+    /* then write */
+    var st = box._xs = { phase: "in" }, done = false, ghosts = [], anims = [], nw = [];
     xInLive.push(st);
-    box.style.height = h0 + "px"; box.classList.add("x-isw");
-    outs = parts().map(function (el, i) {
-      var k = el === box && from ? [{ opacity: 1, transform: "translateX(" + from + "px)" }, { opacity: 0, transform: "translateX(" + (o.outX || from) + "px)" }]
-        : [{ opacity: ops && ops[i] != null ? ops[i] : 1 }, { opacity: 0 }];
-      return el.animate(k, { duration: 120, easing: "ease-out", fill: "forwards" });
+    box.style.transform = "";
+    box.style.minHeight = h0 + "px";
+    hosts.forEach(function (p) { if (p._xsStatic) p.style.position = "relative"; p.classList.add("x-isw"); });
+    olds.forEach(function (g) {
+      var c = g.el.cloneNode(true), s = c.style;
+      [c].concat([].slice.call(c.querySelectorAll("[id],[data-rpart]"))).forEach(function (n) { n.removeAttribute("id"); n.removeAttribute("data-rpart"); });
+      c.hidden = false; c.inert = true; c.setAttribute("aria-hidden", "true");
+      s.position = "absolute"; s.left = g.x + "px"; s.top = g.y + "px"; s.width = g.w + "px"; s.margin = "0"; s.minHeight = "";
+      s.transform = ""; s.pointerEvents = "none"; s.zIndex = g.z === "auto" ? "2" : g.z; s.willChange = "opacity";
+      g.p.insertBefore(c, g.el);
+      [].forEach.call(c.querySelectorAll(".x-rdays"), function (r, i) { if (g.sl[i]) r.scrollLeft = g.sl[i]; });
+      ghosts.push({ c: c, g: g });
+    });
+    run();
+    xKeepY(y0);
+    var E = xInSpring(), dx = reduce ? 0 : 8;
+    nw = parts();
+    nw.forEach(function (el) {
+      el.style.willChange = "opacity, transform";
+      anims.push(el.animate([{ opacity: 0, transform: "translateX(" + (-dir * dx) + "px)" }, { opacity: 1, transform: "none" }], { duration: 240, easing: reduce ? "ease-out" : E, fill: "backwards" }));
+    });
+    ghosts.forEach(function (x) {
+      var k = x.g.el === box && from ? [{ opacity: x.g.op, transform: "translateX(" + from + "px)" }, { opacity: 0, transform: "translateX(" + (o.outX || from) + "px)" }]
+        : [{ opacity: x.g.op }, { opacity: 0 }];
+      var a = x.c.animate(k, { duration: 160, easing: "ease-out", fill: "forwards" });
+      a.onfinish = function () { if (x.c.parentNode) x.c.parentNode.removeChild(x.c); };
+      anims.push(a);
     });
     st.finish = function () {
       if (done) return; done = true;
-      if (st.phase === "out") { st.phase = "x"; st.run(); }
-      outs.concat(ins).forEach(xInCancel);
-      box.style.height = ""; box.classList.remove("x-isw");
+      var y1 = window.pageYOffset;
+      anims.forEach(xInCancel);
+      ghosts.forEach(function (x) { if (x.c.parentNode) x.c.parentNode.removeChild(x.c); });
+      nw.forEach(function (el) { el.style.willChange = ""; });
+      hosts.forEach(function (p) { if (p._xsStatic) p.style.position = ""; p.classList.remove("x-isw"); });
+      box.style.minHeight = "";
+      xKeepY(y1);
       if (box._xs === st) box._xs = null;
       var i = xInLive.indexOf(st); if (i > -1) xInLive.splice(i, 1);
     };
-    function goIn() {
-      if (done || st.phase !== "out") return;
-      st.phase = "in"; st.run();
-      var d = st.dir;
-      box.style.height = "auto"; var h1 = box.offsetHeight; box.style.height = (reduce ? h1 : h0) + "px";
-      ins = parts().map(function (el) { return el.animate([{ opacity: 0, transform: "translateX(" + (-d * dx) + "px)" }, { opacity: 1, transform: "none" }], { duration: 260, easing: reduce ? "ease-out" : E, fill: "backwards" }); });
-      if (!reduce && h1 !== h0) ins.push(box.animate([{ height: h0 + "px" }, { height: h1 + "px" }], { duration: 260, easing: E }));
-      outs.forEach(xInCancel); outs = [];
-      if (ins.length) ins[ins.length - 1].onfinish = st.finish; else st.finish();
-    }
-    if (outs.length) outs[0].onfinish = goIn; else goIn();
+    if (nw.length) anims[0].onfinish = st.finish; else st.finish();
   }
-  /* one highlight pill per row that glides to the pressed item (transform/width, 300ms --ios-spring) */
+  /* one persistent highlight pill per row, the only selected fill; it glides to the pressed item
+     (translateX + width from offsetLeft/offsetWidth within the row, 300ms --ios-spring) */
   function xHl(row, anim) {
     var pill = row.firstElementChild && row.firstElementChild.classList.contains("x-hl") ? row.firstElementChild : null;
     if (!pill) { pill = doc.createElement("i"); pill.className = "x-hl"; pill.setAttribute("aria-hidden", "true"); row.insertBefore(pill, row.firstChild); row.classList.add("x-hlrow"); anim = false; }
     var sel = row.querySelector('[aria-pressed="true"]');
-    if (!sel || !row.offsetParent || !sel.offsetWidth) { pill._off = true; row.classList.remove("is-glide"); return; }
+    if (!sel || !row.offsetParent || !sel.offsetWidth) { pill._off = true; return; }
     if (pill._off || reduce) anim = false;
     pill._off = false;
-    /* place by on-screen rects: base = where the pill sits minus its current (possibly mid-glide) translate */
-    var cs = getComputedStyle(pill).transform, tx = 0, ty = 0;
-    if (cs && cs !== "none") { var m = cs.match(/matrix\(([^)]+)\)/); if (m) { var p = m[1].split(","); tx = +p[4] || 0; ty = +p[5] || 0; } }
-    var pr = pill.getBoundingClientRect(), sr = sel.getBoundingClientRect();
-    var x = sr.left - (pr.left - tx), y = sr.top - (pr.top - ty);
+    /* read */
+    /* relative to the pill's own untransformed spot (offset* ignore transforms), so RTL scroll origins cancel out */
+    var x = sel.offsetLeft - pill.offsetLeft, y = sel.offsetTop - pill.offsetTop, w = sel.offsetWidth, h = sel.offsetHeight;
+    if (pill._x === x && pill._y === y && pill._w === w && pill._h === h) return;
+    /* write */
+    var s = pill.style;
     clearTimeout(pill._t);
-    if (!anim) { pill.style.transition = "none"; row.classList.remove("is-glide"); }
-    else row.classList.add("is-glide");
-    pill.style.width = sr.width + "px"; pill.style.height = sr.height + "px";
-    pill.style.transform = "translate(" + x + "px," + y + "px)";
-    if (!anim) { void pill.offsetWidth; pill.style.transition = ""; }
-    /* at rest the selected item shows its own fill again, so nothing can drift out of place */
-    else pill._t = setTimeout(function () { row.classList.remove("is-glide"); }, 320);
+    if (!anim) s.transition = "none"; else s.willChange = "transform, width";
+    s.width = w + "px"; s.height = h + "px";
+    s.transform = "translate3d(" + x + "px," + y + "px,0)";
+    pill._x = x; pill._y = y; pill._w = w; pill._h = h;
+    if (!anim) { getComputedStyle(pill).transform; s.transition = ""; s.willChange = ""; }
+    else pill._t = setTimeout(function () { s.willChange = ""; }, 340);
   }
-  /* scroll a row so its selected pill sits in the middle */
+  /* scroll the horizontal row only, so its selected pill sits in the middle (never scrollIntoView) */
   function xCenter(row, smooth) {
     var sel = row.querySelector('[aria-pressed="true"]');
     if (!sel || !row.offsetParent) return;
     var r = row.getBoundingClientRect(), s = sel.getBoundingClientRect(), d = s.left + s.width / 2 - (r.left + r.width / 2);
     if (Math.abs(d) < 1) return;
-    if (row.scrollTo) row.scrollTo({ left: row.scrollLeft + d, behavior: smooth && !reduce ? "smooth" : "auto" }); else row.scrollLeft += d;
+    var left = row.scrollLeft + d;
+    if (row.scrollTo) row.scrollTo({ left: left, behavior: smooth && !reduce ? "smooth" : "auto" }); else row.scrollLeft = left;
   }
   function xHlRows(center) { ["x-rdays", "x-tlgs"].forEach(function (id) { var r = $(id); if (!r.offsetParent) return; xHl(r, false); if (center) xCenter(r, false); }); }
   function xHlPane() { var r = $("x-rseg"); if (r.offsetParent) xHl(r, false); xHlRows(true); }
