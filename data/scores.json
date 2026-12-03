@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T19:10:08.932897Z",
+ "generated_at": "2026-12-03T19:17:58.815189Z",
  "window": {
   "from": "2026-11-28T00:00:00Z",
-  "to": "2026-12-05T19:10:08.932897Z"
+  "to": "2026-12-05T19:17:58.815189Z"
  },
  "leagues": [
   {
@@ -31655,8 +31655,8 @@
      "league": "ksa.1",
      "date": "2026-12-03T17:30Z",
      "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status_text": "89'",
+     "minute": "89'",
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
@@ -31744,6 +31744,34 @@
        "team": "away",
        "player_in": "Abdulelah Al-Malki",
        "player_out": "Idrissa Gueye"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hussain Al-Qahtani",
+       "player_out": "Enzo Millot"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Hamad Al-Yami",
+       "player_out": "Mohammed Mahzari"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Kader Meïté",
+       "player_out": "Ollie Watkins"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Sabri Abdu Dahal",
+       "player_out": "Gabriel Martinelli"
       }
      ],
      "images": [],
@@ -31767,7 +31795,8 @@
          "name": "Mohammed Mahzari",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Theo Hernández",
@@ -31810,7 +31839,8 @@
          "name": "Ollie Watkins",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Sultan Mandash",
@@ -31823,7 +31853,8 @@
          "name": "Gabriel Martinelli",
          "num": "7",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -31831,13 +31862,15 @@
          "name": "Hamad Al-Yami",
          "num": "88",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kader Meïté",
          "num": "75",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohamed Kanno",
@@ -31869,7 +31902,8 @@
          "name": "Sabri Abdu Dahal",
          "num": "72",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Murad Al Hawsawi",
@@ -31937,7 +31971,8 @@
          "name": "Enzo Millot",
          "num": "20",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Darwin Núñez",
@@ -31990,7 +32025,8 @@
          "name": "Hussain Al-Qahtani",
          "num": "52",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hussain Al-Sabiyani",
@@ -53486,8 +53522,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "46'",
-     "minute": "46'",
+     "status_text": "54'",
+     "minute": "54'",
      "home": {
       "name": "Atlético Paso",
       "logo": "",
@@ -53528,6 +53564,34 @@
        "team": "home",
        "player": "Matías",
        "assist": "Enrique Castaño"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ángel López",
+       "player_out": "Izan Muñoz"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Samuel Casais",
+       "player_out": "Francisco Gómez"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ale Martínez",
+       "player_out": "Aythami Perera"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fran Rivera",
+       "player_out": "Enrique Castaño"
       }
      ],
      "images": [
@@ -53574,13 +53638,15 @@
          "name": "Izan Muñoz Álvarez",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Francisco Gómez",
          "num": "23",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Aridane Hernández",
@@ -53604,13 +53670,15 @@
          "name": "Enrique Castaño Cervera",
          "num": "8",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Aythami Perera",
          "num": "9",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Samuel Corral Valero",
@@ -53642,13 +53710,15 @@
          "name": "Alejandro Martínez González",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Francisco Rivera",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jorge Luis Borao Parra",
@@ -53666,7 +53736,8 @@
          "name": "Samuel Casais Ojeda",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alejandro Ortolà Vázquez",
@@ -53684,7 +53755,8 @@
          "name": "Ángel López",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jesús Javier Ogando Noboa",
@@ -53846,12 +53918,12 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "60'",
+     "minute": "60'",
      "home": {
       "name": "Real Ávila",
       "logo": "",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Getafe",
@@ -53884,6 +53956,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Mady Macalou Soumano"
+      },
+      {
+       "minute": "53'",
+       "type": "goal",
+       "team": "home",
+       "player": "Mouhamed Ndiaye Sarr",
+       "assist": "Mamadou Sarr"
       }
      ],
      "images": [
