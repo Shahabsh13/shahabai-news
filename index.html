@@ -381,6 +381,9 @@
       .x-chip[aria-pressed="true"] .x-udot { box-shadow: 0 0 0 2px var(--x-ink); }
       .x-archive__row .x-udot { top: 14px; inset-inline-end: 14px; }
       .x-udot.is-read { opacity: 0; transform: scale(.4); }
+      .x-tools .x-upd { font-size: 13px; color: var(--x-ink-2); margin-top: 2px; }
+      .x-upd b { color: var(--x-accent); font-weight: 700; }
+      .x-newpill { font-size: 12px; font-weight: 700; line-height: 1.5; color: var(--x-accent); border: 1px solid var(--x-accent); padding: 0 8px; border-radius: 999px; }
       @media (prefers-reduced-motion: reduce) { .x-udot { transition: opacity .2s linear; } .x-udot.is-read { transform: none; } }
       /* ---------- calm status colours (prices, deadlines) ---------- */
       :root { --x-up: #3f7a4f; --x-down: #b0473f; --x-amber-bg: #f6ead2; --x-amber: #85570f; --x-red-bg: #f6dfdb; --x-red: #a43d33; }
@@ -714,6 +717,7 @@
         <div class="x-wrap x-tools">
           <div>
             <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span></p>
+            <p class="x-upd" id="x-upd" aria-live="polite" hidden></p>
             <div class="x-px" id="x-px" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="x-info" aria-label="قیمت طلا و ارز؛ برای فهرست کامل بزنید" hidden></div>
           </div>
           <label class="x-search" id="x-search-box">
@@ -17660,6 +17664,40 @@
     var rr = JSON.parse(localStorage.getItem(READ_KEY) || "[]");
     if (Array.isArray(rr)) rr.forEach(function (id) { id = String(id); if (!readSet[id]) { readSet[id] = 1; readList.push(id); } });
   } catch (e) {}
+  /* ---------- new since last visit: ids already shown, in localStorage "seenIds" ---------- */
+  var SEEN_KEY = "seenIds", seenList = [], seenSet = {}, seenFirst = true, newSet = {}, seenT3 = null, GEN = null;
+  try {
+    var sr = JSON.parse(localStorage.getItem(SEEN_KEY) || "null");
+    if (Array.isArray(sr) && sr.length) { seenFirst = false; sr.forEach(function (id) { id = String(id); if (!seenSet[id]) { seenSet[id] = 1; seenList.push(id); } }); }
+  } catch (e) {}
+  function isNew(x) { return !!newSet[x.id]; }
+  function storeSeen() {
+    ITEMS.forEach(function (x) { if (!seenSet[x.id]) { seenSet[x.id] = 1; seenList.push(x.id); } });
+    if (seenList.length > 1500) { seenList = seenList.slice(-1500); seenSet = {}; seenList.forEach(function (id) { seenSet[id] = 1; }); }
+    seenFirst = false;
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify(seenList)); } catch (e) {}
+  }
+  function markNew() {
+    if (seenFirst) { storeSeen(); return; }
+    ITEMS.forEach(function (x) { if (!seenSet[x.id]) newSet[x.id] = 1; });
+    clearTimeout(seenT3); seenT3 = setTimeout(storeSeen, 3000);
+  }
+  function updRel(d) {
+    var mins = Math.floor((Date.now() - d.getTime()) / 60000);
+    if (mins < 1) return "همین الان";
+    if (mins < 60) return fa(mins) + " دقیقه پیش";
+    if (mins < 1440) return fa(Math.floor(mins / 60)) + " ساعت پیش";
+    if (dayKey(d) === dayKey(new Date(Date.now() - 864e5))) return "دیروز";
+    return fmt(d, { day: "numeric", month: "long" });
+  }
+  function updateUpd() {
+    var el = $("x-upd"); if (!el) return;
+    if (!GEN) { el.hidden = true; return; }
+    var n = ITEMS.filter(function (x) { return isNew(x) && !isHidden(x.cat); }).length;
+    el.innerHTML = "آخرین به‌روزرسانی خبرها: " + esc(tehTime(GEN).replace(/^ساعت\s*/, "")) + " · " + esc(updRel(GEN)) + (n ? " · <b>" + fa(n) + " خبر جدید</b>" : "");
+    el.hidden = false;
+  }
+  setInterval(updateUpd, 60000);
   function isUnread(x) { return !readSet[x.id]; }
   function unreadIn(list) { for (var i = 0; i < list.length; i++) if (isUnread(list[i])) return true; return false; }
   function saveRead() {
@@ -17686,12 +17724,13 @@
   }
   function updateChipDots() {
     var items = dayItems(), un = {}, any = false;
-    items.forEach(function (x) { if (isUnread(x)) { un[x.cat] = 1; any = true; } });
+    items.forEach(function (x) { if (isUnread(x) || isNew(x)) { un[x.cat] = 1; any = true; } });
     [].forEach.call($("x-chips").querySelectorAll(".x-chip"), function (b) { setDot(b, b.dataset.cat === "همه" ? any : !!un[b.dataset.cat]); });
   }
   function updateReadAll() {
     var n = ITEMS.filter(function (x) { return !isHidden(x.cat) && isUnread(x); }).length;
     $("x-readall-note").textContent = n ? fa(n) + " خبر خوانده‌نشده" : "خبر خوانده‌نشده‌ای نیست";
+    updateUpd();
   }
   function afterRead() {
     updateChipDots(); updateReadAll();
@@ -17734,7 +17773,7 @@
   }, { threshold: [0, .2, .4, .6, .8, 1] }) : null;
   function watchSeen(el) { if (seenIO && el) seenIO.observe(el); }
 
-  function prep(data) {
+  function prep(data, again) {
     var items = (data && data.items) || [];
     ITEMS = items.map(function (it) {
       var title = strip(it.title_fa || it.title), summary = strip(it.summary_fa || it.summary), source = String(it.source || "").trim(), outlet = "";
@@ -17751,12 +17790,37 @@
     }).filter(function (x) { return x.title; }).sort(function (a, b) { return b.ts - a.ts; });
 
     var gen = parseDate(data.generated_at);
+    GEN = gen;
     $("x-updated").textContent = gen ? fmt(gen, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : (data.generated_at || "—");
-    if (data.feed_errors && data.feed_errors.length) { var er = $("x-errors"); er.hidden = false; er.textContent = fa(data.feed_errors.length) + " منبع در آخرین به‌روزرسانی در دسترس نبود."; }
+    var er = $("x-errors");
+    if (data.feed_errors && data.feed_errors.length) { er.hidden = false; er.textContent = fa(data.feed_errors.length) + " منبع در آخرین به‌روزرسانی در دسترس نبود."; }
+    else if (again) er.hidden = true;
+    markNew();
     initRead();
-    buildDays(); buildChips(); render(true); updateReadAll();
-    openDeepLink();
+    var keepDay = again ? state.day : null;
+    buildDays();
+    if (keepDay && DAYS.some(function (d) { return d.key === keepDay; })) state.day = keepDay;
+    buildChips(); render(!again); updateReadAll();
+    if (!again) openDeepLink();
   }
+  /* back in the foreground after 10+ minutes: refetch quietly, keep the tab and scroll */
+  function refetch() {
+    lastFetch = Date.now();
+    fetch("data/news.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        if (!d || !d.items) return;
+        var y = window.scrollY;
+        prep(d, true);
+        window.scrollTo(0, y);
+      })
+      .catch(function () {});
+  }
+  doc.addEventListener("visibilitychange", function () {
+    if (doc.visibilityState !== "visible") return;
+    updateUpd();
+    if (canLive && done && Date.now() - lastFetch > 600000) refetch();
+  });
   /* ?n=<id> from a notification: open that item's detail, then drop the query */
   function openDeepLink() {
     var id = null;
@@ -17776,7 +17840,7 @@
     var items = dayItems(), counts = {}; items.forEach(function (x) { counts[x.cat] = (counts[x.cat] || 0) + 1; });
     if (state.cat !== "همه" && !counts[state.cat]) state.cat = "همه";
     var cats = catOrder(Object.keys(counts)).filter(function (c) { return counts[c]; });
-    var un = {}; items.forEach(function (x) { if (isUnread(x)) { un[x.cat] = 1; un["همه"] = 1; } });
+    var un = {}; items.forEach(function (x) { if (isUnread(x) || isNew(x)) { un[x.cat] = 1; un["همه"] = 1; } });
     var html = chip("همه", items.length);
     cats.forEach(function (c) { html += chip(c, counts[c]); });
     $("x-chips").innerHTML = html;
@@ -17829,7 +17893,7 @@
     var s = TEH ? TEH.format(d) : d.toISOString().slice(11, 16);
     return "ساعت " + fa(s);
   }
-  function topHTML(x) { return '<div class="x-card__top"><span class="x-tag">' + esc(x.cat) + "</span>" + (x.en || x.foreign ? '<span class="x-en" lang="en">EN</span>' : "") + "</div>"; }
+  function topHTML(x) { return '<div class="x-card__top"><span class="x-tag">' + esc(x.cat) + "</span>" + (x.en || x.foreign ? '<span class="x-en" lang="en">EN</span>' : "") + (isNew(x) ? '<span class="x-newpill">جدید</span>' : "") + "</div>"; }
   /* ---------- foreign news language (فارسی / English) ---------- */
   var newsLang = "fa";
   try { if (localStorage.getItem("newsLang") === "en") newsLang = "en"; } catch (e) {}
@@ -18899,7 +18963,8 @@
   var useFallback = once(fallback), useLive = once(prep);
   /* the live file only exists on the site's own host (e.g. GitHub Pages), not in previews */
   var preview = /amazonaws\.com$|(^|\.)hark\.com$/i.test(location.hostname);
-  if (window.fetch && location.protocol !== "file:" && !preview) {
+  var canLive = !!(window.fetch && location.protocol !== "file:" && !preview), lastFetch = Date.now();
+  if (canLive) {
     var timer = setTimeout(useFallback, 6000);
     fetch("data/news.json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
