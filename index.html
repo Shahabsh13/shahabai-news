@@ -346,6 +346,43 @@
       .x-md__score { font-size: 36px; font-weight: 800; direction: ltr; white-space: nowrap; }
       .x-md__info { text-align: center; color: var(--x-ink-2); font-size: 13px; line-height: 1.9; margin: 0 0 8px; }
       .x-md__h { font-size: 17px; font-weight: 800; margin: 22px 0 10px; }
+      /* ---------- match lineups: tappable teams, toggle, pitch, subs ---------- */
+      .x-md__team { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; min-height: 44px; padding: 6px 4px; border: 0; border-radius: 14px; background: transparent; color: inherit; font: inherit; font-weight: 700; overflow-wrap: anywhere; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .2s; }
+      .x-md__team:hover { background: var(--x-paper-2); }
+      .x-md__team:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-md__team > bdi, .x-md__team > .x-md__tn { text-decoration: underline dotted var(--x-ink-2); text-underline-offset: 5px; text-decoration-thickness: 1px; }
+      .x-md__team[aria-expanded="true"] { background: var(--x-accent-soft); }
+      .x-md__hint { text-align: center; margin: -4px 0 6px; font-size: 12px; color: var(--x-ink-2); opacity: .85; }
+      .x-lu { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s var(--x-ease), opacity .3s; opacity: 0; }
+      .x-lu.is-open { grid-template-rows: 1fr; opacity: 1; }
+      .x-lu[hidden] { display: none; }
+      .x-lu > div { overflow: hidden; min-height: 0; }
+      .x-lu__in { padding: 14px 0 4px; }
+      .x-lu__seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 3px; margin: 0 auto 10px; max-width: 360px; border-radius: 999px; background: var(--x-paper-2); border: 1px solid var(--x-rule); }
+      .x-lu__seg button { min-width: 0; min-height: 38px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: var(--x-ink-2); font: 600 13px var(--x-font); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; transition: background-color .2s, color .2s; }
+      .x-lu__seg button[aria-pressed="true"] { background: var(--x-card); color: var(--x-ink); box-shadow: var(--x-shadow); }
+      .x-lu__seg button:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 1px; }
+      .x-lu__form { text-align: center; margin: 0 0 10px; font-size: 13px; color: var(--x-ink-2); }
+      .x-lu__form b { color: var(--x-ink); font-weight: 700; }
+      .x-pitch { --x-pg: #5d7262; position: relative; width: min(100%, 340px); aspect-ratio: 68 / 100; margin: 0 auto; border-radius: 14px; overflow: hidden; background: var(--x-pg); direction: ltr; }
+      :root[data-theme="dark"] .x-pitch { --x-pg: #34433a; }
+      .x-pitch > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .x-pitch > svg * { fill: none; stroke: rgba(255,255,255,.55); stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .x-pitch > svg .x-pitch__spot { fill: rgba(255,255,255,.55); stroke: none; }
+      .x-pitch__rows { position: absolute; inset: 3% 2%; display: flex; flex-direction: column-reverse; justify-content: space-around; }
+      .x-pitch__row { display: flex; justify-content: space-around; align-items: flex-start; }
+      .x-pl { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+      .x-pl__n { position: relative; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--x-card); color: var(--x-ink); font-size: 12px; font-weight: 800; line-height: 1; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+      .x-pl__n i { position: absolute; top: -4px; inset-inline-end: -6px; font-style: normal; font-size: 12px; font-weight: 800; color: var(--x-down); background: var(--x-card); border-radius: 50%; width: 15px; height: 15px; line-height: 15px; text-align: center; }
+      .x-pl__nm { max-width: 100%; padding: 0 2px; font-size: 12px; font-weight: 600; line-height: 1.35; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+      .x-lu__subs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+      .x-lu__subs li { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; border-top: 1px solid var(--x-rule); font-size: 13px; line-height: 1.6; min-width: 0; }
+      .x-lu__subs li > b { flex: none; min-width: 22px; color: var(--x-ink-2); font-weight: 700; font-size: 12px; }
+      .x-lu__subs li > span { min-width: 0; overflow-wrap: anywhere; }
+      .x-lu__subs .x-up { color: var(--x-up); font-weight: 800; margin-inline-start: 4px; }
+      .x-lu__none { text-align: center; color: var(--x-ink-2); font-size: 13px; padding: 18px 0; margin: 0; }
+      @media (max-width: 380px) { .x-lu__subs { grid-template-columns: 1fr; } .x-pl__n { width: 26px; height: 26px; } }
+      @media (prefers-reduced-motion: reduce) { .x-lu { transition: none; } }
       .x-ev { list-style: none; margin: 0; padding: 0; position: relative; }
       .x-ev::before { content: ""; position: absolute; inset: 0 50%; border-inline-start: 1px solid var(--x-rule); }
       .x-ev li { position: relative; display: flex; gap: 8px; align-items: flex-start; width: 50%; padding: 6px 14px; font-size: 14px; line-height: 1.7; }
@@ -683,20 +720,24 @@
       .x-dt small { display: block; font-size: 12px; color: var(--x-ink-2); line-height: 1.7; }
       .x-dt small + small { opacity: .85; }
       /* ---------- calm news navigation: تازه‌ها / همه / دسته‌ها ---------- */
-      .x-vrow { display: flex; align-items: center; gap: 6px; padding: 8px 0; }
-      .x-vbtn { flex: none; min-height: 44px; display: inline-flex; align-items: center; gap: 7px; padding: 0 14px; border-radius: 999px; border: 1px solid transparent; background: transparent; color: var(--x-ink-2); font: 500 14px var(--x-font); cursor: pointer; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s, box-shadow .25s; }
+      /* four equal pills on one line: same shape, height and hairline; the active view filled */
+      .x-vrow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; gap: 8px; padding: 8px 0; }
+      .x-vbtn { box-sizing: border-box; width: 100%; min-width: 0; height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0 6px; border-radius: 999px; border: 1px solid var(--x-rule); background: transparent; color: var(--x-ink-2); font: 500 14px var(--x-font); cursor: pointer; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s; }
+      .x-vbtn { position: relative; }
+      .x-vbtn::after { content: ""; position: absolute; inset: 0 -4px; }
       .x-vbtn:hover { color: var(--x-ink); }
       .x-vbtn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
-      .x-vbtn[aria-pressed="true"] { background: var(--x-card); color: var(--x-ink); border-color: var(--x-rule); box-shadow: var(--x-shadow); }
-      .x-vbtn--cats { flex: 0 1 auto; min-width: 0; margin-inline-start: auto; }
-      .x-vlabel { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+      .x-vbtn[data-view="new"][aria-pressed="true"], .x-vbtn[data-view="all"][aria-pressed="true"] { background: var(--x-ink); color: var(--x-paper); border-color: var(--x-ink); }
+      .x-vbtn[data-view="new"][aria-pressed="true"] .x-count { background: var(--x-paper); color: var(--x-ink); }
+      .x-vbtn--cats[aria-pressed="true"] { color: var(--x-ink); }
+      .x-vlabel { white-space: nowrap; }
       .x-caret { font-size: 12px; opacity: .7; }
       .x-count { flex: none; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--x-accent); color: var(--x-paper); font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
       .x-count[hidden] { display: none; }
       .x-newlist { padding: 14px 0 24px; min-height: 200px; transition: opacity .35s ease; }
       .x-newlist[hidden], .x-grid[hidden] { display: none; }
       .x-newlist.is-fading { opacity: 0; }
-      .x-vbtn--read { border-color: var(--x-rule); gap: 5px; }
+      .x-vbtn--read { gap: 4px; }
       .x-vbtn--read svg { flex: none; width: 14px; height: 14px; }
       .x-linkbtn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 6px; }
       .x-ggrid { display: flex; gap: 22px; align-items: flex-start; }
@@ -727,9 +768,8 @@
       .x-sheet__foot .x-linkbtn { font-size: 13px; color: var(--x-ink-2); }
       @media (max-width: 860px) { .x-ggrid { gap: 16px; } }
       @media (max-width: 480px) { .x-gsec + .x-gsec { margin-top: 16px; } }
-      .x-vrow { flex-wrap: nowrap; }
-      @media (max-width: 430px) { .x-vrow { gap: 3px; } .x-vbtn { padding: 0 10px; font-size: 13px; gap: 5px; } .x-vbtn--read { gap: 4px; } .x-vbtn .x-count { padding: 0 5px; } }
-      @media (max-width: 380px) { .x-vbtn { padding: 0 8px; } }
+      @media (max-width: 400px) { .x-vbtn { font-size: 13px; gap: 4px; padding: 0 4px; } .x-vbtn .x-count { min-width: 18px; height: 18px; line-height: 18px; padding: 0 4px; } }
+      @media (max-width: 340px) { .x-vrow { gap: 6px; } .x-vbtn { font-size: 12px; gap: 3px; padding: 0 3px; } .x-vbtn--read svg { width: 12px; height: 12px; } }
 
       /* offline: header button (dot / ring / check), sheet figures, status pill */
       .x-off { position: relative; }
@@ -1171,7 +1211,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.1,
-        "selected_by": 12.5,
+        "selected_by": 12.4,
         "mine": false,
         "id": 229,
         "form": -0.5,
@@ -3312,7 +3352,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 12.4,
+          "selected_by": 12.5,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4165,7 +4205,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 12.4,
+        "selected_by": 12.5,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -5547,7 +5587,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 12.4,
+        "selected_by": 12.5,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -5644,7 +5684,7 @@
             "bonus": 3
           }
         ],
-        "count": 382030
+        "count": 386677
       },
       {
         "name": "Wirtz",
@@ -5750,7 +5790,7 @@
             "bonus": 3
           }
         ],
-        "count": 293627
+        "count": 296488
       },
       {
         "name": "Hill",
@@ -5856,7 +5896,7 @@
             "bonus": 0
           }
         ],
-        "count": 103321
+        "count": 104731
       },
       {
         "name": "Tavernier",
@@ -5962,7 +6002,7 @@
             "bonus": 0
           }
         ],
-        "count": 85955
+        "count": 86865
       },
       {
         "name": "Evanilson",
@@ -6068,7 +6108,7 @@
             "bonus": 0
           }
         ],
-        "count": 85672
+        "count": 86633
       }
     ],
     "transfers_out": [
@@ -6176,7 +6216,7 @@
             "bonus": 0
           }
         ],
-        "count": 278596
+        "count": 281768
       },
       {
         "name": "Palmer",
@@ -6282,7 +6322,7 @@
             "bonus": 0
           }
         ],
-        "count": 194901
+        "count": 196814
       },
       {
         "name": "Cherki",
@@ -6388,7 +6428,7 @@
             "bonus": 0
           }
         ],
-        "count": 152562
+        "count": 154035
       },
       {
         "name": "Calafiori",
@@ -6494,7 +6534,7 @@
             "bonus": 0
           }
         ],
-        "count": 123915
+        "count": 125659
       },
       {
         "name": "Konsa",
@@ -6600,18 +6640,18 @@
             "bonus": 0
           }
         ],
-        "count": 114073
+        "count": 115737
       }
     ]
   },
-  "generated_at": "2026-12-03T17:08:41.036028Z",
+  "generated_at": "2026-12-03T17:38:35.183897Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8894545,
+  "overall_rank": 8894541,
   "total_points": 569,
   "gw": 13,
   "gw_points": 43,
-  "gw_rank": 3946915,
+  "gw_rank": 3946914,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -9016,9 +9056,9 @@
     $("x-chips").innerHTML =
       '<button class="x-vbtn" type="button" data-view="new" aria-pressed="' + (state.view === "new") + '">تازه‌ها<span class="x-count"' + (n ? "" : " hidden") + ">" + fa(n) + "</span></button>" +
       '<button class="x-vbtn" type="button" data-view="all" aria-pressed="' + (state.view === "all") + '">همه</button>' +
-      '<button class="x-vbtn x-vbtn--read" type="button" data-readall><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>همه رو خوندم</button>' +
-      '<button class="x-vbtn x-vbtn--cats" type="button" data-view="cats" aria-haspopup="dialog" aria-controls="x-cats" aria-pressed="' + isCat + '">' +
-      '<span class="x-vlabel">' + esc(isCat ? state.cat : "دسته‌ها") + '</span><span class="x-caret" aria-hidden="true">▾</span></button>';
+      '<button class="x-vbtn x-vbtn--read" type="button" data-readall aria-label="همه رو خوندم" title="همه رو خوندم"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>خوندم</button>' +
+      '<button class="x-vbtn x-vbtn--cats" type="button" data-view="cats" aria-haspopup="dialog" aria-controls="x-cats" aria-pressed="' + isCat + '"' + (isCat ? ' aria-label="دسته‌ها: ' + esc(state.cat) + '" title="' + esc(state.cat) + '"' : "") + ">" +
+      '<span class="x-vlabel">دسته‌ها</span><span class="x-caret" aria-hidden="true">▾</span></button>';
   }
   function listTop() {
     var bar = doc.querySelector(".x-chips"), hdr = root.classList.contains("x-hdr-hidden") ? 0 : doc.querySelector(".x-hdr").offsetHeight;
@@ -10381,19 +10421,121 @@
     }
     return '<li class="' + (e.team === "away" ? "is-away" : "is-home") + '"><b>' + esc(fa(e.minute || "")) + '</b><span role="img" aria-label="' + ic[1] + '">' + ic[0] + "</span><span>" + who + (sub ? "<small>" + sub + "</small>" : "") + "</span></li>";
   }
+  /* ---------- lineups: tap a team in the match sheet ---------- */
+  var luM = null, luEn = false, luCur = null, luT = 0;
+  function luSide(m, s) { var L = m && m.lineups, x = L && L[s]; return x && ((x.start && x.start.length) || (x.subs && x.subs.length)) ? x : null; }
+  function hasLu(m) { return !!(luSide(m, "home") || luSide(m, "away")); }
+  function luBase(pos) { return String(pos || "").toUpperCase().trim().replace(/-[LR]$/, ""); }
+  function luLine(pos) {
+    var b = luBase(pos);
+    if (b === "G" || b === "GK") return 0;
+    if (/^(F|CF|ST|S|LS|RS|LW|RW|LF|RF|SS)$/.test(b)) return 3;
+    if (/CD|B/.test(b)) return 1;
+    return 2;
+  }
+  function luLR(pos) {
+    var p = String(pos || "").toUpperCase().trim(), b = luBase(p);
+    if (/-L$/.test(p) || /^L/.test(b)) return 0;
+    if (/-R$/.test(p) || /^R/.test(b)) return 2;
+    return 1;
+  }
+  function luRows(x) {
+    var start = (x.start || []).filter(Boolean), rows;
+    var gk = start.filter(function (p) { return luLine(p.pos) === 0; });
+    var nums = String(x.formation || "").match(/\d+/g);
+    nums = nums ? nums.map(Number) : null;
+    if (nums && nums.reduce(function (s, n) { return s + n; }, 0) + 1 === start.length) {
+      var list = gk.length === 1 ? gk.concat(start.filter(function (p) { return p !== gk[0]; })) : start, i = 1;
+      rows = [[list[0]]];
+      nums.forEach(function (n) { rows.push(list.slice(i, i + n)); i += n; });
+    } else {
+      var g = [[], [], [], []];
+      start.forEach(function (p) { g[luLine(p.pos)].push(p); });
+      rows = g.filter(function (r) { return r.length; });
+    }
+    return rows.map(function (r) {
+      return r.map(function (p, i) { return [p, i]; }).sort(function (a, b) { return luLR(a[0].pos) - luLR(b[0].pos) || a[1] - b[1]; }).map(function (q) { return q[0]; });
+    });
+  }
+  function luShort(n, en) {
+    n = String(n || "").trim();
+    if (!en) return n;
+    var t = n.split(/\s+/), last = t.pop() || "";
+    while (t.length && /^(de|da|di|do|dos|das|du|van|von|der|den|del|della|la|le|mac|mc|bin|al|el|ten|ter)$/i.test(t[t.length - 1])) last = t.pop() + " " + last;
+    return last;
+  }
+  function luNum(v, en) { return v == null || v === "" ? "" : en ? esc(v) : esc(fa(v)); }
+  var PITCH = '<svg viewBox="0 0 68 100" preserveAspectRatio="none" aria-hidden="true"><rect x="2" y="2" width="64" height="96"/><line x1="2" y1="50" x2="66" y2="50"/><circle cx="34" cy="50" r="8"/><circle class="x-pitch__spot" cx="34" cy="50" r=".8"/><rect x="14" y="2" width="40" height="15"/><rect x="25" y="2" width="18" height="5.5"/><rect x="14" y="83" width="40" height="15"/><rect x="25" y="92.5" width="18" height="5.5"/></svg>';
+  function luHTML(m, s, en) {
+    var x = luSide(m, s), T = { home: m.home || {}, away: m.away || {} };
+    var html = '<div class="x-lu__seg" role="group" aria-label="ترکیب کدام تیم">' + ["home", "away"].map(function (k) {
+      return '<button type="button" data-lu="' + k + '" aria-pressed="' + (k === s) + '">' + bdi(T[k].name || "—", en) + "</button>";
+    }).join("") + "</div>";
+    if (!x) return html + '<p class="x-lu__none">ترکیب این تیم ثبت نشده</p>';
+    if (x.formation) html += '<p class="x-lu__form">سیستم <b dir="ltr">' + luNum(x.formation, en) + "</b></p>";
+    var rows = luRows(x);
+    if (rows.length) html += '<div class="x-pitch" role="img" aria-label="' + esc("ترکیب اصلی " + (T[s].name || "") + ": " + rows.slice().reverse().map(function (r) { return r.map(function (p) { return p.name || ""; }).join("، "); }).join(" — ")) + '">' + PITCH +
+      '<div class="x-pitch__rows">' + rows.map(function (r) {
+        return '<div class="x-pitch__row">' + r.map(function (p) {
+          return '<div class="x-pl" title="' + esc(p.name || "") + '"><span class="x-pl__n">' + luNum(p.num, en) + (p.out ? '<i aria-hidden="true">↓</i>' : "") + '</span><span class="x-pl__nm" dir="auto">' + esc(luShort(p.name, en)) + "</span></div>";
+        }).join("") + "</div>";
+      }).join("") + "</div></div>";
+    var subs = (x.subs || []).filter(Boolean);
+    if (subs.length) html += '<h3 class="x-md__h">ذخیره‌ها</h3><ul class="x-lu__subs">' + subs.map(function (p) {
+      return "<li><b>" + luNum(p.num, en) + "</b><span>" + bdi(p.name || "—", en) + (p.in ? '<span class="x-up" role="img" aria-label="وارد زمین شد">↑</span>' : "") + "</span></li>";
+    }).join("") + "</ul>";
+    return html;
+  }
+  function luMark() {
+    [].forEach.call(mBody.querySelectorAll("[data-lu-team]"), function (b) { b.setAttribute("aria-expanded", String(b.getAttribute("data-lu-team") === luCur)); });
+  }
+  function luShow(s) {
+    var box = $("x-lu"); if (!box || !luM) return;
+    var opening = !luCur;
+    box.querySelector(".x-lu__in").innerHTML = luHTML(luM, s, luEn);
+    luCur = s; luMark(); clearTimeout(luT);
+    if (!opening) return;
+    box.hidden = false; void box.offsetHeight;
+    box.classList.add("is-open");
+    luT = setTimeout(function () {
+      var top = box.getBoundingClientRect().top - mPanel.getBoundingClientRect().top + mPanel.scrollTop - 8;
+      if (mPanel.scrollTo) mPanel.scrollTo({ top: top, behavior: reduce ? "auto" : "smooth" }); else mPanel.scrollTop = top;
+    }, reduce ? 0 : 200);
+  }
+  function luClose() {
+    var box = $("x-lu"); if (!box) return;
+    luCur = null; luMark(); clearTimeout(luT);
+    box.classList.remove("is-open");
+    luT = setTimeout(function () { if (!luCur) box.hidden = true; }, reduce ? 0 : 420);
+  }
+  mBody.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-lu-team]"), sg = e.target.closest("[data-lu]");
+    if ((!t && !sg) || !luM) return;
+    var s = t ? t.getAttribute("data-lu-team") : sg.getAttribute("data-lu");
+    if (t && luCur === s) { luClose(); return; }
+    if (luCur === s) return;
+    luShow(s);
+  });
   function openMatch(m, from) {
     mLast = from || doc.activeElement;
     var L = m._L, en = m.lang ? m.lang === "en" : L._en, h = m.home || {}, a = m.away || {}, d = m._d;
     var ev = (m.events || []).map(function (e, i) { return [e, i]; }).sort(function (x, y) { return mnum(x[0].minute) - mnum(y[0].minute) || x[1] - y[1]; }).map(function (x) { return x[0]; });
     var imgs = (m.images || []).filter(function (x) { return x && x.url; }), vids = (m.videos || []).filter(function (x) { return x && x.url; });
     var place = [m.venue ? "ورزشگاه: " + bdi(m.venue, en) : "", m.round ? "هفته " + esc(fa(m.round)) : "", m.attendance ? "تماشاگر: " + esc(fa(m.attendance)) : ""].filter(Boolean).join(" · ");
-    var st = statusTxt(m);
+    var st = statusTxt(m), lu = hasLu(m);
+    luM = lu ? m : null; luEn = en; luCur = null; clearTimeout(luT);
+    function team(t, s) {
+      return lu ? '<button type="button" class="x-md__team" data-lu-team="' + s + '" aria-expanded="false" aria-controls="x-lu">' + logo(t.logo, "") + '<span class="x-md__tn">' + bdi(t.name || "—", en) + "</span></button>"
+        : "<span>" + logo(t.logo, "") + bdi(t.name || "—", en) + "</span>";
+    }
     mBody.innerHTML =
       '<div><span class="x-tag">' + bdi(L.name || "", en) + "</span></div>" +
-      '<h2 class="x-md__teams" id="x-modal-title"><span>' + logo(h.logo, "") + bdi(h.name || "—", en) + '</span><span class="x-md__score">' + (hasScore(m) ? scoreTxt(m) : "–") + "</span><span>" + logo(a.logo, "") + bdi(a.name || "—", en) + "</span></h2>" +
+      '<h2 class="x-md__teams" id="x-modal-title">' + team(h, "home") + '<span class="x-md__score">' + (hasScore(m) ? scoreTxt(m) : "–") + "</span>" + team(a, "away") + "</h2>" +
+      (lu ? '<p class="x-md__hint">برای ترکیب، روی تیم بزن</p>' : "") +
       '<p class="x-md__info">' + (st ? (m.status === "live" ? '<span class="x-live">' + esc(st) + "</span>" : esc(st)) + "<br>" : "") +
         (d ? fmt(d, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + " · " + tehTime(d) : "") + (place ? "<br>" + place : "") +
         (m.headline ? '<br><span dir="auto">' + bdi(m.headline, en) + "</span>" : "") + "</p>" +
+      (lu ? '<div class="x-lu" id="x-lu" hidden><div><div class="x-lu__in"></div></div></div>' : "") +
       (ev.length ? '<div><h3 class="x-md__h">رویدادهای بازی</h3><ol class="x-ev">' + ev.map(function (e) { return evHTML(e, en); }).join("") + "</ol></div>" : "") +
       (imgs.length ? '<div><h3 class="x-md__h">تصاویر</h3><div class="x-gal">' + imgs.map(function (x) { return '<figure><img loading="lazy" decoding="async" alt="' + esc(x.caption || "") + '" src="' + esc(x.url) + '">' + (x.caption ? '<figcaption dir="auto">' + esc(x.caption) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>" : "") +
       (vids.length ? '<div><h3 class="x-md__h">ویدیوهای گل</h3><div class="x-vid">' + vids.map(function (x) { return '<div><button type="button" data-src="' + esc(x.url) + '" data-poster="' + esc(x.image || "") + '" aria-label="پخش ' + esc(x.title || "ویدیو") + '">' + (x.image ? '<img loading="lazy" decoding="async" alt="" src="' + esc(x.image) + '">' : '<img alt="">') + "</button>" + (x.title ? '<p dir="auto">' + esc(x.title) + "</p>" : "") + "</div>"; }).join("") + "</div></div>" : "") +
