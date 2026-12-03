@@ -1,23 +1,48 @@
-// Shahab AI News service worker: page shell cached, news.json network-first with offline fallback.
-const CACHE = 'shahab-news-v34';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hark.css', './hark.js', './hero-mist.jpg', './data/news.json'];
+// Shahab News service worker: shell stale-while-revalidate, data network-first with offline copy, news images from the offline image cache.
+const CACHE = 'shahab-news-v35';
+const DATA = 'shahab-data';   // persistent: data/*.json + live prices
+const IMG = 'shahab-img';     // persistent: news images saved by the download button (page manages it)
+const KEEP = [CACHE, DATA, IMG];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hark.css', './hark.js', './hero-mist.jpg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))));
   self.skipWaiting();
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => !KEEP.includes(k)).map(k => caches.delete(k)))));
   self.clients.claim();
 });
+const strip = u => { const x = new URL(u); x.search = ''; return x.href; };
+function timeout(p, ms) { return new Promise((res, rej) => { const t = setTimeout(() => rej(new Error('timeout')), ms); p.then(v => { clearTimeout(t); res(v); }, e => { clearTimeout(t); rej(e); }); }); }
+function networkFirst(req, cacheName, key, ms) {
+  return timeout(fetch(req), ms).then(res => {
+    if (res && res.ok) { const copy = res.clone(); caches.open(cacheName).then(c => c.put(key, copy)); }
+    return res;
+  }).catch(() => caches.open(cacheName).then(c => c.match(key)).then(r => r || Response.error()));
+}
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
-  e.respondWith(
-    fetch(req).then(res => {
-      if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
-      return res;
-    }).catch(() => caches.match(req).then(r => r || caches.match('./index.html')))
-  );
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin === location.origin) {
+    if (url.pathname.includes('/data/') && url.pathname.endsWith('.json')) { e.respondWith(networkFirst(req, DATA, strip(req.url), 8000)); return; }
+    if (req.mode === 'navigate' || SHELL.some(s => url.pathname.endsWith(s.replace('./', '/')) && s !== './')) {
+      // stale-while-revalidate: open instantly from cache, refresh copy in background
+      const key = req.mode === 'navigate' ? './index.html' : req;
+      e.respondWith(caches.open(CACHE).then(c => c.match(key).then(hit => {
+        const net = fetch(req).then(res => { if (res && res.ok) c.put(key, res.clone()); return res; });
+        if (hit) { e.waitUntil(net.catch(() => {})); return hit; }
+        return net.catch(() => c.match('./index.html'));
+      })));
+      return;
+    }
+    e.respondWith(caches.open(CACHE).then(c => c.match(req).then(hit => hit || fetch(req).then(res => { if (res && res.ok) c.put(req, res.clone()); return res; }))));
+    return;
+  }
+  if (url.hostname.endsWith('workers.dev') && url.pathname === '/prices') { e.respondWith(networkFirst(req, DATA, 'https://shahab.local/prices-live', 6000)); return; }
+  if (req.destination === 'image') {
+    e.respondWith(caches.open(IMG).then(c => c.match(req.url)).then(hit => hit || fetch(req)));
+  }
 });
 self.addEventListener('push', e => {
   let d = {};
