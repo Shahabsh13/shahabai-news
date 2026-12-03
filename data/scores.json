@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T20:11:24.479660Z",
+ "generated_at": "2026-12-03T20:38:12.740066Z",
  "window": {
   "from": "2026-11-28T00:00:00Z",
-  "to": "2026-12-05T20:11:24.479660Z"
+  "to": "2026-12-05T20:38:12.740066Z"
  },
  "leagues": [
   {
@@ -9482,8 +9482,8 @@
      "league": "eng.1",
      "date": "2026-12-03T20:00Z",
      "status": "live",
-     "status_text": "11'",
-     "minute": "11'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Tottenham Hotspur",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
@@ -9492,7 +9492,7 @@
      "away": {
       "name": "Fulham",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Tottenham Hotspur Stadium",
@@ -9502,6 +9502,19 @@
        "type": "yellow",
        "team": "home",
        "player": "Jan Paul van Hecke"
+      },
+      {
+       "minute": "21'",
+       "type": "goal",
+       "team": "away",
+       "player": "Rodrigo Muniz",
+       "assist": "Antonee Robinson"
+      },
+      {
+       "minute": "32'",
+       "type": "yellow",
+       "team": "away",
+       "player": "David Affengruber"
       }
      ],
      "images": [],
@@ -54800,8 +54813,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
      "status": "live",
-     "status_text": "11'",
-     "minute": "11'",
+     "status_text": "37'",
+     "minute": "37'",
      "home": {
       "name": "Amorebieta",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12587.png",
@@ -54810,12 +54823,31 @@
      "away": {
       "name": "Osasuna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Urritxe",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "32'",
+       "type": "goal",
+       "team": "away",
+       "player": "Romain Del Castillo",
+       "assist": "Kike Barja"
+      },
+      {
+       "minute": "35'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Javier Entrecanales Monasterio"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/1cd27528-74eb-42a2-a713-753b2c0aec7d/1cd27528-74eb-42a2-a713-753b2c0aec7d.jpg",
+       "caption": "Jon Altamira denies Osasuna with save"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936418",
      "lang": "en",
@@ -55096,8 +55128,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
      "status": "live",
-     "status_text": "11'",
-     "minute": "11'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Coria",
       "logo": "",
@@ -55111,7 +55143,12 @@
      "round": null,
      "venue": "Estadio La Isla",
      "events": [],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/391d0cfc-9948-478c-a684-e9fd56ce3b16/391d0cfc-9948-478c-a684-e9fd56ce3b16.jpg",
+       "caption": "Carlos López makes a nice stop"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936407",
      "lang": "en",
@@ -55416,8 +55453,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
      "status": "live",
-     "status_text": "9'",
-     "minute": "9'",
+     "status_text": "35'",
+     "minute": "35'",
      "home": {
       "name": "Real Jaen CF",
       "logo": "",
@@ -55430,7 +55467,15 @@
      },
      "round": null,
      "venue": "Nuevo Estadio Municipal de La Victoria",
-     "events": [],
+     "events": [
+      {
+       "minute": "11'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Chino",
+       "player_out": "Mario Martos because of an injury"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936410",
@@ -55482,7 +55527,8 @@
          "name": "Mario Martos",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "José Álvarez",
@@ -55574,7 +55620,8 @@
          "name": "Diego Fuentes",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -55730,12 +55777,12 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
      "status": "live",
-     "status_text": "11'",
-     "minute": "11'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Real Zaragoza",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Burgos",
@@ -55744,8 +55791,34 @@
      },
      "round": null,
      "venue": "Ibercaja Estadio",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "24'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jon Karrikaburu"
+      },
+      {
+       "minute": "26'",
+       "type": "goal",
+       "team": "home",
+       "player": "Yussif Saidu",
+       "assist": "Marcos Cuenca"
+      },
+      {
+       "minute": "33'",
+       "type": "goal",
+       "team": "home",
+       "player": "Pau Sans",
+       "assist": "Marcos Cuenca"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/dcb516b1-a937-498e-921a-d4ef92602494/dcb516b1-a937-498e-921a-d4ef92602494.jpg",
+       "caption": "Yussif Saidu slots in the goal for Real Zaragoza"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936419",
      "lang": "en",
@@ -55920,14 +55993,14 @@
          "place": 3
         },
         {
-         "name": "Mario Cantero",
-         "num": "17",
+         "name": "José Gragera",
+         "num": "20",
          "pos": "CM-R",
          "place": 4
         },
         {
-         "name": "José Gragera",
-         "num": "20",
+         "name": "Marcelo Expósito",
+         "num": "5",
          "pos": "CD-R",
          "place": 5
         },
@@ -55944,8 +56017,8 @@
          "place": 7
         },
         {
-         "name": "Marcelo Expósito",
-         "num": "5",
+         "name": "Mario Cantero",
+         "num": "17",
          "pos": "CM-L",
          "place": 8
         },
@@ -56960,8 +57033,8 @@
      "league": "ita.coppa_italia",
      "date": "2026-12-03T20:00Z",
      "status": "live",
-     "status_text": "12'",
-     "minute": "12'",
+     "status_text": "39'",
+     "minute": "39'",
      "home": {
       "name": "Juventus",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
@@ -56970,7 +57043,7 @@
      "away": {
       "name": "Sassuolo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Allianz Stadium",
@@ -56980,7 +57053,20 @@
        "type": "goal",
        "team": "home",
        "player": "Douglas Luiz",
-       "assist": null
+       "assist": "Jérémie Boga"
+      },
+      {
+       "minute": "21'",
+       "type": "own_goal",
+       "team": "away",
+       "player": "Juan Cabal"
+      },
+      {
+       "minute": "38'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Arijanet Muric",
+       "player_out": "Stefano Turati"
       }
      ],
      "images": [],
@@ -57155,7 +57241,8 @@
          "name": "Stefano Turati",
          "num": "80",
          "pos": "G",
-         "place": 1
+         "place": 1,
+         "out": true
         },
         {
          "name": "Simone Cinquegrano",
@@ -57259,7 +57346,8 @@
          "name": "Arijanet Muric",
          "num": "49",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yeferson Paz",
