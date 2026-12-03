@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T18:38:07.278973Z",
+ "generated_at": "2026-12-03T19:08:04.574938Z",
  "window": {
   "from": "2026-11-28T00:00:00Z",
-  "to": "2026-12-05T18:38:07.278973Z"
+  "to": "2026-12-05T19:08:04.574938Z"
  },
  "leagues": [
   {
@@ -31655,12 +31655,12 @@
      "league": "ksa.1",
      "date": "2026-12-03T17:30Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "79'",
+     "minute": "79'",
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Al Diriyah",
@@ -31695,6 +31695,48 @@
        "team": "away",
        "player_in": "Abdulaziz Al Faraj",
        "player_out": "Taher Wadi"
+      },
+      {
+       "minute": "52'",
+       "type": "goal",
+       "team": "home",
+       "player": "Ollie Watkins",
+       "assist": null
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hussain Al-Sabiyani",
+       "player_out": "Berat Djimsiti"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Qassem Lajami",
+       "player_out": "Sultan Al Farhan"
+      },
+      {
+       "minute": "69'",
+       "type": "goal",
+       "team": "home",
+       "player": "Gabriel Martinelli",
+       "assist": null
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Salem Al-Dawsari",
+       "player_out": "Sultan Mandash"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohamed Kanno",
+       "player_out": "Nasser Al-Dawsari"
       }
      ],
      "images": [],
@@ -31754,7 +31796,8 @@
          "name": "Nasser Al-Dawsari",
          "num": "6",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Ollie Watkins",
@@ -31766,7 +31809,8 @@
          "name": "Sultan Mandash",
          "num": "27",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Gabriel Martinelli",
@@ -31792,7 +31836,8 @@
          "name": "Mohamed Kanno",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ali Lajami",
@@ -31810,7 +31855,8 @@
          "name": "Salem Al-Dawsari",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sabri Abdu Dahal",
@@ -31858,13 +31904,15 @@
          "name": "Sultan Al Farhan",
          "num": "6",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Berat Djimsiti",
          "num": "19",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Chancel Mbemba",
@@ -31914,7 +31962,8 @@
          "name": "Qassem Lajami",
          "num": "87",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulaziz Al Faraj",
@@ -31939,7 +31988,8 @@
          "name": "Hussain Al-Sabiyani",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohamed Thaiban Hameran",
@@ -53427,8 +53477,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "39'",
-     "minute": "39'",
+     "status_text": "HT",
+     "minute": "45'+8'",
      "home": {
       "name": "Atlético Paso",
       "logo": "",
@@ -53467,7 +53517,7 @@
        "minute": "34'",
        "type": "goal",
        "team": "home",
-       "player": "Matías Oscar Pezzolesi",
+       "player": "Matías",
        "assist": "Enrique Castaño"
       }
      ],
@@ -53483,6 +53533,10 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/a19e4d82-cd65-4004-af62-9495a98b06c9/a19e4d82-cd65-4004-af62-9495a98b06c9.jpg",
        "caption": "Robbie Ure slots in the goal for Sevilla"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/b7ba2b54-f009-4548-83bc-dbf614de03bb/b7ba2b54-f009-4548-83bc-dbf614de03bb.jpg",
+       "caption": "Eduardo Loscos makes a great save"
       }
      ],
      "videos": [],
@@ -53526,7 +53580,7 @@
          "place": 5
         },
         {
-         "name": "Matías Oscar Pezzolesi",
+         "name": "Matías",
          "num": "15",
          "pos": "CD-L",
          "place": 6
@@ -53783,8 +53837,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Real Ávila",
       "logo": "",
