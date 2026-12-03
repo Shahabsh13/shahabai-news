@@ -371,17 +371,17 @@
       .x-pitch > svg .x-pitch__spot { fill: rgba(255,255,255,.55); stroke: none; }
       .x-pitch__rows { position: absolute; inset: 3% 2%; display: flex; flex-direction: column-reverse; justify-content: space-around; }
       .x-pitch__row { display: flex; justify-content: space-around; align-items: flex-start; }
-      .x-pl { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
-      .x-pl__n { position: relative; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--x-card); color: var(--x-ink); font-size: 12px; font-weight: 800; line-height: 1; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
-      .x-pl__n i { position: absolute; top: -4px; inset-inline-end: -6px; font-style: normal; font-size: 12px; font-weight: 800; color: var(--x-down); background: var(--x-card); border-radius: 50%; width: 15px; height: 15px; line-height: 15px; text-align: center; }
-      .x-pl__nm { max-width: 100%; padding: 0 2px; font-size: 12px; font-weight: 600; line-height: 1.35; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+      .x-lpl { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+      .x-lpl__n { position: relative; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--x-card); color: var(--x-ink); font-size: 12px; font-weight: 800; line-height: 1; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+      .x-lpl__n i { position: absolute; top: -4px; inset-inline-end: -6px; font-style: normal; font-size: 12px; font-weight: 800; color: var(--x-down); background: var(--x-card); border-radius: 50%; width: 15px; height: 15px; line-height: 15px; text-align: center; }
+      .x-lpl__nm { max-width: 100%; padding: 0 2px; font-size: 12px; font-weight: 600; line-height: 1.35; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
       .x-lu__subs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
       .x-lu__subs li { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; border-top: 1px solid var(--x-rule); font-size: 13px; line-height: 1.6; min-width: 0; }
       .x-lu__subs li > b { flex: none; min-width: 22px; color: var(--x-ink-2); font-weight: 700; font-size: 12px; }
       .x-lu__subs li > span { min-width: 0; overflow-wrap: anywhere; }
       .x-lu__subs .x-up { color: var(--x-up); font-weight: 800; margin-inline-start: 4px; }
       .x-lu__none { text-align: center; color: var(--x-ink-2); font-size: 13px; padding: 18px 0; margin: 0; }
-      @media (max-width: 380px) { .x-lu__subs { grid-template-columns: 1fr; } .x-pl__n { width: 26px; height: 26px; } }
+      @media (max-width: 380px) { .x-lu__subs { grid-template-columns: 1fr; } .x-lpl__n { width: 26px; height: 26px; } }
       @media (prefers-reduced-motion: reduce) { .x-lu { transition: none; } }
       .x-ev { list-style: none; margin: 0; padding: 0; position: relative; }
       .x-ev::before { content: ""; position: absolute; inset: 0 50%; border-inline-start: 1px solid var(--x-rule); }
@@ -10488,7 +10488,7 @@
     if (rows.length) html += '<div class="x-pitch" role="img" aria-label="' + esc("ترکیب اصلی " + (T[s].name || "") + ": " + rows.slice().reverse().map(function (r) { return r.map(function (p) { return p.name || ""; }).join("، "); }).join(" — ")) + '">' + PITCH +
       '<div class="x-pitch__rows">' + rows.map(function (r) {
         return '<div class="x-pitch__row">' + r.map(function (p) {
-          return '<div class="x-pl" title="' + esc(p.name || "") + '"><span class="x-pl__n">' + luNum(p.num, en) + (p.out ? '<i aria-hidden="true">↓</i>' : "") + '</span><span class="x-pl__nm" dir="auto">' + esc(luShort(p.name, en)) + "</span></div>";
+          return '<div class="x-lpl" title="' + esc(p.name || "") + '"><span class="x-lpl__n">' + luNum(p.num, en) + (p.out ? '<i aria-hidden="true">↓</i>' : "") + '</span><span class="x-lpl__nm" dir="auto">' + esc(luShort(p.name, en)) + "</span></div>";
         }).join("") + "</div>";
       }).join("") + "</div></div>";
     var subs = (x.subs || []).filter(Boolean);
