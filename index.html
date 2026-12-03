@@ -741,10 +741,16 @@
       .x-offline { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 1px 10px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-paper-2); color: var(--x-ink-2); font-size: 12px; line-height: 1.9; }
       .x-offline::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .6; }
       .x-offline[hidden] { display: none; }
-      /* offline: the header extending down with a curved bottom */
-      .x-strip { position: absolute; top: 100%; left: 0; right: 0; z-index: -1; box-sizing: border-box; padding: 6px 12px 8px; display: flex; align-items: center; gap: 12px; background: rgba(var(--x-fog), .82); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border: 1px solid var(--x-rule); border-top: 0; border-radius: 0 0 20px 20px; box-shadow: 0 6px 16px rgba(0,0,0,.08); color: var(--x-ink); font-family: var(--x-font); outline: none; transition: background-color .4s, border-color .4s; }
-      .x-hdr:has(.x-strip:not([hidden])) { border-bottom-color: transparent; }
+      /* offline: a frosted card 10px under the header, with a notch pointing at the download icon */
+      .x-strip { --x-nx: 50%; position: fixed; top: calc(var(--x-hdr) + 10px); left: 12px; right: 12px; z-index: 49; box-sizing: border-box; padding: 8px 14px; display: flex; align-items: center; gap: 12px; background: rgba(var(--x-fog), .82); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border: 0; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.12); color: var(--x-ink); font-family: var(--x-font); outline: none; transform-origin: var(--x-nx) -8px; transition: background-color .4s; }
       .x-strip[hidden] { display: none; }
+      /* the notch's fill: a triangle standing on the card's top edge, same surface */
+      .x-strip::before { content: ""; position: absolute; bottom: 100%; left: calc(var(--x-nx) - 7px); width: 14px; height: 8px; background: rgba(var(--x-fog), .82); clip-path: polygon(50% 0, 100% 100%, 0 100%); pointer-events: none; transition: background-color .4s; }
+      /* one hairline around card and notch together, so there is no seam */
+      .x-strip__edge { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+      .x-strip__edge path { fill: none; stroke: var(--x-rule); stroke-width: 1; stroke-linejoin: round; transition: stroke .4s; }
+      .x-hdr__in .x-off[aria-expanded="true"] { color: var(--x-accent); }
+      .x-hdr__in .x-off[aria-expanded="true"]::before { border-color: var(--x-accent); box-shadow: 0 0 0 3px var(--x-accent-soft); }
       /* 44px tap area (reaching into the bar's padding), 30px pill drawn inside it */
       .x-strip__go { box-sizing: border-box; flex: none; height: 44px; margin-block: -6px; min-width: 64px; padding: 0 14px; border: solid transparent; border-width: 7px 0; border-radius: 999px; background-color: var(--x-accent); background-clip: padding-box; color: var(--x-paper); font: 600 13px/1 var(--x-font); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .25s, color .25s; }
       .x-strip__go.is-stop { background-color: var(--x-paper-2); color: var(--x-ink); }
@@ -816,12 +822,13 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
           </button>
         </div>
-        <div class="x-strip" id="x-offpop" role="region" aria-label="ذخیره‌ی آفلاین عکس‌ها" tabindex="-1" lang="fa" dir="rtl" hidden>
-          <button class="x-strip__go" id="x-off-go" type="button">دانلود</button>
-          <div class="x-strip__bar" id="x-off-bar" role="progressbar" aria-label="حجم دانلودشده" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
-          <span class="x-strip__size" id="x-off-size" dir="ltr" lang="en" aria-live="polite"></span>
-        </div>
       </header>
+      <div class="x-strip" id="x-offpop" role="region" aria-label="ذخیره‌ی آفلاین عکس‌ها" tabindex="-1" lang="fa" dir="rtl" hidden>
+        <svg class="x-strip__edge" aria-hidden="true"><path id="x-off-edge" d=""/></svg>
+        <button class="x-strip__go" id="x-off-go" type="button">دانلود</button>
+        <div class="x-strip__bar" id="x-off-bar" role="progressbar" aria-label="حجم دانلودشده" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="x-strip__size" id="x-off-size" dir="ltr" lang="en" aria-live="polite"></span>
+      </div>
 
       <section class="x-hero" aria-label="معرفی">
         <img class="x-hero__img" id="x-hero-img" src="hero-mist.jpg" alt="تپه‌های آرام در مه صبحگاهی" />
@@ -10621,9 +10628,29 @@
     if (oRun) { oRun.then = go; offStop(); } else go();
   }
 
-  /* the bar: slides down from behind the header with a fade; the clip hides the part still under the header */
-  var SHUT = { opacity: 0, transform: "translateY(-100%)", clipPath: "inset(100% -24px -24px -24px)" },
-    OPEN = { opacity: 1, transform: "translateY(0)", clipPath: "inset(0px -24px -24px -24px)" };
+  /* the bar: a card 10px under the header; its notch sits under the icon's center, measured in physical px (RTL safe) */
+  var SHUT = { opacity: 0, transform: "translateY(-6px)" },
+    OPEN = { opacity: 1, transform: "translateY(0)" };
+  var oEdge = $("x-off-edge");
+  function placeOff() {
+    if (oPanel.hidden) return;
+    /* layout bottom, not the rect: the header may still be sliding back in */
+    oPanel.style.top = Math.round(oHdr.offsetTop + oHdr.offsetHeight + 10) + "px";
+    var pr = oPanel.getBoundingClientRect(), ir = oBtn.getBoundingClientRect();
+    var w = oPanel.offsetWidth, h = oPanel.offsetHeight, R = 18, HW = 7, NH = 8;
+    var nx = Math.round(ir.left + ir.width / 2 - pr.left);
+    nx = Math.max(R + HW, Math.min(w - R - HW, nx));
+    oPanel.style.setProperty("--x-nx", nx + "px");
+    var a = 0.5, b = w - 0.5, c = 0.5, d = h - 0.5, r = R - 0.5;
+    oEdge.setAttribute("d",
+      "M" + a + " " + (c + r) + "A" + r + " " + r + " 0 0 1 " + (a + r) + " " + c +
+      "L" + (nx - HW) + " " + c + "L" + nx + " " + (c - NH) + "L" + (nx + HW) + " " + c +
+      "L" + (b - r) + " " + c + "A" + r + " " + r + " 0 0 1 " + b + " " + (c + r) +
+      "L" + b + " " + (d - r) + "A" + r + " " + r + " 0 0 1 " + (b - r) + " " + d +
+      "L" + (a + r) + " " + d + "A" + r + " " + r + " 0 0 1 " + a + " " + (d - r) + "Z");
+  }
+  window.addEventListener("resize", function () { if (oOpen) placeOff(); });
+  if (window.ResizeObserver) new ResizeObserver(function () { if (oOpen) placeOff(); }).observe(oPanel);
   function stopOffAnims() { if (oPanel.getAnimations) oPanel.getAnimations().forEach(function (a) { a.cancel(); }); }
   function openOff() {
     if (oOpen) return;
@@ -10631,11 +10658,12 @@
     root.classList.remove("x-hdr-hidden");
     offRender();
     oPanel.hidden = false; oOpen = true;
+    placeOff();
     oBtn.setAttribute("aria-expanded", "true");
     oPanel.focus({ preventScroll: true });
     if (!oRun) loadSaved().then(offAfter);
     if (!oPanel.animate) return;
-    oPanel.animate(reduce ? [{ opacity: 0 }, { opacity: 1 }] : [SHUT, OPEN], { duration: reduce ? 120 : 200, easing: EASE });
+    oPanel.animate(reduce ? [{ opacity: 0 }, { opacity: 1 }] : [SHUT, OPEN], { duration: reduce ? 120 : 180, easing: EASE });
   }
   function closeOff(fromPop) {
     if (!oOpen) return; oOpen = false;
@@ -10647,7 +10675,7 @@
       if (inside && fromPop !== true) oBtn.focus({ preventScroll: true });
     }
     if (!oPanel.animate) return fin();
-    var an = oPanel.animate(reduce ? [{ opacity: 1 }, { opacity: 0 }] : [OPEN, SHUT], { duration: reduce ? 120 : 200, easing: EASE, fill: "forwards" });
+    var an = oPanel.animate(reduce ? [{ opacity: 1 }, { opacity: 0 }] : [OPEN, SHUT], { duration: reduce ? 120 : 180, easing: EASE, fill: "forwards" });
     an.onfinish = fin;
   }
   oBtn.setAttribute("aria-expanded", "false");
