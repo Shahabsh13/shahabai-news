@@ -741,20 +741,25 @@
       .x-offline { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 1px 10px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-paper-2); color: var(--x-ink-2); font-size: 12px; line-height: 1.9; }
       .x-offline::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .6; }
       .x-offline[hidden] { display: none; }
-      .x-offs__line { font-size: 14px; color: var(--x-ink-2); margin: -4px 0 14px; }
-      .x-offs__figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-      .x-offs__figs > div { padding: 10px 12px; border-radius: 16px; border: 1px solid var(--x-rule); background: var(--x-card); }
-      .x-offs__figs small { display: block; font-size: 12px; color: var(--x-ink-2); }
-      .x-offs__figs b { display: block; font-size: 16px; font-weight: 700; line-height: 1.6; white-space: nowrap; }
-      .x-offs__figs span { display: block; font-size: 12px; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-      .x-offs__bar { height: 3px; border-radius: 3px; background: var(--x-paper-2); overflow: hidden; margin-top: 14px; }
-      .x-offs__bar[hidden] { display: none; }
-      .x-offs__bar i { display: block; height: 100%; width: 0; background: var(--x-accent); transition: width .3s var(--x-ease); }
-      .x-offs__note { font-size: 13px; color: var(--x-ink-2); margin-top: 10px; }
-      .x-offs__note[hidden] { display: none; }
-      .x-offs__go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: 16px; border: 1px solid var(--x-accent); border-radius: 999px; background: var(--x-accent); color: var(--x-paper); font: 700 15px var(--x-font); cursor: pointer; transition: background-color .25s, color .25s; }
-      .x-offs__go.is-stop { background: transparent; color: var(--x-ink); border-color: var(--x-rule); }
-      .x-offs__go:disabled { background: var(--x-accent-soft); border-color: var(--x-accent-soft); color: var(--x-accent); cursor: default; }
+      /* offline: dropdown popover under the download icon */
+      .x-pop { position: absolute; top: 0; left: 0; z-index: 60; box-sizing: border-box; width: min(260px, calc(100vw - 24px)); padding: 12px 14px 2px; background: var(--x-card); color: var(--x-ink); border: 1px solid var(--x-rule); border-radius: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 14px 36px -14px rgba(0,0,0,.28); font-family: var(--x-font); text-align: start; outline: none; }
+      .x-pop[hidden] { display: none; }
+      .x-pop::before { content: ""; position: absolute; top: -6px; left: var(--x-arrow, 50%); width: 10px; height: 10px; margin-left: -6px; background: var(--x-card); border-top: 1px solid var(--x-rule); border-left: 1px solid var(--x-rule); border-top-left-radius: 3px; transform: rotate(45deg); }
+      .x-pop__t { margin: 0 0 10px; font-size: 13px; font-weight: 600; line-height: 1.5; }
+      .x-pop__bar { height: 6px; border-radius: 6px; background: var(--x-rule); overflow: hidden; }
+      .x-pop__bar i { display: block; height: 100%; width: 0; border-radius: 6px; background: var(--x-accent); transition: width .3s var(--x-ease); }
+      .x-pop__nums { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; font-size: 12px; line-height: 1.6; color: var(--x-ink-2); white-space: nowrap; }
+      .x-pop__nums span:first-child { color: var(--x-ink); font-weight: 500; }
+      /* 44px tap area, 36px pill drawn inside it */
+      .x-pop__go { display: flex; align-items: center; justify-content: center; width: 100%; height: 44px; margin-top: 8px; padding: 4px 0; border: 0; border-radius: 999px; background-color: var(--x-accent); background-clip: content-box; color: var(--x-paper); font: 600 13px var(--x-font); cursor: pointer; transition: background-color .25s, color .25s; }
+      .x-pop__go.is-stop { background-color: var(--x-paper-2); color: var(--x-ink); }
+      .x-pop__go:disabled { background-color: var(--x-accent-soft); color: var(--x-accent); cursor: default; }
+      .x-pop__go:focus-visible { outline: 2px solid var(--x-accent); outline-offset: -1px; }
+      .x-pop__note { margin: 6px 0 0; font-size: 12px; line-height: 1.5; color: var(--x-ink-2); }
+      .x-pop__note[hidden] { display: none; }
+      .x-pop__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 2px; }
+      .x-pop__foot span { flex: 1; min-width: 0; font-size: 12px; line-height: 1.5; color: var(--x-ink-2); }
+      .x-pop__foot .x-linkbtn { flex: none; min-height: 44px; min-width: 44px; padding: 0 2px; font-size: 12px; font-weight: 500; color: var(--x-ink-2); }
       /* header icon buttons: one look for all — 44px tap area, 40px hairline circle inside it, 20px icon, no fill */
       .x-hdr__in { flex-wrap: nowrap; }
       .x-hdr__in .x-logo { min-width: 0; overflow: hidden; }
@@ -798,7 +803,7 @@
           <button class="x-icon x-refresh" id="x-refresh" type="button" aria-label="به‌روزرسانی" title="به‌روزرسانی">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
           </button>
-          <button class="x-icon x-off" id="x-off" type="button" aria-label="ذخیره‌ی آفلاین" title="ذخیره‌ی آفلاین" aria-haspopup="dialog" aria-controls="x-offsheet" data-st="none">
+          <button class="x-icon x-off" id="x-off" type="button" aria-label="ذخیره‌ی آفلاین" title="ذخیره‌ی آفلاین" aria-haspopup="dialog" aria-controls="x-offpop" data-st="none">
             <svg class="x-off__get" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
             <svg class="x-off__ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7.5 9.5 3 3 6-6"/></svg>
             <svg class="x-off__ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" pathLength="100"/></svg>
@@ -811,6 +816,15 @@
           <button class="x-icon x-menu-btn" id="x-menu-btn" type="button" aria-label="آرشیو" aria-expanded="false" aria-controls="x-archive">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
           </button>
+        </div>
+        <div class="x-pop" id="x-offpop" role="dialog" aria-labelledby="x-off-title" tabindex="-1" lang="fa" dir="rtl" hidden>
+          <p class="x-pop__t" id="x-off-title">عکس‌های ۲۴ ساعت اخیر</p>
+          <div class="x-pop__bar" id="x-off-bar" role="progressbar" aria-label="حجم دانلودشده" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+          <p class="x-pop__nums" aria-live="polite"><span id="x-off-got"></span><span id="x-off-all"></span></p>
+          <button class="x-pop__go" id="x-off-go" type="button">دانلود</button>
+          <p class="x-pop__note" id="x-off-fail" hidden></p>
+          <p class="x-pop__note" id="x-off-save" hidden>صرفه‌جویی داده روشنه</p>
+          <div class="x-pop__foot"><span>متن، جدول و فانتزی خودکار ذخیره می‌شن</span><button class="x-linkbtn" id="x-off-clear" type="button">پاک کردن</button></div>
         </div>
       </header>
 
@@ -978,20 +992,6 @@
         <h2 id="x-cats-title">دسته‌ها</h2>
         <div class="x-cgrid" id="x-cats-grid"></div>
         <div class="x-sheet__foot"><button class="x-linkbtn" type="button" data-cats-edit>ویرایش دسته‌ها</button></div>
-      </div>
-    </div>
-    <div class="x-sheet" id="x-offsheet" hidden>
-      <div class="x-sheet__bg" data-oclose></div>
-      <div class="x-sheet__panel" data-lenis-prevent data-lenis-prevent-touch data-lenis-prevent-wheel role="dialog" aria-modal="true" aria-labelledby="x-off-title" tabindex="-1" lang="fa" dir="rtl">
-        <div class="x-sheet__grab" aria-hidden="true"></div>
-        <h2 id="x-off-title">ذخیره‌ی آفلاین</h2>
-        <p class="x-offs__line">متن خبرها، نتایج، جدول لیگ‌ها، فانتزی و قیمت‌ها هر بار که آنلاین باز کنی خودکار ذخیره می‌شن؛ این دکمه فقط برای عکس‌هاست.</p>
-        <div class="x-offs__figs" id="x-off-figs" aria-live="polite"></div>
-        <div class="x-offs__bar" id="x-off-bar" role="progressbar" aria-label="پیشرفت دانلود" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><i></i></div>
-        <p class="x-offs__note" id="x-off-fail" hidden></p>
-        <p class="x-offs__note" id="x-off-save" hidden>صرفه‌جویی داده روشنه</p>
-        <button class="x-offs__go" id="x-off-go" type="button">شروع دانلود</button>
-        <div class="x-sheet__foot"><button class="x-linkbtn" id="x-off-clear" type="button">پاک کردن عکس‌های ذخیره‌شده</button></div>
       </div>
     </div>
     <div class="x-modal" id="x-modal" hidden>
@@ -8606,7 +8606,8 @@
   function dropLayer(n) { try { if (history.state && history.state.xLayer === n) { ignorePop++; history.back(); } } catch (e) {} }
   window.addEventListener("popstate", function () {
     if (ignorePop) { ignorePop--; if (!ignorePop && afterPop) { var ap = afterPop; afterPop = null; ap(); } return; }
-    if (oOpen) closeOff(true); else if (fpOpen) closeFp(true); else if (iOpen) closeInfo(true); else if (pOpen) closePrefs(true); else if (cOpen) closeCats(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
+    if (oOpen) closeOff(true);
+    if (fpOpen) closeFp(true); else if (iOpen) closeInfo(true); else if (pOpen) closePrefs(true); else if (cOpen) closeCats(true); else if (mOpen) closeModal(true); else if (aOpen) closeArchive(true);
     else setTab(location.hash === "#results" ? "results" : "news", { pop: true });
   });
   function lockScroll() { root.style.overflow = "hidden"; doc.body.style.overflow = "hidden"; if (window.lenis && window.lenis.stop) window.lenis.stop(); }
@@ -8617,7 +8618,7 @@
   function onScroll() {
     var y = window.pageYOffset, max = doc.documentElement.scrollHeight - window.innerHeight;
     bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
-    if (y > 160 && y > lastY + 4 && !aOpen) root.classList.add("x-hdr-hidden");
+    if (y > 160 && y > lastY + 4 && !aOpen && !oOpen) root.classList.add("x-hdr-hidden");
     else if (y < lastY - 4 || y < 160) root.classList.remove("x-hdr-hidden");
     if (!reduce && y < window.innerHeight * 1.2) { var tf = "translate3d(0," + (y * 0.25).toFixed(1) + "px,0) scale(1.02)"; for (var hi = 0; hi < heroImgs.length; hi++) heroImgs[hi].style.transform = tf; }
     lastY = y; ticking = false;
@@ -9363,9 +9364,9 @@
   mPanel.addEventListener("touchend", swEnd, { passive: true });
   mPanel.addEventListener("touchcancel", swEnd, { passive: true });
   doc.addEventListener("keydown", function (e) {
-    var box = oOpen ? oPanel : fpOpen ? fpCard : iOpen ? iPanel : pOpen ? prPanel : cOpen ? csPanel : mOpen ? mPanel : aOpen ? arch : null;
+    var box = fpOpen ? fpCard : iOpen ? iPanel : pOpen ? prPanel : cOpen ? csPanel : mOpen ? mPanel : aOpen ? arch : null;
     if (!box) return;
-    if (e.key === "Escape") { e.preventDefault(); if (oOpen) closeOff(); else if (fpOpen) closeFp(); else if (iOpen) closeInfo(); else if (pOpen) closePrefs(); else if (cOpen) closeCats(); else if (mOpen) closeModal(); else closeArchive(); }
+    if (e.key === "Escape") { e.preventDefault(); if (fpOpen) closeFp(); else if (iOpen) closeInfo(); else if (pOpen) closePrefs(); else if (cOpen) closeCats(); else if (mOpen) closeModal(); else closeArchive(); }
     else if (e.key === "Tab") {
       var f = [].slice.call(box.querySelectorAll("button, a[href]")); if (!f.length) return;
       if (e.shiftKey && (doc.activeElement === f[0] || doc.activeElement === box)) { e.preventDefault(); f[f.length - 1].focus(); }
@@ -10492,8 +10493,8 @@
 
   /* ---------- offline: images of the last 24 hours, saved by hand into "shahab-img" ---------- */
   var IMG_CACHE = "shahab-img", SIZE_KEY = "offlineImgSizes", DAY_MS = 864e5, EST_DEFAULT = 75 * 1024;
-  var oBtn = $("x-off"), oSheet = $("x-offsheet"), oPanel = oSheet.querySelector(".x-sheet__panel"), oBg = oSheet.querySelector(".x-sheet__bg");
-  var oOpen = false, oScrollY = 0, oSaved = {}, oRun = null, oFailed = 0;
+  var oBtn = $("x-off"), oPanel = $("x-offpop"), oHdr = doc.querySelector(".x-hdr");
+  var oOpen = false, oSaved = {}, oRun = null, oFailed = 0;
   var NOT_HERE = "فقط روی سایت اصلی کار می‌کنه";
   function canImg() { return LIVE_OK && !!window.caches; }
   function sizes() { try { var m = JSON.parse(localStorage.getItem(SIZE_KEY) || "{}"); return m && typeof m === "object" ? m : {}; } catch (e) { return {}; } }
@@ -10520,29 +10521,29 @@
     return { all: t.length, n: n, nb: nb, left: left, lb: left.length * avg, avg: avg };
   }
   function mb(b) { return num(b / 1048576, 1) + " مگ"; }
-  function figHTML(label, n, size) { return "<div><small>" + label + "</small><b>" + fa(n) + " عکس</b><span>" + size + "</span></div>"; }
   function offDot() {
     if (oRun) return;
     var s = offStats();
     oBtn.dataset.st = !s.all ? "none" : s.left.length ? "todo" : "done";
   }
   function offRender() {
-    var s = offStats(), est = s.left.length ? "حدود " : "";
-    $("x-off-figs").innerHTML = figHTML("کل", s.all, est + mb(s.nb + s.lb)) + figHTML("دانلود شده", s.n, mb(s.nb)) + figHTML("مونده", s.left.length, est + mb(s.lb));
+    var s = offStats(), tot = s.nb + s.lb, pct = tot ? Math.min(100, s.nb / tot * 100) : 0;
+    $("x-off-got").textContent = mb(s.nb) + " · " + fa(s.n) + " عکس";
+    $("x-off-all").textContent = (s.left.length ? "حدود " : "") + mb(tot) + " · " + fa(s.all) + " عکس";
+    var bar = $("x-off-bar");
+    bar.querySelector("i").style.width = pct + "%"; bar.setAttribute("aria-valuenow", String(Math.round(pct)));
     var go = $("x-off-go");
     go.classList.toggle("is-stop", !!oRun);
     if (oRun) { go.disabled = !!oRun.stop; go.textContent = "توقف"; }
     else if (!s.all) { go.disabled = true; go.textContent = "عکس تازه‌ای نیست"; }
     else if (!s.left.length) { go.disabled = true; go.textContent = "همه ذخیره شد ✓"; }
-    else { go.disabled = false; go.textContent = s.n ? "دانلود " + fa(s.left.length) + " عکس جدید" : "شروع دانلود"; }
+    else { go.disabled = false; go.textContent = "دانلود"; }
     var f = $("x-off-fail"); f.hidden = !oFailed; if (oFailed) f.textContent = fa(oFailed) + " عکس دانلود نشد";
     var c = navigator.connection; $("x-off-save").hidden = !(c && c.saveData);
   }
   function offProgress(pct) {
     pct = Math.max(0, Math.min(100, pct || 0));
     oBtn.querySelector(".x-off__ring circle").style.strokeDashoffset = String(100 - pct);
-    var bar = $("x-off-bar");
-    bar.hidden = !oRun; bar.querySelector("i").style.width = pct + "%"; bar.setAttribute("aria-valuenow", String(Math.round(pct)));
   }
   function offTick(run) {
     var est = run.done ? run.doneB / run.done : run.avg;
@@ -10627,67 +10628,53 @@
     if (oRun) { oRun.then = go; offStop(); } else go();
   }
 
-  /* the sheet: same look and motion as the categories sheet */
+  /* the popover: drops down under the header icon, arrow on the icon, clamped inside the screen */
+  function placeOff() {
+    var hr = oHdr.getBoundingClientRect(), br = oBtn.getBoundingClientRect();
+    var vw = doc.documentElement.clientWidth || window.innerWidth, w = oPanel.offsetWidth;
+    var cx = br.left + br.width / 2, left = Math.max(12, Math.min(vw - 12 - w, cx - w / 2));
+    oPanel.style.left = (left - hr.left) + "px";
+    oPanel.style.top = (br.bottom - hr.top + 6) + "px";
+    oPanel.style.setProperty("--x-arrow", Math.max(18, Math.min(w - 18, cx - left)) + "px");
+  }
+  function stopOffAnims() { if (oPanel.getAnimations) oPanel.getAnimations().forEach(function (a) { a.cancel(); }); }
   function openOff() {
     if (oOpen) return;
-    oScrollY = window.scrollY;
-    lockScroll();
+    stopOffAnims();
+    root.classList.remove("x-hdr-hidden");
     offRender();
-    oSheet.hidden = false; oOpen = true; oPanel.scrollTop = 0; oPanel.style.transform = ""; oPanel.style.transition = "";
+    oPanel.hidden = false; oOpen = true;
+    placeOff();
     oBtn.setAttribute("aria-expanded", "true");
-    pushLayer("off");
     oPanel.focus({ preventScroll: true });
     if (!oRun) loadSaved().then(offAfter);
     if (!oPanel.animate) return;
-    oBg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: reduce ? 160 : 320, easing: EASE });
-    if (reduce) oPanel.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160 });
-    else oPanel.animate([{ transform: "translateY(100%)" }, { transform: "none" }], { duration: 380, easing: EASE });
+    oPanel.animate(reduce ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: reduce ? 120 : 200, easing: EASE });
   }
   function closeOff(fromPop) {
     if (!oOpen) return; oOpen = false;
-    if (fromPop !== true) dropLayer("off");
     oBtn.setAttribute("aria-expanded", "false");
-    var from = oPanel.style.transform || "translateY(0px)";
+    var inside = oPanel.contains(doc.activeElement);
     function fin() {
-      [oPanel, oBg].forEach(function (el) { if (el.getAnimations) el.getAnimations().forEach(function (a) { a.cancel(); }); });
-      oSheet.hidden = true; oPanel.style.transform = ""; oPanel.style.transition = "";
-      if (!aOpen && !mOpen && !pOpen && !cOpen && !iOpen) unlockScroll();
-      if (Math.abs(window.scrollY - oScrollY) > 2) window.scrollTo(0, oScrollY);
-      oBtn.focus({ preventScroll: true });
+      stopOffAnims();
+      if (!oOpen) oPanel.hidden = true;
+      if (inside && fromPop !== true) oBtn.focus({ preventScroll: true });
     }
     if (!oPanel.animate) return fin();
-    var d = reduce ? 160 : 280;
-    oBg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, fill: "forwards" });
-    var an = reduce ? oPanel.animate([{ opacity: 1 }, { opacity: 0 }], { duration: d, fill: "forwards" })
-      : oPanel.animate([{ transform: from }, { transform: "translateY(100%)" }], { duration: d, easing: EASE, fill: "forwards" });
+    var an = oPanel.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: reduce ? "none" : "translateY(-4px)" }], { duration: 140, easing: EASE, fill: "forwards" });
     an.onfinish = fin;
   }
   oBtn.setAttribute("aria-expanded", "false");
   oBtn.addEventListener("click", function () { if (oOpen) closeOff(); else openOff(); });
-  oSheet.addEventListener("click", function (e) { if (e.target.closest("[data-oclose]")) closeOff(); });
+  doc.addEventListener("pointerdown", function (e) {
+    if (oOpen && !oPanel.contains(e.target) && !oBtn.contains(e.target)) closeOff();
+  }, true);
+  doc.addEventListener("keydown", function (e) {
+    if (oOpen && e.key === "Escape") { e.preventDefault(); closeOff(); oBtn.focus({ preventScroll: true }); }
+  });
+  window.addEventListener("resize", function () { if (oOpen) placeOff(); });
   $("x-off-go").addEventListener("click", function () { if (oRun) offStop(); else offStart(); });
   $("x-off-clear").addEventListener("click", offClear);
-  /* swipe the sheet down to close it */
-  var oY0 = null, oDy = 0, oT0 = 0;
-  oPanel.addEventListener("touchstart", function (e) {
-    if (oPanel.scrollTop > 0 || e.touches.length !== 1) { oY0 = null; return; }
-    oY0 = e.touches[0].clientY; oDy = 0; oT0 = Date.now(); oPanel.style.transition = "none";
-  }, { passive: true });
-  oPanel.addEventListener("touchmove", function (e) {
-    if (oY0 == null) return;
-    oDy = e.touches[0].clientY - oY0;
-    if (oDy <= 0 || oPanel.scrollTop > 0) { oPanel.style.transform = ""; if (oDy < 0) oY0 = null; return; }
-    if (e.cancelable) e.preventDefault();
-    oPanel.style.transform = "translateY(" + oDy + "px)";
-  }, { passive: false });
-  function oEnd() {
-    if (oY0 == null) return;
-    oY0 = null;
-    if (oDy > 90 || (oDy > 40 && oDy / Math.max(1, Date.now() - oT0) > 0.5)) { closeOff(); return; }
-    oPanel.style.transition = "transform .25s " + EASE; oPanel.style.transform = "";
-  }
-  oPanel.addEventListener("touchend", oEnd, { passive: true });
-  oPanel.addEventListener("touchcancel", oEnd, { passive: true });
 
   /* ---------- boot: cached copies first (live site only), then the network ---------- */
   if (LIVE_OK && window.caches && window.Promise) {
