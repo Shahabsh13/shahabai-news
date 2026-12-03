@@ -227,7 +227,23 @@
       .x-seg.x-mlang { margin: 0 0 14px; }
       .x-seg.x-mlang button { min-width: 64px; padding: 0 16px; font-size: 13px; }
       .x-seg.x-mlang button[lang="en"], .x-langsw [lang="en"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-      .x-ml { transition: opacity .14s ease; }
+      /* iOS-style segmented control for the article language switch */
+      :root { --x-seg-track: rgba(118,118,128,.12); --x-seg-thumb: #fff; }
+      :root[data-theme="dark"] { --x-seg-track: rgba(118,118,128,.24); --x-seg-thumb: #636366; }
+      .x-seg-ctl { position: relative; isolation: isolate; display: inline-grid; grid-template-columns: 1fr 1fr; width: 150px; height: 32px; padding: 2px; margin: 0 0 14px; box-sizing: border-box; border: 0; border-radius: 9px; background: var(--x-seg-track); vertical-align: top; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+      .x-seg-thumb { --x-seg-tx: 0%; --x-seg-s: 1; position: absolute; top: 2px; bottom: 2px; inset-inline-start: 2px; width: calc(50% - 2px); border-radius: 7px; background: var(--x-seg-thumb); box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 3px 1px rgba(0,0,0,.04); z-index: -1; transform: translateX(var(--x-seg-tx)) scale(var(--x-seg-s)); transition: transform 300ms cubic-bezier(.32,.72,0,1); will-change: transform; pointer-events: none; }
+      .x-seg-ctl[data-on="en"] .x-seg-thumb { --x-seg-tx: -100%; }
+      [dir="ltr"] .x-seg-ctl[data-on="en"] .x-seg-thumb { --x-seg-tx: 100%; }
+      .x-seg-ctl.is-press .x-seg-thumb { --x-seg-s: .96; }
+      .x-seg-btn { position: relative; display: flex; align-items: center; justify-content: center; min-width: 0; height: 28px; padding: 0 8px; margin: 0; border: 0; border-radius: 7px; background: transparent; color: var(--x-ink-2); font: 500 13px/1 var(--x-font); cursor: pointer; white-space: nowrap; transition: color 200ms ease; }
+      .x-seg-btn::after { content: ""; position: absolute; inset: -8px 0; }
+      .x-seg-btn[lang="en"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .x-seg-btn[aria-pressed="true"] { font-weight: 600; color: var(--x-ink); }
+      .x-seg-btn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 1px; }
+      .x-modal__close.x-icon, .x-modal__close.x-icon:hover { width: 30px; height: 30px; margin-top: 1px; padding: 0; border: 0; border-radius: 50%; background: linear-gradient(var(--x-seg-track), var(--x-seg-track)), var(--x-card); color: var(--x-ink-2); font-size: 14px; line-height: 1; position: sticky; }
+      .x-modal__close.x-icon::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; }
+      @media (prefers-reduced-motion: reduce) { .x-seg-thumb, .x-seg-btn { transition: none; } }
+      .x-ml { transition: opacity .15s ease; }
       .x-ml.is-fading { opacity: 0; }
       .x-ml[lang="en"] { text-align: left; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
       h2.x-ml[lang="en"] { line-height: 1.4; }
@@ -9369,13 +9385,18 @@
       if (en) { el.setAttribute("dir", "ltr"); el.setAttribute("lang", "en"); }
       else { el.setAttribute("dir", "auto"); if (x.en) el.setAttribute("lang", "en"); else el.removeAttribute("lang"); }
     });
-    [].forEach.call(mBody.querySelectorAll(".x-mlang button"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === (en ? "en" : "fa"))); });
+    setSegOn(en ? "en" : "fa");
+  }
+  function setSegOn(l) {
+    var c = mBody.querySelector(".x-mlang"); if (!c) return;
+    c.setAttribute("data-on", l);
+    [].forEach.call(c.querySelectorAll("button[data-lang]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === l)); });
   }
   function openModal(x, from) {
     mLast = from || doc.activeElement;
     var lang = x.foreign ? newsLang : "fa";
     mBody.innerHTML =
-      (x.foreign ? '<div class="x-seg x-mlang" role="group" aria-label="زبان خبر"><button type="button" data-lang="fa" aria-pressed="true">فارسی</button><button type="button" data-lang="en" lang="en" aria-pressed="false">English</button></div>' : "") +
+      (x.foreign ? '<div class="x-seg-ctl x-mlang" role="group" aria-label="زبان خبر" data-on="fa"><span class="x-seg-thumb" aria-hidden="true"></span><button class="x-seg-btn" type="button" data-lang="fa" aria-pressed="true">فارسی</button><button class="x-seg-btn" type="button" data-lang="en" lang="en" aria-pressed="false">English</button></div>' : "") +
       (x.img ? '<img class="x-modal__img" alt="" decoding="async" src="' + esc(bigImg(x.img)) + '">' : "") +
       '<div><span class="x-tag">' + esc(x.cat) + "</span></div>" +
       '<h2 id="x-modal-title" class="x-ml" dir="auto"' + (x.en ? ' lang="en"' : "") + ">" + esc(x.title) + "</h2>" +
@@ -9393,14 +9414,24 @@
         var l = b.dataset.lang; if (b.getAttribute("aria-pressed") === "true") return;
         var els = [].slice.call(mBody.querySelectorAll(".x-ml"));
         var cardsStale = l !== newsLang;
+        setSegOn(l);
         setNewsLang(l);
         clearTimeout(fadeT);
         if (reduce) applyModalLang(x, l);
         else {
           els.forEach(function (el) { el.classList.add("is-fading"); });
-          fadeT = setTimeout(function () { applyModalLang(x, l); els.forEach(function (el) { el.classList.remove("is-fading"); }); }, 140);
+          fadeT = setTimeout(function () { applyModalLang(x, l); els.forEach(function (el) { el.classList.remove("is-fading"); }); }, 150);
         }
         if (cardsStale) refreshNewsLang();
+      });
+      var segPressOff = function () { mlang.classList.remove("is-press"); };
+      mlang.addEventListener("pointerdown", function (e) { var b = e.target.closest("button[data-lang]"); if (b && b.getAttribute("aria-pressed") === "true") mlang.classList.add("is-press"); });
+      ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { mlang.addEventListener(t, segPressOff); });
+      mlang.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+        var bs = mlang.querySelectorAll("button[data-lang]"), cur = e.target.closest("button[data-lang]"); if (!cur) return;
+        var nx = cur === bs[0] ? bs[1] : bs[0];
+        e.preventDefault(); nx.focus(); nx.click();
       });
     }
     showModal();
