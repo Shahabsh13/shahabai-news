@@ -1,5 +1,5 @@
 // Shahab News service worker: shell stale-while-revalidate, data network-first with offline copy, news images from the offline image cache.
-const CACHE = 'shahab-news-v38';
+const CACHE = 'shahab-news-v39';
 const DATA = 'shahab-data';   // persistent: data/*.json + live prices
 const IMG = 'shahab-img';     // persistent: news images saved by the download button (page manages it)
 const KEEP = [CACHE, DATA, IMG];
