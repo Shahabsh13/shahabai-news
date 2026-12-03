@@ -3,8 +3,8 @@ name: Collect news feeds
 on:
   workflow_dispatch:
   schedule:
-    # Every 3 hours (cron is UTC).
-    - cron: '30 */3 * * *'
+    # Every hour at :17 (cron is UTC).
+    - cron: '17 * * * *'
 
 permissions:
   contents: write
