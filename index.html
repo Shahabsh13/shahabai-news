@@ -53,6 +53,14 @@
       .x-icon svg { width: 19px; height: 19px; }
       .x-moon { display: none; } :root[data-theme="dark"] .x-moon { display: block; } :root[data-theme="dark"] .x-sun { display: none; }
       .x-menu-btn { display: none; }
+      .x-bell[hidden] { display: none; }
+      .x-bell .x-bell__on { display: none; }
+      .x-bell[aria-pressed="true"] { color: var(--x-accent); border-color: var(--x-accent); background: var(--x-accent-soft); }
+      .x-bell[aria-pressed="true"] .x-bell__on { display: block; }
+      .x-bell[aria-pressed="true"] .x-bell__off { display: none; }
+      .x-bell[aria-busy="true"] { opacity: .55; pointer-events: none; }
+      .x-toast { position: fixed; z-index: 120; inset-inline: 0; bottom: 24px; margin: 0 auto; width: max-content; max-width: calc(100% - 32px); padding: 12px 18px; border-radius: 999px; background: var(--x-ink); color: var(--x-paper); font-size: 14px; font-weight: 500; text-align: center; box-shadow: var(--x-shadow); opacity: 0; transform: translateY(10px); transition: opacity .3s var(--x-ease), transform .3s var(--x-ease); pointer-events: none; }
+      .x-toast.is-on { opacity: 1; transform: none; }
 
       /* archive screen */
       .x-archive { position: fixed; inset: 0; z-index: 90; background: var(--x-paper); color: var(--x-ink); height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; outline: none; transform: translateX(100%); visibility: hidden; transition: transform .38s var(--x-ease), visibility 0s linear .38s; }
@@ -184,6 +192,8 @@
         .x-hdr__in .x-theme { margin-inline-start: auto; }
         .x-hdr__in .x-install:not([hidden]) { margin-inline-start: auto; }
         .x-hdr__in .x-install:not([hidden]) ~ .x-theme { margin-inline-start: 0; }
+        .x-hdr__in .x-bell:not([hidden]) { margin-inline-start: auto; }
+        .x-hdr__in .x-install:not([hidden]) ~ .x-bell, .x-hdr__in .x-bell:not([hidden]) ~ .x-theme { margin-inline-start: 0; }
         .x-lead { grid-template-columns: 1fr; }
         .x-lead__media { min-height: 0; aspect-ratio: 16 / 10; }
         .x-tools { flex-direction: column; align-items: stretch; }
@@ -642,6 +652,10 @@
             <a href="#x-archive">آرشیو ۵ روز</a>
           </nav>
           <button class="x-install" id="x-install" type="button" hidden>نصب روی گوشی</button>
+          <button class="x-icon x-bell" id="x-bell" type="button" aria-label="اعلان‌ها" aria-pressed="false" hidden>
+            <svg class="x-bell__off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>
+            <svg class="x-bell__on" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none"/></svg>
+          </button>
           <button class="x-icon x-theme" id="x-theme" type="button" aria-label="حالت تیره">
             <svg class="x-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
             <svg class="x-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -17363,6 +17377,7 @@
     memPrefs = prefs ? { order: prefs.order.slice(), hidden: prefs.hidden.slice() } : null;
     try { if (prefs) localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); else localStorage.removeItem(PREF_KEY); }
     catch (e) { /* storage unavailable: keep the choice in memory for this visit */ }
+    pushResync();
   }
   function isHidden(c) { return !!(prefs && prefs.hidden.indexOf(c) > -1); }
   /* saved order first, then default categories not in it, then categories only found in the data */
@@ -17374,6 +17389,84 @@
     (extra || []).forEach(add);
     return out;
   }
+
+  /* ---------- push notifications for new news ---------- */
+  var PUSH_API = "https://shahab-news-push.shahab-shahroodbari.workers.dev";
+  var VAPID = "BCWOwdSRp9OUibEFDdsiMeAqqeEUulb1ceQGqcbYc4Y0hs3wv0_XgJuK-0xgiD0F-PRgJQOtqwjl_vP76nKWswA";
+  var pushOK = "PushManager" in window && "serviceWorker" in navigator && "Notification" in window;
+  var pushOn = false, pushSentCats = null, toastT = 0;
+  function urlBase64ToUint8Array(s) {
+    var pad = "=".repeat((4 - (s.length % 4)) % 4), b = atob((s + pad).replace(/-/g, "+").replace(/_/g, "/")), out = new Uint8Array(b.length);
+    for (var i = 0; i < b.length; i++) out[i] = b.charCodeAt(i);
+    return out;
+  }
+  function activeCats() {
+    var data = (typeof ITEMS !== "undefined" && ITEMS) ? dataCats() : [];
+    return catOrder(data).filter(function (c) { return !isHidden(c); });
+  }
+  function postJSON(path, body) {
+    return fetch(PUSH_API + path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  }
+  function toast(msg) {
+    var t = $("x-toast");
+    if (!t) { t = doc.createElement("div"); t.id = "x-toast"; t.className = "x-toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); doc.body.appendChild(t); }
+    t.textContent = msg; void t.offsetWidth; t.classList.add("is-on");
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove("is-on"); }, 3200);
+  }
+  function setBell(on) {
+    pushOn = !!on;
+    var b = $("x-bell"); if (b) b.setAttribute("aria-pressed", String(pushOn));
+    try { if (pushOn) localStorage.setItem("pushOn", "1"); else localStorage.removeItem("pushOn"); } catch (e) {}
+  }
+  function pushResync() {
+    if (!pushOK || !pushOn) return;
+    var cats = activeCats(), key = JSON.stringify(cats);
+    if (key === pushSentCats) return;
+    navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); }).then(function (sub) {
+      if (!sub) return;
+      return postJSON("/subscribe", { sub: sub.toJSON(), cats: cats }).then(function () { pushSentCats = key; });
+    }).catch(function () {});
+  }
+  function pushEnable() {
+    return Promise.resolve(Notification.requestPermission()).then(function (perm) {
+      if (perm !== "granted") { toast("اجازه‌ی اعلان در تنظیمات مرورگر بسته است"); return; }
+      return navigator.serviceWorker.ready.then(function (reg) {
+        return reg.pushManager.getSubscription().then(function (old) {
+          return old || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlBase64ToUint8Array(VAPID) });
+        });
+      }).then(function (sub) {
+        var cats = activeCats();
+        return postJSON("/subscribe", { sub: sub.toJSON(), cats: cats }).then(function () {
+          pushSentCats = JSON.stringify(cats);
+          setBell(true);
+          toast("اعلان خبرهای دسته‌های فعالت روشن شد");
+          return postJSON("/test", { endpoint: sub.endpoint }).catch(function () {});
+        });
+      });
+    }).catch(function () { toast("روشن کردن اعلان‌ها ممکن نشد"); });
+  }
+  function pushDisable() {
+    return navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); }).then(function (sub) {
+      setBell(false); pushSentCats = null;
+      toast("اعلان‌ها خاموش شد");
+      if (!sub) return;
+      var ep = sub.endpoint;
+      return Promise.resolve(sub.unsubscribe()).catch(function () {}).then(function () { return postJSON("/unsubscribe", { endpoint: ep }); });
+    }).catch(function () {});
+  }
+  (function initBell() {
+    var b = $("x-bell"); if (!b) return;
+    if (!pushOK) { b.hidden = true; return; }
+    b.hidden = false;
+    try { if (localStorage.getItem("pushOn") === "1") b.setAttribute("aria-pressed", "true"); } catch (e) {}
+    navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); })
+      .then(function (sub) { setBell(!!sub); if (sub) pushSentCats = null; }).catch(function () {});
+    b.addEventListener("click", function () {
+      if (b.getAttribute("aria-busy") === "true") return;
+      b.setAttribute("aria-busy", "true");
+      (pushOn ? pushDisable() : pushEnable()).then(function () { b.removeAttribute("aria-busy"); }, function () { b.removeAttribute("aria-busy"); });
+    });
+  })();
 
   /* ---------- theme (memory, storage best effort) ---------- */
   var theme = "light";
@@ -17662,6 +17755,21 @@
     if (data.feed_errors && data.feed_errors.length) { var er = $("x-errors"); er.hidden = false; er.textContent = fa(data.feed_errors.length) + " منبع در آخرین به‌روزرسانی در دسترس نبود."; }
     initRead();
     buildDays(); buildChips(); render(true); updateReadAll();
+    openDeepLink();
+  }
+  /* ?n=<id> from a notification: open that item's detail, then drop the query */
+  function openDeepLink() {
+    var id = null;
+    try { id = new URLSearchParams(location.search).get("n"); } catch (e) { return; }
+    if (!id) return;
+    var x = ITEMS.filter(function (i) { return i.id === id; })[0];
+    try {
+      var p = new URLSearchParams(location.search); p.delete("n");
+      var qs = p.toString();
+      history.replaceState(history.state, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    } catch (e) {}
+    if (!x) return;
+    markRead(x.id); openModal(x, null);
   }
 
   function buildChips() {
