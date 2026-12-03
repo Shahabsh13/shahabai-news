@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T21:38:03.305731Z",
+ "generated_at": "2026-12-03T22:08:02.934594Z",
  "window": {
   "from": "2026-11-28T00:00:00Z",
-  "to": "2026-12-05T21:38:03.305731Z"
+  "to": "2026-12-05T22:08:02.934594Z"
  },
  "leagues": [
   {
@@ -9481,9 +9481,9 @@
      "id": "eng.1-401878749",
      "league": "eng.1",
      "date": "2026-12-03T20:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Tottenham Hotspur",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
@@ -9571,14 +9571,39 @@
        "team": "home",
        "player_in": "Andy Robertson",
        "player_out": "Destiny Udogie"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Dejan Kulusevski",
+       "player_out": "Omar Marmoush"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tom Cairney",
+       "player_out": "Ryan Sessegnon"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Bernd Leno"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1203/r1755265_1296x729_16-9.jpg",
+       "caption": "Pedro Porro woe"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878749",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 60616,
+     "headline": "Spurs held to draw by Fulham after goal controversially ruled out",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -9639,7 +9664,8 @@
          "name": "Omar Marmoush",
          "num": "22",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Pedro Porro",
@@ -9685,7 +9711,8 @@
          "name": "Dejan Kulusevski",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Kudus",
@@ -9759,7 +9786,8 @@
          "name": "Ryan Sessegnon",
          "num": "30",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Sander Berge",
@@ -9819,7 +9847,8 @@
          "name": "Tom Cairney",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Macauley Zepa",
@@ -54882,9 +54911,9 @@
      "id": "esp.copa_del_rey-401936418",
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Amorebieta",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12587.png",
@@ -54996,6 +55025,10 @@
      ],
      "images": [
       {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/72388389-043a-4153-8acf-282c2073a245/72388389-043a-4153-8acf-282c2073a245.jpg",
+       "caption": "Amorebieta vs. Osasuna - Game Highlights"
+      },
+      {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/1cd27528-74eb-42a2-a713-753b2c0aec7d/1cd27528-74eb-42a2-a713-753b2c0aec7d.jpg",
        "caption": "Jon Altamira denies Osasuna with save"
       },
@@ -55019,7 +55052,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936418",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -55311,9 +55344,9 @@
      "id": "esp.copa_del_rey-401936407",
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
-     "status": "live",
-     "status_text": "82'",
-     "minute": "82'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Coria",
       "logo": "",
@@ -55322,7 +55355,7 @@
      "away": {
       "name": "Málaga",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Estadio La Isla",
@@ -55396,9 +55429,27 @@
        "team": "away",
        "player_in": "Rafa Rodríguez",
        "player_out": "Izan Merino"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Iván Ramos",
+       "player_out": "Alberto Moreno"
+      },
+      {
+       "minute": "87'",
+       "type": "goal",
+       "team": "away",
+       "player": "Juani",
+       "assist": "Dani Lorenzo"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/20f2cded-f5bf-4825-b5c0-818219d7f046/20f2cded-f5bf-4825-b5c0-818219d7f046.jpg",
+       "caption": "Coria vs. Málaga - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/391d0cfc-9948-478c-a684-e9fd56ce3b16/391d0cfc-9948-478c-a684-e9fd56ce3b16.jpg",
        "caption": "Carlos López makes a nice stop"
@@ -55406,12 +55457,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/de7ca828-392b-48a0-a945-76fc41ae9b78/de7ca828-392b-48a0-a945-76fc41ae9b78.jpg",
        "caption": "Juani gets on the scoresheet for Málaga"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/5cf53e90-6677-44cc-9750-97206ba669ab/5cf53e90-6677-44cc-9750-97206ba669ab.jpg",
+       "caption": "Carlos López with a nice save vs. Coria"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936407",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -55440,7 +55495,8 @@
          "name": "Alberto Moreno",
          "num": "14",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jaime Calleja Sánchez",
@@ -55557,7 +55613,8 @@
          "name": "Iván Ramos",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Diego Morcillo",
@@ -55729,9 +55786,9 @@
      "id": "esp.copa_del_rey-401936410",
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Real Jaen CF",
       "logo": "",
@@ -55806,9 +55863,46 @@
        "team": "home",
        "player_in": "Busi",
        "player_out": "José Álvarez"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Óscar Lozano",
+       "player_out": "Mouhamadou Keita"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Aaron Mayol",
+       "player_out": "Aliou Dieng because of an injury"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alejandro Pérez Cea",
+       "player_out": "David Montejano"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Aaron Mayol"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Javi Moyano"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/f8fde501-c8e7-40b5-aa7f-dc2d3d4a9034/f8fde501-c8e7-40b5-aa7f-dc2d3d4a9034.jpg",
+       "caption": "Real Jaen CF vs. Valencia - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/b405c5b3-ac5b-43fa-ba02-ec9afab0c961/b405c5b3-ac5b-43fa-ba02-ec9afab0c961.jpg",
        "caption": "Harvey Elliott scores in the 47'"
@@ -55816,12 +55910,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/bccf35d3-2269-40bd-bc62-29d56a528aa0/bccf35d3-2269-40bd-bc62-29d56a528aa0.jpg",
        "caption": "Harvey Elliott scores in the 68'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/dec573ac-a85b-4427-8a26-bc0d856ae1d2/dec573ac-a85b-4427-8a26-bc0d856ae1d2.jpg",
+       "caption": "Kayne Van Oevelen with a nice save vs. Real Jaen CF"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936410",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -55838,7 +55936,8 @@
          "name": "David Gómez",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "David Serrano",
@@ -55895,7 +55994,8 @@
          "name": "Mouhamadou Keita",
          "num": "19",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -55916,13 +56016,15 @@
          "name": "Alejandro Perez",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Óscar Lozano",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Francisco Gallego",
@@ -55995,7 +56097,8 @@
          "name": "Aliou Dieng",
          "num": "15",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Mouctar Diakhaby",
@@ -56094,7 +56197,8 @@
          "name": "Aaron Mayol",
          "num": "33",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pablo Maffeo",
@@ -56129,9 +56233,9 @@
      "id": "esp.copa_del_rey-401936419",
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T20:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Real Zaragoza",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
@@ -56265,6 +56369,10 @@
      ],
      "images": [
       {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/b626f25b-afd9-4dec-bf0f-ad6fa01a99a4/b626f25b-afd9-4dec-bf0f-ad6fa01a99a4.jpg",
+       "caption": "Real Zaragoza vs. Burgos - Game Highlights"
+      },
+      {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/dcb516b1-a937-498e-921a-d4ef92602494/dcb516b1-a937-498e-921a-d4ef92602494.jpg",
        "caption": "Yussif Saidu slots in the goal for Real Zaragoza"
       },
@@ -56283,12 +56391,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/89d36335-ce1c-4163-a651-345c8e14ff90/89d36335-ce1c-4163-a651-345c8e14ff90.jpg",
        "caption": "Yussif Saidu scores goal for Real Zaragoza"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/f31a4775-70a9-4b65-a941-fe8abcc59a4f/f31a4775-70a9-4b65-a941-fe8abcc59a4f.jpg",
+       "caption": "Edu Espiau gets on the scoresheet for Real Zaragoza"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936419",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -57518,9 +57630,9 @@
      "id": "ita.coppa_italia-401912261",
      "league": "ita.coppa_italia",
      "date": "2026-12-03T20:00Z",
-     "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Juventus",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
@@ -57620,13 +57732,34 @@
        "type": "yellow",
        "team": "away",
        "player": "Cas Odenthal"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Nicholas Pierini",
+       "player_out": "Benja Domínguez"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Andrea Ghion",
+       "player_out": "Luca Lipani"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Arkadiusz Milik",
+       "player_out": "Randal Kolo Muani"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912261",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -57694,7 +57827,8 @@
          "name": "Randal Kolo Muani",
          "num": "9",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Jérémie Boga",
@@ -57735,7 +57869,8 @@
          "name": "Arkadiusz Milik",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Francisco Conceição",
@@ -57846,7 +57981,8 @@
          "name": "Luca Lipani",
          "num": "35",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Kieron Bowie",
@@ -57865,7 +58001,8 @@
          "name": "Benjamín Domínguez",
          "num": "25",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -57898,13 +58035,15 @@
          "name": "Nicholas Pierini",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andrea Ghion",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Arijanet Muric",
