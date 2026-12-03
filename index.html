@@ -10501,12 +10501,26 @@
   function canImg() { return LIVE_OK && !!window.caches; }
   function sizes() { try { var m = JSON.parse(localStorage.getItem(SIZE_KEY) || "{}"); return m && typeof m === "object" ? m : {}; } catch (e) { return {}; } }
   function saveSizes(m) { try { localStorage.setItem(SIZE_KEY, JSON.stringify(m)); } catch (e) {} }
+  /* images that failed to download (url → timestamp); skipped for a day */
+  var FAIL_KEY = "offlineImgFail", EST_MIN = 30 * 1024, EST_MAX = 250 * 1024;
+  function fails() { try { var m = JSON.parse(localStorage.getItem(FAIL_KEY) || "{}"); return m && typeof m === "object" ? m : {}; } catch (e) { return {}; } }
+  function saveFails(m) { try { localStorage.setItem(FAIL_KEY, JSON.stringify(m)); } catch (e) {} }
+  function failedRecently(m, u) { var t = +m[u]; return t > 0 && t >= Date.now() - DAY_MS; }
+  function markFail(u) { var m = fails(); m[u] = Date.now(); saveFails(m); }
+  /* per-image estimate: median of known sizes, clamped; the default until 5 sizes are known */
+  function estimate(m) {
+    m = m || sizes();
+    var v = Object.keys(m).map(function (k) { return +m[k]; }).filter(function (x) { return x > 0; }).sort(function (a, b) { return a - b; });
+    if (v.length < 5) return EST_DEFAULT;
+    var h = v.length >> 1, med = v.length % 2 ? v[h] : (v[h - 1] + v[h]) / 2;
+    return Math.min(EST_MAX, Math.max(EST_MIN, med));
+  }
   /* the preview's embedded copy is older than a day, so there the window counts back from its own time */
   function refTime() { return LIVE_OK || !GEN ? Date.now() : GEN.getTime(); }
   function recent(x) { return !!x.ts && x.ts >= refTime() - DAY_MS; }
   function offTarget() {
-    var seen = {}, out = [];
-    ITEMS.forEach(function (x) { if (x.img && recent(x) && !isHidden(x.cat) && !seen[x.img]) { seen[x.img] = 1; out.push(x.img); } });
+    var seen = {}, out = [], f = fails();
+    ITEMS.forEach(function (x) { if (x.img && recent(x) && !isHidden(x.cat) && !seen[x.img] && !failedRecently(f, x.img)) { seen[x.img] = 1; out.push(x.img); } });
     return out;
   }
   function loadSaved() {
@@ -10516,8 +10530,7 @@
       .catch(function () {});
   }
   function offStats() {
-    var t = offTarget(), m = sizes(), vals = Object.keys(m).map(function (k) { return +m[k]; }).filter(function (v) { return v > 0; });
-    var avg = vals.length ? vals.reduce(function (a, b) { return a + b; }, 0) / vals.length : EST_DEFAULT;
+    var t = offTarget(), m = sizes(), avg = estimate(m);
     var n = 0, nb = 0, left = [];
     t.forEach(function (u) { if (oSaved[urlKey(u)]) { n++; nb += +m[u] > 0 ? +m[u] : avg; } else left.push(u); });
     return { all: t.length, n: n, nb: nb, left: left, lb: left.length * avg, avg: avg };
@@ -10530,7 +10543,7 @@
   }
   function offRender() {
     var s = offStats(), tot = s.nb + s.lb, pct = tot ? Math.min(100, s.nb / tot * 100) : 0;
-    function en(b) { return (b / 1048576).toFixed(1); }
+    function en(b) { var v = b / 1048576; return v < 10 ? v.toFixed(1) : String(Math.round(v)); }
     $("x-off-size").textContent = en(s.nb) + " / " + en(tot) + " MB";
     var bar = $("x-off-bar");
     bar.querySelector("i").style.width = pct + "%"; bar.setAttribute("aria-valuenow", String(Math.round(pct)));
@@ -10546,18 +10559,24 @@
     oBtn.querySelector(".x-off__ring circle").style.strokeDashoffset = String(100 - pct);
   }
   function offTick(run) {
-    var est = run.done ? run.doneB / run.done : run.avg;
+    var est = estimate();
     var got = run.doneB + run.fail * est, total = got + (run.total - run.done - run.fail) * est;
     offProgress(total ? got / total * 100 : 100);
     if (oOpen) offRender();
   }
   /* drop saved images whose item is older than a day or gone from news.json (only against a fresh network copy) */
   function offClean() {
+    var f = fails(), fChanged = false;
+    Object.keys(f).forEach(function (u) { if (!failedRecently(f, u)) { delete f[u]; fChanged = true; } });
+    if (fChanged) saveFails(f);
     if (!canImg() || oRun || NEWS_SRC !== "net" || !ITEMS.length) return Promise.resolve();
     var keep = {}, m = sizes(), changed = false;
     ITEMS.forEach(function (x) { if (x.img && recent(x)) keep[urlKey(x.img)] = 1; });
     Object.keys(m).forEach(function (u) { if (!keep[urlKey(u)]) { delete m[u]; changed = true; } });
     if (changed) saveSizes(m);
+    fChanged = false;
+    Object.keys(f).forEach(function (u) { if (!keep[urlKey(u)]) { delete f[u]; fChanged = true; } });
+    if (fChanged) saveFails(f);
     return caches.open(IMG_CACHE).then(function (c) {
       return c.keys().then(function (ks) {
         return Promise.all(ks.map(function (r) { if (keep[r.url]) return null; delete oSaved[r.url]; return c.delete(r); }));
@@ -10588,10 +10607,10 @@
         return fetch(PUSH_API + "/img?u=" + encodeURIComponent(u), { cache: "no-store", signal: ctl ? ctl.signal : undefined })
           .then(function (r) {
             var ct = r.headers.get("Content-Type") || "";
-            if (!r.ok || /json/i.test(ct)) throw new Error(r.status);
+            if (!r.ok || /json/i.test(ct)) { if (!run.stop) markFail(u); throw new Error(r.status); }
             return r.blob().then(function (b) {
               if (run.stop) throw new Error("stopped");
-              if (!b.size) throw new Error("empty");
+              if (!b.size) { markFail(u); throw new Error("empty"); }
               var res = new Response(b, { status: 200, headers: { "Content-Type": ct || b.type || "image/jpeg", "Content-Length": String(b.size) } });
               return cache.put(u, res).then(function () {
                 var m = sizes(); m[u] = b.size; saveSizes(m);
@@ -10620,7 +10639,7 @@
     if (!canImg()) { toast(NOT_HERE); return; }
     function go() {
       caches.delete(IMG_CACHE).catch(function () {}).then(function () {
-        try { localStorage.removeItem(SIZE_KEY); } catch (e) {}
+        try { localStorage.removeItem(SIZE_KEY); localStorage.removeItem(FAIL_KEY); } catch (e) {}
         oSaved = {}; oFailed = 0; offAfter();
         toast("عکس‌های ذخیره‌شده پاک شد");
       });
