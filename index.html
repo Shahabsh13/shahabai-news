@@ -445,10 +445,7 @@
       .x-pp__v small { font-size: 12px; font-weight: 400; color: var(--x-ink-2); white-space: nowrap; }
       .x-pp .x-chg { flex: none; font-size: 12px; font-weight: 500; }
       .x-pp { position: relative; }
-      .x-pptip { position: absolute; z-index: 30; bottom: calc(100% + 10px); left: 50%; transform: translate(-50%, 4px); padding: 6px 10px; border-radius: 12px; background: var(--x-card); border: 1px solid var(--x-rule); box-shadow: var(--x-shadow); font-size: 12px; line-height: 1.5; color: var(--x-ink-2); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .25s var(--x-ease), transform .25s var(--x-ease); }
-      .x-pptip::after { content: ""; position: absolute; top: 100%; left: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; background: var(--x-card); border-right: 1px solid var(--x-rule); border-bottom: 1px solid var(--x-rule); transform: rotate(45deg); }
-      .x-pptip.is-on { opacity: 1; transform: translate(-50%, 0); }
-      @media (prefers-reduced-motion: reduce) { .x-pptip { transition: opacity .15s linear; transform: translate(-50%, 0); } }
+      .x-pupd { font-size: 12px; color: var(--x-ink-2); line-height: 1.8; margin: 0 0 10px; }
       :root:not([data-theme="dark"]) .x-pp .x-chg.is-up { color: #33663f; }
       :root:not([data-theme="dark"]) .x-pp .x-chg.is-down { color: #9a3b33; }
       .x-chg { font-size: 12px; font-weight: 500; color: var(--x-ink-2); white-space: nowrap; }
@@ -699,12 +696,11 @@
       .x-newlist { padding: 14px 0 24px; min-height: 200px; transition: opacity .35s ease; }
       .x-newlist[hidden], .x-grid[hidden] { display: none; }
       .x-newlist.is-fading { opacity: 0; }
-      .x-newbar { display: flex; justify-content: flex-start; }
-      .x-textbtn { min-height: 44px; padding: 0 2px; background: none; border: 0; font: 600 13px var(--x-font); color: var(--x-accent); cursor: pointer; }
-      .x-textbtn:focus-visible, .x-linkbtn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 6px; }
-      .x-ghead { font-size: 13px; font-weight: 600; color: var(--x-ink-2); margin: 14px 0 12px; }
-      .x-gsec + .x-gsec .x-ghead { margin-top: 30px; }
+      .x-vbtn--read { border-color: var(--x-rule); gap: 5px; }
+      .x-vbtn--read svg { flex: none; width: 14px; height: 14px; }
+      .x-linkbtn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 6px; }
       .x-ggrid { display: flex; gap: 22px; align-items: flex-start; }
+      .x-gsec + .x-gsec { margin-top: 22px; }
       .x-newlist .x-card { transition: opacity .35s ease; }
       .x-newlist .x-card.is-gone { opacity: 0; }
       /* opened from «تازه‌ها»: stays in place, dimmed, until the view is left */
@@ -730,7 +726,10 @@
       .x-sheet__foot { display: flex; justify-content: center; margin-top: 10px; }
       .x-sheet__foot .x-linkbtn { font-size: 13px; color: var(--x-ink-2); }
       @media (max-width: 860px) { .x-ggrid { gap: 16px; } }
-      @media (max-width: 380px) { .x-vbtn { padding: 0 11px; } }
+      @media (max-width: 480px) { .x-gsec + .x-gsec { margin-top: 16px; } }
+      .x-vrow { flex-wrap: nowrap; }
+      @media (max-width: 430px) { .x-vrow { gap: 3px; } .x-vbtn { padding: 0 10px; font-size: 13px; gap: 5px; } .x-vbtn--read { gap: 4px; } .x-vbtn .x-count { padding: 0 5px; } }
+      @media (max-width: 380px) { .x-vbtn { padding: 0 8px; } }
 
       /* offline: header button (dot / ring / check), sheet figures, status pill */
       .x-off { position: relative; }
@@ -9017,6 +9016,7 @@
     $("x-chips").innerHTML =
       '<button class="x-vbtn" type="button" data-view="new" aria-pressed="' + (state.view === "new") + '">تازه‌ها<span class="x-count"' + (n ? "" : " hidden") + ">" + fa(n) + "</span></button>" +
       '<button class="x-vbtn" type="button" data-view="all" aria-pressed="' + (state.view === "all") + '">همه</button>' +
+      '<button class="x-vbtn x-vbtn--read" type="button" data-readall><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>همه رو خوندم</button>' +
       '<button class="x-vbtn x-vbtn--cats" type="button" data-view="cats" aria-haspopup="dialog" aria-controls="x-cats" aria-pressed="' + isCat + '">' +
       '<span class="x-vlabel">' + esc(isCat ? state.cat : "دسته‌ها") + '</span><span class="x-caret" aria-hidden="true">▾</span></button>';
   }
@@ -9032,6 +9032,7 @@
   }
   $("x-chips").addEventListener("click", function (e) {
     var b = e.target.closest(".x-vbtn"); if (!b) return;
+    if (b.hasAttribute("data-readall")) { readAllNow(); return; }
     var v = b.dataset.view;
     if (v === "cats") { openCats(b); return; }
     var same = v === state.view;
@@ -9040,12 +9041,13 @@
   });
   $("x-newlist").addEventListener("click", function (e) {
     if (e.target.closest("[data-view='all']")) { setView("all", "همه", true); return; }
-    if (!e.target.closest("[data-readall]")) return;
-    var box = this;
-    if (reduce) { markAllRead(); return; }
+  });
+  function readAllNow() {
+    var box = $("x-newlist");
+    if (reduce || state.view !== "new" || box.hidden) { markAllRead(); return; }
     box.classList.add("is-fading");
     setTimeout(function () { markAllRead(); box.classList.remove("is-fading"); }, 360);
-  });
+  }
 
   /* ---------- categories sheet ---------- */
   var cs = $("x-cats"), csPanel = cs.querySelector(".x-sheet__panel"), csBg = cs.querySelector(".x-sheet__bg");
@@ -9407,11 +9409,9 @@
     }
     var groups = {}, order = [];
     list.forEach(function (x) { if (!groups[x.cat]) { groups[x.cat] = []; order.push(x.cat); } groups[x.cat].push(x); });
-    box.insertAdjacentHTML("beforeend", '<div class="x-newbar"><button class="x-textbtn" type="button" data-readall>همه رو خوندم</button></div>');
     cols = colCount();
     order.forEach(function (c) {
       var sec = doc.createElement("section"); sec.className = "x-gsec"; sec.setAttribute("aria-label", c);
-      sec.innerHTML = '<h3 class="x-ghead">' + esc(c) + "</h3>";
       var g = doc.createElement("div"); g.className = "x-ggrid"; sec.appendChild(g);
       var colEls = [];
       for (var i = 0; i < cols; i++) { var col = doc.createElement("div"); col.className = "x-col"; g.appendChild(col); colEls.push(col); }
@@ -9670,7 +9670,8 @@
       }).join("") + "</ul></section>";
     }).join("");
     var g = parseDate(PX.generated_at), src = PX.source_url || "https://www.tgju.org/";
-    return html + '<div class="x-info__foot"><span>به‌روزرسانی: ' + (g ? esc(tehStamp(g)) : "—") + '</span><a href="' + esc(src) + '" target="_blank" rel="noopener">منبع: ' + esc(PX.source || "tgju.org") + "</a></div>";
+    var hm = g ? fa(TEH ? TEH.format(g) : g.toISOString().slice(11, 16)) : "—";
+    return '<p class="x-pupd">آخرین آپدیت: ' + esc(hm) + "</p>" + html + '<div class="x-info__foot"><a href="' + esc(src) + '" target="_blank" rel="noopener">منبع: ' + esc(PX.source || "tgju.org") + "</a></div>";
   }
   function pxUse(j) { if (!j) return; PX = j; renderPx(); }
   /* the push worker serves fresh prices; 5 s limit, then the site's own file, then the embedded copy */
@@ -9698,40 +9699,11 @@
   }
   setInterval(function () { if (LIVE_OK && !doc.hidden) loadPx(); }, 300000);
   doc.addEventListener("visibilitychange", function () { if (LIVE_OK && !doc.hidden && Date.now() - pxAt >= 300000) loadPx(); });
-  /* tapping a price card shows its last update time above it */
-  var ppTip = null, ppTipT = 0;
-  function ppTime(key) {
-    var it = null;
-    ((PX && PX.items) || []).forEach(function (x) { if (x.key === key) it = x; });
-    var raw = it && (it.updated_at || it.updated || it.time || it.ts), d = null;
-    if (raw != null && raw !== "") d = typeof raw === "number" ? new Date(raw < 1e12 ? raw * 1000 : raw) : parseDate(raw);
-    if (!d || isNaN(d.getTime())) d = PX ? parseDate(PX.generated_at) : null;
-    return d ? fa(TEH ? TEH.format(d) : d.toISOString().slice(11, 16)) : "—";
-  }
-  function ppHide() {
-    clearTimeout(ppTipT);
-    if (!ppTip) return;
-    var t = ppTip; ppTip = null; t.classList.remove("is-on");
-    setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 300);
-  }
-  function ppShow(card) {
-    ppHide();
-    var t = doc.createElement("span");
-    t.className = "x-pptip"; t.setAttribute("role", "status");
-    t.textContent = "آخرین آپدیت: " + ppTime(card.getAttribute("data-key"));
-    card.appendChild(t); ppTip = t;
-    requestAnimationFrame(function () { requestAnimationFrame(function () { t.classList.add("is-on"); }); });
-    ppTipT = setTimeout(ppHide, 3000);
-  }
-  px.addEventListener("click", function (e) {
-    var card = e.target.closest && e.target.closest(".x-pp");
-    if (!card) { openInfo("prices", px); return; }
-    e.stopPropagation();
-    if (ppTip && ppTip.parentNode === card) ppHide(); else ppShow(card);
-  });
-  doc.addEventListener("click", function (e) { if (ppTip && !(e.target.closest && e.target.closest(".x-pp"))) ppHide(); });
-  px.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openInfo("prices", px); } });
-  $("x-prices-open").addEventListener("click", function () { openInfo("prices", this); });
+  /* opening the full list refreshes every rate together in one /prices request; cached values stay on screen meanwhile */
+  function openPrices(from) { openInfo("prices", from); if (LIVE_OK) loadPx(true); }
+  px.addEventListener("click", function () { openPrices(px); });
+  px.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPrices(px); } });
+  $("x-prices-open").addEventListener("click", function () { openPrices(this); });
   $("x-pp-sw").addEventListener("click", function () {
     ensurePrefs();
     if (showPx()) prefs.showPrices = false; else delete prefs.showPrices;
