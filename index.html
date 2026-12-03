@@ -900,6 +900,24 @@
       .x-rdays > *, .x-chips__row > * { scroll-snap-align: start; }
       html { scroll-behavior: auto; }
       @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+      /* results tab: gliding highlight pill (day row, league row, نتایج|جدول) */
+      .x-hlrow { position: relative; isolation: isolate; }
+      .x-hl { position: absolute; left: 0; top: 0; width: 0; height: 0; border-radius: 999px; z-index: 0; pointer-events: none; scroll-snap-align: none !important; will-change: transform; transition: transform 300ms var(--ios-spring), width 300ms var(--ios-spring), height 300ms var(--ios-spring); }
+      .x-rdays > .x-hl { background: var(--x-ink); }
+      .x-rseg > .x-hl { background: var(--x-card); box-shadow: var(--x-shadow); }
+      .x-hlrow > button { position: relative; }
+      .x-rdays.x-hlrow { scroll-snap-type: none; }
+      .x-hlrow > .x-hl { opacity: 0; }
+      .x-hlrow.is-glide > .x-hl { opacity: 1; }
+      .x-hlrow.is-glide .x-chip, .x-hlrow.is-glide .x-chip[aria-pressed="true"] { background: transparent; border-color: transparent; }
+      .x-hlrow.is-glide .x-chip::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; border: 1px solid var(--x-rule); background: var(--x-card); z-index: -1; pointer-events: none; }
+      .x-hlrow.is-glide .x-chip[aria-pressed="true"]::before { opacity: 0; }
+      .x-hlrow.is-glide.x-seg button, .x-hlrow.is-glide.x-seg button[aria-pressed="true"] { background: transparent; box-shadow: none; }
+      /* inner content swap: height held, clipped while it settles */
+      .x-isw { overflow: hidden; }
+      @supports (overflow: clip) { .x-isw { overflow: clip; overflow-clip-margin: 24px; } }
+      #x-r-list { touch-action: pan-y pinch-zoom; }
+      @media (prefers-reduced-motion: reduce) { .x-hl { transition: none; } }
     </style>
   </head>
   <body>
@@ -3315,7 +3333,7 @@
           "pos": "DEF",
           "pos_fa": "مدافع",
           "price": 5.1,
-          "selected_by": 5.0,
+          "selected_by": 5.1,
           "mine": false,
           "id": 566,
           "form": 6.0,
@@ -4382,7 +4400,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.9,
-        "selected_by": 12.1,
+        "selected_by": 12.2,
         "mine": false,
         "id": 480,
         "form": 7.0,
@@ -4808,7 +4826,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 50.1,
+        "selected_by": 50.0,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -5126,7 +5144,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 21.5,
+        "selected_by": 21.4,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -5338,7 +5356,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.7,
-        "selected_by": 5.1,
+        "selected_by": 5.0,
         "mine": false,
         "id": 428,
         "form": 2.0,
@@ -5755,7 +5773,7 @@
             "bonus": 3
           }
         ],
-        "count": 390920
+        "count": 395279
       },
       {
         "name": "Wirtz",
@@ -5861,7 +5879,7 @@
             "bonus": 3
           }
         ],
-        "count": 299112
+        "count": 301866
       },
       {
         "name": "Hill",
@@ -5967,7 +5985,7 @@
             "bonus": 0
           }
         ],
-        "count": 106090
+        "count": 107593
       },
       {
         "name": "Tavernier",
@@ -6073,7 +6091,7 @@
             "bonus": 0
           }
         ],
-        "count": 87778
+        "count": 88722
       },
       {
         "name": "Evanilson",
@@ -6179,7 +6197,7 @@
             "bonus": 0
           }
         ],
-        "count": 87542
+        "count": 88441
       }
     ],
     "transfers_out": [
@@ -6190,7 +6208,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 50.1,
+        "selected_by": 50.0,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6287,7 +6305,7 @@
             "bonus": 0
           }
         ],
-        "count": 284718
+        "count": 287923
       },
       {
         "name": "Palmer",
@@ -6296,7 +6314,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 21.5,
+        "selected_by": 21.4,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6393,7 +6411,7 @@
             "bonus": 0
           }
         ],
-        "count": 198607
+        "count": 200642
       },
       {
         "name": "Cherki",
@@ -6499,7 +6517,7 @@
             "bonus": 0
           }
         ],
-        "count": 155424
+        "count": 156767
       },
       {
         "name": "Calafiori",
@@ -6605,7 +6623,7 @@
             "bonus": 0
           }
         ],
-        "count": 127314
+        "count": 129057
       },
       {
         "name": "Konsa",
@@ -6711,14 +6729,14 @@
             "bonus": 0
           }
         ],
-        "count": 117374
+        "count": 119063
       }
     ]
   },
-  "generated_at": "2026-12-03T18:08:34.952154Z",
+  "generated_at": "2026-12-03T18:38:58.601201Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8894542,
+  "overall_rank": 8894541,
   "total_points": 569,
   "gw": 13,
   "gw_points": 43,
@@ -8418,6 +8436,15 @@
     }
   ],
   "player_news": [
+    {
+      "id": "9467dbfa3081fb1f",
+      "title": "یادداشت های FPL: مارسکا در چرخش سیتی، مصدومیت چرکی + اندرسون",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-maresca-on-city-rotation-cherki-anderson-injury",
+      "players": [
+        "Cherki"
+      ],
+      "published_at": "2026-12-03T18:05:00Z"
+    },
     {
       "id": "c9a7b2d77d01555b",
       "title": "یادداشت های FPL: آرتتا در سالیبا، نیمکت نشینی کنسا + به روز رسانی رایس",
@@ -10453,6 +10480,91 @@
   var STXT = { finished: "پایان", live: "زنده", scheduled: "", postponed: "به تعویق افتاد" };
   var IC = { goal: ["⚽", "گل"], penalty: ["⚽(پ)", "گل پنالتی"], own_goal: ["⚽", "گل به خودی"], penalty_missed: ["❌", "پنالتی از دست رفته"], yellow: ["🟨", "کارت زرد"], second_yellow: ["🟨🟥", "کارت زرد دوم"], red: ["🟥", "کارت قرمز"], sub: ["🔁", "تعویض"] };
   var seg = $("x-seg");
+
+  /* ---------- results tab: iOS-like inner switches (content swap, gliding pill) ---------- */
+  var xInLive = [];
+  function xInSpring() { return xIosVar("--ios-spring", "cubic-bezier(.32,.72,0,1)"); }
+  function xInFinishAll() { xInLive.slice().forEach(function (s) { s.finish(); }); }
+  function xInCancel(a) { try { a.cancel(); } catch (e) {} }
+  /* box holds its height; the old content fades out (120ms), the new one renders, then fades in with an 8px slide
+     (dir 1 = later: enters from the left in RTL) while the height settles, 260ms --ios-spring. Reduced motion: fade only. */
+  function xInSwap(box, run, dir, o) {
+    o = o || {};
+    var parts = o.parts || function () { return [box]; };
+    var st = box._xs;
+    if (st && st.phase === "out") { st.run = run; st.dir = dir; return; }
+    var ops = st ? parts().map(function (el) { return getComputedStyle(el).opacity; }) : null;
+    var h0 = box.offsetParent ? box.offsetHeight : 0;
+    if (st) st.finish();
+    box.style.transform = "";
+    if (!box.animate || !box.offsetParent) { run(); return; }
+    var E = xInSpring(), dx = reduce ? 0 : 8, outs, ins = [], done = false, from = reduce ? 0 : o.fromX || 0;
+    st = box._xs = { phase: "out", run: run, dir: dir };
+    xInLive.push(st);
+    box.style.height = h0 + "px"; box.classList.add("x-isw");
+    outs = parts().map(function (el, i) {
+      var k = el === box && from ? [{ opacity: 1, transform: "translateX(" + from + "px)" }, { opacity: 0, transform: "translateX(" + (o.outX || from) + "px)" }]
+        : [{ opacity: ops && ops[i] != null ? ops[i] : 1 }, { opacity: 0 }];
+      return el.animate(k, { duration: 120, easing: "ease-out", fill: "forwards" });
+    });
+    st.finish = function () {
+      if (done) return; done = true;
+      if (st.phase === "out") { st.phase = "x"; st.run(); }
+      outs.concat(ins).forEach(xInCancel);
+      box.style.height = ""; box.classList.remove("x-isw");
+      if (box._xs === st) box._xs = null;
+      var i = xInLive.indexOf(st); if (i > -1) xInLive.splice(i, 1);
+    };
+    function goIn() {
+      if (done || st.phase !== "out") return;
+      st.phase = "in"; st.run();
+      var d = st.dir;
+      box.style.height = "auto"; var h1 = box.offsetHeight; box.style.height = (reduce ? h1 : h0) + "px";
+      ins = parts().map(function (el) { return el.animate([{ opacity: 0, transform: "translateX(" + (-d * dx) + "px)" }, { opacity: 1, transform: "none" }], { duration: 260, easing: reduce ? "ease-out" : E, fill: "backwards" }); });
+      if (!reduce && h1 !== h0) ins.push(box.animate([{ height: h0 + "px" }, { height: h1 + "px" }], { duration: 260, easing: E }));
+      outs.forEach(xInCancel); outs = [];
+      if (ins.length) ins[ins.length - 1].onfinish = st.finish; else st.finish();
+    }
+    if (outs.length) outs[0].onfinish = goIn; else goIn();
+  }
+  /* one highlight pill per row that glides to the pressed item (transform/width, 300ms --ios-spring) */
+  function xHl(row, anim) {
+    var pill = row.firstElementChild && row.firstElementChild.classList.contains("x-hl") ? row.firstElementChild : null;
+    if (!pill) { pill = doc.createElement("i"); pill.className = "x-hl"; pill.setAttribute("aria-hidden", "true"); row.insertBefore(pill, row.firstChild); row.classList.add("x-hlrow"); anim = false; }
+    var sel = row.querySelector('[aria-pressed="true"]');
+    if (!sel || !row.offsetParent || !sel.offsetWidth) { pill._off = true; row.classList.remove("is-glide"); return; }
+    if (pill._off || reduce) anim = false;
+    pill._off = false;
+    /* place by on-screen rects: base = where the pill sits minus its current (possibly mid-glide) translate */
+    var cs = getComputedStyle(pill).transform, tx = 0, ty = 0;
+    if (cs && cs !== "none") { var m = cs.match(/matrix\(([^)]+)\)/); if (m) { var p = m[1].split(","); tx = +p[4] || 0; ty = +p[5] || 0; } }
+    var pr = pill.getBoundingClientRect(), sr = sel.getBoundingClientRect();
+    var x = sr.left - (pr.left - tx), y = sr.top - (pr.top - ty);
+    clearTimeout(pill._t);
+    if (!anim) { pill.style.transition = "none"; row.classList.remove("is-glide"); }
+    else row.classList.add("is-glide");
+    pill.style.width = sr.width + "px"; pill.style.height = sr.height + "px";
+    pill.style.transform = "translate(" + x + "px," + y + "px)";
+    if (!anim) { void pill.offsetWidth; pill.style.transition = ""; }
+    /* at rest the selected item shows its own fill again, so nothing can drift out of place */
+    else pill._t = setTimeout(function () { row.classList.remove("is-glide"); }, 320);
+  }
+  /* scroll a row so its selected pill sits in the middle */
+  function xCenter(row, smooth) {
+    var sel = row.querySelector('[aria-pressed="true"]');
+    if (!sel || !row.offsetParent) return;
+    var r = row.getBoundingClientRect(), s = sel.getBoundingClientRect(), d = s.left + s.width / 2 - (r.left + r.width / 2);
+    if (Math.abs(d) < 1) return;
+    if (row.scrollTo) row.scrollTo({ left: row.scrollLeft + d, behavior: smooth && !reduce ? "smooth" : "auto" }); else row.scrollLeft += d;
+  }
+  function xHlRows(center) { ["x-rdays", "x-tlgs"].forEach(function (id) { var r = $(id); if (!r.offsetParent) return; xHl(r, false); if (center) xCenter(r, false); }); }
+  function xHlPane() { var r = $("x-rseg"); if (r.offsetParent) xHl(r, false); xHlRows(true); }
+  xHl($("x-rseg"), false);
+  (function () {
+    var raf = 0;
+    window.addEventListener("resize", function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(function () { var r = $("x-rseg"); if (r.offsetParent) xHl(r, false); xHlRows(false); }); });
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(xHlPane);
+  })();
   function setSeg(r) { seg.classList.toggle("is-r", r); [].forEach.call(seg.children, function (b) { b.setAttribute("aria-pressed", String((b.dataset.seg === "results") === r)); }); }
   seg.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return;
     if (setTab(b.dataset.seg === "results" ? "results" : "news")) return;
@@ -10471,8 +10583,10 @@
   function swapPanes(from, to, dir, anim) {
     if (swapEnd) swapEnd();
     if (xVEnd) xVEnd();
+    xInFinishAll();
     var h0 = views.offsetHeight;
     to.hidden = false;
+    if (to === res) xHlPane();
     if (!anim || !views.animate) { from.hidden = true; return; }
     from.classList.add("x-view--out"); views.classList.add("is-swap");
     /* crossfade + 12px slide, RTL: نتایج (left) enters from the left, خبرها from the right; transform/opacity only */
@@ -10548,10 +10662,24 @@
     $("x-r-upd").textContent = "به‌روزرسانی: " + (g ? fmt(g, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : fa(d.generated_at || "—"));
     renderResults();
   }
+  /* live refreshes keep the row (and the pill) in place unless the days themselves changed */
+  function renderDays(anim, center) {
+    var row = $("x-rdays"), sig = RDAYS.map(function (x) { return x.key + ":" + x.n + ":" + rDayName(x); }).join("|");
+    if (row._sig !== sig || !row.querySelector("[data-rday]")) {
+      row._sig = sig; anim = false; center = true;
+      row.innerHTML = RDAYS.map(function (x) { return '<button class="x-chip" type="button" data-rday="' + esc(x.key) + '" aria-pressed="' + (x.key === rDay) + '">' + esc(rDayName(x)) + "<span>" + fa(x.n) + "</span></button>"; }).join("");
+    } else [].forEach.call(row.querySelectorAll("[data-rday]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.rday === rDay)); });
+    xHl(row, anim);
+    if (center) xCenter(row, anim);
+  }
+  function rDayIdx(k) { for (var i = 0; i < RDAYS.length; i++) if (RDAYS[i].key === k) return i; return -1; }
   function renderResults() {
-    var row = $("x-rdays");
-    row.innerHTML = RDAYS.map(function (x) { return '<button class="x-chip" type="button" data-rday="' + esc(x.key) + '" aria-pressed="' + (x.key === rDay) + '">' + esc(rDayName(x)) + "<span>" + fa(x.n) + "</span></button>"; }).join("");
-    var sel = row.querySelector('[aria-pressed="true"]'); if (sel && sel.scrollIntoView) sel.scrollIntoView({ block: "nearest", inline: "center" });
+    var st = $("x-r-list")._xs;
+    renderDays(true, false);
+    /* mid-swap: a pending swap renders the latest day itself */
+    if (!st || st.phase !== "out") renderList();
+  }
+  function renderList() {
     var html = "";
     (SC.leagues || []).forEach(function (L) {
       var ms = (L.matches || []).filter(function (m) { return m._k === rDay; }).sort(function (a, b) { return (a._d || 0) - (b._d || 0); });
@@ -10566,7 +10694,54 @@
       [].forEach.call($("x-r-list").querySelectorAll(".x-m"), function (m) { m.classList.add("x-anim-row"); reveal(m); });
     }
   }
-  $("x-rdays").addEventListener("click", function (e) { var b = e.target.closest("[data-rday]"); if (!b) return; rDay = b.dataset.rday; renderResults(); });
+  function goDay(k, o) {
+    var a = rDayIdx(rDay), b = rDayIdx(k);
+    if (k === rDay || b < 0) return;
+    rDay = k; renderDays(true, true);
+    xInSwap($("x-r-list"), renderList, b > a ? 1 : -1, o);
+  }
+  $("x-rdays").addEventListener("click", function (e) { var b = e.target.closest("[data-rday]"); if (!b) return; if (b.dataset.rday === rDay) { xCenter(this, true); return; } goDay(b.dataset.rday); });
+  /* swipe the list: finger right = later day, left = earlier (RTL); follows the finger, rubber-bands at the ends */
+  (function () {
+    var L = $("x-r-list"), sx = 0, sy = 0, lock = 0, w = 1, x = 0, lastX = 0, lastT = 0, vx = 0, idx = -1, blockAt = 0;
+    function rubber(d) { var a = Math.abs(d); return (d < 0 ? -1 : 1) * (1 - 1 / (a * 0.55 / w + 1)) * w; }
+    L.addEventListener("touchstart", function (e) {
+      if (e.touches.length !== 1 || RDAYS.length < 2) { lock = -1; return; }
+      var t = e.touches[0]; sx = t.clientX; sy = t.clientY; lock = 0; x = 0; vx = 0; lastX = sx; lastT = e.timeStamp;
+    }, { passive: true });
+    L.addEventListener("touchmove", function (e) {
+      if (lock < 0 || e.touches.length !== 1) return;
+      var t = e.touches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (!lock) {
+        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+        if (Math.abs(dx) <= Math.abs(dy)) { lock = -1; return; }
+        lock = 1; if (L._xs) L._xs.finish();
+        if (L.getAnimations) L.getAnimations().forEach(xInCancel);
+        w = L.offsetWidth || 1; idx = rDayIdx(rDay); sx = t.clientX; lastX = sx; lastT = e.timeStamp; dx = 0;
+      }
+      if (e.cancelable) e.preventDefault();
+      var dt = e.timeStamp - lastT;
+      if (dt > 0) vx = 0.8 * ((t.clientX - lastX) / dt) + 0.2 * vx;
+      lastX = t.clientX; lastT = e.timeStamp;
+      x = RDAYS[idx + (dx > 0 ? 1 : -1)] ? dx : rubber(dx);
+      if (!reduce) L.style.transform = x ? "translateX(" + x + "px)" : "";
+    }, { passive: false });
+    function end(e) {
+      if (lock !== 1) { lock = 0; return; }
+      lock = 0; blockAt = Date.now();
+      var dir = x > 0 ? 1 : -1, nx = RDAYS[idx + dir];
+      var go = e.type === "touchend" && nx && x !== 0 && (Math.abs(x) > w * 0.25 || (Math.abs(vx) > 0.5 && vx > 0 === x > 0));
+      if (go) goDay(nx.key, { fromX: x, outX: x + dir * 24 });
+      else if (x && !reduce) {
+        var f = x; L.style.transform = "";
+        if (L.animate) L.animate([{ transform: "translateX(" + f + "px)" }, { transform: "none" }], { duration: 260, easing: xInSpring() });
+      } else L.style.transform = "";
+      x = 0;
+    }
+    L.addEventListener("touchend", end); L.addEventListener("touchcancel", end);
+    /* a swipe never opens the match under the finger */
+    L.addEventListener("click", function (e) { if (Date.now() - blockAt < 400) { e.stopPropagation(); e.preventDefault(); } }, true);
+  })();
   $("x-r-list").addEventListener("click", function (e) { var b = e.target.closest(".x-m"); if (b && MATCH[b.dataset.mid]) openMatch(MATCH[b.dataset.mid], b); });
   /* broken logos and photos hide quietly */
   function imgFail(e) { var t = e.target; if (t.tagName !== "IMG") return; var f = t.closest(".x-gal figure"); if (f) f.remove(); else if (!t.closest(".x-vid")) t.style.visibility = "hidden"; }
@@ -10588,11 +10763,16 @@
   }
 
   /* ---------- results tab: «نتایج» | «جدول» ---------- */
-  var ST = null, stLoading = false, stLg = null, rView = "res", scCached = false, stCached = false;
+  var ST = null, stLoading = false, stLg = null, rView = "res", scCached = false, stCached = false, xTw = res.querySelector(".x-tblwrap");
   function setRView(v) {
     if (v === rView) return; rView = v;
     [].forEach.call($("x-rseg").querySelectorAll("[data-rv]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.rv === v)); });
-    [].forEach.call(res.querySelectorAll("[data-rpart]"), function (el) { el.hidden = el.dataset.rpart !== v; });
+    xHl($("x-rseg"), true);
+    [$("x-r-list"), xTw].forEach(function (b) { if (b._xs) b._xs.finish(); });
+    xInSwap(res, function () {
+      [].forEach.call(res.querySelectorAll("[data-rpart]"), function (el) { el.hidden = el.dataset.rpart !== rView; });
+      xHlRows(true);
+    }, v === "tbl" ? 1 : -1, { parts: function () { return [].filter.call(res.querySelectorAll("[data-rpart]"), function (el) { return !el.hidden; }); } });
     $("x-results-title").textContent = v === "tbl" ? "جدول لیگ‌ها" : "نتایج بازی‌ها";
     if (v === "tbl") loadStandings();
   }
@@ -10683,11 +10863,22 @@
   function nfa(v) { return v == null || v === "" ? "–" : fa(v); }
   function gdTxt(v) { if (v == null || v === "") return "–"; v = +v; return v > 0 ? "+" + fa(v) : v < 0 ? "−" + fa(-v) : fa(0); }
   var FORM = { W: "برد", D: "مساوی", L: "باخت" };
+  function renderLgRow(anim, center) {
+    var row = $("x-tlgs"), sig = ST.map(function (l) { return l.code + ":" + (l.name || "") + ":" + l.lang; }).join("|");
+    if (row._sig !== sig || !row.querySelector("[data-lg]")) {
+      row._sig = sig; anim = false;
+      row.innerHTML = ST.map(function (l) { return '<button class="x-chip" type="button" data-lg="' + esc(l.code) + '" aria-pressed="' + (l.code === stLg) + '">' + bdi(l.name || l.code, l.lang !== "fa") + "</button>"; }).join("");
+    } else [].forEach.call(row.querySelectorAll("[data-lg]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.lg === stLg)); });
+    xHl(row, anim);
+    if (center) xCenter(row, anim);
+  }
+  function lgIdx(c) { for (var i = 0; i < ST.length; i++) if (ST[i].code === c) return i; return -1; }
   function renderStandings(first) {
-    var row = $("x-tlgs");
-    row.innerHTML = ST.map(function (l) { return '<button class="x-chip" type="button" data-lg="' + esc(l.code) + '" aria-pressed="' + (l.code === stLg) + '">' + bdi(l.name || l.code, l.lang !== "fa") + "</button>"; }).join("");
-    var sel = row.querySelector('[aria-pressed="true"]');
-    if (!first && sel && sel.scrollIntoView) sel.scrollIntoView({ block: "nearest", inline: "center" });
+    var st = xTw._xs;
+    renderLgRow(true, !first);
+    if (!st || st.phase !== "out") renderTable();
+  }
+  function renderTable() {
     var L = ST.filter(function (l) { return l.code === stLg; })[0], meta = $("x-tmeta"), leg = $("x-zleg");
     if (!L) { $("x-tbl").innerHTML = '<p class="x-rnote" style="padding:16px">جدولی برای نمایش نیست.</p>'; meta.hidden = true; leg.hidden = true; return; }
     var en = L.lang !== "fa", d = parseDate(L.updated_at), parts = [];
@@ -10715,7 +10906,13 @@
     leg.innerHTML = zones.map(function (z) { return '<span><i style="--z:' + z.c + '" aria-hidden="true"></i><bdi dir="auto">' + esc(z.l) + "</bdi></span>"; }).join("");
     leg.hidden = !zones.length;
   }
-  $("x-tlgs").addEventListener("click", function (e) { var b = e.target.closest("[data-lg]"); if (!b || b.dataset.lg === stLg) return; stLg = b.dataset.lg; renderStandings(); });
+  $("x-tlgs").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-lg]"); if (!b) return;
+    if (b.dataset.lg === stLg) { xCenter(this, true); return; }
+    var a = lgIdx(stLg), n = lgIdx(b.dataset.lg);
+    stLg = b.dataset.lg; renderLgRow(true, true);
+    xInSwap(xTw, renderTable, n > a ? 1 : -1);
+  });
   $("x-tbl").addEventListener("click", function (e) {
     var b = e.target.closest(".x-tr"); if (!b) return;
     var open = b.getAttribute("aria-expanded") !== "true", m = $(b.getAttribute("aria-controls"));
