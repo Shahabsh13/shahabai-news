@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T18:08:02.982500Z",
+ "generated_at": "2026-12-03T18:38:07.278973Z",
  "window": {
   "from": "2026-11-28T00:00:00Z",
-  "to": "2026-12-05T18:08:02.982500Z"
+  "to": "2026-12-05T18:38:07.278973Z"
  },
  "leagues": [
   {
@@ -31655,12 +31655,12 @@
      "league": "ksa.1",
      "date": "2026-12-03T17:30Z",
      "status": "live",
-     "status_text": "37'",
-     "minute": "37'",
+     "status_text": "49'",
+     "minute": "49'",
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Diriyah",
@@ -31681,6 +31681,20 @@
        "type": "yellow",
        "team": "home",
        "player": "Nasser Al-Dawsari"
+      },
+      {
+       "minute": "39'",
+       "type": "goal",
+       "team": "home",
+       "player": "Gabriel Martinelli",
+       "assist": null
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulaziz Al Faraj",
+       "player_out": "Taher Wadi"
       }
      ],
      "images": [],
@@ -31831,7 +31845,8 @@
          "name": "Taher Wadi",
          "num": "12",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Khalid Al Asiri",
@@ -31905,7 +31920,8 @@
          "name": "Abdulaziz Al Faraj",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Meshari Al Nemer",
@@ -53411,17 +53427,17 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "39'",
+     "minute": "39'",
      "home": {
       "name": "Atlético Paso",
       "logo": "",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Campo Municipal de El Paso",
@@ -53432,9 +53448,43 @@
        "team": "away",
        "player": "Manu Bueno",
        "assist": "Chidera Ejuke"
+      },
+      {
+       "minute": "12'",
+       "type": "goal",
+       "team": "away",
+       "player": "Isaac Romero",
+       "assist": "Robbie Ure"
+      },
+      {
+       "minute": "23'",
+       "type": "goal",
+       "team": "away",
+       "player": "Robbie Ure",
+       "assist": "Chidera Ejuke"
+      },
+      {
+       "minute": "34'",
+       "type": "goal",
+       "team": "home",
+       "player": "Matías Oscar Pezzolesi",
+       "assist": "Enrique Castaño"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/548ad852-39d7-4c73-ae1b-35b8aae9aded/548ad852-39d7-4c73-ae1b-35b8aae9aded.jpg",
+       "caption": "Manu Bueno gets on the scoresheet for Sevilla"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/b3646ea2-8554-4d1d-ad14-1a5805813efd/b3646ea2-8554-4d1d-ad14-1a5805813efd.jpg",
+       "caption": "Isaac Romero scores goal for Sevilla"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/a19e4d82-cd65-4004-af62-9495a98b06c9/a19e4d82-cd65-4004-af62-9495a98b06c9.jpg",
+       "caption": "Robbie Ure slots in the goal for Sevilla"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936409",
      "lang": "en",
@@ -53443,7 +53493,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "3-4-3",
+       "formation": "4-4-2",
        "start": [
         {
          "name": "Eduardo Loscos",
@@ -53454,37 +53504,37 @@
         {
          "name": "Matías Cedrés Batista",
          "num": "17",
-         "pos": "RM",
+         "pos": "RB",
          "place": 2
-        },
-        {
-         "name": "Nili",
-         "num": "22",
-         "pos": "LM",
-         "place": 3
         },
         {
          "name": "Izan Muñoz Álvarez",
          "num": "3",
-         "pos": "CD-L",
-         "place": 4
-        },
-        {
-         "name": "Aridane Hernández",
-         "num": "5",
-         "pos": "CD",
-         "place": 5
-        },
-        {
-         "name": "Matías Oscar Pezzolesi",
-         "num": "15",
-         "pos": "CD-R",
-         "place": 6
+         "pos": "LB",
+         "place": 3
         },
         {
          "name": "Francisco Gómez",
          "num": "23",
          "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Aridane Hernández",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Matías Oscar Pezzolesi",
+         "num": "15",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Nili",
+         "num": "22",
+         "pos": "RM",
          "place": 7
         },
         {
@@ -53496,7 +53546,7 @@
         {
          "name": "Aythami Perera",
          "num": "9",
-         "pos": "F",
+         "pos": "CF-L",
          "place": 9
         },
         {
@@ -53508,7 +53558,7 @@
         {
          "name": "José Carlos León Amate",
          "num": "24",
-         "pos": "CF-L",
+         "pos": "LM",
          "place": 11
         }
        ],
@@ -53733,8 +53783,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "Real Ávila",
       "logo": "",
@@ -53747,8 +53797,26 @@
      },
      "round": null,
      "venue": "Municipal Adolfo Suárez",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "24'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Boubacar Bonfing Diallo"
+      },
+      {
+       "minute": "32'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jean Ives Valou"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/c5dc08c7-a108-466b-ac59-affcdd333666/c5dc08c7-a108-466b-ac59-affcdd333666.jpg",
+       "caption": "Jirí Letácek with a nice save vs. Real Ávila"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936420",
      "lang": "en",
