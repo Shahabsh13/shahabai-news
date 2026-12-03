@@ -741,11 +741,12 @@
       .x-offline { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 1px 10px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-paper-2); color: var(--x-ink-2); font-size: 12px; line-height: 1.9; }
       .x-offline::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .6; }
       .x-offline[hidden] { display: none; }
-      /* offline: thin strip that slides down from the header's bottom edge */
-      .x-strip { position: absolute; top: 100%; left: 0; right: 0; z-index: 1; box-sizing: border-box; height: 45px; padding: 0 16px; display: flex; align-items: center; gap: 12px; background: rgba(var(--x-fog), .96); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--x-rule); color: var(--x-ink); font-family: var(--x-font); outline: none; transition: background-color .4s; }
+      /* offline: floating frosted-glass bar below the header */
+      .x-strip { position: absolute; top: calc(100% + 8px); left: 12px; right: 12px; z-index: 1; box-sizing: border-box; padding: 6px 6px 6px 14px; display: flex; align-items: center; gap: 12px; background: rgba(var(--x-fog), .7); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); border: 1px solid rgba(255,255,255,.35); border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.12); color: var(--x-ink); font-family: var(--x-font); outline: none; transform-origin: 50% 0; transition: background-color .4s, border-color .4s; }
+      :root[data-theme="dark"] .x-strip { border-color: rgba(255,255,255,.08); }
       .x-strip[hidden] { display: none; }
-      /* 44px tap area, 30px pill drawn inside it */
-      .x-strip__go { box-sizing: border-box; flex: none; height: 44px; min-width: 64px; padding: 0 14px; border: solid transparent; border-width: 7px 0; border-radius: 999px; background-color: var(--x-accent); background-clip: padding-box; color: var(--x-paper); font: 600 13px/1 var(--x-font); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .25s, color .25s; }
+      /* 44px tap area (reaching into the bar's padding), 30px pill drawn inside it */
+      .x-strip__go { box-sizing: border-box; flex: none; height: 44px; margin-block: -6px; min-width: 64px; padding: 0 14px; border: solid transparent; border-width: 7px 0; border-radius: 999px; background-color: var(--x-accent); background-clip: padding-box; color: var(--x-paper); font: 600 13px/1 var(--x-font); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .25s, color .25s; }
       .x-strip__go.is-stop { background-color: var(--x-paper-2); color: var(--x-ink); }
       .x-strip__go:disabled { background-color: var(--x-accent-soft); color: var(--x-accent); cursor: default; }
       .x-strip__go:focus-visible { outline: 2px solid var(--x-accent); outline-offset: -6px; }
@@ -3300,7 +3301,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 12.3,
+          "selected_by": 12.4,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4153,7 +4154,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 12.3,
+        "selected_by": 12.4,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -4471,7 +4472,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 7.1,
+        "selected_by": 7.2,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -5427,7 +5428,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 4.3,
-        "selected_by": 4.0,
+        "selected_by": 3.9,
         "mine": false,
         "id": 204,
         "form": 1.0,
@@ -5535,7 +5536,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 12.3,
+        "selected_by": 12.4,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -5632,7 +5633,7 @@
             "bonus": 3
           }
         ],
-        "count": 373592
+        "count": 377878
       },
       {
         "name": "Wirtz",
@@ -5738,7 +5739,7 @@
             "bonus": 3
           }
         ],
-        "count": 288250
+        "count": 290933
       },
       {
         "name": "Hill",
@@ -5747,7 +5748,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 7.1,
+        "selected_by": 7.2,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -5844,7 +5845,7 @@
             "bonus": 0
           }
         ],
-        "count": 100622
+        "count": 102003
       },
       {
         "name": "Tavernier",
@@ -5950,7 +5951,7 @@
             "bonus": 0
           }
         ],
-        "count": 84196
+        "count": 85085
       },
       {
         "name": "Evanilson",
@@ -6056,7 +6057,7 @@
             "bonus": 0
           }
         ],
-        "count": 83805
+        "count": 84727
       }
     ],
     "transfers_out": [
@@ -6164,7 +6165,7 @@
             "bonus": 0
           }
         ],
-        "count": 272844
+        "count": 275730
       },
       {
         "name": "Palmer",
@@ -6270,7 +6271,7 @@
             "bonus": 0
           }
         ],
-        "count": 191323
+        "count": 193178
       },
       {
         "name": "Cherki",
@@ -6376,7 +6377,7 @@
             "bonus": 0
           }
         ],
-        "count": 149757
+        "count": 151176
       },
       {
         "name": "Calafiori",
@@ -6482,7 +6483,7 @@
             "bonus": 0
           }
         ],
-        "count": 120543
+        "count": 122250
       },
       {
         "name": "Konsa",
@@ -6491,7 +6492,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 4.9,
-        "selected_by": 23.9,
+        "selected_by": 23.8,
         "mine": false,
         "id": 31,
         "form": 2.5,
@@ -6588,18 +6589,18 @@
             "bonus": 0
           }
         ],
-        "count": 110999
+        "count": 112542
       }
     ]
   },
-  "generated_at": "2026-12-03T16:14:56.243428Z",
+  "generated_at": "2026-12-03T16:38:34.343901Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8894548,
+  "overall_rank": 8894546,
   "total_points": 569,
   "gw": 13,
   "gw_points": 43,
-  "gw_rank": 3946919,
+  "gw_rank": 3946916,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -8193,7 +8194,7 @@
       "ep_next": 7.5,
       "total_points": 68,
       "gw_points": 8,
-      "selected_by": 7.1,
+      "selected_by": 7.2,
       "status": "a",
       "chance": null,
       "news": "",
@@ -10620,8 +10621,8 @@
     if (oRun) { oRun.then = go; offStop(); } else go();
   }
 
-  /* the strip: slides down from the header's bottom edge, full width */
-  var SHUT = "inset(0 0 100% 0)", OPEN = "inset(0 0 0 0)";
+  /* the bar: fades in with a 6px slide and a slight scale */
+  var SHUT = { opacity: 0, transform: "translateY(-6px) scale(.98)" }, OPEN = { opacity: 1, transform: "none" };
   function stopOffAnims() { if (oPanel.getAnimations) oPanel.getAnimations().forEach(function (a) { a.cancel(); }); }
   function openOff() {
     if (oOpen) return;
@@ -10633,7 +10634,7 @@
     oPanel.focus({ preventScroll: true });
     if (!oRun) loadSaved().then(offAfter);
     if (!oPanel.animate) return;
-    oPanel.animate(reduce ? [{ opacity: 0 }, { opacity: 1 }] : [{ clipPath: SHUT, transform: "translateY(-8px)" }, { clipPath: OPEN, transform: "none" }], { duration: reduce ? 120 : 240, easing: EASE });
+    oPanel.animate(reduce ? [{ opacity: 0 }, { opacity: 1 }] : [SHUT, OPEN], { duration: reduce ? 120 : 180, easing: EASE });
   }
   function closeOff(fromPop) {
     if (!oOpen) return; oOpen = false;
@@ -10645,7 +10646,7 @@
       if (inside && fromPop !== true) oBtn.focus({ preventScroll: true });
     }
     if (!oPanel.animate) return fin();
-    var an = oPanel.animate(reduce ? [{ opacity: 1 }, { opacity: 0 }] : [{ clipPath: OPEN }, { clipPath: SHUT }], { duration: reduce ? 120 : 180, easing: EASE, fill: "forwards" });
+    var an = oPanel.animate(reduce ? [{ opacity: 1 }, { opacity: 0 }] : [OPEN, SHUT], { duration: reduce ? 120 : 180, easing: EASE, fill: "forwards" });
     an.onfinish = fin;
   }
   oBtn.setAttribute("aria-expanded", "false");
