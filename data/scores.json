@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T19:08:04.574938Z",
+ "generated_at": "2026-12-03T19:10:08.932897Z",
  "window": {
   "from": "2026-11-28T00:00:00Z",
-  "to": "2026-12-05T19:08:04.574938Z"
+  "to": "2026-12-05T19:10:08.932897Z"
  },
  "leagues": [
   {
@@ -31655,8 +31655,8 @@
      "league": "ksa.1",
      "date": "2026-12-03T17:30Z",
      "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
@@ -31737,6 +31737,13 @@
        "team": "home",
        "player_in": "Mohamed Kanno",
        "player_out": "Nasser Al-Dawsari"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulelah Al-Malki",
+       "player_out": "Idrissa Gueye"
       }
      ],
      "images": [],
@@ -31942,7 +31949,8 @@
          "name": "Idrissa Gueye",
          "num": "5",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Óscar Rodríguez",
@@ -32007,7 +32015,8 @@
          "name": "Abdulelah Al-Malki",
          "num": "88",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -53477,8 +53486,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+8'",
+     "status_text": "46'",
+     "minute": "46'",
      "home": {
       "name": "Atlético Paso",
       "logo": "",
@@ -53837,8 +53846,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-03T18:00Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Real Ávila",
       "logo": "",
@@ -53863,6 +53872,18 @@
        "type": "yellow",
        "team": "away",
        "player": "Jean Ives Valou"
+      },
+      {
+       "minute": "50'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Miguel De La Peña"
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mady Macalou Soumano"
       }
      ],
      "images": [
