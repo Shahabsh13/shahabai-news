@@ -323,6 +323,7 @@ def build_analysis(bs, events, teams, els, entry, cur_id, nxt, picks_data, squad
         A["rank"] = cur.get("overall_rank")
         A["rank_change"] = (prev["overall_rank"] - cur["overall_rank"]) if prev and cur.get("overall_rank") else None
         A["percentile"] = cur.get("percentile_rank")
+        A["history"] = [{"gw": r["event"], "rank": r.get("overall_rank"), "points": r.get("points")} for r in rows]
         diff = (A["points"] or 0) - (A["average"] or 0)
         if diff > 0:
             v = f"بالاتر از میانگین با {diff} امتیاز"
