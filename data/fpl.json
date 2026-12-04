@@ -5659,7 +5659,11 @@
       }
     ]
   },
+<<<<<<< Updated upstream
   "generated_at": "2026-12-04T19:08:52.722912Z",
+=======
+  "generated_at": "2026-12-04T19:12:10.184559Z",
+>>>>>>> Stashed changes
   "entry_id": 10441329,
   "team_name": "Red Devils",
   "overall_rank": 8737745,
@@ -7437,5 +7441,278 @@
       "published_at": "2026-12-03T00:26:35Z"
     }
   ],
-  "link": "https://fantasy.premierleague.com/entry/10441329/event/13"
+  "link": "https://fantasy.premierleague.com/entry/10441329/event/13",
+  "analysis": {
+    "gw": 13,
+    "finished": true,
+    "chip": null,
+    "generated_at": "2026-12-04T19:12:10.334932Z",
+    "points": 56,
+    "hit": 0,
+    "average": 43,
+    "highest": 111,
+    "gw_rank": 1405628,
+    "rank": 8737776,
+    "rank_change": 377368,
+    "percentile": 15,
+    "verdict": "بالاتر از میانگین با 13 امتیاز؛ رتبه کلی 377,368 پله بالا رفت (جزو 15٪ برتر این هفته)",
+    "captain": {
+      "name": "Haaland",
+      "raw_points": 8,
+      "points": 16,
+      "played": true,
+      "best_possible_captain": {
+        "name": "Wirtz",
+        "points": 20
+      },
+      "lost_vs_best": 2
+    },
+    "bench": {
+      "points_on_bench": 3,
+      "best_bench_player": {
+        "name": "Tzolakis",
+        "points": 3
+      },
+      "players": [
+        {
+          "name": "Tzolakis",
+          "points": 3,
+          "minutes": 90
+        },
+        {
+          "name": "Bogle",
+          "points": 0,
+          "minutes": 0
+        },
+        {
+          "name": "Cherki",
+          "points": 0,
+          "minutes": 0
+        },
+        {
+          "name": "Calafiori",
+          "points": 0,
+          "minutes": 0
+        }
+      ],
+      "autosubs": [
+        {
+          "in": "Hill",
+          "out": "Calafiori",
+          "in_points": 8
+        },
+        {
+          "in": "Ødegaard",
+          "out": "Cherki",
+          "in_points": 2
+        }
+      ]
+    },
+    "optimal": {
+      "points": 58,
+      "formation": "3-4-3",
+      "captain": "Wirtz",
+      "players": [
+        "Kinsky",
+        "Hill",
+        "De Cuyper",
+        "Ajayi",
+        "Wirtz",
+        "Groß",
+        "Ødegaard",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Isak"
+      ],
+      "actual": 56,
+      "diff": 2,
+      "note": ""
+    },
+    "transfers": {
+      "count": 2,
+      "cost": 0,
+      "list": [
+        {
+          "in": "Hill",
+          "out": "White",
+          "in_points": 8,
+          "out_points": 8,
+          "net": 0,
+          "in_cost": 5.7,
+          "out_cost": 5.3
+        },
+        {
+          "in": "Wirtz",
+          "out": "Slater",
+          "in_points": 10,
+          "out_points": 2,
+          "net": 8,
+          "in_cost": 7.7,
+          "out_cost": 4.5
+        }
+      ],
+      "net_total": 8,
+      "verdict": "انتقال‌ها جواب داد: 8+ امتیاز"
+    },
+    "positions": {
+      "GK": 3,
+      "DEF": 17,
+      "MID": 16,
+      "FWD": 12
+    },
+    "top_performers": [
+      {
+        "name": "Wirtz",
+        "team": "LIV",
+        "pos": "MID",
+        "points": 10,
+        "minutes": 90
+      },
+      {
+        "name": "Hill",
+        "team": "BOU",
+        "pos": "DEF",
+        "points": 8,
+        "minutes": 90
+      },
+      {
+        "name": "Haaland",
+        "team": "MCI",
+        "pos": "FWD",
+        "points": 8,
+        "minutes": 90
+      }
+    ],
+    "flops": [
+      {
+        "name": "Tavernier",
+        "team": "BOU",
+        "pos": "MID",
+        "points": 1,
+        "minutes": 28
+      },
+      {
+        "name": "Evanilson",
+        "team": "BOU",
+        "pos": "FWD",
+        "points": 2,
+        "minutes": 78
+      },
+      {
+        "name": "Ødegaard",
+        "team": "ARS",
+        "pos": "MID",
+        "points": 2,
+        "minutes": 90
+      }
+    ],
+    "suggestions": {
+      "gw": 14,
+      "captain": [
+        {
+          "name": "Wirtz",
+          "team": "LIV",
+          "score": 13.5,
+          "reason": "پیش‌بینی 11.0، فرم 11.0، بازی با CHE (بیرون)"
+        },
+        {
+          "name": "Hill",
+          "team": "BOU",
+          "score": 10.55,
+          "reason": "پیش‌بینی 7.5، فرم 7.5، بازی با HUL (خانه)"
+        },
+        {
+          "name": "Evanilson",
+          "team": "BOU",
+          "score": 8.6,
+          "reason": "پیش‌بینی 6.0، فرم 6.0، بازی با HUL (خانه)"
+        }
+      ],
+      "free_transfers": {
+        "available": 2,
+        "already_made": 0,
+        "left": 2,
+        "note": "محاسبه از روی تاریخچه (۱ انتقال در هفته، حداکثر ۵ ذخیره)؛ انتقال رایگان هدیه (مثل AFCON) حساب نشده"
+      },
+      "transfers": [
+        {
+          "out": "Cherki",
+          "out_team": "MCI",
+          "sell_price": 7.6,
+          "sell_price_known": true,
+          "in": "Barnes",
+          "in_team": "NEW",
+          "price": 6.2,
+          "ep_next": 8.2,
+          "form": 8.2,
+          "next3": [
+            "SUN(H)",
+            "IPS(A)",
+            "BRE(A)"
+          ],
+          "reason": "کمترین پیش‌بینی در پستش ← Barnes با فرم 8.2 و پیش‌بینی 8.2",
+          "gain": 9.51,
+          "hit": 0,
+          "worth_hit": true
+        },
+        {
+          "out": "Calafiori",
+          "out_team": "ARS",
+          "sell_price": 5.7,
+          "sell_price_known": true,
+          "in": "Ajer",
+          "in_team": "BRE",
+          "price": 4.6,
+          "ep_next": 6.0,
+          "form": 6.0,
+          "next3": [
+            "MCI(H)",
+            "FUL(A)",
+            "NEW(H)"
+          ],
+          "reason": "کمترین پیش‌بینی در پستش ← Ajer با فرم 6.0 و پیش‌بینی 6.0",
+          "gain": 6.3,
+          "hit": 0,
+          "worth_hit": true
+        },
+        {
+          "out": "Isak",
+          "out_team": "LIV",
+          "sell_price": 9.3,
+          "sell_price_known": true,
+          "in": "Muniz",
+          "in_team": "FUL",
+          "price": 5.3,
+          "ep_next": 7.5,
+          "form": 7.5,
+          "next3": [
+            "EVE(A)",
+            "BRE(H)",
+            "LEE(A)"
+          ],
+          "reason": "کمترین پیش‌بینی در پستش ← Muniz با فرم 7.5 و پیش‌بینی 7.5",
+          "gain": 4.61,
+          "hit": -4,
+          "worth_hit": true
+        }
+      ],
+      "transfers_note": "2 انتقال رایگان داری؛ بیشتر از آن هر انتقال ۴- امتیاز",
+      "bench_order": "ترتیب پیشنهادی نیمکت: Bogle، Cherki، Calafiori (دروازه‌بان ذخیره: Tzolakis)",
+      "bench_order_list": [
+        "Bogle",
+        "Cherki",
+        "Calafiori"
+      ],
+      "notes": [
+        "چیپ‌های استفاده‌نشده: وایلدکارت، فری‌هیت، بنچ بوست، کاپیتان سه‌برابر — تا هفته 19 وقت داری"
+      ],
+      "chips_available": [
+        "wildcard",
+        "freehit",
+        "bboost",
+        "3xc"
+      ]
+    }
+  }
 }

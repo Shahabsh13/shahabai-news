@@ -247,8 +247,357 @@ def main():
         "captain_pick": captain, "sell": sell, "squad": squad, "player_news": mentions,
         "link": f"https://fantasy.premierleague.com/entry/{ENTRY_ID}/event/{cur_id}",
     }
+    try:
+        out["analysis"] = build_analysis(bs, events, teams, els, entry, cur_id, nxt, picks_data,
+                                         squad, bank, upcoming, pending)
+    except Exception as ex:
+        out["analysis"] = {"error": f"analysis failed: {ex}"}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"FPL: {len(squad)} players, {len(sell)} sell flags, deadline {out['deadline']}")
+
+
+# ---------------------------------------------------------------- analysis
+def _safe(fn, default=None):
+    try:
+        return fn()
+    except Exception:
+        return default
+
+def best_xi(players):
+    """players: [{pos, points, ...}] (15). Best legal XI: 1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD."""
+    by = {k: sorted([p for p in players if p["pos"] == k], key=lambda p: -p["points"]) for k in POS.values()}
+    best = None
+    for d in range(3, 6):
+        for m in range(2, 6):
+            fw = 10 - d - m
+            if fw < 1 or fw > 3:
+                continue
+            if len(by["GK"]) < 1 or len(by["DEF"]) < d or len(by["MID"]) < m or len(by["FWD"]) < fw:
+                continue
+            xi = by["GK"][:1] + by["DEF"][:d] + by["MID"][:m] + by["FWD"][:fw]
+            tot = sum(p["points"] for p in xi)
+            if best is None or tot > best[0]:
+                best = (tot, xi, f"{d}-{m}-{fw}")
+    return best
+
+def free_transfers(history, started_event, upto_gw, max_ft=5):
+    """FT available for gameweek upto_gw (1/GW, rolled, max 5; WC/FH keep the bank)."""
+    chips = {c["event"]: c["name"] for c in history.get("chips", [])}
+    rows = {r["event"]: r for r in history.get("current", [])}
+    ft = None
+    for gw in range(started_event, upto_gw):
+        if ft is None:          # squad-building GW: unlimited, then 1 FT next GW
+            ft = 1
+            continue
+        used = rows.get(gw, {}).get("event_transfers", 0)
+        if chips.get(gw) not in ("wildcard", "freehit"):
+            ft = max(ft - used, 0)
+        ft = min(max_ft, ft + 1)
+    return ft if ft is not None else 1
+
+def build_analysis(bs, events, teams, els, entry, cur_id, nxt, picks_data, squad, bank, upcoming, pending):
+    eid = ENTRY_ID
+    ev = next((e for e in events if e["id"] == cur_id), {})
+    eh = picks_data.get("entry_history", {})
+    history = _safe(lambda: get(f"entry/{eid}/history/"), {}) or {}
+    live = _safe(lambda: {x["id"]: x["stats"] for x in get(f"event/{cur_id}/live/")["elements"]}, {}) or {}
+    chip = picks_data.get("active_chip")
+    cap_mult = 3 if chip == "3xc" else 2
+    def pts(i): return (live.get(i) or {}).get("total_points", els[i].get("event_points", 0) if i in els else 0)
+    def mins(i): return (live.get(i) or {}).get("minutes", 0)
+    def nm(i): return els[i]["web_name"] if i in els else str(i)
+    def tname(i): return teams[els[i]["team"]]["short_name"] if i in els else ""
+    A = {"gw": cur_id, "finished": ev.get("finished"), "chip": chip,
+         "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")}
+
+    # --- headline
+    def head():
+        rows = history.get("current", [])
+        cur = next((r for r in rows if r["event"] == cur_id), eh)
+        prev = next((r for r in rows if r["event"] == cur_id - 1), None)
+        A["points"] = cur.get("points")
+        A["hit"] = cur.get("event_transfers_cost", 0)
+        A["average"] = ev.get("average_entry_score")
+        A["highest"] = ev.get("highest_score")
+        A["gw_rank"] = cur.get("rank")
+        A["rank"] = cur.get("overall_rank")
+        A["rank_change"] = (prev["overall_rank"] - cur["overall_rank"]) if prev and cur.get("overall_rank") else None
+        A["percentile"] = cur.get("percentile_rank")
+        diff = (A["points"] or 0) - (A["average"] or 0)
+        if diff > 0:
+            v = f"بالاتر از میانگین با {diff} امتیاز"
+        elif diff < 0:
+            v = f"پایین‌تر از میانگین با {-diff} امتیاز"
+        else:
+            v = "دقیقاً هم‌اندازه میانگین"
+        rc = A["rank_change"]
+        if rc:
+            v += f"؛ رتبه کلی {abs(rc):,} پله {'بالا رفت' if rc > 0 else 'پایین آمد'}"
+        if cur.get("percentile_rank"):
+            v += f" (جزو {cur['percentile_rank']}٪ برتر این هفته)"
+        A["verdict"] = v
+    _safe(head)
+
+    picks = picks_data.get("picks", [])
+    mine = [{"id": p["element"], "name": nm(p["element"]), "team": tname(p["element"]),
+             "pos": POS[els[p["element"]]["element_type"]], "points": pts(p["element"]),
+             "minutes": mins(p["element"]), "mult": p.get("multiplier", 0),
+             "slot": p["position"], "captain": p.get("is_captain"), "vice": p.get("is_vice_captain")}
+            for p in picks if p["element"] in els]
+    xi = [p for p in mine if p["mult"] > 0]       # final XI after autosubs
+    bench = [p for p in mine if p["mult"] == 0]
+
+    # --- captain
+    def cap():
+        c = next((p for p in mine if p["captain"]), None)
+        counted = c["points"] * c["mult"] if c else 0
+        b = max(xi, key=lambda p: p["points"]) if xi else None
+        bp = b["points"] * cap_mult if b else 0
+        bonus = sum(p["points"] * (p["mult"] - 1) for p in mine if p["mult"] > 1)  # extra pts the armband gave
+        A["captain"] = {"name": c["name"] if c else None, "raw_points": c["points"] if c else None,
+                        "points": counted, "played": bool(c and c["minutes"] > 0),
+                        "best_possible_captain": {"name": b["name"], "points": bp} if b else None,
+                        # team points lost by not captaining the best starter
+                        "lost_vs_best": max((b["points"] if b else 0) * (cap_mult - 1) - bonus, 0)}
+    _safe(cap)
+
+    # --- bench
+    def bch():
+        bb = max(bench, key=lambda p: p["points"]) if bench else None
+        subs = [{"in": nm(s["element_in"]), "out": nm(s["element_out"]),
+                 "in_points": pts(s["element_in"])} for s in picks_data.get("automatic_subs", [])]
+        A["bench"] = {"points_on_bench": eh.get("points_on_bench"),
+                      "best_bench_player": {"name": bb["name"], "points": bb["points"]} if bb else None,
+                      "players": [{"name": p["name"], "points": p["points"], "minutes": p["minutes"]}
+                                  for p in sorted(bench, key=lambda p: p["slot"])],
+                      "autosubs": subs}
+    _safe(bch)
+
+    # --- optimal XI (hindsight)
+    def opt():
+        r = best_xi(mine)
+        if not r:
+            return
+        tot, oxi, form = r
+        capp = max(oxi, key=lambda p: p["points"])
+        optimal = tot + capp["points"] * (cap_mult - 1)
+        actual = sum(p["points"] * p["mult"] for p in mine)
+        A["optimal"] = {"points": optimal, "formation": form, "captain": capp["name"],
+                        "players": [p["name"] for p in oxi], "actual": actual,
+                        "diff": optimal - actual,
+                        "note": "امتیاز بدون کسر هزینه انتقال" if A.get("hit") else ""}
+    _safe(opt)
+
+    # --- transfers this GW
+    all_tr = _safe(lambda: get(f"entry/{eid}/transfers/"), []) or []
+    def trs():
+        lst = []
+        for t in [t for t in all_tr if t.get("event") == cur_id]:
+            ip, op = pts(t["element_in"]), pts(t["element_out"])
+            lst.append({"in": nm(t["element_in"]), "out": nm(t["element_out"]),
+                        "in_points": ip, "out_points": op, "net": ip - op,
+                        "in_cost": t.get("element_in_cost", 0) / 10, "out_cost": t.get("element_out_cost", 0) / 10})
+        cost = eh.get("event_transfers_cost", 0)
+        net = sum(x["net"] for x in lst) - cost
+        if not lst:
+            v = "این هفته انتقالی انجام نشد"
+        elif net > 0:
+            v = f"انتقال‌ها جواب داد: {net}+ امتیاز"
+        elif net < 0:
+            v = f"انتقال‌ها ضرر داد: {net} امتیاز"
+        else:
+            v = "انتقال‌ها سود و ضرری نداشت"
+        if chip in ("wildcard", "freehit"):
+            v += f" (چیپ {chip} فعال بود)"
+        A["transfers"] = {"count": eh.get("event_transfers", len(lst)), "cost": cost, "list": lst,
+                          "net_total": net, "verdict": v}
+    _safe(trs)
+
+    # --- positions & performers
+    def posi():
+        A["positions"] = {k: sum(p["points"] for p in xi if p["pos"] == k) for k in POS.values()}
+        f3 = lambda p: {"name": p["name"], "team": p["team"], "pos": p["pos"], "points": p["points"], "minutes": p["minutes"]}
+        A["top_performers"] = [f3(p) for p in sorted(xi, key=lambda p: -p["points"])[:3]]
+        A["flops"] = [f3(p) for p in sorted(xi, key=lambda p: (p["points"], p["minutes"]))[:3]]
+    _safe(posi)
+
+    # ---------------- suggestions for next GW
+    S = {}
+    A["suggestions"] = S
+    ngw = nxt["id"] if nxt else None
+    S["gw"] = ngw
+    def fx_next(p):
+        return [x for x in p["fixtures"] if x["gw"] == ngw]
+    def fdr_next(p):
+        fx = fx_next(p)
+        return (sum(x["fdr"] for x in fx) / len(fx)) if fx else None
+    def ok(p):
+        return p["status"] == "a" or (p["chance"] or 0) >= 75
+
+    def capsug():
+        res = []
+        for p in squad:
+            fn = fdr_next(p)
+            if fn is None:
+                continue
+            score = p["ep_next"] * 1.0 + p["form"] * 0.3 - (fn - 3) * 0.8
+            if not ok(p):
+                score -= 3
+            fx = fx_next(p)
+            opp = "، ".join(f"{x['opp']} ({'خانه' if x['home'] else 'بیرون'})" for x in fx)
+            why = f"پیش‌بینی {p['ep_next']}، فرم {p['form']}، بازی با {opp}"
+            if len(fx) > 1:
+                why += "؛ دو بازی در این هفته"
+            if not p["starter"]:
+                why += "؛ الان روی نیمکت است"
+            if not ok(p):
+                why += "؛ احتمال غیبت"
+            res.append({"name": p["name"], "team": p["team"], "score": round(score, 2), "reason": why})
+        S["captain"] = sorted(res, key=lambda x: -x["score"])[:3]
+    _safe(capsug)
+
+    ft = _safe(lambda: free_transfers(history, entry.get("started_event") or 1, ngw,
+                                      1 + bs["game_settings"].get("max_extra_free_transfers", 4)))
+    ft_left = max(ft - len(pending), 0) if ft is not None else None
+    S["free_transfers"] = {"available": ft, "already_made": len(pending), "left": ft_left,
+                           "note": "محاسبه از روی تاریخچه (۱ انتقال در هفته، حداکثر ۵ ذخیره)؛ انتقال رایگان هدیه (مثل AFCON) حساب نشده"}
+
+    # selling price: purchase price from transfers, else price in the start GW; sell-on fee 50%
+    def sell_price(p):
+        now = round(p["price"] * 10)
+        buy = None
+        for t in all_tr:                        # newest first
+            if t["element_in"] == p["id"]:
+                buy = t["element_in_cost"]
+                break
+        if buy is None:
+            h = _safe(lambda: get(f"element-summary/{p['id']}/")["history"], []) or []
+            r = next((x for x in h if x["round"] >= (entry.get("started_event") or 1)), None)
+            buy = r["value"] if r else None
+        if buy is None:
+            return now, False
+        return (buy + (now - buy) // 2 if now > buy else now), True
+
+    def trsug():
+        cnt = {}
+        for p in squad:
+            cnt[p["team"]] = cnt.get(p["team"], 0) + 1
+        owned = {p["id"] for p in squad}
+        played_gws = max(cur_id or 1, 1)
+        def rel(e):
+            return min(e.get("minutes", 0) / (90 * played_gws), 1.0)
+        def fdr3(team_id):
+            fx = upcoming.get(team_id, [])[:3]
+            return sum(x["fdr"] for x in fx) / len(fx) if fx else 3
+        def score_e(e):
+            return f(e["ep_next"]) + f(e["form"]) * 0.5 + (3 - fdr3(e["team"])) * 0.7 + rel(e)
+        lowest = {}
+        for p in squad:
+            if p["pos"] not in lowest or p["ep_next"] < lowest[p["pos"]]["ep_next"]:
+                lowest[p["pos"]] = p
+        weak = []
+        for p in squad:
+            why = []
+            if p["status"] != "a":
+                why.append({"i": "مصدوم", "s": "محروم", "d": "مشکوک", "u": "در دسترس نیست",
+                            "n": "غایب"}.get(p["status"], "مشکل بازی"))
+            elif p["chance"] is not None and p["chance"] < 75:
+                why.append(f"احتمال بازی {p['chance']}٪")
+            if lowest.get(p["pos"]) is p:
+                why.append("کمترین پیش‌بینی در پستش")
+            if (p["fdr3"] or 0) >= 4:
+                why.append("سه بازی سخت پیش رو")
+            if why:
+                weak.append((p, why))
+        out = []
+        for p, why in weak:
+            sp, known = sell_price(p)
+            budget = sp + round(bank)
+            ptype = {v: k for k, v in POS.items()}[p["pos"]]
+            pool = []
+            for e in els.values():
+                if e["element_type"] != ptype or e["id"] in owned or e["status"] != "a":
+                    continue
+                if e["now_cost"] > budget:
+                    continue
+                short = teams[e["team"]]["short_name"]
+                if cnt.get(short, 0) - (1 if short == p["team"] else 0) >= 3:
+                    continue
+                pool.append(e)
+            if not pool:
+                continue
+            best = max(pool, key=score_e)
+            gain = round(score_e(best) - score_e(els[p["id"]]), 2)
+            if gain <= 0:
+                continue
+            fx = upcoming.get(best["team"], [])[:3]
+            out.append({"out": p["name"], "out_team": p["team"], "sell_price": sp / 10,
+                        "sell_price_known": known,
+                        "in": best["web_name"], "in_team": teams[best["team"]]["short_name"],
+                        "price": best["now_cost"] / 10, "ep_next": f(best["ep_next"]), "form": f(best["form"]),
+                        "next3": [f"{x['opp']}{'(H)' if x['home'] else '(A)'}" for x in fx],
+                        "reason": "، ".join(why) + f" ← {best['web_name']} با فرم {best['form']} و پیش‌بینی {best['ep_next']}",
+                        "gain": gain})
+        out.sort(key=lambda x: -x["gain"])
+        out = out[:3]
+        for i, s in enumerate(out):
+            s["hit"] = 0 if (ft_left is None or i < ft_left) else -4
+            s["worth_hit"] = s["hit"] == 0 or s["gain"] > 4
+        S["transfers"] = out
+        if ft_left is None:
+            S["transfers_note"] = "تعداد انتقال رایگان دقیق معلوم نیست"
+        elif len(out) > ft_left:
+            S["transfers_note"] = f"{ft_left} انتقال رایگان داری؛ بیشتر از آن هر انتقال ۴- امتیاز"
+        else:
+            S["transfers_note"] = f"{ft_left} انتقال رایگان داری"
+    _safe(trsug)
+
+    def bord():
+        bn = [p for p in squad if not p["starter"]]
+        gk = [p for p in bn if p["pos"] == "GK"]
+        outf = sorted([p for p in bn if p["pos"] != "GK"],
+                      key=lambda p: -(p["ep_next"] if fdr_next(p) is not None and ok(p) else -1))
+        order = [p["name"] for p in outf]
+        txt = "ترتیب پیشنهادی نیمکت: " + "، ".join(order)
+        if gk:
+            txt += f" (دروازه‌بان ذخیره: {gk[0]['name']})"
+        starters = [p for p in squad if p["starter"] and p["pos"] != "GK"]
+        if outf and starters:
+            top = outf[0]
+            same = [p for p in starters if p["pos"] == top["pos"]]
+            w = min(same or starters, key=lambda p: p["ep_next"])
+            if top["ep_next"] > w["ep_next"] + 1 and w["pos"] == top["pos"]:
+                txt += f"؛ بهتر است {top['name']} به جای {w['name']} بازی کند"
+        S["bench_order"] = txt
+        S["bench_order_list"] = order
+    _safe(bord)
+
+    def notes():
+        n = []
+        doubt = [p["name"] for p in squad if p["status"] != "a" or (p["chance"] is not None and p["chance"] < 75)]
+        if doubt:
+            n.append("وضعیت مشکوک: " + "، ".join(doubt[:4]) + " — قبل از ددلاین چک کن")
+        blank = [p["name"] for p in squad if ngw and fdr_next(p) is None]
+        dbl = [p["name"] for p in squad if len(fx_next(p)) > 1]
+        if blank:
+            n.append("بدون بازی در هفته بعد: " + "، ".join(blank[:5]))
+        if dbl:
+            n.append("دو بازی در هفته بعد: " + "، ".join(dbl[:5]))
+        used = [(c["name"], c["event"]) for c in history.get("chips", [])]
+        avail, stops = [], []
+        for c in bs.get("chips", []):
+            if ngw and c["start_event"] <= ngw <= c["stop_event"]:
+                if not any(u == c["name"] and c["start_event"] <= g <= c["stop_event"] for u, g in used):
+                    avail.append(c["name"])
+                    stops.append(c["stop_event"])
+        if avail and len(n) < 3:
+            fa = {"wildcard": "وایلدکارت", "freehit": "فری‌هیت", "bboost": "بنچ بوست", "3xc": "کاپیتان سه‌برابر"}
+            n.append("چیپ‌های استفاده‌نشده: " + "، ".join(fa.get(a, a) for a in avail)
+                     + f" — تا هفته {min(stops)} وقت داری")
+        S["notes"] = n[:3]
+        S["chips_available"] = avail
+    _safe(notes)
+    return A
 
 if __name__ == "__main__":
     main()
