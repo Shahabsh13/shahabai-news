@@ -30,6 +30,12 @@ jobs:
       - name: Collect Fantasy Premier League team
         continue-on-error: true
         run: python scripts/collect_fpl.py
+      - name: Install FPL AI dependencies
+        continue-on-error: true
+        run: pip install --quiet --disable-pip-version-check "lightgbm>=4.3,<5" "pulp==2.9.0"
+      - name: FPL AI predictions, optimizer and mini-league
+        continue-on-error: true
+        run: python scripts/fpl_ai.py
       - name: Collect league tables
         continue-on-error: true
         run: python scripts/collect_standings.py
@@ -37,7 +43,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/scores.json data/prices.json data/fpl.json data/standings.json
+          git add data/scores.json data/prices.json data/fpl.json data/fpl_ai.json data/standings.json
           if git diff --cached --quiet; then
             echo 'No changes in results.'
           else

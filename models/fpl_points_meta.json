@@ -1,0 +1,143 @@
+{
+ "features": [
+  "pos",
+  "price",
+  "sel_rank",
+  "gw",
+  "rules25",
+  "nfix",
+  "minutes_r3",
+  "total_points_r3",
+  "xg_r3",
+  "xa_r3",
+  "xgi_r3",
+  "xgc_r3",
+  "bonus_r3",
+  "bps_r3",
+  "ict_r3",
+  "starts_r3",
+  "dc_r3",
+  "minutes_r6",
+  "total_points_r6",
+  "xg_r6",
+  "xa_r6",
+  "xgi_r6",
+  "xgc_r6",
+  "bonus_r6",
+  "bps_r6",
+  "ict_r6",
+  "starts_r6",
+  "dc_r6",
+  "pts_season",
+  "min_season",
+  "starts_rate6",
+  "mins60_rate6",
+  "pts_trend",
+  "home",
+  "fdr",
+  "opp_fdr",
+  "team_xg6",
+  "team_xga6",
+  "opp_xg6",
+  "opp_xga6"
+ ],
+ "trained_on": [
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "rows": 110731,
+ "rounds": 700,
+ "params": {
+  "objective": "regression",
+  "learning_rate": 0.03,
+  "num_leaves": 31,
+  "min_data_in_leaf": 200,
+  "feature_fraction": 0.8,
+  "bagging_fraction": 0.8,
+  "bagging_freq": 1,
+  "lambda_l2": 5.0,
+  "verbose": -1,
+  "seed": 7
+ },
+ "validation": {
+  "train_seasons": [
+   "2022-23",
+   "2023-24",
+   "2024-25"
+  ],
+  "holdout": "2025-26",
+  "all_players": {
+   "n": 28648,
+   "mae_model": 0.9719,
+   "mae_fpl_xP": 1.0635,
+   "mae_form": 1.0376,
+   "rmse_model": 1.9573,
+   "rmse_fpl_xP": 2.4116,
+   "corr_model": 0.5722,
+   "corr_fpl_xP": 0.3408
+  },
+  "regulars_min6>=45": {
+   "n": 7267,
+   "mae_model": 2.2342,
+   "mae_fpl_xP": 2.7536,
+   "mae_form": 2.5715,
+   "rmse_model": 3.0886,
+   "rmse_fpl_xP": 4.0571,
+   "corr_model": 0.2873,
+   "corr_fpl_xP": 0.179
+  }
+ },
+ "trained_at": "2026-12-04T19:44:32Z",
+ "top_features": [
+  [
+   "minutes_r3",
+   1397486
+  ],
+  [
+   "ict_r3",
+   563772
+  ],
+  [
+   "pts_season",
+   239043
+  ],
+  [
+   "total_points_r3",
+   223607
+  ],
+  [
+   "sel_rank",
+   146759
+  ],
+  [
+   "price",
+   113110
+  ],
+  [
+   "fdr",
+   83280
+  ],
+  [
+   "opp_xga6",
+   69610
+  ],
+  [
+   "min_season",
+   67792
+  ],
+  [
+   "opp_xg6",
+   63986
+  ],
+  [
+   "team_xg6",
+   61014
+  ],
+  [
+   "ict_r6",
+   60686
+  ]
+ ]
+}
