@@ -144,7 +144,7 @@
       @keyframes x-rustle { from { transform: rotate(calc(var(--x-wa, 1.5deg) * -.9)); } to { transform: rotate(calc(var(--x-wa, 1.5deg) * .9)); } }
       .x-tree__shade { opacity: calc(.35 + var(--x-dayv, 1) * .65); }
       .x-tree__leaf { transform-box: fill-box; transform-origin: center; opacity: 0; animation: x-leafdrop var(--d, 8s) linear var(--dl, 0s) infinite; }
-      @keyframes x-leafdrop { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translate(var(--lx, 14px), 44px) rotate(280deg); opacity: 0; } }
+      @keyframes x-leafdrop { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translate(calc(var(--lx, 14px) * var(--x-lxk, 1)), 44px) rotate(280deg); opacity: 0; } }
       .x-lamp__light { opacity: var(--x-lamp, 0); transition: opacity 2s ease; }
       .x-fly { transform-box: fill-box; transform-origin: center; animation: x-fly var(--d, 6s) ease-in-out var(--dl, 0s) infinite alternate; }
       @keyframes x-fly { 0% { transform: translate(0, 0); opacity: .15; } 50% { transform: translate(5px, -6px); opacity: 1; } 100% { transform: translate(-4px, 3px); opacity: .3; } }
@@ -163,17 +163,51 @@
       .x-scene__bird { position: absolute; top: var(--y, 30%); left: 0; width: 14px; height: 7px; transform: translateX(var(--sx, 40vw)); animation: x-glide var(--d, 40s) linear var(--dl, 0s) infinite; }
       .x-scene__bird path { fill: none; stroke: var(--x-bird, #2f3b4c); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
       @keyframes x-glide { 0% { transform: translate(-30px, 0); } 30% { transform: translate(55vw, -8px); } 55% { transform: translate(110vw, 4px); } 100% { transform: translate(110vw, 4px); } }
+      /* wind: on strong wind some leaves and petals are carried sideways, the tree sheds faster */
+      .x-scene.is-windy .x-scene__p--leaf:nth-child(3n+1) > i, .x-scene.is-windy .x-scene__p--petal:nth-child(3n+1) > i { animation: x-gust calc(var(--sw, 4s) * .9) linear var(--dl, 0s) infinite; }
+      @keyframes x-gust { 0% { transform: translateX(-40px) rotate(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(130px) rotate(330deg); opacity: 0; } }
+      .x-scene.is-windy .x-tree__leaf { --x-lxk: 2.4; animation-duration: calc(var(--d, 8s) * .6); }
+      /* passing fauna: flocks, owl and bats, and one animal on the meadow, spawned by the scene script */
+      .x-scene__fauna { inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+      .x-fa { position: absolute; left: 0; top: 0; display: block; overflow: visible; will-change: transform; }
+      .x-fa svg { display: block; overflow: visible; }
+      .x-fa--sky { animation: x-fa-fly var(--d, 15s) linear forwards; }
+      @keyframes x-fa-fly { 0% { transform: translate(var(--x0), 0) scale(var(--s0, 1)); opacity: 0; } 8% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translate(var(--x1), var(--y1, 0)) scale(var(--s1, 1)); opacity: var(--o1, 1); } }
+      .x-fa__b { position: absolute; left: var(--bx, 0); top: var(--by, 0); animation: x-fa-bob var(--bd, 2.6s) ease-in-out var(--bl, 0s) infinite alternate; }
+      @keyframes x-fa-bob { from { transform: translateY(-1.5px); } to { transform: translateY(1.5px); } }
+      .x-fa__b path { fill: none; stroke: var(--x-bird, #2f3b4c); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-box: fill-box; transform-origin: 50% 85%; animation: x-fa-flap var(--fd, .42s) ease-in-out var(--fl, 0s) infinite alternate; }
+      @keyframes x-fa-flap { from { transform: scaleY(1); } to { transform: scaleY(-.55); } }
+      .x-fa--night { animation: x-fa-flit var(--d, 9s) linear forwards; }
+      @keyframes x-fa-flit { 0% { transform: translate(var(--x0), 10px); opacity: 0; } 10% { transform: translate(calc(var(--x0) - 40px), -6px); opacity: 1; } 25% { transform: translate(calc(var(--x0) - 80px), 14px); } 40% { transform: translate(calc(var(--x0) - 55px), -4px); } 55% { transform: translate(calc(var(--x0) - 100px), 6px); } 70% { transform: translate(calc(var(--x0) - 70px), -10px); } 88% { transform: translate(calc(var(--x0) - 120px), 2px); opacity: 1; } 100% { transform: translate(calc(var(--x0) - 170px), -18px); opacity: 0; } }
+      .x-fa--owl { animation: x-fa-owl var(--d, 10s) ease-in-out forwards; }
+      @keyframes x-fa-owl { 0% { transform: translate(var(--x0), 0); opacity: 0; } 12% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(var(--x1), var(--y1)); opacity: 0; } }
+      .x-fa__night { fill: var(--x-an-night, #10131d); }
+      .x-fa__wing { transform-box: fill-box; transform-origin: 50% 60%; animation: x-fa-flap var(--fd, .2s) ease-in-out infinite alternate; }
+      .x-fa__eye { fill: #f2c94c; opacity: .85; }
+      .x-fa--walk { top: auto; bottom: var(--b, 8px); animation: x-fa-walk var(--d, 20s) linear forwards; }
+      @keyframes x-fa-walk { from { transform: translateX(var(--x0)); } to { transform: translateX(var(--x1)); } }
+      .x-fa--walk.is-left > .x-fa__body { transform: scaleX(-1); }
+      .x-fa__bob { animation: x-fa-step var(--sd, .5s) ease-in-out infinite alternate; }
+      @keyframes x-fa-step { from { transform: translateY(0); } to { transform: translateY(-.8px); } }
+      .x-fa__hop { animation: x-fa-hop var(--sd, .6s) ease-in-out infinite; }
+      @keyframes x-fa-hop { 0%, 100% { transform: translateY(0) scaleY(.92); } 15% { transform: translateY(0) scaleY(1); } 45% { transform: translateY(-6px) scaleY(1.04); } 75% { transform: translateY(0) scaleY(1); } }
+      .x-fa__leg { transform-box: fill-box; transform-origin: 50% 0; animation: x-fa-leg var(--sd, .5s) ease-in-out infinite alternate; }
+      .x-fa__leg.is-b { animation-direction: alternate-reverse; }
+      @keyframes x-fa-leg { from { transform: rotate(-22deg); } to { transform: rotate(22deg); } }
+      .x-fa__sheep2 { position: absolute; left: -26px; top: 2px; }
+      .x-fa__sheep2 .x-fa__bob, .x-fa__sheep2 .x-fa__leg { animation-delay: -.2s; }
+      @media (prefers-reduced-motion: reduce) { .x-scene__fauna { display: none; } }
       .x-scene__dim { inset: 0; background: rgba(0, 0, 0, 0); pointer-events: none; transition: background-color .4s; }
       :root[data-theme="dark"] .x-scene__dim { background: rgba(0, 0, 0, .2); }
       .x-scene__date { top: 14px; inset-inline-start: 18px; z-index: 2; margin: 0; text-align: start; color: var(--x-sc-ink, #14213d); text-shadow: var(--x-sc-shadow, 0 1px 2px rgba(255, 255, 255, .55)); font-family: var(--x-font); transition: color 1s ease; }
       .x-scene__fa { display: block; font-size: 19px; font-weight: 800; line-height: 1.5; }
       .x-scene__en { display: block; font-size: 13px; font-weight: 400; line-height: 1.5; opacity: .8; font-family: var(--x-font); direction: ltr; text-align: end; }
       @media (min-width: 640px) { .x-scene__fa { font-size: 22px; } .x-scene__en { font-size: 14px; } .x-scene__date { top: 18px; inset-inline-start: 24px; } }
-      /* scene weather: live Tehran conditions over the season layer */
+      /* scene weather: live Tonekabon conditions over the season layer */
       .x-scene__wxl { inset: 0; pointer-events: none; }
       .x-scene__upd { display: block; font-size: 12px; font-weight: 400; line-height: 1.5; opacity: .6; }
       .x-scene__upd[hidden] { display: none; }
-      .x-scene__wx { bottom: 10px; inset-inline-start: 12px; z-index: 2; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-family: var(--x-font); font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--x-sc-ink, #14213d); background: rgba(255, 255, 255, .28); border: 1px solid rgba(255, 255, 255, .35); transition: color 1s ease; }
+      .x-scene__wx { bottom: 10px; inset-inline-start: 12px; z-index: 2; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-family: var(--x-font); font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--x-sc-ink, #14213d); background: var(--x-wx-bg, #eef3f8); border: 1px solid rgba(255, 255, 255, .35); transition: color 1s ease; }
       .x-scene__wx[hidden] { display: none; }
       @media (min-width: 640px) { .x-scene__wx { bottom: 12px; inset-inline-start: 16px; } }
       .x-scene__cloud.is-grey { background: rgba(196, 202, 212, .92); opacity: calc(.3 + var(--x-clouds, 0) * .7); }
@@ -1157,6 +1191,7 @@
         <svg class="x-scene__tuft x-no-wi" style="--x:33%;--b:9%;--dl:-3s" viewBox="0 0 12 10" aria-hidden="true"><path d="M2 10Q2 5 0 2M5 10Q5 4 6 0M8 10Q8 5 11 3" /></svg>
         <svg class="x-scene__tuft x-no-wi" style="--x:48%;--b:8%;--dl:-.8s" viewBox="0 0 12 10" aria-hidden="true"><path d="M2 10Q2 5 0 2M5 10Q5 4 6 0M8 10Q8 5 11 3" /></svg>
         <svg class="x-scene__tuft x-no-wi" style="--x:62%;--b:8%;--dl:-2.2s" viewBox="0 0 12 10" aria-hidden="true"><path d="M2 10Q2 5 0 2M5 10Q5 4 6 0M8 10Q8 5 11 3" /></svg>
+        <div class="x-scene__fauna" id="x-scene-fauna" aria-hidden="true"></div>
         <svg class="x-scene__grove" viewBox="0 0 100 120" aria-hidden="true">
           <defs>
             <radialGradient id="x-lampg-h"><stop offset="0" stop-color="#ffd77a" stop-opacity=".6" /><stop offset="1" stop-color="#ffd77a" stop-opacity="0" /></radialGradient>
@@ -1230,30 +1265,35 @@
             if (!sc) return;
             var TZ = "Asia/Tehran", season = "", timer = 0;
             /* weather: "" is clear; debug params ?scene_time=HH:MM, ?scene_date=YYYY-MM-DD, ?scene_wx=name */
-            var WX = "", wxT = 0, wxBusy = false, WXK = "x-scene-wx", Q = {};
-            var WXFA = { cloudy: "ابری", fog: "مه\u200cآلود", rain: "بارانی", snow: "برفی", storm: "طوفانی" };
-            try { var qs = new URLSearchParams(location.search); ["scene_time", "scene_date", "scene_wx"].forEach(function (k) { var v = qs.get(k); if (v) Q[k] = v; }); } catch (e) {}
-            if (/^(clear|cloudy|fog|rain|snow|storm)$/.test(Q.scene_wx || "")) WX = Q.scene_wx === "clear" ? "" : Q.scene_wx; else delete Q.scene_wx;
+            /* live weather is for Tonekabon, Mazandaran; ?scene_wind=<km/h> sets the wind, ?scene_fauna=1 spawns the passing animals at once */
+            var FZ = { day: 1, ss: "" }, WX = "", WSF = null, wxT = 0, wxBusy = false, WXK = "x-scene-wx-tnk1", Q = {};
+            var WXFA = { cloudy: "ابری", fog: "مه\u200cآلود", rain: "بارانی", snow: "برفی", storm: "طوفانی", wind: "بادی" };
+            try { var qs = new URLSearchParams(location.search); ["scene_time", "scene_date", "scene_wx", "scene_wind", "scene_fauna"].forEach(function (k) { var v = qs.get(k); if (v) Q[k] = v; }); } catch (e) {}
+            if (/^(clear|cloudy|fog|rain|snow|storm|wind)$/.test(Q.scene_wx || "")) WX = Q.scene_wx === "clear" ? "" : Q.scene_wx; else delete Q.scene_wx;
+            if (!/^\d+(\.\d+)?$/.test(Q.scene_wind || "")) delete Q.scene_wind;
+            /* wind speed in km/h: the debug value, else strong wind for ?scene_wx=wind, else the live reading */
+            function windNow() { return Q.scene_wind ? +Q.scene_wind : WX === "wind" ? 30 : WSF; }
             function wxName(c) { c = +c; return c === 2 || c === 3 ? "cloudy" : c === 45 || c === 48 ? "fog" : (c >= 51 && c <= 67) || (c >= 80 && c <= 82) ? "rain" : (c >= 71 && c <= 77) || c === 85 || c === 86 ? "snow" : c >= 95 && c <= 99 ? "storm" : ""; }
-            function setWx(w) { if (w !== WX) { WX = w; update(); } }
+            function setWx(w, ws) { ws = typeof ws === "number" ? ws : null; if (w !== WX || ws !== WSF) { WX = w; WSF = ws; update(); } }
             function loadWx() {
               if (Q.scene_wx || wxBusy || Date.now() - wxT < 1800000) return;
               var c = null;
               try { c = JSON.parse(localStorage.getItem(WXK) || "null"); } catch (e) {}
-              if (c && Date.now() - c.t < 1800000) { wxT = c.t; setWx(wxName(c.code)); return; }
-              if (!window.fetch) { if (c) setWx(wxName(c.code)); return; }
+              if (c && Date.now() - c.t < 1800000) { wxT = c.t; setWx(wxName(c.code), c.wind); return; }
+              if (!window.fetch) { if (c) setWx(wxName(c.code), c.wind); return; }
               wxBusy = true;
               var ac = window.AbortController ? new AbortController() : null, to = setTimeout(function () { if (ac) ac.abort(); }, 6000);
-              fetch("https://api.open-meteo.com/v1/forecast?latitude=35.69&longitude=51.39&current=weather_code&timezone=Asia%2FTehran", ac ? { signal: ac.signal } : {})
+              fetch("https://api.open-meteo.com/v1/forecast?latitude=36.82&longitude=50.87&current=weather_code,wind_speed_10m&wind_speed_unit=kmh&timezone=Asia%2FTehran", ac ? { signal: ac.signal } : {})
                 .then(function (r) { if (!r.ok) throw 0; return r.json(); })
                 .then(function (j) {
-                  var code = j && j.current ? j.current.weather_code : null;
+                  var code = j && j.current ? j.current.weather_code : null, wind = j && j.current ? j.current.wind_speed_10m : null;
                   if (typeof code !== "number") throw 0;
+                  if (typeof wind !== "number") wind = null;
                   wxT = Date.now();
-                  try { localStorage.setItem(WXK, JSON.stringify({ code: code, t: wxT })); } catch (e) {}
-                  setWx(wxName(code));
+                  try { localStorage.setItem(WXK, JSON.stringify({ code: code, wind: wind, t: wxT })); } catch (e) {}
+                  setWx(wxName(code), wind);
                 })
-                .catch(function () { wxT = Date.now() - 1500000; setWx(c ? wxName(c.code) : ""); })
+                .catch(function () { wxT = Date.now() - 1500000; setWx(c ? wxName(c.code) : "", c ? c.wind : null); })
                 .then(function () { clearTimeout(to); wxBusy = false; });
             }
             var KEYS = [
@@ -1401,12 +1441,12 @@
             /* snow traced from a photo of the peak (921 wide, summit at 447,117), mapped with the silhouette's own scale.
                Each season stretches it down from the summit: y' = 117 + (y - 117) * k */
             var PS = 320 / 921;
-            function px(x) { return 160 + (x - 447) * PS; }
+            function pkx(x) { return 160 + (x - 447) * PS; }
             function py(y, k) { return 12 + (y - 117) * k * PS; }
             /* the main snow's lower edge, left tip to right end; the traced upper edge runs along the skyline, so it is filled to the sky */
             var SNOW = [203,241,211,241,222,233,231,237,237,231,240,238,251,239,245,234,259,226,261,230,282,223,283,227,275,237,280,231,290,230,288,217,291,223,296,224,299,233,303,222,298,214,317,209,311,223,317,220,325,213,328,202,336,211,331,215,330,224,321,230,321,243,335,234,326,230,357,217,361,218,356,225,373,214,372,203,378,209,385,207,400,188,421,174,433,184,436,196,439,191,447,194,448,198,463,195,456,198,464,211,454,240,458,245,469,235,466,228,472,227,471,232,480,224,477,219,482,217,479,210,484,206,482,191,490,193,488,188,491,185,499,186,495,179,497,171,488,164,496,163,500,168,535,178,518,155,541,158];
             var PATCH = [[510,191,492,189,498,201,480,236,484,238,489,233,485,230,487,225,495,227,496,212,515,197],[365,201,365,216,360,213,340,218,359,201],[520,211,527,220,539,222,528,217,527,211]];
-            function pts(a, k) { var p = [], i; for (i = 0; i < a.length; i += 2) p.push([px(a[i]), py(a[i + 1], k)]); return p; }
+            function pts(a, k) { var p = [], i; for (i = 0; i < a.length; i += 2) p.push([pkx(a[i]), py(a[i + 1], k)]); return p; }
             /* every piece wound the same way, so overlapping pieces add up instead of cutting holes */
             function ser(p) {
               var A = 0, i, s = "";
@@ -1436,7 +1476,7 @@
             }
             /* shaded snow along the right skyline from photo x 518, thinning and breaking into pieces toward its end */
             function stripD(P) {
-              var k = P[0], a0 = px(510), L = px(P[1]) - a0, tf = Math.min(1.2, .6 + .4 * k), PC = [[0, .55], [.6, .74], [.79, .88], [.92, 1]], d = "", j, i, n, u, x, th, top, bot;
+              var k = P[0], a0 = pkx(510), L = pkx(P[1]) - a0, tf = Math.min(1.2, .6 + .4 * k), PC = [[0, .55], [.6, .74], [.79, .88], [.92, 1]], d = "", j, i, n, u, x, th, top, bot;
               for (j = 0; j < PC.length; j++) {
                 n = Math.max(3, Math.round((PC[j][1] - PC[j][0]) * L / 1.4)); top = []; bot = [];
                 for (i = 0; i <= n; i++) {
@@ -1524,9 +1564,20 @@
               s.setProperty("--x-iron", css(mix([42, 45, 51], NB, nt * .5)));
               s.setProperty("--x-dayv", (.35 + .65 * day).toFixed(2));
               /* wind: gentle by default, livelier under clouds, strong in rain and storm */
-              var wnd = { cloudy: [2.4, 4.6], rain: [4, 2.6], storm: [6, 1.8] }[WX] || [1.5, 6];
-              s.setProperty("--x-wa", wnd[0] + "deg");
-              s.setProperty("--x-wd", wnd[1] + "s");
+              /* the stronger of the weather's wind and the measured wind speed */
+              var wnd = { cloudy: [2.4, 4.6], rain: [4, 2.6], storm: [6, 1.8], wind: [4, 2.8] }[WX] || [1.5, 6];
+              var ws = windNow(), wsw = ws == null || ws < 8 ? [1.5, 6] : ws < 20 ? [2.5, 4.5] : ws < 35 ? [4, 2.8] : [6, 1.8];
+              s.setProperty("--x-wa", Math.max(wnd[0], wsw[0]) + "deg");
+              s.setProperty("--x-wd", Math.min(wnd[1], wsw[1]) + "s");
+              sc.classList.toggle("is-windy", ws != null && ws >= 20);
+              FZ.day = day; FZ.ss = ss;
+              s.setProperty("--x-an-cat", land("#3b3633"));
+              s.setProperty("--x-an-wool", land("#f2eee4"));
+              s.setProperty("--x-an-dark", land("#2c2622"));
+              s.setProperty("--x-an-rab", land("#9b8670"));
+              s.setProperty("--x-an-fox", land("#cc6a2c"));
+              s.setProperty("--x-an-white", land("#f6f2ea"));
+              s.setProperty("--x-an-night", css(mix([14, 16, 26], top, .18)));
               s.setProperty("--x-night", clamp((.22 - L) / .1).toFixed(2));
               s.setProperty("--x-stars", clamp((.1 - L) / .08).toFixed(2));
               s.setProperty("--x-clouds", (day * .9).toFixed(2));
@@ -1534,6 +1585,7 @@
               s.setProperty("--x-bird", day > .5 ? "#2f3b4c" : "rgba(225,230,245,.7)");
               s.setProperty("--x-rain", bright ? "rgba(55,75,105,.55)" : "rgba(220,230,245,.6)");
               s.setProperty("--x-sc-ink", bright ? "#14213d" : "#fff");
+              s.setProperty("--x-wx-bg", bright ? "#eef3f8" : "#1b2440");
               s.setProperty("--x-sc-shadow", bright ? "0 1px 2px rgba(255,255,255,.55)" : "0 1px 3px rgba(0,0,0,.45)");
               /* sun 05:30 to 18:00, moon 18:00 to 05:30, each on a low arc */
               var sun = document.getElementById("x-scene-sun"), moon = document.getElementById("x-scene-moon");
@@ -1565,8 +1617,85 @@
               var we = document.getElementById("x-scene-wx"), of = OCCFA[oc] || "", wf = of || WXFA[WX] || "";
               if (we.textContent !== wf) we.textContent = wf;
               we.hidden = !wf;
-              var label = "امروز " + fa + " · " + en + (of ? " · " + of : "") + (WXFA[WX] ? " · هوای تهران " + WXFA[WX] : "");
+              var label = "امروز " + fa + " · " + en + (of ? " · " + of : "") + (WXFA[WX] ? " · هوای تنکابن " + WXFA[WX] : "");
               if (sc.getAttribute("aria-label") !== label) sc.setAttribute("aria-label", label);
+            }
+            /* passing fauna: a flock by day, an owl or bats at dusk and night, one animal on the meadow; none under reduced motion */
+            var FAU = document.getElementById("x-scene-fauna"), RM = false;
+            try { RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+            function fr(a, b) { return a + Math.random() * (b - a); }
+            function px(v) { return Math.round(v) + "px"; }
+            function live() { return !sc.classList.contains("is-off") && !sc.classList.contains("is-paused") && document.visibilityState !== "hidden"; }
+            function put(cls, st, html) {
+              if (FAU.children.length > 6) return null;
+              var e = document.createElement("div");
+              e.className = "x-fa " + cls; e.setAttribute("style", st); e.innerHTML = html;
+              e.addEventListener("animationend", function (ev) { if (ev.target === e && e.parentNode) e.parentNode.removeChild(e); });
+              FAU.appendChild(e); return e;
+            }
+            var GULL = '<svg width="13" height="7" viewBox="0 0 14 7"><path d="M1 5Q4 1 7 4Q10 1 13 5"/></svg>';
+            function flock() {
+              var W = sc.clientWidth, H = sc.clientHeight, de = sc.querySelector(".x-scene__date");
+              var dB = de ? de.offsetTop + de.offsetHeight : H * .5, dL = de ? de.offsetLeft : W * .6;
+              var n = Math.random() < .18 ? 1 : 2 + Math.floor(Math.random() * 4), h = "", i, fw = n * 13 + 12;
+              for (i = 0; i < n; i++) {
+                var sd = i % 2 ? 1 : -1, rk = Math.ceil(i / 2);
+                h += '<div class="x-fa__b" style="--bx:' + px(rk * 12 + fr(-2, 3)) + ";--by:" + px(10 + sd * rk * 4 + fr(-1.5, 1.5)) + ";--bd:" + fr(2, 3.2).toFixed(2) + "s;--bl:-" + fr(0, 3).toFixed(2) + "s;--fd:" + fr(.36, .5).toFixed(2) + "s;--fl:-" + fr(0, .5).toFixed(2) + 's">' + GULL + "</div>";
+              }
+              var lo0 = dB + 6, lo1 = H * .68 - 26, st, d = fr(12, 18), dir = Math.random() < .5;
+              if (lo1 > lo0 && Math.random() < .45) {
+                /* low pass, below the date line, all the way across */
+                st = "top:" + px(fr(lo0, lo1)) + ";--x0:" + px(dir ? -fw : W + 10) + ";--x1:" + px(dir ? W + 10 : -fw) + ";--y1:" + px(fr(-8, 6));
+              } else {
+                /* high pass in the left and middle sky, flying off into the distance (or arriving from it) short of the date */
+                var far = Math.max(W * .3, Math.min(W * .58, dL - 30 - fw * .5));
+                st = "top:" + px(fr(H * .06, Math.min(H * .36, dB - 4))) + ";--x0:" + px(dir ? -fw : far) + ";--x1:" + px(dir ? far : -fw) + ";--s0:" + (dir ? 1 : .45) + ";--s1:" + (dir ? .45 : 1) + ";--y1:" + px(dir ? -14 : 12) + ";--o1:" + (dir ? 0 : 1);
+              }
+              put("x-fa--sky", st + ";--d:" + d.toFixed(1) + "s", h);
+            }
+            function night() {
+              var W = sc.clientWidth, H = sc.clientHeight, de = sc.querySelector(".x-scene__date"), dL = de ? de.offsetLeft : W * .6, tx = W * .03;
+              if (Math.random() < .45) {
+                put("x-fa--owl", "top:" + px(H * fr(.2, .34)) + ";--x0:" + px(Math.min(W * .5, dL - 40)) + ";--x1:" + px(tx + 26) + ";--y1:" + px(H * .1) + ";--d:" + fr(9, 11).toFixed(1) + "s;--fd:.55s",
+                  '<svg width="22" height="13" viewBox="0 0 24 14"><g class="x-fa__night"><path class="x-fa__wing" d="M0 6Q5 1 10 5L12 7L14 5Q19 1 24 6Q19 5.4 14 8.6L12 9L10 8.6Q5 5.4 0 6Z"/><ellipse cx="12" cy="8" rx="3" ry="4.2"/><path d="M9.8 4.6L10.2 2.6L11.4 4.2ZM14.2 4.6L13.8 2.6L12.6 4.2Z"/></g><circle class="x-fa__eye" cx="11" cy="6.4" r=".8"/><circle class="x-fa__eye" cx="13" cy="6.4" r=".8"/></svg>');
+              } else {
+                var x0 = Math.min(tx + 150, dL - 30), i;
+                for (i = 0; i < 2; i++) put("x-fa--night", "top:" + px(H * fr(.18, .4)) + ";--x0:" + px(x0 + i * 18) + ";--d:" + fr(7.5, 10).toFixed(1) + "s;animation-delay:" + (i * fr(.4, 1.2)).toFixed(2) + "s;opacity:0;--fd:" + fr(.14, .2).toFixed(2) + "s",
+                  '<svg width="12" height="6" viewBox="0 0 14 7"><path class="x-fa__wing x-fa__night" d="M7 3.2Q5 .6 2.6 1.6Q2 3 0 3.4Q2.6 3.8 3.4 5.4Q5 4 7 6Q9 4 10.6 5.4Q11.4 3.8 14 3.4Q12 3 11.4 1.6Q9 .6 7 3.2Z"/></svg>');
+              }
+            }
+            function leg(x, y0, y1, b, c) { return '<path class="x-fa__leg' + (b ? " is-b" : "") + '" d="M' + x + " " + y0 + "V" + y1 + '" stroke="var(' + c + ')" stroke-width="1.5" stroke-linecap="round"/>'; }
+            var SHEEP = '<svg width="20" height="15" viewBox="0 0 22 16">' + leg(6, 10, 15, 0, "--x-an-dark") + leg(8, 10, 15, 1, "--x-an-dark") + leg(13, 10, 15, 1, "--x-an-dark") + leg(15, 10, 15, 0, "--x-an-dark") +
+              '<g class="x-fa__bob"><g style="fill:var(--x-an-wool)"><circle cx="6" cy="8" r="3.4"/><circle cx="10" cy="6.4" r="3.6"/><circle cx="14" cy="8" r="3.4"/><circle cx="10" cy="9.6" r="3.4"/><circle cx="7.4" cy="5.4" r="2.4"/><circle cx="13" cy="5.6" r="2.4"/></g><ellipse cx="18" cy="7.4" rx="2.6" ry="2" style="fill:var(--x-an-dark)"/><path d="M16.6 6.2L14.8 5.6" stroke="var(--x-an-dark)" stroke-width="1.1" stroke-linecap="round"/></g></svg>';
+            var BEAST = {
+              cat: { h: 26, d: [16, 21], sd: ".42s", svg: '<svg width="24" height="15" viewBox="0 0 26 16">' + leg(6, 10, 15, 0, "--x-an-cat") + leg(8, 10, 15, 1, "--x-an-cat") + leg(16, 10, 15, 1, "--x-an-cat") + leg(18, 10, 15, 0, "--x-an-cat") +
+                '<g class="x-fa__bob" style="fill:var(--x-an-cat)"><ellipse cx="12" cy="9" rx="7.5" ry="3.4"/><circle cx="20.5" cy="6" r="3"/><path d="M18.4 4.2L18.8 1.2L20.6 3.4ZM21.6 3.3L23.2 1.3L23.2 4.6Z"/><path d="M4.8 8Q1.6 7.4 1.4 3.6Q1.4 2 2.6 1.4" fill="none" stroke="var(--x-an-cat)" stroke-width="1.5" stroke-linecap="round"/></g></svg>' },
+              sheep: { h: 30, d: [20, 25], sd: ".55s", svg: SHEEP + '<div class="x-fa__sheep2">' + SHEEP + "</div>" },
+              rabbit: { h: 20, d: [15, 19], sd: ".6s", svg: '<svg width="16" height="13" viewBox="0 0 18 14"><g class="x-fa__hop" style="fill:var(--x-an-rab)"><ellipse cx="8" cy="9.5" rx="5" ry="3.4"/><circle cx="13.4" cy="7" r="2.4"/><ellipse cx="12.6" cy="3" rx=".9" ry="3" transform="rotate(-12 12.6 3)"/><ellipse cx="14.2" cy="3.2" rx=".9" ry="3" transform="rotate(10 14.2 3.2)"/><ellipse cx="10" cy="12.8" rx="2.2" ry=".9"/><circle cx="3" cy="8.6" r="1.5" style="fill:var(--x-an-white)"/></g></svg>' },
+              fox: { h: 30, d: [17, 23], sd: ".38s", svg: '<svg width="27" height="15" viewBox="0 0 30 16">' + leg(9, 9.5, 15, 0, "--x-an-dark") + leg(11, 9.5, 15, 1, "--x-an-dark") + leg(19, 9.5, 15, 1, "--x-an-dark") + leg(21, 9.5, 15, 0, "--x-an-dark") +
+                '<g class="x-fa__bob"><g style="fill:var(--x-an-fox)"><ellipse cx="15" cy="8.4" rx="7" ry="3"/><path d="M21 7Q23 4 25.5 5L29 7.6Q26 9.4 22.6 9.6Z"/><path d="M22.6 5.4L23 2L24.6 4.8Z"/><path d="M8.4 8Q3 6 .8 9.4Q3.4 11.4 8.6 9.6Z"/></g><circle cx="1.6" cy="9.4" r="1.2" style="fill:var(--x-an-white)"/><circle cx="29" cy="7.6" r=".5" style="fill:var(--x-an-dark)"/><circle class="x-fa__eye" cx="25" cy="6.3" r=".45"/></g></svg>' }
+            };
+            function walk(kind) {
+              var b = BEAST[kind], W = sc.clientWidth, H = sc.clientHeight, left = Math.random() < .5;
+              put("x-fa--walk" + (left ? " is-left" : ""), "--b:" + px(H * fr(.04, .11)) + ";--x0:" + px(left ? W + 10 : -b.h - 10) + ";--x1:" + px(left ? -b.h - 10 : W + 10) + ";--d:" + fr(b.d[0], b.d[1]).toFixed(1) + "s;--sd:" + b.sd,
+                '<div class="x-fa__body" style="position:relative">' + b.svg + "</div>");
+            }
+            function skyFn(force) {
+              if (FZ.day >= .6) { if (force || !/rain|storm|snow/.test(WX)) flock(); }
+              else if (force || (!/rain|storm|snow/.test(WX) && Math.random() < .8)) night();
+            }
+            function groundFn(force) {
+              if (!force && /rain|storm/.test(WX)) return;
+              var d = FZ.day >= .5, k = WX === "snow" ? [d ? "rabbit" : "fox"] : d ? ["cat", "sheep", "rabbit"] : ["fox"];
+              walk(k[Math.floor(Math.random() * k.length)]);
+            }
+            function every(fn, a, b) { function next(ms) { setTimeout(function () { if (!live()) return next(5000); fn(); next(fr(a, b) * 1000); }, ms); } next(fr(a, b) * 1000); }
+            if (FAU && !RM) {
+              /* birds every 25 to 60 s by day; the night creatures come rarer, every 60 to 90 s */
+              every(function () { if (FZ.day >= .6) skyFn(); }, 25, 60);
+              every(function () { if (FZ.day < .6) skyFn(); }, 60, 90);
+              every(function () { groundFn(); }, 45, 90);
+              if (Q.scene_fauna) setTimeout(function () { skyFn(true); groundFn(true); }, 600);
             }
             function schedule() {
               clearTimeout(timer);
@@ -2196,6 +2325,113 @@
         ],
         "news": "Thigh injury - Expected back 20 Dec",
         "news_fa": "آسیب ران - انتظار می رود 20 دسامبر برگردد"
+      },
+      {
+        "name": "Mendy",
+        "team": "HUL",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_88-66.webp",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.1,
+        "selected_by": 4.3,
+        "mine": false,
+        "id": 586,
+        "form": 3.5,
+        "ep_next": 3.5,
+        "total_points": 45,
+        "status": "d",
+        "chance": 75,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "BOU",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "TOT",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 17,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "LEE",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "IPS",
+            "home": true,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "ARS",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "BHA",
+            "home": true,
+            "points": 5,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "CRY",
+            "home": false,
+            "points": 0,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "NFO",
+            "home": true,
+            "points": 6,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "news": "Head injury - 75% chance of playing",
+        "news_fa": "آسیب سر - 75٪ احتمال بازی"
       },
       {
         "name": "Lacroix",
@@ -3266,113 +3502,6 @@
         ],
         "news": "Suspended until 13 Dec",
         "news_fa": "تعلیق تا 13 دسامبر"
-      },
-      {
-        "name": "Mukiele",
-        "team": "SUN",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
-        "pos": "DEF",
-        "pos_fa": "مدافع",
-        "price": 5.3,
-        "selected_by": 1.4,
-        "mine": false,
-        "id": 533,
-        "form": 5.5,
-        "ep_next": 4.1,
-        "total_points": 42,
-        "status": "d",
-        "chance": 75,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "NEW",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 15,
-            "opp": "NFO",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "CRY",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 17,
-            "opp": "EVE",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "MUN",
-            "home": false,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "COV",
-            "home": false,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "CHE",
-            "home": true,
-            "points": 9,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 1
-          },
-          {
-            "gw": 11,
-            "opp": "AVL",
-            "home": false,
-            "points": 8,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "TOT",
-            "home": true,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "LIV",
-            "home": false,
-            "points": 4,
-            "minutes": 89,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "news": "Leg injury - 75% chance of playing",
-        "news_fa": "آسیب پا - 75٪ احتمال بازی"
       }
     ],
     "top_by_pos": {
@@ -4024,7 +4153,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 16.1,
+          "selected_by": 16.3,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4130,7 +4259,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.8,
-          "selected_by": 3.6,
+          "selected_by": 3.7,
           "mine": false,
           "id": 155,
           "form": 5.0,
@@ -4665,7 +4794,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.7,
+        "selected_by": 29.8,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -4771,7 +4900,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 16.1,
+        "selected_by": 16.3,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -4983,7 +5112,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.9,
-        "selected_by": 12.7,
+        "selected_by": 12.8,
         "mine": false,
         "id": 480,
         "form": 7.0,
@@ -5515,7 +5644,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.4,
+        "selected_by": 47.3,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -5621,7 +5750,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.7,
-        "selected_by": 43.2,
+        "selected_by": 43.1,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -5833,7 +5962,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 23.6,
+        "selected_by": 23.5,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -6045,7 +6174,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 20.0,
+        "selected_by": 19.9,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6151,7 +6280,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.6,
-        "selected_by": 15.4,
+        "selected_by": 15.3,
         "mine": true,
         "id": 15,
         "form": 4.8,
@@ -6365,7 +6494,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 16.1,
+        "selected_by": 16.3,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -6462,7 +6591,7 @@
             "bonus": 3
           }
         ],
-        "count": 755226
+        "count": 769030
       },
       {
         "name": "Wirtz",
@@ -6471,7 +6600,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.7,
+        "selected_by": 29.8,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -6568,7 +6697,7 @@
             "bonus": 3
           }
         ],
-        "count": 501338
+        "count": 509428
       },
       {
         "name": "Hill",
@@ -6674,7 +6803,7 @@
             "bonus": 0
           }
         ],
-        "count": 228408
+        "count": 233114
       },
       {
         "name": "Calvert-Lewin",
@@ -6683,7 +6812,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.1,
-        "selected_by": 21.7,
+        "selected_by": 21.8,
         "mine": false,
         "id": 346,
         "form": 5.0,
@@ -6780,7 +6909,7 @@
             "bonus": 0
           }
         ],
-        "count": 187342
+        "count": 192263
       },
       {
         "name": "Tavernier",
@@ -6886,7 +7015,7 @@
             "bonus": 0
           }
         ],
-        "count": 168262
+        "count": 171827
       }
     ],
     "transfers_out": [
@@ -6897,7 +7026,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.4,
+        "selected_by": 47.3,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6994,7 +7123,7 @@
             "bonus": 0
           }
         ],
-        "count": 538022
+        "count": 547991
       },
       {
         "name": "Palmer",
@@ -7003,7 +7132,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 20.0,
+        "selected_by": 19.9,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -7100,7 +7229,7 @@
             "bonus": 0
           }
         ],
-        "count": 346325
+        "count": 352381
       },
       {
         "name": "Cherki",
@@ -7109,7 +7238,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 23.6,
+        "selected_by": 23.5,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -7206,7 +7335,7 @@
             "bonus": 0
           }
         ],
-        "count": 266408
+        "count": 270892
       },
       {
         "name": "Calafiori",
@@ -7215,7 +7344,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.7,
-        "selected_by": 43.2,
+        "selected_by": 43.1,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -7312,7 +7441,7 @@
             "bonus": 0
           }
         ],
-        "count": 239869
+        "count": 243655
       },
       {
         "name": "Konsa",
@@ -7418,11 +7547,11 @@
             "bonus": 0
           }
         ],
-        "count": 217848
+        "count": 221048
       }
     ]
   },
-  "generated_at": "2026-12-04T18:18:35.484795Z",
+  "generated_at": "2026-12-04T18:38:55.155726Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
   "overall_rank": 8737747,
@@ -8015,7 +8144,7 @@
       "ep_next": 4.8,
       "total_points": 58,
       "gw_points": 2,
-      "selected_by": 15.4,
+      "selected_by": 15.3,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8127,7 +8256,7 @@
       "ep_next": 4.8,
       "total_points": 79,
       "gw_points": 3,
-      "selected_by": 48.2,
+      "selected_by": 48.1,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8239,7 +8368,7 @@
       "ep_next": 11.0,
       "total_points": 77,
       "gw_points": 10,
-      "selected_by": 29.7,
+      "selected_by": 29.8,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8911,7 +9040,7 @@
       "ep_next": 2.5,
       "total_points": 55,
       "gw_points": 0,
-      "selected_by": 23.6,
+      "selected_by": 23.5,
       "status": "a",
       "chance": null,
       "news": "",
@@ -9023,7 +9152,7 @@
       "ep_next": 1.8,
       "total_points": 58,
       "gw_points": 0,
-      "selected_by": 43.2,
+      "selected_by": 43.1,
       "status": "a",
       "chance": 100,
       "news": "",
