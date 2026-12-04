@@ -147,7 +147,11 @@
       @media (min-width: 640px) { .x-scene__fa { font-size: 22px; } .x-scene__en { font-size: 14px; } .x-scene__date { top: 18px; inset-inline-start: 24px; } }
       /* scene weather: live Tehran conditions over the season layer */
       .x-scene__wxl { inset: 0; pointer-events: none; }
-      .x-scene__wx { display: block; font-size: 12px; font-weight: 500; line-height: 1.5; opacity: .85; }
+      .x-scene__upd { display: block; font-size: 12px; font-weight: 400; line-height: 1.5; opacity: .6; }
+      .x-scene__upd[hidden] { display: none; }
+      .x-scene__wx { bottom: 10px; inset-inline-start: 12px; z-index: 2; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-family: var(--x-font); font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--x-sc-ink, #14213d); background: rgba(255, 255, 255, .28); border: 1px solid rgba(255, 255, 255, .35); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: color 1s ease; }
+      .x-scene__wx[hidden] { display: none; }
+      @media (min-width: 640px) { .x-scene__wx { bottom: 12px; inset-inline-start: 16px; } }
       .x-scene__cloud.is-grey { background: rgba(196, 202, 212, .92); opacity: calc(.3 + var(--x-clouds, 0) * .7); }
       .x-scene__rain { position: absolute; top: -24px; left: var(--x, 50%); width: 1px; height: 14px; border-radius: 1px; background: linear-gradient(to bottom, transparent, var(--x-rain, rgba(220, 230, 245, .6))); transform: translate(0, var(--sy, 60px)) rotate(14deg); animation: x-rain var(--d, .9s) linear var(--dl, 0s) infinite; }
       @keyframes x-rain { from { transform: translate(0, -10px) rotate(14deg); } to { transform: translate(-48px, 200px) rotate(14deg); } }
@@ -158,11 +162,11 @@
       @media (prefers-reduced-motion: reduce) { .x-scene__flash { display: none; } }
       .x-scene.is-paused *, .x-scene.is-paused *::before, .x-scene.is-paused *::after { animation-play-state: paused !important; }
       /* scene occasions: small decorations on the bottom edge, clear of Milad Tower */
-      .x-scene__occ { left: 34%; right: 0; bottom: 0; height: 52px; display: flex; align-items: flex-end; justify-content: center; gap: 6%; pointer-events: none; direction: ltr; }
+      .x-scene__occ { left: 34%; right: 84px; bottom: 0; height: 52px; display: flex; align-items: flex-end; justify-content: center; gap: 6%; pointer-events: none; direction: ltr; }
       .x-scene__occ > svg { position: relative; display: block; flex: none; margin-bottom: 3px; overflow: visible; }
-      .x-scene__occ > .x-occ__grass { position: absolute; left: 0; bottom: 0; width: 100%; height: 14px; margin: 0; }
+      .x-scene__occ > .x-occ__grass { position: absolute; left: 0; bottom: 0; width: calc(100% + 84px); height: 14px; margin: 0; }
       .x-scene__occ > .x-occ__fl { position: absolute; bottom: 5px; margin: 0; }
-      .x-occ__glow { position: absolute; left: 0; right: 0; bottom: -24px; height: 96px; background: radial-gradient(ellipse at 50% 100%, rgba(255, 92, 64, .55), rgba(255, 92, 64, 0) 70%); opacity: .45; transition: opacity 2s ease; }
+      .x-occ__glow { position: absolute; left: 0; right: -84px; bottom: -24px; height: 96px; background: radial-gradient(ellipse at 50% 100%, rgba(255, 92, 64, .55), rgba(255, 92, 64, 0) 70%); opacity: .45; transition: opacity 2s ease; }
       .x-scene__occ.is-eve .x-occ__glow { opacity: 1; }
       .x-occ__fire { filter: drop-shadow(0 0 6px rgba(255, 128, 40, .75)); }
       .x-occ__flame { transform-box: fill-box; transform-origin: 50% 100%; animation: x-flick var(--d, .5s) ease-in-out var(--dl, 0s) infinite alternate; }
@@ -1077,7 +1081,8 @@
         <div class="x-scene__wxl" id="x-scene-wxl" aria-hidden="true"></div>
         <div class="x-scene__occ" id="x-scene-occ" aria-hidden="true"></div>
         <div class="x-scene__dim" aria-hidden="true"></div>
-        <p class="x-scene__date" aria-hidden="true"><span class="x-scene__fa" id="x-scene-fa"></span><span class="x-scene__en" id="x-scene-en" lang="en"></span><span class="x-scene__wx" id="x-scene-wx" hidden></span></p>
+        <p class="x-scene__date" aria-hidden="true"><span class="x-scene__fa" id="x-scene-fa"></span><span class="x-scene__en" id="x-scene-en" lang="en"></span><span class="x-scene__upd" id="x-scene-upd" hidden></span></p>
+        <span class="x-scene__wx" id="x-scene-wx" aria-hidden="true" hidden></span>
         <script>
           (function () {
             /* scene banner: sky by Tehran time, particles by Iranian season, redrawn every minute */
@@ -1286,9 +1291,8 @@
         <div class="x-view" id="x-pane-news">
         <div class="x-wrap x-tools">
           <div>
-            <p class="x-statusline"><span class="x-dayline" id="x-dayline"></span><span id="x-status">در حال بارگذاری…</span></p>
+            <p class="x-statusline"><span id="x-status">در حال بارگذاری…</span></p>
             <p class="x-offline" id="x-offline" role="status" hidden>آفلاین · نمایش آخرین نسخه‌ی ذخیره‌شده</p>
-            <p class="x-upd" id="x-upd" aria-live="polite" hidden></p>
             <div class="x-px" id="x-px" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="x-info" aria-label="قیمت طلا و ارز؛ برای فهرست کامل بزنید" hidden></div>
           </div>
           <label class="x-search" id="x-search-box">
@@ -9268,6 +9272,7 @@
   function curDay() { return DAYS.filter(function (d) { return d.key === state.day; })[0] || null; }
   function updateDayline() {
     var d = curDay(), el = $("x-dayline");
+    if (!el) return;
     if (!d) { el.textContent = ""; return; }
     var isDefault = d === DAYS[0], when = isDefault || !d.date ? new Date() : d.date;
     var name = isDefault ? "امروز" : dayName(d);
@@ -9372,9 +9377,10 @@
     return fmt(d, { day: "numeric", month: "long" });
   }
   function updateUpd() {
-    var el = $("x-upd"); if (!el) return;
+    var el = $("x-scene-upd"); if (!el) return;
     if (!GEN) { el.hidden = true; return; }
-    el.textContent = "آخرین به‌روزرسانی: " + tehTime(GEN).replace(/^ساعت\s*/, "");
+    var t = "به‌روز " + updRel(GEN);
+    if (el.textContent !== t) el.textContent = t;
     el.hidden = false;
   }
   setInterval(updateUpd, 60000);
