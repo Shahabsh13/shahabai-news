@@ -122,6 +122,12 @@
       .x-scene__ridge--near { height: 40%; }
       .x-scene__ridge path { transition: fill 2s ease; }
       .x-scene__snow { fill: #fff; opacity: var(--x-snowcap, .9); }
+      .x-scene__city { left: 2%; bottom: 0; height: 58%; width: auto; aspect-ratio: 2 / 1; display: block; overflow: visible; }
+      .x-scene__city > g { transition: fill 2s ease; }
+      .x-scene__lit { opacity: var(--x-night, 0); transition: opacity 2s ease; }
+      .x-scene__beacon { animation: x-blink 1.8s ease-in-out infinite; }
+      @keyframes x-blink { 0%, 100% { opacity: 1; } 50% { opacity: .12; } }
+      @media (prefers-reduced-motion: reduce) { .x-scene__beacon { animation: none; } }
       .x-scene__p { position: absolute; top: -14px; left: var(--x, 50%); transform: translateY(var(--sy, 60px)); animation: x-fall var(--d, 14s) linear var(--dl, 0s) infinite; }
       .x-scene__p > i { display: block; animation: x-sway var(--sw, 4s) ease-in-out var(--dl, 0s) infinite alternate; }
       @keyframes x-fall { from { transform: translateY(-10px); } to { transform: translateY(190px); } }
@@ -139,7 +145,31 @@
       .x-scene__fa { display: block; font-size: 19px; font-weight: 800; line-height: 1.5; }
       .x-scene__en { display: block; font-size: 13px; font-weight: 400; line-height: 1.5; opacity: .8; font-family: var(--x-font); direction: ltr; text-align: end; }
       @media (min-width: 640px) { .x-scene__fa { font-size: 22px; } .x-scene__en { font-size: 14px; } .x-scene__date { top: 18px; inset-inline-start: 24px; } }
+      /* scene weather: live Tehran conditions over the season layer */
+      .x-scene__wxl { inset: 0; pointer-events: none; }
+      .x-scene__wx { display: block; font-size: 12px; font-weight: 500; line-height: 1.5; opacity: .85; }
+      .x-scene__cloud.is-grey { background: rgba(196, 202, 212, .92); opacity: calc(.3 + var(--x-clouds, 0) * .7); }
+      .x-scene__rain { position: absolute; top: -24px; left: var(--x, 50%); width: 1px; height: 14px; border-radius: 1px; background: linear-gradient(to bottom, transparent, var(--x-rain, rgba(220, 230, 245, .6))); transform: translate(0, var(--sy, 60px)) rotate(14deg); animation: x-rain var(--d, .9s) linear var(--dl, 0s) infinite; }
+      @keyframes x-rain { from { transform: translate(0, -10px) rotate(14deg); } to { transform: translate(-48px, 200px) rotate(14deg); } }
+      .x-scene__mist { position: absolute; left: -30%; top: var(--y, 50%); width: 160%; height: 24%; border-radius: 50%; background: linear-gradient(to right, transparent, rgba(255, 255, 255, .42) 30%, rgba(255, 255, 255, .42) 70%, transparent); filter: blur(6px); animation: x-mist var(--d, 30s) ease-in-out var(--dl, 0s) infinite alternate; }
+      @keyframes x-mist { from { transform: translateX(-8%); } to { transform: translateX(8%); } }
+      .x-scene__flash { position: absolute; inset: 0; background: #fff; opacity: 0; animation: x-flash 13s linear infinite; }
+      @keyframes x-flash { 0%, 90%, 100% { opacity: 0; } 90.6% { opacity: .28; } 91.4% { opacity: 0; } 92.2% { opacity: .16; } 93% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .x-scene__flash { display: none; } }
       .x-scene.is-paused *, .x-scene.is-paused *::before, .x-scene.is-paused *::after { animation-play-state: paused !important; }
+      /* scene occasions: small decorations on the bottom edge, clear of Milad Tower */
+      .x-scene__occ { left: 34%; right: 0; bottom: 0; height: 52px; display: flex; align-items: flex-end; justify-content: center; gap: 6%; pointer-events: none; direction: ltr; }
+      .x-scene__occ > svg { position: relative; display: block; flex: none; margin-bottom: 3px; overflow: visible; }
+      .x-scene__occ > .x-occ__grass { position: absolute; left: 0; bottom: 0; width: 100%; height: 14px; margin: 0; }
+      .x-scene__occ > .x-occ__fl { position: absolute; bottom: 5px; margin: 0; }
+      .x-occ__glow { position: absolute; left: 0; right: 0; bottom: -24px; height: 96px; background: radial-gradient(ellipse at 50% 100%, rgba(255, 92, 64, .55), rgba(255, 92, 64, 0) 70%); opacity: .45; transition: opacity 2s ease; }
+      .x-scene__occ.is-eve .x-occ__glow { opacity: 1; }
+      .x-occ__fire { filter: drop-shadow(0 0 6px rgba(255, 128, 40, .75)); }
+      .x-occ__flame { transform-box: fill-box; transform-origin: 50% 100%; animation: x-flick var(--d, .5s) ease-in-out var(--dl, 0s) infinite alternate; }
+      @keyframes x-flick { from { transform: scale(1, 1); } to { transform: scale(.88, 1.14) skewX(4deg); } }
+      .x-occ__fish { transform-box: fill-box; transform-origin: center; animation: x-swim 7s ease-in-out infinite; }
+      @keyframes x-swim { 0% { transform: translateX(-5px); } 46% { transform: translateX(5px); } 50% { transform: translateX(5px) scaleX(-1); } 96% { transform: translateX(-5px) scaleX(-1); } 100% { transform: translateX(-5px); } }
+      @media (prefers-reduced-motion: reduce) { .x-occ__flame, .x-occ__fish { animation: none; } }
 
       /* toolbar */
       .x-tools { display: flex; align-items: end; justify-content: space-between; gap: 20px; padding: 36px 0 18px; }
@@ -1029,15 +1059,59 @@
             <path d="M262.5 33.5L280 30 290.5 33.5 285 33 279 34.5 270 33Z" />
           </g>
         </svg>
+        <svg class="x-scene__city" viewBox="0 0 200 100" preserveAspectRatio="xMinYMax meet" aria-hidden="true">
+          <defs><radialGradient id="x-scene-glow"><stop offset="0" stop-color="#ffd38a" stop-opacity=".75" /><stop offset="1" stop-color="#ffb45a" stop-opacity="0" /></radialGradient></defs>
+          <circle class="x-scene__lit" cx="60" cy="34" r="13" fill="url(#x-scene-glow)" />
+          <g id="x-scene-city" fill="#3e5064">
+            <path d="M0 100V84H12V78H22V88H36V74H45V87H72V82H85V76H93V88H108V80H118V90H136V84H145V92H164V96L172 100Z" />
+            <path d="M49 100L52 93H68L71 100ZM55.5 100L57.8 40H62.2L64.5 100ZM56 41C51.5 39 50.5 34 54 31L57 28.5H63L66 31C69.5 34 68.5 39 64 41ZM55 43.5H65L64 41.5H56ZM59 28.5L59.5 8H60.5L61 28.5ZM59.75 8H60.25V4H59.75Z" />
+          </g>
+          <g class="x-scene__lit" fill="#ffcf7a">
+            <rect x="54" y="34" width="12" height="1.2" rx=".6" />
+            <rect x="4" y="88" width="2" height="2.4" /><rect x="15" y="82" width="2" height="2.4" /><rect x="39" y="79" width="2" height="2.4" />
+            <rect x="40" y="88" width="2" height="2.4" /><rect x="76" y="87" width="2" height="2.4" /><rect x="88" y="80" width="2" height="2.4" />
+            <rect x="112" y="85" width="2" height="2.4" /><rect x="139" y="88" width="2" height="2.4" />
+          </g>
+          <g class="x-scene__lit"><circle class="x-scene__beacon" cx="60" cy="4" r="1.3" fill="#ff3b30" /></g>
+        </svg>
         <div class="x-scene__fx" id="x-scene-fx" aria-hidden="true"></div>
+        <div class="x-scene__wxl" id="x-scene-wxl" aria-hidden="true"></div>
+        <div class="x-scene__occ" id="x-scene-occ" aria-hidden="true"></div>
         <div class="x-scene__dim" aria-hidden="true"></div>
-        <p class="x-scene__date" aria-hidden="true"><span class="x-scene__fa" id="x-scene-fa"></span><span class="x-scene__en" id="x-scene-en" lang="en"></span></p>
+        <p class="x-scene__date" aria-hidden="true"><span class="x-scene__fa" id="x-scene-fa"></span><span class="x-scene__en" id="x-scene-en" lang="en"></span><span class="x-scene__wx" id="x-scene-wx" hidden></span></p>
         <script>
           (function () {
             /* scene banner: sky by Tehran time, particles by Iranian season, redrawn every minute */
             var sc = document.getElementById("x-scene");
             if (!sc) return;
             var TZ = "Asia/Tehran", season = "", timer = 0;
+            /* weather: "" is clear; debug params ?scene_time=HH:MM, ?scene_date=YYYY-MM-DD, ?scene_wx=name */
+            var WX = "", wxT = 0, wxBusy = false, WXK = "x-scene-wx", Q = {};
+            var WXFA = { cloudy: "ابری", fog: "مه\u200cآلود", rain: "بارانی", snow: "برفی", storm: "طوفانی" };
+            try { var qs = new URLSearchParams(location.search); ["scene_time", "scene_date", "scene_wx"].forEach(function (k) { var v = qs.get(k); if (v) Q[k] = v; }); } catch (e) {}
+            if (/^(clear|cloudy|fog|rain|snow|storm)$/.test(Q.scene_wx || "")) WX = Q.scene_wx === "clear" ? "" : Q.scene_wx; else delete Q.scene_wx;
+            function wxName(c) { c = +c; return c === 2 || c === 3 ? "cloudy" : c === 45 || c === 48 ? "fog" : (c >= 51 && c <= 67) || (c >= 80 && c <= 82) ? "rain" : (c >= 71 && c <= 77) || c === 85 || c === 86 ? "snow" : c >= 95 && c <= 99 ? "storm" : ""; }
+            function setWx(w) { if (w !== WX) { WX = w; update(); } }
+            function loadWx() {
+              if (Q.scene_wx || wxBusy || Date.now() - wxT < 1800000) return;
+              var c = null;
+              try { c = JSON.parse(localStorage.getItem(WXK) || "null"); } catch (e) {}
+              if (c && Date.now() - c.t < 1800000) { wxT = c.t; setWx(wxName(c.code)); return; }
+              if (!window.fetch) { if (c) setWx(wxName(c.code)); return; }
+              wxBusy = true;
+              var ac = window.AbortController ? new AbortController() : null, to = setTimeout(function () { if (ac) ac.abort(); }, 6000);
+              fetch("https://api.open-meteo.com/v1/forecast?latitude=35.69&longitude=51.39&current=weather_code&timezone=Asia%2FTehran", ac ? { signal: ac.signal } : {})
+                .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+                .then(function (j) {
+                  var code = j && j.current ? j.current.weather_code : null;
+                  if (typeof code !== "number") throw 0;
+                  wxT = Date.now();
+                  try { localStorage.setItem(WXK, JSON.stringify({ code: code, t: wxT })); } catch (e) {}
+                  setWx(wxName(code));
+                })
+                .catch(function () { wxT = Date.now() - 1500000; setWx(c ? wxName(c.code) : ""); })
+                .then(function () { clearTimeout(to); wxBusy = false; });
+            }
             var KEYS = [
               [0, "#0a1330", "#1b2850"], [300, "#0a1330", "#1b2850"],
               [350, "#4a4a82", "#d998a6"], [400, "#eab3c3", "#ffd9b5"],
@@ -1055,10 +1129,53 @@
             function arc(t) { var e = Math.sin(Math.PI * clamp(t)); return { x: 8 + 62 * clamp(t), y: 80 - 62 * e, e: e }; }
             var seed = 7;
             function rnd(a, b) { seed = (seed * 16807) % 2147483647; return a + (b - a) * ((seed - 1) / 2147483646); }
-            function particles(kind) {
-              var fx = document.getElementById("x-scene-fx"), h = "", i, n;
+            /* occasions by Persian date in Tehran: line under the Gregorian date, decorations on the bottom edge */
+            var OCC = null, OCCFA = { yalda: "شب یلدا", suri: "چهارشنبه\u200cسوری", nowruz: "نوروز مبارک", sizdah: "سیزده\u200cبه\u200cدر" };
+            function pmd(d) { var o = {}; fmt("fa-IR-u-ca-persian", { month: "numeric", day: "numeric", numberingSystem: "latn" }).formatToParts(d).forEach(function (p) { o[p.type] = p.value; }); return [parseInt(o.month, 10), parseInt(o.day, 10)]; }
+            function occ(d, m) {
+              try {
+                var a = pmd(d), M = a[0], D = a[1];
+                if (M === 9 && D === 30) return "yalda";
+                if (M === 12 && m >= 1020 && fmt("en-US", { weekday: "short" }).format(d) === "Tue" && pmd(new Date(d.getTime() + 6048e5))[0] === 1) return "suri";
+                if (M === 1) return D <= 4 ? "nowruz" : D <= 12 ? "spring" : D === 13 ? "sizdah" : "";
+              } catch (e) {}
+              return "";
+            }
+            function sv(w, h, vb, body, cls, st) { return '<svg' + (cls ? ' class="' + cls + '"' : "") + (st ? ' style="' + st + '"' : "") + ' width="' + w + '" height="' + h + '" viewBox="' + vb + '">' + body + "</svg>"; }
+            function occHtml(oc) {
+              var i, d, h = "", SP = ' fill="none" stroke="#5cb85c" stroke-width="1.6" stroke-linecap="round"/>';
+              if (oc === "yalda") return '<i class="x-occ__glow"></i>' + sv(104, 38, "0 0 120 44",
+                '<circle cx="18" cy="30" r="12" fill="#b4232f"/><path d="M14 19l1-5 3 3 3-3 1 5z" fill="#8c1b25"/><ellipse cx="13.5" cy="26" rx="3" ry="4.5" fill="#fff" opacity=".22"/>' +
+                '<circle cx="46" cy="32" r="11" fill="#a81e2a"/><circle cx="46" cy="32" r="8.6" fill="#f4dcc0"/><g fill="#d3192f"><circle cx="43" cy="28.5" r="1.7"/><circle cx="47" cy="27" r="1.7"/><circle cx="50.5" cy="30.5" r="1.7"/><circle cx="46" cy="32" r="1.7"/><circle cx="41.5" cy="33.5" r="1.7"/><circle cx="49.5" cy="35" r="1.7"/><circle cx="45" cy="36.8" r="1.7"/><circle cx="52" cy="33.5" r="1.4"/><circle cx="40.5" cy="30" r="1.4"/></g>' +
+                '<path d="M66 24A22 22 0 0 0 110 24Z" fill="#2f7d3a"/><path d="M68.5 24A19.5 19.5 0 0 0 107.5 24Z" fill="#f4f0d0"/><path d="M70 24A18 18 0 0 0 106 24Z" fill="#e8384a"/><g fill="#2a1a1a"><ellipse cx="80" cy="29" rx=".9" ry="1.5"/><ellipse cx="88" cy="33" rx=".9" ry="1.5"/><ellipse cx="96" cy="29" rx=".9" ry="1.5"/><ellipse cx="84" cy="37" rx=".9" ry="1.5"/><ellipse cx="92" cy="37" rx=".9" ry="1.5"/></g>');
+              if (oc === "suri") { for (i = 0; i < 3; i++) h += sv(i === 1 ? 24 : 20, i === 1 ? 36 : 30, "0 0 20 30", '<path d="M3 28h14" stroke="#5a3a22" stroke-width="3" stroke-linecap="round"/><g class="x-occ__flame"><path d="M10 2C13 8 17 12 17 18a7 7 0 0 1-14 0C3 13 7 11 10 2z" fill="#ff6a1a"/><path d="M10 11c2 3 4 5 4 8a4 4 0 0 1-8 0c0-3 2-4 4-8z" fill="#ffd23f"/></g>', "x-occ__fire", "--d:" + [.46, .58, .5][i] + "s;--dl:-" + [0, .25, .4][i] + "s"); return h; }
+              if (oc === "nowruz") return sv(40, 36, "0 0 40 36", '<path d="M8 27l-3-13M11 27l-1-17M14 27l0-20M17 27l-1-16M20 27l0-21M23 27l1-17M26 27l0-19M29 27l1-15M32 27l3-12"' + SP +
+                '<rect x="6" y="19" width="28" height="9" rx="3" fill="#3e9a45"/><rect x="6" y="21" width="28" height="3" fill="#d7263d"/><path d="M20 22.5l-4.5-3.5v7zM20 22.5l4.5-3.5v7z" fill="#b81d31"/><path d="M2 27h36l-4 8H6z" fill="#e8dfcf"/><path d="M2 27h36" stroke="#2f6fb0" stroke-width="2"/>') +
+                sv(38, 38, "0 0 36 36", '<circle cx="18" cy="20" r="14" fill="rgba(140,200,240,.4)" stroke="rgba(255,255,255,.85)" stroke-width="1.4"/><ellipse cx="18" cy="7" rx="6" ry="1.4" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="1.2"/><path d="M9 14a11 11 0 0 1 5-5" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity=".7"/><path d="M8 30q10 4 20 0" stroke="#c9b48a" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+                '<g class="x-occ__fish"><path d="M13.8 22l-3.5-2.8v5.6z" fill="#ff7010"/><ellipse cx="18" cy="22" rx="4.5" ry="2.8" fill="#ff8a1f"/><circle cx="20.6" cy="21.3" r=".6" fill="#222"/></g>');
+              if (oc === "sizdah") {
+                for (d = "M0 14V8", i = 0; i < 40; i++) d += "L" + (i * 5 + 2.5) + " " + (2 + (i * 7) % 5) + "L" + (i * 5 + 5) + " 8";
+                h = sv(200, 14, "0 0 200 14", '<path d="' + d + 'V14Z" fill="#4e9a3c"/>', "x-occ__grass").replace("<svg", '<svg preserveAspectRatio="none"');
+                [[8, "#fff"], [22, "#f7d84a"], [72, "#f48fb1"], [88, "#fff"]].forEach(function (f) { h += sv(10, 14, "0 0 10 14", '<path d="M5 14V7" stroke="#3d7f2e" stroke-width="1.2"/><g fill="' + f[1] + '"><circle cx="5" cy="2.6" r="2"/><circle cx="7.5" cy="4.4" r="2"/><circle cx="6.5" cy="7.2" r="2"/><circle cx="3.5" cy="7.2" r="2"/><circle cx="2.5" cy="4.4" r="2"/></g><circle cx="5" cy="5.3" r="1.4" fill="#f6c443"/>', "x-occ__fl", "left:" + f[0] + "%"); });
+                return h + sv(30, 40, "0 0 30 40", '<path d="M7 31Q8 20 15 14M11 31Q12 20 15 14M15 31V14M19 31Q18 20 15 14M23 31Q22 20 15 14M15 9Q12 4 8 3M15 9Q18 4 22 3"' + SP +
+                  '<ellipse cx="15" cy="11.5" rx="3.2" ry="2.6" fill="none" stroke="#3f8f3a" stroke-width="2.2"/><rect x="5" y="27" width="20" height="5" rx="2" fill="#3e9a45"/><rect x="5" y="28.5" width="20" height="2" fill="#d7263d"/><path d="M2 31h26l-3 7H5z" fill="#e8dfcf"/>', "", "margin-bottom:6px");
+              }
+              return "";
+            }
+            function particles(ss, pet) {
+              var fx = document.getElementById("x-scene-fx"), h = "", w = "", i, n;
+              /* snow reuses the winter flakes; rain, storm and fog clear the season layer; Nowruz forces petals */
+              var kind = pet ? "spring" : WX === "snow" ? "winter" : /rain|storm|fog/.test(WX) ? "" : ss;
               seed = 7;
-              if (kind === "summer") {
+              if (WX === "cloudy") w = '<i class="x-scene__cloud is-grey" style="--x:55%;--y:20%;--d:140s;--dl:-60s"></i><i class="x-scene__cloud is-grey is-small" style="--x:30%;--y:36%;--d:165s;--dl:-20s"></i>';
+              if (WX === "fog") for (i = 0; i < 3; i++) w += '<i class="x-scene__mist" style="--y:' + (30 + i * 20) + '%;--d:' + (26 + i * 9) + 's;--dl:-' + (i * 7) + 's"></i>';
+              if (WX === "rain" || WX === "storm") {
+                for (i = 0; i < 14; i++) { var rd = rnd(.7, 1.1); w += '<i class="x-scene__rain" style="--x:' + (3 + (100 / 14) * (i + rnd(.1, .9))).toFixed(1) + '%;--sy:' + rnd(10, 140).toFixed(0) + 'px;--d:' + rd.toFixed(2) + 's;--dl:-' + rnd(0, rd).toFixed(2) + 's"></i>'; }
+                if (WX === "storm") w += '<i class="x-scene__flash"></i>';
+              }
+              document.getElementById("x-scene-wxl").innerHTML = w;
+              if (!kind) {
+              } else if (kind === "summer") {
                 h += '<svg class="x-scene__bird" viewBox="0 0 14 7" style="--y:24%;--sx:30vw;--d:48s;--dl:-6s"><path d="M1 5Q4 1 7 4Q10 1 13 5"/></svg>';
                 h += '<svg class="x-scene__bird" viewBox="0 0 14 7" style="--y:34%;--sx:46vw;--d:62s;--dl:-34s;width:11px;height:6px"><path d="M1 5Q4 1 7 4Q10 1 13 5"/></svg>';
               } else {
@@ -1075,8 +1192,8 @@
               }
               fx.innerHTML = h;
               var clouds = sc.querySelectorAll(".x-scene__cloud");
-              for (n = 1; n < clouds.length; n++) clouds[n].style.display = kind === "summer" ? "none" : "";
-              var winter = kind === "winter";
+              for (n = 1; n < clouds.length; n++) if (!clouds[n].classList.contains("is-grey")) clouds[n].style.display = kind === "summer" && WX !== "cloudy" ? "none" : "";
+              var winter = kind === "winter" || ss === "winter";
               document.getElementById("x-scene-snow-far").style.display = winter ? "" : "none";
               document.getElementById("x-scene-snow-near").style.display = winter ? "" : "none";
             }
@@ -1087,24 +1204,39 @@
                 m = (parseInt(hm[0], 10) % 24) * 60 + parseInt(hm[1], 10);
                 pm = parseInt(fmt("en-US-u-ca-persian", { month: "numeric" }).format(now), 10);
               } catch (e) { m = now.getHours() * 60 + now.getMinutes(); }
+              var qt = /^(\d{1,2}):(\d{2})$/.exec(Q.scene_time || ""), qd = /^(\d{4})-(\d{2})-(\d{2})$/.exec(Q.scene_date || "");
+              if (qt && +qt[1] < 24 && +qt[2] < 60) m = +qt[1] * 60 + +qt[2];
+              if (qd) {
+                var dd = new Date(Date.UTC(+qd[1], +qd[2] - 1, +qd[3], 8, 30));
+                if (!isNaN(dd)) { now = dd; pm = 0; try { pm = parseInt(fmt("en-US-u-ca-persian", { month: "numeric" }).format(now), 10); } catch (e) {} }
+              }
               if (!(pm >= 1 && pm <= 12)) { pm = now.getMonth() + 1 - 3 + (now.getDate() >= 21 ? 1 : 0); if (pm <= 0) pm += 12; }
               var ss = pm <= 3 ? "spring" : pm <= 6 ? "summer" : pm <= 9 ? "autumn" : "winter";
-              if (ss !== season) { season = ss; particles(ss); }
+              var oc = occ(now, m), pet = oc === "nowruz" || oc === "spring", oe = document.getElementById("x-scene-occ");
+              if (ss + WX + pet !== season) { season = ss + WX + pet; particles(ss, pet); }
+              if (oc !== OCC) { OCC = oc; oe.innerHTML = occHtml(oc); }
+              oe.classList.toggle("is-eve", m >= 1020);
               /* sky colors, eased between the phase keys */
               var k = 0;
               while (k < KEYS.length - 2 && m >= KEYS[k + 1][0]) k++;
               var A = KEYS[k], B = KEYS[k + 1], t = ease(clamp((m - A[0]) / Math.max(1, B[0] - A[0])));
-              var top = mix(rgb(A[1]), rgb(B[1]), t), bot = mix(rgb(A[2]), rgb(B[2]), t), mid = mix(top, bot, .55), black = [8, 12, 24];
+              var top = mix(rgb(A[1]), rgb(B[1]), t), bot = mix(rgb(A[2]), rgb(B[2]), t), black = [8, 12, 24];
+              var dz = { cloudy: .3, fog: .4, rain: .45, snow: .3, storm: .55 }[WX] || 0;
+              if (dz) { var gt = (top[0] + top[1] + top[2]) / 3, gb = (bot[0] + bot[1] + bot[2]) / 3; top = mix(top, [gt, gt, gt], dz); bot = mix(bot, [gb, gb, gb], dz); }
+              var mid = mix(top, bot, .55);
               var L = lum(top), day = clamp((L - .12) / .3), bright = L > .36;
               var s = sc.style;
               s.setProperty("--x-sky-a", css(top));
               s.setProperty("--x-sky-b", css(bot));
               document.getElementById("x-scene-far").setAttribute("fill", css(mix(mid, black, .32)));
               document.getElementById("x-scene-near").setAttribute("fill", css(mix(mid, black, .52)));
+              document.getElementById("x-scene-city").setAttribute("fill", css(mix(mid, black, .64)));
+              s.setProperty("--x-night", clamp((.22 - L) / .1).toFixed(2));
               s.setProperty("--x-stars", clamp((.1 - L) / .08).toFixed(2));
               s.setProperty("--x-clouds", (day * .9).toFixed(2));
               s.setProperty("--x-snowcap", (.55 + .35 * day).toFixed(2));
               s.setProperty("--x-bird", day > .5 ? "#2f3b4c" : "rgba(225,230,245,.7)");
+              s.setProperty("--x-rain", bright ? "rgba(55,75,105,.55)" : "rgba(220,230,245,.6)");
               s.setProperty("--x-sc-ink", bright ? "#14213d" : "#fff");
               s.setProperty("--x-sc-shadow", bright ? "0 1px 2px rgba(255,255,255,.55)" : "0 1px 3px rgba(0,0,0,.45)");
               /* sun 05:30 to 18:00, moon 18:00 to 05:30, each on a low arc */
@@ -1129,18 +1261,21 @@
               var fe = document.getElementById("x-scene-fa"), ee = document.getElementById("x-scene-en");
               if (fe.textContent !== fa) fe.textContent = fa;
               if (ee.textContent !== en) ee.textContent = en;
-              var label = "امروز " + fa + " · " + en;
+              var we = document.getElementById("x-scene-wx"), of = OCCFA[oc] || "", wf = of || WXFA[WX] || "";
+              if (we.textContent !== wf) we.textContent = wf;
+              we.hidden = !wf;
+              var label = "امروز " + fa + " · " + en + (of ? " · " + of : "") + (WXFA[WX] ? " · هوای تهران " + WXFA[WX] : "");
               if (sc.getAttribute("aria-label") !== label) sc.setAttribute("aria-label", label);
             }
             function schedule() {
               clearTimeout(timer);
-              timer = setTimeout(function () { update(); schedule(); }, 60000 - (Date.now() % 60000) + 50);
+              timer = setTimeout(function () { update(); schedule(); loadWx(); }, 60000 - (Date.now() % 60000) + 50);
             }
-            update(); schedule();
+            update(); schedule(); loadWx();
             document.addEventListener("visibilitychange", function () {
               var hidden = document.visibilityState === "hidden";
               sc.classList.toggle("is-paused", hidden);
-              if (hidden) clearTimeout(timer); else { update(); schedule(); }
+              if (hidden) clearTimeout(timer); else { update(); schedule(); loadWx(); }
             });
           })();
         </script>
@@ -2506,113 +2641,6 @@
         "news_fa": "آسیب دیدگی ران - 75 درصد احتمال بازی"
       },
       {
-        "name": "Yalcouyé",
-        "team": "BHA",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_36-66.webp",
-        "pos": "MID",
-        "pos_fa": "هافبک",
-        "price": 4.3,
-        "selected_by": 1.8,
-        "mine": false,
-        "id": 605,
-        "form": 0.2,
-        "ep_next": 0.0,
-        "total_points": 25,
-        "status": "i",
-        "chance": 0,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "NFO",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 15,
-            "opp": "EVE",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "IPS",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 17,
-            "opp": "FUL",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "TOT",
-            "home": false,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "MCI",
-            "home": false,
-            "points": 1,
-            "minutes": 18,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "BRE",
-            "home": true,
-            "points": 1,
-            "minutes": 1,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "HUL",
-            "home": false,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "NEW",
-            "home": true,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "BOU",
-            "home": false,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "news": "Unspecified injury - Unknown return date",
-        "news_fa": "آسیب نامشخص - تاریخ بازگشت نامشخص"
-      },
-      {
         "name": "Xhaka",
         "team": "SUN",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
@@ -2718,6 +2746,113 @@
         ],
         "news": "Calf injury - Unknown return date",
         "news_fa": "آسیب ساق پا - تاریخ بازگشت نامشخص"
+      },
+      {
+        "name": "Yalcouyé",
+        "team": "BHA",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_36-66.webp",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 4.3,
+        "selected_by": 1.7,
+        "mine": false,
+        "id": 605,
+        "form": 0.2,
+        "ep_next": 0.0,
+        "total_points": 25,
+        "status": "i",
+        "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "NFO",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "MCI",
+            "home": false,
+            "points": 1,
+            "minutes": 18,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "BRE",
+            "home": true,
+            "points": 1,
+            "minutes": 1,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "NEW",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BOU",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "news": "Unspecified injury - Unknown return date",
+        "news_fa": "آسیب نامشخص - تاریخ بازگشت نامشخص"
       },
       {
         "name": "Delap",
@@ -3475,7 +3610,7 @@
           "pos": "DEF",
           "pos_fa": "مدافع",
           "price": 5.2,
-          "selected_by": 5.7,
+          "selected_by": 5.8,
           "mine": false,
           "id": 566,
           "form": 6.0,
@@ -3583,7 +3718,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 15.6,
+          "selected_by": 15.7,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4009,7 +4144,7 @@
           "pos": "FWD",
           "pos_fa": "مهاجم",
           "price": 5.3,
-          "selected_by": 0.5,
+          "selected_by": 0.6,
           "mine": false,
           "id": 271,
           "form": 7.5,
@@ -4224,7 +4359,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.4,
+        "selected_by": 29.5,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -4330,7 +4465,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.5,
-        "selected_by": 16.0,
+        "selected_by": 15.9,
         "mine": false,
         "id": 356,
         "form": 4.0,
@@ -4436,7 +4571,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 15.6,
+        "selected_by": 15.7,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -4542,7 +4677,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.9,
-        "selected_by": 12.6,
+        "selected_by": 12.7,
         "mine": false,
         "id": 480,
         "form": 7.0,
@@ -4648,7 +4783,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.3,
-        "selected_by": 11.1,
+        "selected_by": 11.2,
         "mine": false,
         "id": 334,
         "form": 5.2,
@@ -4860,7 +4995,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 8.4,
+        "selected_by": 8.5,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -4966,7 +5101,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.2,
-        "selected_by": 5.7,
+        "selected_by": 5.8,
         "mine": false,
         "id": 566,
         "form": 6.0,
@@ -5074,7 +5209,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.9,
+        "selected_by": 47.8,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -5180,7 +5315,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.7,
-        "selected_by": 43.4,
+        "selected_by": 43.3,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -5924,7 +6059,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 15.6,
+        "selected_by": 15.7,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -6021,7 +6156,7 @@
             "bonus": 3
           }
         ],
-        "count": 698104
+        "count": 712644
       },
       {
         "name": "Wirtz",
@@ -6030,7 +6165,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.4,
+        "selected_by": 29.5,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -6127,7 +6262,7 @@
             "bonus": 3
           }
         ],
-        "count": 468703
+        "count": 477087
       },
       {
         "name": "Hill",
@@ -6136,7 +6271,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 8.4,
+        "selected_by": 8.5,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -6233,7 +6368,7 @@
             "bonus": 0
           }
         ],
-        "count": 209591
+        "count": 214499
       },
       {
         "name": "Calvert-Lewin",
@@ -6242,7 +6377,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.1,
-        "selected_by": 21.5,
+        "selected_by": 21.6,
         "mine": false,
         "id": 346,
         "form": 5.0,
@@ -6339,7 +6474,7 @@
             "bonus": 0
           }
         ],
-        "count": 167493
+        "count": 172436
       },
       {
         "name": "Tavernier",
@@ -6445,7 +6580,7 @@
             "bonus": 0
           }
         ],
-        "count": 154359
+        "count": 157955
       }
     ],
     "transfers_out": [
@@ -6456,7 +6591,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.9,
+        "selected_by": 47.8,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6553,7 +6688,7 @@
             "bonus": 0
           }
         ],
-        "count": 497506
+        "count": 507694
       },
       {
         "name": "Palmer",
@@ -6659,7 +6794,7 @@
             "bonus": 0
           }
         ],
-        "count": 321938
+        "count": 327965
       },
       {
         "name": "Cherki",
@@ -6765,7 +6900,7 @@
             "bonus": 0
           }
         ],
-        "count": 248640
+        "count": 253272
       },
       {
         "name": "Calafiori",
@@ -6774,7 +6909,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.7,
-        "selected_by": 43.4,
+        "selected_by": 43.3,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -6871,7 +7006,7 @@
             "bonus": 0
           }
         ],
-        "count": 224128
+        "count": 228178
       },
       {
         "name": "Konsa",
@@ -6977,18 +7112,18 @@
             "bonus": 0
           }
         ],
-        "count": 204420
+        "count": 207769
       }
     ]
   },
-  "generated_at": "2026-12-04T16:09:03.371759Z",
+  "generated_at": "2026-12-04T16:38:46.362110Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8737758,
+  "overall_rank": 8737754,
   "total_points": 582,
   "gw": 13,
   "gw_points": 56,
-  "gw_rank": 1405603,
+  "gw_rank": 1405602,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -7126,7 +7261,7 @@
       "ep_next": 7.5,
       "total_points": 68,
       "gw_points": 8,
-      "selected_by": 8.4,
+      "selected_by": 8.5,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7798,7 +7933,7 @@
       "ep_next": 11.0,
       "total_points": 77,
       "gw_points": 10,
-      "selected_by": 29.4,
+      "selected_by": 29.5,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8582,7 +8717,7 @@
       "ep_next": 1.8,
       "total_points": 58,
       "gw_points": 0,
-      "selected_by": 43.4,
+      "selected_by": 43.3,
       "status": "a",
       "chance": 100,
       "news": "",
