@@ -890,6 +890,90 @@
       .x-an .x-wk__list > li.is-weak { opacity: .55; }
       .x-an__ul { margin: 4px 0 0; padding-inline-start: 18px; font-size: 12px; color: var(--x-ink-2); }
       .x-an__ul li + li { margin-top: 2px; }
+      /* «هوش فانتزی» tab (data/fpl_ai.json) */
+      .x-aiseg { display: flex; gap: 2px; margin-top: 12px; padding: 2px; border-radius: 12px; background: var(--x-paper-2); }
+      .x-aiseg button { position: relative; flex: 1 1 0; min-width: 0; min-height: 36px; padding: 0 6px; border: 0; border-radius: 10px; background: none; font: inherit; font-size: 12px; font-weight: 600; color: var(--x-ink-2); cursor: pointer; transition: background-color .25s var(--x-ease), color .25s var(--x-ease); }
+      .x-aiseg button::after { content: ""; position: absolute; inset: -4px 0; }
+      .x-aiseg button[aria-pressed="true"] { background: var(--x-card); color: var(--x-ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+      .x-aiseg button:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 1px; }
+      .x-ai__card { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--x-rule); border-radius: 16px; }
+      .x-ai__card > h4 { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--x-accent); }
+      .x-ai__card > .x-fpl__sec { border-top: 0; margin-top: 0; padding-top: 0; }
+      .x-ai__soon { margin: 0; padding: 18px 0; text-align: center; font-size: 13px; color: var(--x-ink-2); }
+      .x-ai__plans { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+      .x-ai__plan { padding: 8px 12px; border: 1px solid var(--x-rule); border-radius: 12px; }
+      .x-ai__plan.is-rec { border-color: var(--x-accent); box-shadow: inset 0 0 0 1px var(--x-accent); }
+      .x-ai__plan .x-wk__row b { font-weight: 700; }
+      .x-ai__plan .x-fpl__note { margin-top: 4px; }
+      .x-ai__rec { font-size: 11px; font-weight: 700; line-height: 18px; padding: 0 8px; border-radius: 999px; background: var(--x-accent); color: var(--x-card); white-space: nowrap; }
+      .x-ai__mvs { list-style: none; margin: 4px 0 0; padding: 0; font-size: 13px; }
+      .x-ai__mvs li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; padding: 2px 0; }
+      .x-ai__mvs b { font-weight: 600; }
+      .x-ai__ar { color: var(--x-ink-2); margin: 0 2px; }
+      .x-ai__ups { padding-inline-start: 72px; color: var(--x-ink-2); }
+      .x-ai__ups b { color: var(--x-ink); }
+      .x-ai__pl { cursor: default; }
+      .x-ai__pp { font-size: 11px; font-weight: 700; line-height: 16px; padding: 0 6px; border-radius: 999px; background: rgba(0,0,0,.38); color: #fff; white-space: nowrap; }
+      .fp-bench .x-ai__pp { background: var(--x-card); color: var(--x-ink); box-shadow: inset 0 0 0 1px var(--x-rule); }
+      .x-ai__vd { margin-inline-start: auto; }
+      .x-ai__foot { margin: 12px 0 4px; font-size: 12px; color: var(--x-ink-2); }
+      /* «لیگ»: standings rows (rivals expand), differential chips */
+      .x-lg { margin: 6px -8px 0; }
+      .x-lg__g { display: grid; grid-template-columns: 38px minmax(0, 1fr) 42px 34px 40px 42px; align-items: center; gap: 0 4px; padding: 6px 8px; font-size: 13px; text-align: start; }
+      .x-lg__g > :nth-child(n+3) { text-align: center; white-space: nowrap; }
+      .x-lg__hd { padding-top: 0; padding-bottom: 4px; font-size: 12px; color: var(--x-ink-2); }
+      .x-lg__it { border-top: 1px solid var(--x-rule); }
+      .x-lg__it.is-me { background: var(--x-accent-soft); border-top-color: transparent; border-radius: 10px; }
+      .x-lg__it.is-me + .x-lg__it { border-top-color: transparent; }
+      .x-lg__r { width: 100%; min-height: 44px; border: 0; border-radius: 10px; background: none; color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .2s var(--x-ease); }
+      @media (hover: hover) { .x-lg__r:hover { background: var(--x-paper-2); } }
+      .x-lg__r[aria-expanded="true"] { background: var(--x-paper-2); }
+      .x-lg__r:focus-visible { outline: 2px solid var(--x-accent); outline-offset: -2px; }
+      .x-lg__rk { font-weight: 700; white-space: nowrap; }
+      .x-lg__mv { display: inline-block; margin-inline-start: 3px; font-size: 11px; font-weight: 700; }
+      .x-lg__mv.is-up { color: var(--x-up); }
+      .x-lg__mv.is-down { color: var(--x-red); }
+      .x-lg__nm { min-width: 0; }
+      .x-lg__nm b, .x-lg__nm small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .x-lg__nm b { font-weight: 600; }
+      .x-lg__nm small { font-size: 12px; color: var(--x-ink-2); }
+      .x-lg__tot { font-weight: 700; }
+      .x-lg__mu { color: var(--x-ink-2); }
+      .x-lg__x { padding: 2px 8px 10px 50px; font-size: 13px; }
+      .x-lg__x p { margin: 4px 0 0; }
+      .x-lg__x .x-fpl__note { margin-top: 4px; }
+      .x-lg__k { font-size: 12px; font-weight: 600; color: var(--x-ink-2); margin-inline-end: 6px; }
+      .x-lg__sub { margin: 14px 0 0; font-size: 12px; font-weight: 600; color: var(--x-ink-2); }
+      .x-lg__own { font-weight: 700; color: var(--x-ink); margin-inline-start: 4px; }
+      .x-an__chip.is-mine { box-shadow: inset 0 0 0 1px var(--x-accent); }
+      /* «بازیکنان»: filter chips, rows with 5-GW mini bars */
+      .x-pf { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+      .x-pf__k { align-self: center; flex: 0 0 52px; font-size: 12px; color: var(--x-ink-2); }
+      .x-pf button { position: relative; min-height: 32px; padding: 0 12px; border: 1px solid var(--x-rule); border-radius: 999px; background: none; font: inherit; font-size: 12px; font-weight: 600; color: var(--x-ink-2); cursor: pointer; transition: background-color .25s var(--x-ease), color .25s var(--x-ease); }
+      .x-pf button::after { content: ""; position: absolute; inset: -6px -3px; }
+      .x-pf button[aria-pressed="true"] { background: var(--x-ink); border-color: var(--x-ink); color: var(--x-paper); }
+      .x-pf button:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-pl { list-style: none; margin: 10px -8px 0; padding: 0; }
+      .x-pl > li, .x-pl__hd { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px; padding: 6px 8px; }
+      .x-pl > li + li { border-top: 1px solid var(--x-rule); }
+      .x-pl > li.is-mine { background: var(--x-accent-soft); border-radius: 10px; border-top-color: transparent; }
+      .x-pl > li.is-mine + li { border-top-color: transparent; }
+      .x-pl__hd { padding-top: 0; padding-bottom: 0; font-size: 12px; color: var(--x-ink-2); }
+      .x-pl__m { min-width: 0; align-self: center; }
+      .x-pl__m .x-wk__row { flex-wrap: nowrap; }
+      .x-pl__m .x-wk__row b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .x-pl__f { margin: 2px 0 0; font-size: 12px; color: var(--x-ink-2); }
+      .x-pl__bars { display: grid; grid-template-columns: repeat(5, 24px); gap: 3px; direction: ltr; }
+      .x-pl__b { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 46px; }
+      .x-pl__b small { font-size: 12px; line-height: 16px; color: var(--x-ink-2); }
+      .x-pl__b i { display: block; width: 14px; min-height: 2px; border-radius: 3px 3px 1px 1px; background: var(--x-accent); }
+      .x-pl__b.is-zero i { background: var(--x-rule); }
+      .x-pl__hd .x-pl__bars span { text-align: center; }
+      .x-pl__more { display: flex; justify-content: center; margin-top: 8px; }
+      .x-pl__more button { min-height: 44px; padding: 0 20px; border: 1px solid var(--x-rule); border-radius: 999px; background: none; font: inherit; font-size: 13px; font-weight: 600; color: var(--x-ink); cursor: pointer; }
+      .x-pl__more button:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      @media (max-width: 360px) { .x-pl__bars { grid-template-columns: repeat(5, 21px); gap: 2px; } .x-lg__g { grid-template-columns: 34px minmax(0, 1fr) 38px 30px 36px 38px; } }
+      @media (prefers-reduced-motion: reduce) { .x-aiseg button, .x-pf button, .x-lg__r { transition: none; } }
       .x-fpl__foot a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; font-weight: 700; color: var(--x-accent); text-decoration: underline !important; text-underline-offset: 3px; }
       .x-tax > svg { width: 16px; height: 16px; flex: none; color: var(--x-ink-2); }
       .x-tax__t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
@@ -1997,7 +2081,7 @@
     <script type="application/json" id="deadlines-fallback">
 {"updated":"2026-12-02","note":"موعد پایه قانونی است؛ تمدیدها با اطلاعیه سازمان امور مالیاتی و تأمین اجتماعی اعلام می‌شوند.","source":"https://www.maliano.ir/tax-calendar/1405","items":[{"title":"مالیات حقوق آبان","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آبان","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق آذر","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آذر","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده پاییز ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق دی","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه دی","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق بهمن","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه بهمن","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده زمستان ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق اسفند","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه اسفند","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"اظهارنامه عملکرد ۱۴۰۵ صاحبان مشاغل","kind":"اظهارنامه و پرداخت","who":"صاحبان مشاغل","date":"2027-06-21","date_fa":"۳۱ خرداد ۱۴۰۶","basis":"ماده ۱۰۰ ق.م.م"},{"title":"اظهارنامه عملکرد اشخاص حقوقی (سال مالی منتهی به اسفند ۱۴۰۵)","kind":"اظهارنامه و پرداخت","who":"اشخاص حقوقی","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۱۱۰ ق.م.م"},{"title":"اظهارنامه درآمد اجاره املاک ۱۴۰۵","kind":"اظهارنامه","who":"موجران","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۸۰ ق.م.م"}]}
     </script>
-    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-04T19:08:21.672576Z", "window_hours": 120, "count": 2200, "feed_errors": [], "items": [{"id": "766a1e9ebccb6c7d", "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material", "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T19:07:37Z", "summary": "Trump's former national security adviser is sentenced to six months in prison.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "جان بولتون مشاور سابق ترامپ به دلیل سوء استفاده از مطالب طبقه بندی شده زندانی شد", "summary_fa": "مشاور امنیت ملی سابق ترامپ به شش ماه زندان محکوم شد."}, {"id": "4649486a91344a9b", "title": "Happy 25th Birthday, Music Streaming: A Tribute to the Service That Started It All (Guest Column)", "url": "https://www.billboard.com/pro/music-streaming-anniversary-history-rhapsody-spotify", "source": "Billboard", "published_at": "2026-12-04T19:06:54Z", "summary": "Launched in December 2001, the little-remembered Rhapsody set the template for the modern on-demand music streaming services of today.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "تولد 25 سالگی مبارک، پخش جریانی موسیقی: ادای احترام به خدماتی که همه چیز را آغاز کرد (ستون مهمان)", "summary_fa": "Rhapsody که در دسامبر 2001 راه اندازی شد، الگوی خدمات پخش موسیقی امروزی بر اساس تقاضای مدرن را تنظیم کرد."}, {"id": "44d015ea6a27d4f2", "title": "تونل زمان| مراسم قرعه‌کشی جام جهانی؛ ستاره تیم ملی نرسید/ ایران - آمریکا؛ در فرانسه", "url": "https://www.khabarvarzeshi.com/news/565449/%D8%B1%D9%88%D8%B2-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D9%82%D8%B1%D8%B9%D9%87-%DA%A9%D8%B4%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%DB%B1%DB%B9%DB%B9%DB%B8-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87", "source": "خبرورزشی", "published_at": "2026-12-04T19:05:00Z", "summary": "۲۹ سال قبل در چنین روزی مراسم قرعه‌کشی مرحله گروهی جام جهانی ۱۹۹۸ فرانسه برگزار شد و طبق معمول اتفاقات عجیبی برای فوتبال ما رخ داد.", "category": "سایر ورزش‌ها", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2022/11/27/4/244148.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "تونل زمان| مراسم قرعه‌کشی جام جهانی؛ ستاره تیم ملی نرسید/ ایران - آمریکا؛ در فرانسه", "summary_fa": "۲۹ سال قبل در چنین روزی مراسم قرعه‌کشی مرحله گروهی جام جهانی ۱۹۹۸ فرانسه برگزار شد و طبق معمول اتفاقات عجیبی برای فوتبال ما رخ داد."}, {"id": "c44cdc1bdab1de30", "title": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges", "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605", "source": "Variety", "published_at": "2026-12-04T19:04:54Z", "summary": "SPOILER ALERT: This article contains spoilers for “Spider-Man: (Brand New) Brand New Day,” now playing in theaters. “Spider-Man: Brand New Day” is swinging back into theaters with new footage. Dubbed “Spider-Man: (Brand New) Brand New Day,” the re-release adds several new scenes, including one that ties directly into “Avengers: Doomsday.” Out of the newly added […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/spider-man.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "«مرد عنکبوتی: روز کاملاً جدید» صحنه‌های جدیدی را پیش از «روز قیامت» اضافه می‌کند: Doctor Doom Captures [SPOILER] و یک شرور «X-Men» ظاهر می‌شود", "summary_fa": "هشدار اسپویلر: این مقاله حاوی اسپویل‌هایی برای «مرد عنکبوتی: (کاملاً جدید) روز کاملاً جدید» است که اکنون در سینماها پخش می‌شود. «مرد عنکبوتی: روز کاملاً جدید» با فیلم‌های جدید به سینماها بازمی‌گردد. این بازنشر که «مرد عنکبوتی: (کاملاً جدید) روز کاملاً جدید» نام دارد، چندین صحنه جدید را اضافه می‌کند، از جمله صحنه‌ای که مستقیماً با «انتقام‌جویان: روز قیامت» مرتبط است. از موارد جدید اضافه شده […]"}, {"id": "54a1ebdb99650893", "title": "پرواز مشکوک یک هواپیما در آسمان هاوانا/ اعلامیه استقلال در آسمان پخش شد!", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312606-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%85%D8%B4%DA%A9%D9%88%DA%A9-%DB%8C%DA%A9-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D9%87%D8%A7%D9%88%D8%A7%D9%86%D8%A7-%D8%A7%D8%B9%D9%84%D8%A7%D9%85%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D9%BE%D8%AE%D8%B4-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T19:03:00Z", "summary": "یک هواپیمای ناشناس «اعلامیه استقلال کوبا» بر فراز هاوانا پخش کرد.", "category": "فوتبال ایران", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "kw", "title_fa": "پرواز مشکوک یک هواپیما در آسمان هاوانا/ اعلامیه استقلال در آسمان پخش شد!", "summary_fa": "یک هواپیمای ناشناس «اعلامیه استقلال کوبا» بر فراز هاوانا پخش کرد."}, {"id": "b8a40dfacd7c80f9", "title": "Elisabeth Moss Set for Lead Role in Peacock Limited Series ‘The Break-In’", "url": "https://variety.com/2026/tv/news/elisabeth-moss-peacock-limited-series-the-break-in-1236965910", "source": "Variety", "published_at": "2026-12-04T19:00:00Z", "summary": "Elisabeth Moss will star in the upcoming Peacock series adaptation of “The Break-In,” Variety has learned. Moss will play the lead role of Alice Rathbone. She is the first cast member confirmed for the series. The series was announced at the streamer back in June. It is based on the Katherine Faulkner novel of the […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Elisabeth-Moss-e1796406804390.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "الیزابت ماس برای نقش اصلی در سریال محدود طاووس \"The Break-In\" آماده شد", "summary_fa": "ورایتی دریافته است که الیزابت ماس در سریال اقتباسی \"The Break-In\" در سریال طاووس بازی خواهد کرد. ماس نقش اول آلیس راثبون را بازی خواهد کرد. او اولین بازیگری است که برای این سریال تایید شده است. این سریال در ماه ژوئن در استریمر اعلام شد. این بر اساس رمان کاترین فاکنر از […]"}, {"id": "59025ceab69a858c", "title": "Malcolm Todd’s ‘Earrings’ Got a Second Wind — and Its Long-Game Success Was No Accident", "url": "https://variety.com/2026/music/news/malcolm-todd-earrings-second-wind-hitmakers-1236958334", "source": "Variety", "published_at": "2026-12-04T19:00:00Z", "summary": "When Malcolm Todd released “Earrings” on his 2024 mixtape “Sweet Boy,” few could have predicted that it would become a global sensation two years later. But thanks to TikTok virality, the emotionally charged track exploded in 2026, reaching No. 1 on Spotify’s global chart and amassing more than 800 million streams by November. According to […]", "category": "موسیقی", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/Malcolm-Todd-Hitmakers.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "«گوشواره» مالکوم تاد دومین باد کرد - و موفقیت طولانی مدت آن تصادفی نبود", "summary_fa": "زمانی که مالکوم تاد «Earrings» را در میکس نوار خود «Sweet Boy» در سال 2024 منتشر کرد، کمتر کسی می‌توانست پیش‌بینی کند که دو سال بعد این فیلم به یک حس جهانی تبدیل شود. اما به لطف ویروسی بودن TikTok، این مسیر پر احساس در سال 2026 منفجر شد و به رتبه 1 نمودار جهانی Spotify رسید و تا نوامبر بیش از 800 میلیون استریم جمع کرد. با توجه به […]"}, {"id": "e13ba0e3dc1ea817", "title": "Morgan Wallen’s Chart Run ‘Got (Even) Better’ in 2026 With a Playful Kiss-Off Song", "url": "https://variety.com/2026/music/news/morgan-wallen-i-got-better-hitmakers-1236965570", "source": "Variety", "published_at": "2026-12-04T19:00:00Z", "summary": "It’s never a matter of if Morgan Wallen will place songs in the year-end top 25 — just which ones, and how many. His top hits this year included the title track from 2025’s mega-selling “I’m the Problem” album, plus his duet with Ella Langley on a fresh song she brought to him to sing […]", "category": "موسیقی", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/Morgan-Wallen-Hitmakers.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "چارت مورگان والن در سال 2026 با آهنگی شوخ‌آمیز به نام «بهتر (حتی) بهتر شد»", "summary_fa": "هرگز مهم نیست که مورگان والن آهنگ ها را در 25 آهنگ برتر پایان سال قرار دهد - فقط کدام و چند. برترین آهنگ‌های او در این سال شامل آهنگ عنوان آلبوم پرفروش «I'm the Problem» در سال 2025، به‌علاوه دونوازی او با الا لنگلی در آهنگ جدیدی بود که برای او آورده بود تا بخواند […]"}, {"id": "c7bf123db1d4c8fa", "title": "چه تراکتور و چه پرسپولیس صدم را می‌گذارم/ روی سکو هم باشم، تشویق می‌کنم/ مقصر اصلی این تفرقه فضای مجازی است", "url": "https://www.khabarvarzeshi.com/news/565591/%D8%AA%DB%8C%DA%A9%D8%AF%D8%B1%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%DA%86%D9%87-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%DA%86%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B5%D8%AF%D9%85-%D8%B1%D8%A7-%D9%85%DB%8C-%DA%AF%D8%B0%D8%A7%D8%B1%D9%85", "source": "خبرورزشی", "published_at": "2026-12-04T18:56:00Z", "summary": "مهدی تیکدری پس از پیروزی برابر سپاهان به انتقادات هواداران از عملکرد پرسپولیس واکنش نشان داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457016.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "چه تراکتور و چه پرسپولیس صدم را می‌گذارم/ روی سکو هم باشم، تشویق می‌کنم/ مقصر اصلی این تفرقه فضای مجازی است", "summary_fa": "مهدی تیکدری پس از پیروزی برابر سپاهان به انتقادات هواداران از عملکرد پرسپولیس واکنش نشان داد."}, {"id": "c34908ec8a92ec22", "title": "Lana Del Rey, Slayyyter, and All the Songs You Need to Know This Week", "url": "https://www.rollingstone.com/music/music-features/slayyyter-lana-del-rey-karol-g-songs-you-need-to-know-1235669498", "source": "Rolling Stone Music", "published_at": "2026-12-04T18:54:38Z", "summary": "Looking for the week’s best new music? Check out our Songs You Need to Know playlist", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "url", "title_fa": "لانا دل ری، اسلایتر، و همه آهنگ هایی که این هفته باید بدانید", "summary_fa": "به دنبال بهترین موسیقی جدید هفته هستید؟ لیست پخش آهنگ های ما را که باید بدانید را بررسی کنید"}, {"id": "41ca648c1497ddd4", "title": "جان بولتون به حبس محکوم شد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312605-%D8%AC%D8%A7%D9%86-%D8%A8%D9%88%D9%84%D8%AA%D9%88%D9%86-%D8%A8%D9%87-%D8%AD%D8%A8%D8%B3-%D9%85%D8%AD%DA%A9%D9%88%D9%85-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T18:52:24Z", "summary": "مشاور امنیت ملی پیشین دونالد ترامپ به اتهام نگهداری اسناد طبقه‌بندی‌شده و محرمانه به ۶ ماه حبس محکوم شد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "جان بولتون به حبس محکوم شد", "summary_fa": "مشاور امنیت ملی پیشین دونالد ترامپ به اتهام نگهداری اسناد طبقه‌بندی‌شده و محرمانه به ۶ ماه حبس محکوم شد."}, {"id": "e7adcceba0aed221", "title": "Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs", "url": "https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128", "source": "Rolling Stone Music", "published_at": "2026-12-04T18:52:21Z", "summary": "Musician’s original songs and score features in the Luca Guadagnino-directed film, which arrives in theaters worldwide on Jan. 8", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "url", "title_fa": "دیمون آلبارن پیش‌نمایش موسیقی متن «مصنوعی» را با دو آهنگ جدید ارائه می‌کند", "summary_fa": "آهنگ‌های اصلی و موسیقی موسیقیدان در فیلمی به کارگردانی لوکا گوادانینو، که از ۸ ژانویه در سینماهای سراسر جهان می‌آید."}, {"id": "79bc84e97c235c22", "title": "۹ مهلت قانونی مهم در سامانه مؤدیان", "url": "https://www.accpress.com/news/1405/09/%db%b9-%d9%85%d9%87%d9%84%d8%aa-%d9%82%d8%a7%d9%86%d9%88%d9%86%db%8c-%d9%85%d9%87%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%d9%85%d8%a7%d9%86%d9%87-%d9%85%d8%a4%d8%af%db%8c%d8%a7%d9%86", "source": "ACCPress تازه‌های حسابداری", "published_at": "2026-12-04T18:51:35Z", "summary": "اگر در سامانه مؤدیان فعال هستید، این ۹ مهلت قانونی را حتماً در نظر داشته باشید: 1- صدور صورت‌حساب: حداکثر تا ۱۲ روز 2- واکنش به صورت‌حساب: حداکثر تا ۳۰ روز 3- صدور صورت‌حساب ارجاعی: بدون محدودیت زمانی 4- اعلام عدم امکان صدور صورت‌حساب: تا پایان روز اداری بعد 5- اعلام تغییر شغل، محل کار […]", "category": "مالیات و حسابداری", "src_cat": "مالیات و حسابداری", "image_url": null, "status": "needs_review", "cat_by": "kw", "title_fa": "۹ مهلت قانونی مهم در سامانه مؤدیان", "summary_fa": "اگر در سامانه مؤدیان فعال هستید، این ۹ مهلت قانونی را حتماً در نظر داشته باشید: 1- صدور صورت‌حساب: حداکثر تا ۱۲ روز 2- واکنش به صورت‌حساب: حداکثر تا ۳۰ روز 3- صدور صورت‌حساب ارجاعی: بدون محدودیت زمانی 4- اعلام عدم امکان صدور صورت‌حساب: تا پایان روز اداری بعد 5- اعلام تغییر شغل، محل کار […]"}, {"id": "dc0ab856e847cdba", "title": "Bruno Mars Wins Hearts in Spanish During Triumphant Return to Estadio GNP Seguros: ‘¡Te Quiero Mucho México!’", "url": "https://www.billboard.com/music/latin/bruno-mars-romantic-tour-mexico-city-1236395509", "source": "Billboard", "published_at": "2026-12-04T18:49:57Z", "summary": "The pop superstar kicked off a five-night series at the same venue he inaugurated two years ago.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "url", "title_fa": "برونو مارس در طول بازگشت پیروزمندانه به Estadio GNP Seguros قلب ها را به اسپانیایی می برد: «¡Te Quiero Mucho México!»", "summary_fa": "این فوق ستاره موسیقی پاپ یک سریال پنج شبه را در همان محلی که دو سال پیش افتتاح کرده بود شروع کرد."}, {"id": "eb98c10ef4de8e84", "title": "Fans will start to trust me when Man Utd win games - Pochettino", "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-04T18:49:00Z", "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "وقتی منچستریونایتد بازی ها را برد - پوچتینو، هواداران به من اعتماد خواهند کرد", "summary_fa": "مائوریسیو پوچتینو، سرمربی منچستریونایتد می‌پذیرد که برخی از هواداران باشگاه در حال حاضر به او اعتماد ندارند، اما می‌گوید زمانی که شیاطین سرخ شروع به پیروزی در بازی‌ها کنند، این موضوع تغییر خواهد کرد."}, {"id": "c328091609cc3862", "title": "اخباری پس از شکست ۴ بر صفر: حرفی برای گفتن ندارم", "url": "https://www.isna.ir/news/1405091309162/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%DB%B4-%D8%A8%D8%B1-%D8%B5%D9%81%D8%B1-%D8%AD%D8%B1%D9%81%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D9%81%D8%AA%D9%86-%D9%86%D8%AF%D8%A7%D8%B1%D9%85", "source": "ایسنا ورزشی", "published_at": "2026-12-04T18:48:14Z", "summary": "سرمربی تیم چادرملو گفت: امروز برابر نساحی با بدشانسی مواجه شدیم و ۶ تا از بازیکنان اصلی خود را به دلیل مصدومیت و سرماخوردگی نداشتیم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/06/4/64044313.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "اخباری پس از شکست ۴ بر صفر: حرفی برای گفتن ندارم", "summary_fa": "سرمربی تیم چادرملو گفت: امروز برابر نساحی با بدشانسی مواجه شدیم و ۶ تا از بازیکنان اصلی خود را به دلیل مصدومیت و سرماخوردگی نداشتیم."}, {"id": "3e379ac50ecc54ae", "title": "اعلام حمایت کامل یمن از حزب الله و حامیان مقاومت در لبنان", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312604-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%DB%8C%D9%85%D9%86-%D8%A7%D8%B2-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AD%D8%A7%D9%85%DB%8C%D8%A7%D9%86-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D8%AF%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86", "source": "دنیای اقتصاد", "published_at": "2026-12-04T18:46:52Z", "summary": "وزارت امور خارجه یمن اعلام کرد که از حزب‌الله و هواداران مقاومت در لبنان در مقابله با اقدامات خصمانه رژیم‌های صهیونیستی و سعودی و مزدوران آنها در داخل لبنان کاملا حمایت می‌کند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "اعلام حمایت کامل یمن از حزب الله و حامیان مقاومت در لبنان", "summary_fa": "وزارت امور خارجه یمن اعلام کرد که از حزب‌الله و هواداران مقاومت در لبنان در مقابله با اقدامات خصمانه رژیم‌های صهیونیستی و سعودی و مزدوران آنها در داخل لبنان کاملا حمایت می‌کند."}, {"id": "dc14c44d1b55cb34", "title": "Shop Our Favorite Celebrity Looks of the Week", "url": "https://www.vogue.com/article/best-celebrity-outfits", "source": "Vogue", "published_at": "2026-12-04T18:45:47Z", "summary": "Shop the best celebrity street style looks of the week, perfect for the season ahead—just a few simple clicks away.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": "https://assets.vogue.com/photos/6b12eb3705cc7740a29f2a93/master/pass/120426_holding_CLOTW.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "مدل های مورد علاقه سلبریتی های هفته ما را بخرید", "summary_fa": "بهترین استایل های خیابانی سلبریتی های هفته را بخرید، مناسب برای فصل پیش رو—فقط با چند کلیک."}, {"id": "02db8a8a3af24f99", "title": "‘All of Us Strangers’ Filmmaker Andrew Haigh on ‘A Long Winter,’ His 18-Year Journey to Make a Story of Isolation and Loneliness: ‘It Felt Like It Was the Time to Make It’", "url": "https://variety.com/2026/film/awards/andrew-haigh-long-winter-1236965293", "source": "Variety", "published_at": "2026-12-04T18:45:00Z", "summary": "British filmmaker Andrew Haigh (“All of Us Strangers”) tells a story of isolation, addiction and loneliness in “A Long Winter,” which debuted earlier this year at Telluride. Distributed by Mubi, and based on a short story by Colm Tóibín, the film stars Fred Hechinger (Mike), Caitríona Balfe (Louise), Ebon Moss-Bachrach (Lester) and Kit Connor (Tommy) […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/ALW_Still_1.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "اندرو هیگ، فیلمساز «همه ما غریبه‌ها» در «زمستان طولانی»، سفر 18 ساله‌اش برای ساختن داستانی از انزوا و تنهایی: «احساس می‌کرد که زمان ساخت آن فرا رسیده است».", "summary_fa": "اندرو هیگ، فیلمساز بریتانیایی (\"همه ما غریبه ها\") داستانی از انزوا، اعتیاد و تنهایی را در \"زمستان طولانی\" روایت می کند که اوایل امسال در تلوراید به نمایش درآمد. این فیلم که توسط موبی توزیع شده و بر اساس داستان کوتاهی از کولم تویبین ساخته شده است، بازیگرانی چون فرد هچینگر (مایک)، کایتریونا بالف (لویز)، ایبون ماس باکراک (لستر) و کیت کانر (تامی) […]"}, {"id": "b355acdd1538d4d0", "title": "پوچتینو: من معجزه نمی‌کنم؛ بازسازی منچستریونایتد به زمان نیاز دارد", "url": "https://www.khabarvarzeshi.com/news/565589/%D9%BE%D9%88%DA%86%D8%AA%DB%8C%D9%86%D9%88-%D8%A8%D8%A7%D8%B2%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%A8%D9%87-%D8%B2%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D8%A7%D8%B2-%D8%AF%D8%A7%D8%B1%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-04T18:40:00Z", "summary": "مائوریسیو پوچتینو پس از شروع فاجعه‌بار منچستریونایتد تأکید کرد که بازسازی تیم به زمان نیاز دارد و قرار نیست با یک لمس جادویی همه‌چیز تغییر کند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457103.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "پوچتینو: من معجزه نمی‌کنم؛ بازسازی منچستریونایتد به زمان نیاز دارد", "summary_fa": "مائوریسیو پوچتینو پس از شروع فاجعه‌بار منچستریونایتد تأکید کرد که بازسازی تیم به زمان نیاز دارد و قرار نیست با یک لمس جادویی همه‌چیز تغییر کند."}, {"id": "ddd87083d700c598", "title": "From ‘Club Kid’ to ‘Elsinore’ Queer Stories Gain Awards Momentum: ‘What Gets My Queer Joy Going Is the Fact That They’re All Commercial Films’", "url": "https://variety.com/2026/film/focus/2027-oscars-queer-films-club-kid-elsinore-coward-1236962790", "source": "Variety", "published_at": "2026-12-04T18:38:00Z", "summary": "Last year saw few queer films or actors score nominations during awards season, with queer representation on screen dropping at alarming rates, especially for people of color (according to GLAAD’s 2026 Where We Are in Film study). Luckily, the 2027 Oscars are shaping up to bring much-needed visibility to the table. This competitive awards season […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/MCDCLKI_EC011-1-1.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "از «بچه باشگاه» تا «السینور» داستان‌های عجیب و غریب جوایز را به دست می‌آورند: «چیزی که لذت عجیب و غریب من را به پیش می‌برد این واقعیت است که همه آنها فیلم‌های تجاری هستند»", "summary_fa": "سال گذشته شاهد بودیم که تعداد کمی از فیلم‌ها یا بازیگران عجیب و غریب در طول فصل جوایز نامزدی کسب کردند، با نرخ‌های هشداردهنده‌ای که بازنمایی دگرباشان روی صفحه نمایش کاهش یافت، به‌ویژه برای رنگین‌پوستان (طبق مطالعه سال ۲۰۲۶ GLAAD Where We Are in Film). خوشبختانه، اسکار 2027 در حال شکل گیری است تا دید بسیار مورد نیاز را به میز بیاورد. این فصل جوایز رقابتی […]"}, {"id": "1e37d0a12f4e0ce2", "title": "Community Goods Founder Opens Restaurant and Lounge in West Hollywood", "url": "https://wwd.com/eye/lifestyle/community-goods-sonico-restaurant-lounge-1239480665", "source": "WWD", "published_at": "2026-12-04T18:37:51Z", "summary": "Pedro Cavaliere, a DJ who has worked with Virgil Abloh and Puma x Fenty, has partnered with Avondale Hospitality and designer Dean Levin on Sonico, a new dining and nightlife concept.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "موسس کالاهای جامعه رستوران و سالنی را در هالیوود غربی باز می کند", "summary_fa": "پدرو کاوالیر، یک دی جی که با ویرجیل آبلو و پوما ایکس فنتی کار کرده است، با Avondale Hospitality و طراح دین لوین در Sonico، یک مفهوم جدید غذاخوری و زندگی شبانه، همکاری کرده است."}, {"id": "754f02f884555d51", "title": "عراقچی امشب به قطر می‌رود / رایزنی‌های دیپلماتیک در دوحه؛ ماجرا چیست؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312588-%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%A7%D9%85%D8%B4%D8%A8-%D8%A8%D9%87-%D9%82%D8%B7%D8%B1-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF-%D8%B1%D8%A7%DB%8C%D8%B2%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%AF%D8%B1-%D8%AF%D9%88%D8%AD%D9%87-%D9%85%D8%A7%D8%AC%D8%B1%D8%A7-%DA%86%DB%8C%D8%B3%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-04T18:36:51Z", "summary": "عراقچی امشب برای شرکت در بیست‌وچهارمین مجمع دوحه ۲۰۲۶ به قطر سفر می‌کند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "عراقچی امشب به قطر می‌رود / رایزنی‌های دیپلماتیک در دوحه؛ ماجرا چیست؟", "summary_fa": "عراقچی امشب برای شرکت در بیست‌وچهارمین مجمع دوحه ۲۰۲۶ به قطر سفر می‌کند."}, {"id": "70e043270dd2b458", "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France", "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T18:34:47Z", "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg", "status": "needs_review", "title_fa": "انگلیس و فرانسه می گویند که ادعاهای روسیه در مورد برنهام-ماکرون یک \"پایین جدید\" است", "summary_fa": "دو دولت ادعاهای مسکو مبنی بر تماس فاش شده بین رهبران خود و احضار سفرای خود را محکوم می کنند.", "cat_by": "src"}, {"id": "d1b69be888966399", "title": "Super-Producer Andrew Watt Talks About How, Exactly, One Produces the Rolling Stones, Paul McCartney and Lady Gaga: ‘Music Is the Great Leveler’", "url": "https://variety.com/2026/music/news/andrew-watt-rolling-stones-paul-mccartney-lady-gaga-1236965948", "source": "Variety", "published_at": "2026-12-04T18:34:29Z", "summary": "There’s little question that Andrew Watt leads a charmed life. In the past year, he has produced or co-produced songs or albums by the Rolling Stones, Paul McCartney, Dua Lipa, Michael Stipe, Brandi Carlile, Lady Gaga and Doechii. His earlier discography includes Ozzy Osbourne, Elton John, Miley Cyrus, Post Malone and Justin Bieber. This might […]", "category": "موسیقی", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/Andrew-Watt-Hitmakers.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "اندرو وات، سوپر تهیه‌کننده، درباره چگونگی تولید رولینگ استونز، پل مک‌کارتنی و لیدی گاگا صحبت می‌کند: «موسیقی سطح‌ساز عالی است»", "summary_fa": "شکی نیست که اندرو وات زندگی جذابی دارد. در سال گذشته، او آهنگ‌ها یا آلبوم‌هایی از رولینگ استونز، پل مک‌کارتنی، دوآ لیپا، مایکل استیپ، برندی کارلیل، لیدی گاگا و دوچی را تولید یا تولید کرده است. دیسکوگرافی قبلی او شامل آزی آزبورن، التون جان، مایلی سایرس، پست مالون و جاستین بیبر است. این ممکن است […]"}, {"id": "4e61f0147b23a2a0", "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns", "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T18:33:59Z", "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg", "status": "needs_review", "title_fa": "سهام انویدیا سقوط می کند و بازارهای ایالات متحده به دلیل نگرانی های مداوم هوش مصنوعی سقوط می کنند", "summary_fa": "چندین موضوع کلیدی در فناوری و هوش مصنوعی بر سرمایه‌گذاران تاثیر گذاشته و باعث کاهش سهام کلیدی هوش مصنوعی و بازارهای گسترده‌تر ایالات متحده شده است.", "cat_by": "src"}, {"id": "3e167c2ccbba493a", "title": "ویدیو| علیپور: پرسپولیس پتانسیل قهرمانی دارد اما به یک شرط/ حسین، گلر محبوبم؟ دوست خوب من است", "url": "https://www.khabarvarzeshi.com/news/565587/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%BE%D8%AA%D8%A7%D9%86%D8%B3%DB%8C%D9%84-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%A7%D9%85%D8%A7-%D8%A8%D9%87-%DB%8C%DA%A9-%D8%B4%D8%B1%D8%B7", "source": "خبرورزشی", "published_at": "2026-12-04T18:33:00Z", "summary": "علی علیپور، مهاجم پرسپولیس بعد از پیروزی برابر سپاهان گفت: هواداران حمایت کنند، پتانسیل قهرمانی داریم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457104.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| علیپور: پرسپولیس پتانسیل قهرمانی دارد اما به یک شرط/ حسین، گلر محبوبم؟ دوست خوب من است", "summary_fa": "علی علیپور، مهاجم پرسپولیس بعد از پیروزی برابر سپاهان گفت: هواداران حمایت کنند، پتانسیل قهرمانی داریم."}, {"id": "173e2d2d77a212ec", "title": "راز گرمای غیرعادی ماه؛ محققان شواهدی از مواد رادیواکتیو در اعماق قمر زمین پیدا کردند", "url": "https://digiato.com/astronomy/vast-layer-of-radioactive-material-probably-hidden-beneath-moon-surface", "source": "دیجیاتو", "published_at": "2026-12-04T18:30:00Z", "summary": "داده‌های فرودگر بلو گوست نشان می‌دهند بخش گسترده‌ای از نیمه نزدیک ماه ممکن است از درون گرم شود. The post راز گرمای غیرعادی ماه؛ محققان شواهدی از مواد رادیواکتیو در اعماق قمر زمین پیدا کردند appeared first on دیجیاتو .", "category": "علم و فضا", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "cat_by": "url", "title_fa": "راز گرمای غیرعادی ماه؛ محققان شواهدی از مواد رادیواکتیو در اعماق قمر زمین پیدا کردند", "summary_fa": "داده‌های فرودگر بلو گوست نشان می‌دهند بخش گسترده‌ای از نیمه نزدیک ماه ممکن است از درون گرم شود. The post راز گرمای غیرعادی ماه؛ محققان شواهدی از مواد رادیواکتیو در اعماق قمر زمین پیدا کردند appeared first on دیجیاتو ."}, {"id": "6d684b4f3c64e430", "title": "Disco Dresses Are Quickly Becoming the Staple Style for the Holiday Season", "url": "https://wwd.com/pop-culture/celebrity-news/disco-dresses-holiday-party-fashion-trend-2026-1239480531", "source": "WWD", "published_at": "2026-12-04T18:29:52Z", "summary": "Cynthia Erivo, Brittany Snow and Tatiana Maslany are among the stars setting a sparkling tone for winter celebration style.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "لباس های دیسکو به سرعت در حال تبدیل شدن به سبک اصلی فصل تعطیلات هستند", "summary_fa": "سینتیا اریوو، بریتانی اسنو و تاتیانا ماسلانی از جمله ستارگانی هستند که لحن درخشانی برای سبک جشن های زمستانی ایجاد می کنند."}, {"id": "ae446d83c6cc7a58", "title": "The Dos and Don’ts the At-Home Lash Lift", "url": "https://www.vogue.com/article/best-lash-lamination-kits", "source": "Vogue", "published_at": "2026-12-04T18:29:32Z", "summary": "Experts weigh in on everything you need to know about the best lash-lift kits for long-lasting lift and curl—plus, how to do the treatment safely.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": "https://assets.vogue.com/photos/693af91829bcd806142fe7f5/master/pass/GS11176761.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "بایدها و نبایدها لیفت مژه در خانه", "summary_fa": "متخصصان همه چیزهایی را که در مورد بهترین کیت های لیفت مژه برای بلند کردن و فر کردن طولانی مدت باید بدانید را بررسی می کنند - به علاوه، نحوه انجام درمان ایمن."}], "slim": true}</script>
+    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-04T19:46:04.906224Z", "window_hours": 120, "count": 2230, "feed_errors": [{"source": "Google News — AI", "error": "HTTP Error 429: Too Many Requests"}], "items": [{"id": "4ecac92e45470c70", "title": "اطلاعیه زمان‌بندی برگزاری کلاس‌های غیرحضوری در شاد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312615-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A7%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T19:44:11Z", "summary": "کمیته اجرایی و پشتیبانی شاد زمان‌بندی برگزاری کلاس‌های غیرحضوری در شاد را اعلام کرد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "اطلاعیه زمان‌بندی برگزاری کلاس‌های غیرحضوری در شاد", "summary_fa": "کمیته اجرایی و پشتیبانی شاد زمان‌بندی برگزاری کلاس‌های غیرحضوری در شاد را اعلام کرد."}, {"id": "f841a2a91eff4b4b", "title": "النصر پیروز بازی بزرگ لیگ عربستان با گل رونالدو", "url": "https://www.isna.ir/news/1405091309181/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D9%84%DB%8C%DA%AF-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7-%DA%AF%D9%84-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88", "source": "ایسنا ورزشی", "published_at": "2026-12-04T19:43:46Z", "summary": "النصر در حساس‌ترین بازی هفته چهاردهم لیگ عربستان با تک گلی که کریستیانو رونالدو به ثمر رساند به پیروزی دست یافت.", "category": "سایر ورزش‌ها", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/10/29/4/64033624.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "النصر پیروز بازی بزرگ لیگ عربستان با گل رونالدو", "summary_fa": "النصر در حساس‌ترین بازی هفته چهاردهم لیگ عربستان با تک گلی که کریستیانو رونالدو به ثمر رساند به پیروزی دست یافت."}, {"id": "a0506820c089b394", "title": "دلم می‌خواهد در گالاتاسرای بازی کنم/ استقلال شرایط خوبی دارد", "url": "https://www.khabarvarzeshi.com/news/565592/%D8%AF%D9%84%D9%85-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%AF%D8%B1-%DA%AF%D8%A7%D9%84%D8%A7%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D9%86%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AE%D9%88%D8%A8%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-04T19:43:00Z", "summary": "امیرحسین جولانی هافبک ۲۴ ساله فولاد خوزستان معتقد است در میان مدعیان قهرمانی لیگ برتر، استقلال و سپاهان شرایط بهتری دارند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/10/24/4/450613.jpg", "status": "needs_review", "title_fa": "دلم می‌خواهد در گالاتاسرای بازی کنم/ استقلال شرایط خوبی دارد", "summary_fa": "امیرحسین جولانی هافبک ۲۴ ساله فولاد خوزستان معتقد است در میان مدعیان قهرمانی لیگ برتر، استقلال و سپاهان شرایط بهتری دارند.", "cat_by": "kw"}, {"id": "82464187211cf0e6", "title": "P!nk Live at Sphere: Here’s Where to Shop Affordable Tickets to the Singer’s Vegas Residency Online", "url": "https://www.billboard.com/culture/product-recommendations/pink-live-sphere-2027-2028-residency-tickets-shop-online-1236386340", "source": "Billboard", "published_at": "2026-12-04T19:42:34Z", "summary": "The singer-songwriter's 18-concert residency in Las Vegas starts on Sept. 29, 2027 — get promo codes here.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "P!nk Live at Sphere: در اینجا می‌توان بلیط‌های مقرون‌به‌صرفه را به Singer's Vegas Residency آنلاین خرید", "summary_fa": "اقامت 18 کنسرتی این خواننده و ترانه سرا در لاس وگاس در 29 سپتامبر 2027 آغاز می شود — کدهای تبلیغاتی را از اینجا دریافت کنید."}, {"id": "d8499ae49230a6b3", "title": "Tomi Adeyemi Apologizes After Speaking Out Against ‘Children of Blood and Bone’ Movie and Now Plans to Support It: ‘Sorry for Distracting From the Power of This Moment’", "url": "https://variety.com/2026/film/news/tomi-adeyemi-apologizes-children-of-blood-and-bone-movie-criticisms-1236965976", "source": "Variety", "published_at": "2026-12-04T19:40:44Z", "summary": "“Children of Blood and Bone” author Tomi Adeyemi is walking back her staunch opposition to Paramount Pictures’ upcoming film adaptation of her 2018 fantasy novel. Adeyemi spoke out against the movie several times this year, claiming the movie’s production was such a disastrous experience for her that she no longer wanted any of her books […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/07/GettyImages-1823673487.jpg", "status": "needs_review", "title_fa": "تومی آدیمی پس از صحبت علیه فیلم «بچه های خون و استخوان» عذرخواهی کرد و اکنون قصد دارد از آن حمایت کند: «متاسفم که از قدرت این لحظه منحرف شدم»", "summary_fa": "تومی آدیمی، نویسنده «بچه های خون و استخوان» مخالف سرسخت خود با اقتباس سینمایی آینده پارامونت پیکچرز از رمان فانتزی سال 2018 او است. عدیمی در سال جاری چندین بار علیه این فیلم صحبت کرد و مدعی شد که ساخت فیلم آنقدر تجربه فاجعه بار برای او بوده که دیگر نمی خواهد هیچ یک از کتاب هایش را […]", "cat_by": "url"}, {"id": "122f86b3f27151f6", "title": "Kelsea Ballerini Digs Her Bright Red Louboutins Into a Big Apple for Music Video Shoot in New York", "url": "https://wwd.com/footwear-news/shoe-trends/kelsea-ballerini-kate-max-red-louboutins-music-video-nyc-1239480523", "source": "WWD", "published_at": "2026-12-04T19:40:32Z", "summary": "The singer was spotted surrounded by dozens of apples on the street.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "کلسی بالرینی برای فیلمبرداری موزیک ویدیو در نیویورک، لوبوتن های قرمز روشن خود را در یک سیب بزرگ حفر می کند.", "summary_fa": "این خواننده در خیابان توسط ده ها سیب احاطه شده بود.", "cat_by": "src"}, {"id": "15644e62cfcea22f", "title": "انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز", "url": "https://www.isna.ir/news/1405091309180/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D9%81%D8%AA-%D8%AE%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2", "source": "ایسنا سیاسی", "published_at": "2026-12-04T19:38:34Z", "summary": "نیروی دریایی سپاه پاسداران انقلاب اسلامی از انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز خبر داد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/12/03/4/64079283.jpg", "status": "needs_review", "title_fa": "انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز", "summary_fa": "نیروی دریایی سپاه پاسداران انقلاب اسلامی از انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز خبر داد.", "cat_by": "src"}, {"id": "fe469c26ca2f6c2b", "title": "Watch Odd Lots: Electronic Arts Co-Founder on the Zen of Video Games - Bloomberg.com", "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0d1amJUQ2kxcTM3RWRXR3JYTEtxREZ6N283RTJRbW1ZRlpONVRpVDd1OVFiNnFmQ2hjZ29DemJBbGt2bmN0elczUmJVdFRPeU9NYWVDTTFxaGFLOWRPRVc4Mm5NTUZPY1BET3M5cDZhZHdIZ1RsVnM4VTB0ZjBMcE5uSXVJRndhRFYtN1F4WkQzQzlRX2prZUpUTEw4UEtqU3hucm1xR2NOSDA?oc=5", "source": "Google News — video game industry", "published_at": "2026-12-04T19:38:32Z", "summary": "Watch Odd Lots: Electronic Arts Co-Founder on the Zen of Video Games Bloomberg.com", "category": "صنعت بازی", "src_cat": "صنعت بازی", "image_url": null, "status": "needs_review", "title_fa": "تماشای Odd Lots: Electronic Arts یکی از بنیانگذاران ذن بازی های ویدیویی - Bloomberg.com", "summary_fa": "تماشای Odd Lots: Electronic Arts یکی از بنیانگذاران در Zen of Video Games Bloomberg.com", "cat_by": "ai"}, {"id": "41967c281bd1e339", "title": "سردار نقدی: آمریکایی‌ها به‌زودی برد و تیراژ جدید موشک‌های ما را درک می‌کنند", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312614-%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D9%86%D9%82%D8%AF%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%87%D8%A7-%D8%A8%D9%87-%D8%B2%D9%88%D8%AF%DB%8C-%D8%A8%D8%B1%D8%AF-%D8%AA%DB%8C%D8%B1%D8%A7%DA%98-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D9%85%D8%A7-%D8%B1%D8%A7-%D8%AF%D8%B1%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T19:36:50Z", "summary": "سردار نقدی گفت: می‌دانیم که از آسمان عراق توسط آمریکا و صهیونیست‌ها علیه ایران استفاده می‌شود و گروه‌های ضدانقلاب در اقلیم کردستان آموزش می‌بینند؛ اما این موضوع را به‌پای مردم و دولت عراق نمی‌نویسیم.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "سردار نقدی: آمریکایی‌ها به‌زودی برد و تیراژ جدید موشک‌های ما را درک می‌کنند", "summary_fa": "سردار نقدی گفت: می‌دانیم که از آسمان عراق توسط آمریکا و صهیونیست‌ها علیه ایران استفاده می‌شود و گروه‌های ضدانقلاب در اقلیم کردستان آموزش می‌بینند؛ اما این موضوع را به‌پای مردم و دولت عراق نمی‌نویسیم.", "cat_by": "ai"}, {"id": "3ae9bd2fe16a2779", "title": "At 65, Cindy Gelber Launched a Luxury Shoe Brand With Her Family, Betting Big on the Wedge Sneaker", "url": "https://wwd.com/footwear-news/shoe-features/cindy-gelber-cynthia-richard-footwear-brand-interview-1239468740", "source": "WWD", "published_at": "2026-12-04T19:36:01Z", "summary": "The Cynthia Richard cofounder, her husband, veteran footwear designer Rick Gelber, and their daughters discuss turning decades of industry experience into a growing family business.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "سیندی گلبر در 65 سالگی یک برند کفش لوکس را با خانواده اش راه اندازی کرد و روی کفش کتانی گوه شرط بندی کرد.", "summary_fa": "یکی از بنیانگذاران سینتیا ریچارد، همسرش، ریک گلبر، طراح کفش کهنه کار، و دخترانشان درباره تبدیل دهه ها تجربه صنعت به یک تجارت خانوادگی رو به رشد بحث می کنند.", "cat_by": "src"}, {"id": "74c8654b5f3a4bdb", "title": "Katseye, Manon, Adéla and More Celebrate Britney Spears in L.A.", "url": "https://wwd.com/eye/parties/katseye-manon-adela-britney-spears-zine-humberto-leon-1239480977", "source": "WWD", "published_at": "2026-12-04T19:35:23Z", "summary": "Humberto Leon and WePresent hosted a party at Chifa to celebrate the pop icon’s visual legacy and unveil a merchandise collection featuring previously unseen photographs by Ellen von Unwerth.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "Katseye، Manon، Adela و دیگران از بریتنی اسپیرز در L.A.", "summary_fa": "هامبرتو لئون و WePresent میزبان مهمانی در چیفا بودند تا میراث بصری نماد پاپ را جشن بگیرند و از مجموعه کالایی پرده برداری کنند که شامل عکس‌های قبلا دیده نشده الن فون اونورث است.", "cat_by": "src"}, {"id": "2945f6e1c91f17fe", "title": "FPL tips: No Erling Haaland and triple Bournemouth in Gameweek 14 - BBC", "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WUGVLS3lvNlBoNUNRMGF0YmctYkc1N1U3NTRSRWdNWWltYTU1bkZtX1JPakV3SHVSdDhaazd5eXBlZDBhNERJLU1PZ25xMG1SR3djTERpbjNVOUxDUnJpS1hMWWZXaGM1?oc=5", "source": "Google News — FPL", "published_at": "2026-12-04T19:32:26Z", "summary": "FPL tips: No Erling Haaland and triple Bournemouth in Gameweek 14 BBC", "category": "فانتزی لیگ برتر", "src_cat": "فانتزی لیگ برتر", "image_url": null, "status": "needs_review", "title_fa": "نکات FPL: بدون ارلینگ هالند و سه بار بورنموث در هفته 14 - بی بی سی", "summary_fa": "نکات FPL: بدون ارلینگ هالند و سه بار بورنموث در هفته 14 بی بی سی", "cat_by": "kw"}, {"id": "a034cd2f7cbb2f2a", "title": "سپاهان علیه پیروزی پرسپولیس با سند و مدرک +عکس", "url": "https://www.khabarvarzeshi.com/news/565594/%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%B9%D9%84%DB%8C%D9%87-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%D8%B3%D9%86%D8%AF-%D9%88-%D9%85%D8%AF%D8%B1%DA%A9-%D8%B9%DA%A9%D8%B3", "source": "خبرورزشی", "published_at": "2026-12-04T19:30:37Z", "summary": "باشگاه سپاهان با انتشار بیانیه‌ای به عملکرد داوری بازی با پرسپولیس واکنش نشان داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457034.jpg", "status": "needs_review", "title_fa": "سپاهان علیه پیروزی پرسپولیس با سند و مدرک +عکس", "summary_fa": "باشگاه سپاهان با انتشار بیانیه‌ای به عملکرد داوری بازی با پرسپولیس واکنش نشان داد.", "cat_by": "kw"}, {"id": "5344a0ac0784978b", "title": "Nike Drops New NBA Jerseys for the New York Knicks: Here’s How to Shop Online", "url": "https://variety.com/2026/shopping/news/nike-nba-jerseys-jalen-brunson-new-york-knicks-shop-online-1236965900", "source": "Variety", "published_at": "2026-12-04T19:30:06Z", "summary": "After winning the NBA Finals last summer, the New York Knicks have been the toast of New York City with the team’s superstar, Jalen Brunson, at the center of all the attention. He even hosted “Saturday Night Live” and made a guest appearance on “Law & Order: SVU.” And to celebrate the Knicks into the […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Nike-New-York-Knicks-Collection-VR-Featured-VR-Embed.jpg", "status": "needs_review", "title_fa": "نایک لباس‌های جدید NBA را برای نیویورک نیکس می‌اندازد: در اینجا نحوه خرید آنلاین آمده است", "summary_fa": "پس از پیروزی در فینال NBA در تابستان گذشته، نیویورک نیکس نان تست شهر نیویورک با سوپراستار این تیم، جالن برانسون، در مرکز تمام توجهات قرار گرفته است. او حتی مجری برنامه «شنبه شب زنده» بود و مهمان برنامه «قانون و نظم: SVU» شد. و برای جشن گرفتن نیکس در […]", "cat_by": "src"}, {"id": "7b29993084dde143", "title": "نتایج آزمایش دانشمندان: بیشتر افراد در شرایط اضطراری به ربات‌های انسان‌نما اعتماد می‌کنند", "url": "https://digiato.com/artificial-intelligence/trust-in-ai-why-people-follow-faulty-robots-into-danger", "source": "دیجیاتو", "published_at": "2026-12-04T19:30:00Z", "summary": "در یک آزمایش واقعیت مجازی، ۵۹ درصد شرکت‌کنندگان با وجود مشاهده اشتباه‌های ربات، همچنان از دستورهای آن پیروی کردند. The post نتایج آزمایش دانشمندان: بیشتر افراد در شرایط اضطراری به ربات‌های انسان‌نما اعتماد می‌کنند appeared first on دیجیاتو .", "category": "هوش مصنوعی", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "title_fa": "نتایج آزمایش دانشمندان: بیشتر افراد در شرایط اضطراری به ربات‌های انسان‌نما اعتماد می‌کنند", "summary_fa": "در یک آزمایش واقعیت مجازی، ۵۹ درصد شرکت‌کنندگان با وجود مشاهده اشتباه‌های ربات، همچنان از دستورهای آن پیروی کردند. The post نتایج آزمایش دانشمندان: بیشتر افراد در شرایط اضطراری به ربات‌های انسان‌نما اعتماد می‌کنند appeared first on دیجیاتو .", "cat_by": "url"}, {"id": "057e5ad46f560220", "title": "Columbia Records’ Ron Perry Talks Ella Langley, Rosalía, the Label’s Red-Hot 2026, and What’s Next", "url": "https://variety.com/2026/music/news/columbia-ron-perry-ella-langley-rosalia-2026-1236964682", "source": "Variety", "published_at": "2026-12-04T19:30:00Z", "summary": "By any metric, hiring Ron Perry as the CEO of Columbia Records in 2018 was a gamble. He was 38 years old. He had never worked at a record company before, let alone run one. And although he was coming off of a major success with Songs music publishing — which he and partners Matt […]", "category": "موسیقی", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/Ron-Perry-Hitmakers.jpg", "status": "needs_review", "title_fa": "ران پری از Columbia Records با اللانگلی، روزالیا، Red-Hot 2026 Label و What's Next صحبت می کند", "summary_fa": "با هر معیاری، استخدام ران پری به عنوان مدیرعامل کلمبیا رکوردز در سال 2018 یک قمار بود. او 38 سال داشت. او قبلاً در یک شرکت ضبط کار نکرده بود، چه رسد به اینکه شرکتی را اداره کند. و اگرچه او با انتشار موسیقی Songs به موفقیت بزرگی دست می یافت - که او و شرکای مت [...]", "cat_by": "url"}, {"id": "c4a9f906d187355a", "title": "Ex-Sony, Amazon Production Exec Glenn Gainor’s Producers365 Forges U.K. Alliance With Manchester’s House of Dogstar (EXCLUSIVE)", "url": "https://variety.com/2026/film/news/ex-sony-amazon-exec-glenn-gainor-producers365-dogstar-1236965596", "source": "Variety", "published_at": "2026-12-04T19:30:00Z", "summary": "A producers’ network run by former Sony and Amazon production executive Glenn Gainor has teamed with House of Dogstar, Rachel McClelland’s Manchester-based creative collective, as it pushes to link independent filmmakers in the U.K. and the U.S. The alliance between Producers365 and House of Dogstar launches on Friday with a joint Christmas gathering in Manchester. […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/GREEN-LAVA-screening.jpg", "status": "needs_review", "title_fa": "Glenn Gainor's Producers365، مدیر تولید سابق سونی، آمازون، اتحاد بریتانیا را با خانه سگ‌ستار منچستر (انحصاری) تشکیل می‌دهد.", "summary_fa": "یک شبکه تهیه‌کننده که توسط گلن گینور، مدیر تولید سابق سونی و آمازون اداره می‌شود، با House of Dogstar، گروه خلاق راشل مک‌کللند مستقر در منچستر، همکاری کرده است، زیرا تلاش می‌کند فیلمسازان مستقل در بریتانیا و ایالات متحده را به هم پیوند دهد. […]", "cat_by": "url"}, {"id": "b8c4bceed493ab1c", "title": "How the New Generation of Flamenco Singers Keeps Camarón de la Isla’s Flame Alive: ‘He’s an Endless Source’", "url": "https://www.billboard.com/music/latin/new-generation-flamenco-artists-honor-camaron-de-la-isla-1236395628", "source": "Billboard", "published_at": "2026-12-04T19:29:37Z", "summary": "Israel Fernández, María Terremoto and more discuss the late icon’s influence in the context of what would have been his 75th birthday.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "title_fa": "چگونه نسل جدید خوانندگان فلامنکو شعله کامارون د لا ایسلا را زنده نگه می دارند: \"او منبعی بی پایان است\"", "summary_fa": "اسرائیل فرناندز، ماریا ترموتو و دیگران درباره تأثیر این نماد فقید در زمینه تولد 75 سالگی او بحث می کنند.", "cat_by": "url"}, {"id": "9d49809508037e91", "title": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce", "url": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972", "source": "Variety", "published_at": "2026-12-04T19:27:45Z", "summary": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global. The novel on which it is based […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/meghann-fahy.png", "status": "needs_review", "title_fa": "مگان فاهی برای بازی در اقتباس سریال Smokeshow در نتفلیکس و دیوید ای.", "summary_fa": "در شرایط رقابتی، نتفلیکس حق ساخت سریالی بر اساس رمان آینده کاتریونا استوارت «Smokeshow» با حضور مگان فاهی را به دست آورده است. اولین بار گزارش شد که این پروژه در ماه سپتامبر و زمانی که در SK Global فرود آمد به بازار عرضه می شود. رمانی که بر اساس آن […]", "cat_by": "url"}, {"id": "144f62dc4601dfa9", "title": "گفت‌وگوی ونس با مقام‌های ارشد قطری و اماراتی درباره ایران", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312611-%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88%DB%8C-%D9%88%D9%86%D8%B3-%D8%A8%D8%A7-%D9%85%D9%82%D8%A7%D9%85-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%B4%D8%AF-%D9%82%D8%B7%D8%B1%DB%8C-%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "source": "دنیای اقتصاد", "published_at": "2026-12-04T19:22:53Z", "summary": "معاون ترامپ روز پنج‌شنبه در کاخ سفید با مقام‌های ارشد قطری و اماراتی دیدار کرد تا کانال‌های ارتباطی با ایران را هماهنگ کند.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "گفت‌وگوی ونس با مقام‌های ارشد قطری و اماراتی درباره ایران", "summary_fa": "معاون ترامپ روز پنج‌شنبه در کاخ سفید با مقام‌های ارشد قطری و اماراتی دیدار کرد تا کانال‌های ارتباطی با ایران را هماهنگ کند.", "cat_by": "ai"}, {"id": "810dbadf3ef8dc22", "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback", "url": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php", "source": "GSMArena", "published_at": "2026-12-04T19:21:02Z", "summary": "The Samsung Galaxy S26 FE is officially priced at £700 on Samsung UK, which is a rather hefty sum for an FE model – especially one that didn’t upgrade all that much compared to the S25 FE. Finally, we found an offer that makes the S26 FE very easy to recommend if you are looking for a mid-ranger. It’s in two steps. First, Amazon UK is offering a 34% discount for the base 128GB model and 31% for the 256GB upgrade. Step two is Samsung UK’s cashback offer – £150 for the S26 FE. Note that the offer is valid until December 22 and for units sold by Amazon itself, not third-party sellers. You can...", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "title_fa": "معامله: Galaxy S26 FE 240 پوند تخفیف دارد و سامسونگ بریتانیا 150 پوند بازگشت نقدی ارائه می دهد.", "summary_fa": "قیمت رسمی سامسونگ گلکسی S26 FE در سامسونگ انگلستان 700 پوند است که برای مدل FE مبلغ نسبتاً گزافی است – به خصوص مدلی که در مقایسه با S25 FE چندان ارتقاء نیافته است. در نهایت، پیشنهادی پیدا کردیم که پیشنهاد S26 FE را بسیار آسان می کند اگر به دنبال یک میان رده هستید. در دو مرحله است ابتدا، آمازون انگلستان 34 درصد تخفیف برای مدل پایه 128 گیگابایت و 31 درصد برای مدل ارائه می دهد.", "cat_by": "src"}, {"id": "099eadc1cae0fcb6", "title": "How Jonathan Anderson’s Dior Paid Tribute to an Oft-Forgotten, Pioneering Irish Couturier", "url": "https://www.vogue.com/article/jonathan-anderson-dior-dublin-show-sybil-connolly", "source": "Vogue", "published_at": "2026-12-04T19:20:46Z", "summary": "In revisiting the work of Sybil Connolly, Jonathan Anderson is drawing international attention to Ireland’s indigenous textile traditions—and the urgent need to sustain the communities that keep them alive.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": "https://assets.vogue.com/photos/6b12f0a61e063569d1dc9f64/master/pass/ISI00985.jpg", "status": "needs_review", "title_fa": "چگونه دیور جاناتان اندرسون به یک کوتوریست پیشگام و فراموش شده ایرلندی ادای احترام کرد", "summary_fa": "جاناتان اندرسون با بازبینی کار سیبل کانولی، توجه بین‌المللی را به سنت‌های نساجی بومی ایرلند جلب می‌کند - و نیاز فوری به حفظ جوامعی که آنها را زنده نگه می‌دارند.", "cat_by": "src"}, {"id": "9efb2f155fe5a887", "title": "حساب تجاری، کارتخوان و سامانه مودیان؛ خلاصه ماده ۱۰ اصلاحی", "url": "https://www.accpress.com/news/1405/09/%d8%ad%d8%b3%d8%a7%d8%a8-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c%d8%8c-%da%a9%d8%a7%d8%b1%d8%aa%d8%ae%d9%88%d8%a7%d9%86-%d9%88-%d8%b3%d8%a7%d9%85%d8%a7%d9%86%d9%87-%d9%85%d9%88%d8%af%db%8c%d8%a7%d9%86%d8%9b", "source": "ACCPress تازه‌های حسابداری", "published_at": "2026-12-04T19:16:53Z", "summary": "ماده ۱۰ قانون پایانه‌های فروشگاهی و سامانه مودیان (اصلاحی ۸/۴/۱۴۰۴ به موجب قانون مالیات بر سوداگری و سفته‌بازی) تکالیف تازه‌ای برای حساب‌های بانکی و دستگاه‌های پرداخت تعیین کرده است. مهم‌ترین نکات: تکلیف اشخاص تجاری: شماره حساب(های) تجاری و شناسه یکتای کارتخوان بانکی یا درگاه پرداخت الکترونیکی مورد استفاده برای فعالیت شغلی را باید به سازمان […]", "category": "مالیات و حسابداری", "src_cat": "مالیات و حسابداری", "image_url": null, "status": "needs_review", "title_fa": "حساب تجاری، کارتخوان و سامانه مودیان؛ خلاصه ماده ۱۰ اصلاحی", "summary_fa": "ماده ۱۰ قانون پایانه‌های فروشگاهی و سامانه مودیان (اصلاحی ۸/۴/۱۴۰۴ به موجب قانون مالیات بر سوداگری و سفته‌بازی) تکالیف تازه‌ای برای حساب‌های بانکی و دستگاه‌های پرداخت تعیین کرده است. مهم‌ترین نکات: تکلیف اشخاص تجاری: شماره حساب(های) تجاری و شناسه یکتای کارتخوان بانکی یا درگاه پرداخت الکترونیکی مورد استفاده برای فعالیت شغلی را باید به سازمان […]", "cat_by": "kw"}, {"id": "ea405d9e0c0325e4", "title": "Best Red Carpet Looks of 2026: Zendaya, Beyoncé, Nicole Kidman, Anne Hathaway and More", "url": "https://variety.com/gallery/best-red-carpet-looks-2026-zendaya-beyonce-nicole-kidman-anne-hathaway-photos", "source": "Variety", "published_at": "2026-12-04T19:15:04Z", "summary": "From Zendaya’s theme dressing to new fashionistas Hudson Williams, Connor Storrie and Chase Infiniti, the red carpets of 2026 gave us plenty to gag over. Here, Variety sums it up with 30 of the year’s best red carpet looks. Let the debating begin.", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Best-Red-Carpet-Looks-of-2026.jpg", "status": "needs_review", "title_fa": "بهترین ظاهر فرش قرمز سال 2026: زندایا، بیانسه، نیکول کیدمن، آن هاتاوی و غیره", "summary_fa": "از لباس‌های تم زندایا گرفته تا مدگرایان جدید هادسون ویلیامز، کانر استوری و چیس اینفینیتی، فرش‌های قرمز سال 2026 چیزهای زیادی را برای ما به ارمغان آورد. در اینجا، Variety آن را با 30 مورد از بهترین ظاهر فرش قرمز سال خلاصه می کند. بگذارید بحث شروع شود.", "cat_by": "src"}, {"id": "7cfcfce468ef372d", "title": "ویدیو| شماره ۹۸۸؛ رونالدو به هزار خیلی خیلی نزدیک شد!", "url": "https://www.khabarvarzeshi.com/news/565593/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%DB%B9%DB%B8%DB%B8-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A8%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AE%DB%8C%D9%84%DB%8C-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%B4%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-04T19:14:00Z", "summary": "کریستیانو رونالدو با ثبت گل شماره ۹۸۸ در دیدار النصر و القادسیه، فقط ۱۲ گل تا رکورد ۱۰۰۰ گل فاصله دارد.", "category": "فوتبال جهان", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457130.jpg", "status": "needs_review", "title_fa": "ویدیو| شماره ۹۸۸؛ رونالدو به هزار خیلی خیلی نزدیک شد!", "summary_fa": "کریستیانو رونالدو با ثبت گل شماره ۹۸۸ در دیدار النصر و القادسیه، فقط ۱۲ گل تا رکورد ۱۰۰۰ گل فاصله دارد.", "cat_by": "ai"}, {"id": "7618c5708630d98b", "title": "چرا فقط مدارس ابتدایی استان تهران شنبه و یکشنبه مجازی است؟ +فیلم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312610-%DA%86%D8%B1%D8%A7-%D9%81%D9%82%D8%B7-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-04T19:11:25Z", "summary": "سخنگوی آموزش و پرورش گفت: به علت امکان شیوع آنفلوآنزا در بین دانش‌آموزان ابتدایی که احتمال بسیار بالاتری دارد، تصمیم گرفته شد در روزهای شنبه و یکشنبه هم در شهر تهران و هم در شهرستان‌های استان تهران صرفا مدارس ابتدایی به‌صورت غیرحضوری برگزار شود.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "چرا فقط مدارس ابتدایی استان تهران شنبه و یکشنبه مجازی است؟ +فیلم", "summary_fa": "سخنگوی آموزش و پرورش گفت: به علت امکان شیوع آنفلوآنزا در بین دانش‌آموزان ابتدایی که احتمال بسیار بالاتری دارد، تصمیم گرفته شد در روزهای شنبه و یکشنبه هم در شهر تهران و هم در شهرستان‌های استان تهران صرفا مدارس ابتدایی به‌صورت غیرحضوری برگزار شود.", "cat_by": "src"}, {"id": "766a1e9ebccb6c7d", "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material", "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T19:07:37Z", "summary": "Trump's former national security adviser is sentenced to six months in prison.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "title_fa": "جان بولتون مشاور سابق ترامپ به دلیل سوء استفاده از مطالب طبقه بندی شده زندانی شد", "summary_fa": "مشاور امنیت ملی سابق ترامپ به شش ماه زندان محکوم شد.", "cat_by": "src"}, {"id": "4649486a91344a9b", "title": "Happy 25th Birthday, Music Streaming: A Tribute to the Service That Started It All (Guest Column)", "url": "https://www.billboard.com/pro/music-streaming-anniversary-history-rhapsody-spotify", "source": "Billboard", "published_at": "2026-12-04T19:06:54Z", "summary": "Launched in December 2001, the little-remembered Rhapsody set the template for the modern on-demand music streaming services of today.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "title_fa": "تولد 25 سالگی مبارک، پخش جریانی موسیقی: ادای احترام به خدماتی که همه چیز را آغاز کرد (ستون مهمان)", "summary_fa": "Rhapsody که در دسامبر 2001 راه اندازی شد، الگوی خدمات پخش موسیقی امروزی بر اساس تقاضای مدرن را تنظیم کرد.", "cat_by": "ai"}, {"id": "44d015ea6a27d4f2", "title": "تونل زمان| مراسم قرعه‌کشی جام جهانی؛ ستاره تیم ملی نرسید/ ایران - آمریکا؛ در فرانسه", "url": "https://www.khabarvarzeshi.com/news/565449/%D8%B1%D9%88%D8%B2-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D9%82%D8%B1%D8%B9%D9%87-%DA%A9%D8%B4%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%DB%B1%DB%B9%DB%B9%DB%B8-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87", "source": "خبرورزشی", "published_at": "2026-12-04T19:05:00Z", "summary": "۲۹ سال قبل در چنین روزی مراسم قرعه‌کشی مرحله گروهی جام جهانی ۱۹۹۸ فرانسه برگزار شد و طبق معمول اتفاقات عجیبی برای فوتبال ما رخ داد.", "category": "سایر ورزش‌ها", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2022/11/27/4/244148.jpg", "status": "needs_review", "title_fa": "تونل زمان| مراسم قرعه‌کشی جام جهانی؛ ستاره تیم ملی نرسید/ ایران - آمریکا؛ در فرانسه", "summary_fa": "۲۹ سال قبل در چنین روزی مراسم قرعه‌کشی مرحله گروهی جام جهانی ۱۹۹۸ فرانسه برگزار شد و طبق معمول اتفاقات عجیبی برای فوتبال ما رخ داد.", "cat_by": "ai"}, {"id": "c44cdc1bdab1de30", "title": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges", "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605", "source": "Variety", "published_at": "2026-12-04T19:04:54Z", "summary": "SPOILER ALERT: This article contains spoilers for “Spider-Man: (Brand New) Brand New Day,” now playing in theaters. “Spider-Man: Brand New Day” is swinging back into theaters with new footage. Dubbed “Spider-Man: (Brand New) Brand New Day,” the re-release adds several new scenes, including one that ties directly into “Avengers: Doomsday.” Out of the newly added […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/spider-man.jpg", "status": "needs_review", "title_fa": "«مرد عنکبوتی: روز کاملاً جدید» صحنه‌های جدیدی را پیش از «روز قیامت» اضافه می‌کند: Doctor Doom Captures [SPOILER] و یک شرور «X-Men» ظاهر می‌شود", "summary_fa": "هشدار اسپویلر: این مقاله حاوی اسپویل‌هایی برای «مرد عنکبوتی: (کاملاً جدید) روز کاملاً جدید» است که اکنون در سینماها پخش می‌شود. «مرد عنکبوتی: روز کاملاً جدید» با فیلم‌های جدید به سینماها بازمی‌گردد. این بازنشر که «مرد عنکبوتی: (کاملاً جدید) روز کاملاً جدید» نام دارد، چندین صحنه جدید را اضافه می‌کند، از جمله صحنه‌ای که مستقیماً با «انتقام‌جویان: روز قیامت» مرتبط است. از موارد جدید اضافه شده […]", "cat_by": "url"}], "slim": true}</script>
     <script type="application/json" id="fpl-fallback">{
   "overview": {
     "gw": 13,
@@ -2013,7 +2097,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.5,
-        "selected_by": 24.2,
+        "selected_by": 24.1,
         "mine": false,
         "id": 165,
         "form": 0.0,
@@ -4261,7 +4345,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 16.4,
+          "selected_by": 16.6,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4902,7 +4986,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.9,
+        "selected_by": 30.0,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -5008,7 +5092,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 16.4,
+        "selected_by": 16.6,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -5326,7 +5410,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.3,
-        "selected_by": 11.3,
+        "selected_by": 11.4,
         "mine": false,
         "id": 334,
         "form": 5.2,
@@ -5752,7 +5836,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.2,
+        "selected_by": 47.1,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -5964,7 +6048,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.2,
-        "selected_by": 35.1,
+        "selected_by": 35.0,
         "mine": false,
         "id": 166,
         "form": 4.2,
@@ -6070,7 +6154,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 23.5,
+        "selected_by": 23.4,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -6602,7 +6686,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 16.4,
+        "selected_by": 16.6,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -6699,7 +6783,7 @@
             "bonus": 3
           }
         ],
-        "count": 783446
+        "count": 796637
       },
       {
         "name": "Wirtz",
@@ -6708,7 +6792,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.9,
+        "selected_by": 30.0,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -6805,7 +6889,7 @@
             "bonus": 3
           }
         ],
-        "count": 517923
+        "count": 525523
       },
       {
         "name": "Hill",
@@ -6911,7 +6995,7 @@
             "bonus": 0
           }
         ],
-        "count": 237911
+        "count": 242420
       },
       {
         "name": "Calvert-Lewin",
@@ -6920,7 +7004,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.1,
-        "selected_by": 21.8,
+        "selected_by": 21.9,
         "mine": false,
         "id": 346,
         "form": 5.0,
@@ -7017,7 +7101,7 @@
             "bonus": 0
           }
         ],
-        "count": 197405
+        "count": 202051
       },
       {
         "name": "Tavernier",
@@ -7123,7 +7207,7 @@
             "bonus": 0
           }
         ],
-        "count": 175486
+        "count": 178841
       }
     ],
     "transfers_out": [
@@ -7134,7 +7218,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.2,
+        "selected_by": 47.1,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -7231,7 +7315,7 @@
             "bonus": 0
           }
         ],
-        "count": 558376
+        "count": 567849
       },
       {
         "name": "Palmer",
@@ -7337,7 +7421,7 @@
             "bonus": 0
           }
         ],
-        "count": 358504
+        "count": 364192
       },
       {
         "name": "Cherki",
@@ -7346,7 +7430,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 23.5,
+        "selected_by": 23.4,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -7443,7 +7527,7 @@
             "bonus": 0
           }
         ],
-        "count": 275687
+        "count": 279858
       },
       {
         "name": "Calafiori",
@@ -7549,7 +7633,7 @@
             "bonus": 0
           }
         ],
-        "count": 247591
+        "count": 251257
       },
       {
         "name": "Konsa",
@@ -7655,14 +7739,14 @@
             "bonus": 0
           }
         ],
-        "count": 224469
+        "count": 227657
       }
     ]
   },
-  "generated_at": "2026-12-04T19:12:37.197513Z",
+  "generated_at": "2026-12-04T19:49:36.063449Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8737745,
+  "overall_rank": 8737743,
   "total_points": 582,
   "gw": 13,
   "gw_points": 56,
@@ -7692,7 +7776,7 @@
       "ep_next": 4.5,
       "total_points": 56,
       "gw_points": 3,
-      "selected_by": 17.3,
+      "selected_by": 17.2,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8476,7 +8560,7 @@
       "ep_next": 11.0,
       "total_points": 77,
       "gw_points": 10,
-      "selected_by": 29.9,
+      "selected_by": 30.0,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8588,7 +8672,7 @@
       "ep_next": 6.0,
       "total_points": 76,
       "gw_points": 2,
-      "selected_by": 31.7,
+      "selected_by": 31.8,
       "status": "a",
       "chance": null,
       "news": "",
@@ -9148,7 +9232,7 @@
       "ep_next": 2.5,
       "total_points": 55,
       "gw_points": 0,
-      "selected_by": 23.5,
+      "selected_by": 23.4,
       "status": "a",
       "chance": null,
       "news": "",
@@ -9363,6 +9447,15 @@
   ],
   "player_news": [
     {
+      "id": "2945f6e1c91f17fe",
+      "title": "نکات FPL: بدون ارلینگ هالند و سه بار بورنموث در هفته 14 - بی بی سی",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WUGVLS3lvNlBoNUNRMGF0YmctYkc1N1U3NTRSRWdNWWltYTU1bkZtX1JPakV3SHVSdDhaazd5eXBlZDBhNERJLU1PZ25xMG1SR3djTERpbjNVOUxDUnJpS1hMWWZXaGM1?oc=5",
+      "players": [
+        "Haaland"
+      ],
+      "published_at": "2026-12-04T19:32:26Z"
+    },
+    {
       "id": "3f28ced5f960657c",
       "title": "با Calafiori/Konsa، دقیقه جکسون + کاپیتانی: FPL Q&A چه کنیم",
       "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
@@ -9426,15 +9519,6 @@
         "Tavernier"
       ],
       "published_at": "2026-12-03T01:55:00Z"
-    },
-    {
-      "id": "f28f069ab3f91452",
-      "title": "مورفی از هالند \"فوق العاده\" پس از رسیدن به 100 گل خانگی برای سیتی، تمجید کرد",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
-      "players": [
-        "Haaland"
-      ],
-      "published_at": "2026-12-03T00:26:35Z"
     }
   ],
   "link": "https://fantasy.premierleague.com/entry/10441329/event/13",
@@ -9442,7 +9526,7 @@
     "gw": 13,
     "finished": true,
     "chip": null,
-    "generated_at": "2026-12-04T19:12:37.338557Z",
+    "generated_at": "2026-12-04T19:49:36.163974Z",
     "points": 56,
     "hit": 0,
     "average": 43,
@@ -11638,7 +11722,6 @@
     if (o.highest != null) sum.push("بیشترین <b>" + num(o.highest, 0) + "</b>");
     h += '<div class="x-fpl__sec"><p class="x-wk__sum"><span>' + sum.join(" · ") + "</span>" +
       (o.finished === false ? '<span class="x-wk__tag">هفته در جریان</span>' : "") + "</p></div>";
-    h += fplAn(FPL && FPL.analysis);
 
     var tb = o.top_by_pos || {}, POS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
     var rows = ["GK", "DEF", "MID", "FWD"].filter(function (k) { return arr(tb[k]).length; });
@@ -11690,6 +11773,235 @@
     }
     return h;
   }
+  /* «هوش فانتزی»: analysis (fpl.json) + transfers, lineup and chips (fpl_ai.json); English digits */
+  var FPLAI = null, fplAiBusy = false, fplAiSec = "an";
+  var AIPOS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
+  function aiBad(o) { return !o || typeof o !== "object" || !!o.error; }
+  function aiP(v) { return '<bdi dir="ltr">£' + (has(v) ? (+v).toFixed(1) : "—") + "</bdi>"; }
+  function aiN(v) { return '<bdi dir="ltr">' + en(v, 1) + "</bdi>"; }
+  function aiNm(n, t) { return '<b dir="ltr">' + esc(n || "") + "</b>" + (t ? ' <span class="x-fpl__tm" dir="ltr">' + esc(t) + "</span>" : ""); }
+  function aiSum3(p) { return arr(p && p.pred).slice(0, 3).reduce(function (s, v) { return s + (+v || 0); }, 0); }
+  function aiSoon() { return '<p class="x-ai__soon">در حال آماده‌سازی…</p>'; }
+  function aiCard(t, body) { return '<section class="x-ai__card" aria-label="' + t + '"><h4>' + t + "</h4>" + body + "</section>"; }
+  function aiTransfers(j) {
+    var op = j.optimizer, mt = j.my_team, h = "";
+    var ft = !aiBad(op) && has(op.free_transfers) ? op.free_transfers : !aiBad(mt) ? mt.free_transfers : null;
+    var bk = !aiBad(op) && has(op.bank) ? op.bank : !aiBad(mt) ? mt.bank : null;
+    var top = [];
+    if (has(ft)) top.push("انتقال رایگان <b>" + aiN(ft) + "</b>");
+    if (has(bk)) top.push("بانک <b>" + aiP(bk) + "</b>");
+    if (top.length) h += '<p class="x-wk__sum"><span>' + top.join(" · ") + "</span></p>";
+    if (aiBad(op)) return h + aiSoon();
+    var hz = arr(op.horizon), rec = op.recommended && typeof op.recommended === "object" ? op.recommended : null, plans = arr(op.plans), hit = false;
+    if (hz.length) h += '<p class="x-fpl__note">سود خالص پیش‌بینی‌شده نسبت به ذخیره‌ی انتقال، <bdi dir="ltr">GW ' + en(hz[0]) + (hz.length > 1 ? "–" + en(hz[hz.length - 1]) : "") + "</bdi> (وزنی)</p>";
+    var isRec = function (p) { return !!rec && +p.transfers === +rec.transfers && (+p.hits || 0) === (+rec.hits || 0); };
+    var mv = function (m) {
+      return "<li><span>" + aiNm(m.out, m.out_team) + '<span class="x-ai__ar" aria-label="به"> ← </span>' + aiNm(m.in, m.in_team) + "</span>" +
+        '<span class="x-an__sc">' + aiP(m.in_price) + (has(m.gain3) ? " · " + enS(m.gain3, 1) : "") + "</span></li>";
+    };
+    var row = function (p, r) {
+      var n = +p.transfers || 0, hc = has(p.hit_cost) ? Math.abs(+p.hit_cost) : (+p.hits || 0) * 4;
+      return '<li class="x-ai__plan' + (r ? " is-rec" : "") + '"><div class="x-wk__row"><b>' + (n ? aiN(n) + " انتقال" : "بدون انتقال") + "</b>" +
+        (hc ? '<span class="x-an__hit" aria-label="جریمه ' + en(hc) + ' امتیاز"><bdi dir="ltr">−' + en(hc) + "</bdi></span>" : "") +
+        (r ? '<span class="x-ai__rec">پیشنهاد</span>' : "") +
+        '<span class="x-an__sc">' + (n && has(p.gain_vs_roll) ? "سود " + enS(p.gain_vs_roll, 1) : !n ? "ذخیره‌ی انتقال" : "") + "</span></div>" +
+        (arr(p.moves).length ? '<ul class="x-ai__mvs">' + arr(p.moves).map(mv).join("") + "</ul>" : "") +
+        (r && rec.reason_fa ? '<p class="x-fpl__note">' + esc(rec.reason_fa) + "</p>" : "") + "</li>";
+    };
+    var rows = plans.map(function (p) { var r = isRec(p); if (r) hit = true; return row(p, r); });
+    if (rec && !hit) rows.unshift(row(rec, true));
+    if (rows.length) h += '<ul class="x-ai__plans">' + rows.join("") + "</ul>";
+    var sa = op.safe_alternative;
+    if (sa && arr(sa.moves).length) h += '<p class="x-fpl__note" style="margin-top:8px"><b>جایگزین بدون جریمه:</b> ' + arr(sa.moves).map(function (m) { return nmE(m.out) + " ← " + nmE(m.in); }).join("، ") +
+      (has(sa.gain_vs_roll) ? " · سود " + enS(sa.gain_vs_roll, 1) : "") + (sa.note_fa ? " — " + esc(sa.note_fa) : "") + "</p>";
+    return h;
+  }
+  function aiPositions(mt) {
+    if (aiBad(mt) || !mt.positions) return aiSoon();
+    var me = {}; arr(mt.players).forEach(function (p) { if (p && p.id != null) me[p.id] = p; });
+    var ks = ["GK", "DEF", "MID", "FWD"].filter(function (k) { return mt.positions[k] && mt.positions[k].weakest; });
+    if (!ks.length) return aiSoon();
+    return '<p class="x-fpl__note">ضعیف‌ترین بازیکن هر پست و دو گزینه‌ی بهتر در بودجه؛ امتیاز = پیش‌بینی 3 هفته‌ی بعد</p><ul class="x-wk__list">' + ks.map(function (k) {
+      var ps = mt.positions[k], w = ps.weakest, wp = me[w.id], ups = arr(ps.upgrades).slice(0, 2);
+      return '<li><div class="x-wk__row"><span class="x-wk__pos">' + AIPOS[k] + "</span><span>" + aiNm(w.name, w.team) + "</span>" +
+        '<span class="x-an__sc">' + (has(w.sell_price) ? aiP(w.sell_price) + " · " : "") + (wp ? aiN(aiSum3(wp)) + " امتیاز" : has(w.score3) ? aiN(w.score3) + " وزنی" : "") + "</span></div>" +
+        (ups.length ? '<ul class="x-ai__mvs x-ai__ups">' + ups.map(function (u) {
+          return '<li><span><span aria-hidden="true">↑ </span>' + aiNm(u.name, u.team) + '</span><span class="x-an__sc">' + aiP(u.price) + " · " + aiN(aiSum3(u)) + " امتیاز" + (has(u.gain3) ? " · " + enS(u.gain3, 1) : "") + "</span></li>";
+        }).join("") + "</ul>" : '<p class="x-fpl__note x-ai__ups">جایگزین بهتری در بودجه نیست</p>') + "</li>";
+    }).join("") + "</ul>";
+  }
+  function aiLineup(j) {
+    var op = j.optimizer, mt = j.my_team, lu = null, viaRec = false;
+    if (!aiBad(op) && op.next_gw_lineup && arr(op.next_gw_lineup.xi).length) { lu = op.next_gw_lineup; viaRec = !!(op.recommended && +op.recommended.transfers); }
+    else if (!aiBad(mt) && mt.lineup_next && arr(mt.lineup_next.xi).length) lu = mt.lineup_next;
+    if (!lu) return aiSoon();
+    var sq = arr(FPL && FPL.squad), sh = {};
+    sq.forEach(function (p) { if (p && p.id != null) sh[p.id] = p.shirt; });
+    var cid = lu.captain && lu.captain.id, vid = lu.vice && lu.vice.id;
+    var pl = function (p, bi) {
+      if (!p || typeof p !== "object") return "";
+      var c = cid != null && p.id === cid, v = !c && vid != null && p.id === vid;
+      var ex = c ? '<span class="fp-cv fp-cv--c" title="کاپیتان">C</span>' : v ? '<span class="fp-cv fp-cv--v" title="کمک‌کاپیتان">V</span>' : "";
+      return '<div class="fp-pl x-ai__pl">' + shirtHTML({ team: p.team, shirt: sh[p.id] }, "", ex) +
+        '<span class="fp-pl__n" dir="ltr">' + (bi ? bi + ". " : "") + esc(p.name || "") + "</span>" +
+        '<span class="x-ai__pp" dir="ltr" aria-label="پیش‌بینی ' + en(p.pred, 1) + '">' + en(p.pred, 1) + "</span></div>";
+    };
+    var xi = arr(lu.xi).filter(function (p) { return p && typeof p === "object"; }), gw = j.next_gw != null ? j.next_gw : arr(j.gws)[0];
+    var h = '<p class="x-wk__sum">' + (gw != null ? '<span>هفته <b dir="ltr">' + en(gw) + "</b></span>" : "") +
+      (lu.formation ? '<span class="x-wk__tag" dir="ltr">' + esc(lu.formation) + "</span>" : "") +
+      (has(lu.exp_points) ? "<span>مجموع پیش‌بینی <b>" + aiN(lu.exp_points) + "</b></span>" : "") + "</p>" +
+      '<p class="x-fpl__note">' + (viaRec ? "با انتقال‌های پیشنهادی؛ " : "") + "امتیاز کاپیتان دو برابر حساب شده</p>";
+    h += '<div class="fp-pitch" role="group" aria-label="بهترین ترکیب هفته‌ی بعد"><i class="fp-pitch__box fp-pitch__box--t" aria-hidden="true"></i><i class="fp-pitch__box fp-pitch__box--b" aria-hidden="true"></i>' +
+      ["GK", "DEF", "MID", "FWD"].map(function (pos) {
+        var r = xi.filter(function (p) { return p.pos === pos; });
+        return r.length ? '<div class="fp-row">' + r.map(function (p) { return pl(p); }).join("") + "</div>" : "";
+      }).join("") + "</div>";
+    var bn = arr(lu.bench).filter(function (p) { return p && typeof p === "object"; });
+    if (bn.length) h += '<div class="fp-bench" role="group" aria-label="نیمکت به ترتیب"><p class="fp-bench__h">نیمکت به ترتیب</p><div class="fp-row">' + bn.map(function (p, i) { return pl(p, i + 1); }).join("") + "</div></div>";
+    return h;
+  }
+  function aiChips(ch) {
+    if (aiBad(ch)) return aiSoon();
+    var NM = { wildcard: "وایلدکارت", freehit: "فری‌هیت", bboost: "بنچ بوست", "3xc": "کاپیتان سه‌برابر" };
+    arr(ch.available).forEach(function (c) { if (c && c.name && c.name_fa) NM[c.name] = c.name_fa; });
+    var hs = arr(ch.hints).filter(function (x) { return x && x.chip; });
+    if (!hs.length) return '<p class="x-fpl__muted">چیپی در دسترس نیست</p>';
+    return '<ul class="x-wk__list">' + hs.map(function (x) {
+      var d = [], gw = x.best_gw != null ? x.best_gw : x.gw;
+      if (gw != null) d.push('بهترین هفته <bdi dir="ltr">GW ' + en(gw) + "</bdi>");
+      if (x.chip === "bboost" && has(x.value)) d.push("نیمکت ≈ " + aiN(x.value));
+      if (x.chip === "3xc") { if (x.player) d.push(nmE(x.player) + (has(x.value) ? " ≈ " + aiN(x.value) : "")); }
+      if (x.chip === "wildcard" && has(x.gain3)) d.push("سود " + enS(x.gain3, 1) + " در 3 هفته");
+      if (x.chip === "freehit" && has(x.gain)) d.push("سود " + enS(x.gain, 1));
+      if (x.expires_gw != null) d.push('تا <bdi dir="ltr">GW ' + en(x.expires_gw) + "</bdi>");
+      return '<li' + (x.note_fa ? ' title="' + esc(x.note_fa) + '"' : "") + '><div class="x-wk__row"><b>' + esc(NM[x.chip] || x.chip) + "</b>" +
+        '<span class="x-ai__vd x-an__chip' + (x.worth ? " is-up" : "") + '">' + (x.worth ? "ارزش دارد" : "نگه دار") + "</span></div>" +
+        (d.length ? '<p class="x-fpl__note">' + d.join(" · ") + "</p>" : "") + "</li>";
+    }).join("") + "</ul>" + (ch.expiry_note_fa ? '<p class="x-fpl__note" style="margin-top:6px">' + esc(ch.expiry_note_fa) + "</p>" : "");
+  }
+  /* «لیگ»: standings, rival captains, differentials and threats; rival rows expand (same .x-lu motion) */
+  var lgOpen = {}, CHNM = { wildcard: "وایلدکارت", freehit: "فری‌هیت", bboost: "بنچ بوست", "3xc": "کاپیتان سه‌برابر", manager: "مربی" };
+  function lgXI(m) {
+    var x = m.xi || m.picks || m.lineup || m.players;
+    return arr(x).map(function (p) { return typeof p === "string" ? p : p && (p.name || p.web_name); }).filter(Boolean);
+  }
+  function aiLeague(j) {
+    var lg = j.league;
+    if (aiBad(lg)) return aiSoon();
+    var ms = arr(lg.managers).filter(function (m) { return m && typeof m === "object"; }).slice().sort(function (a, b) { return (+a.rank || 99) - (+b.rank || 99); });
+    if (!ms.length) return aiSoon();
+    var lead = Math.max.apply(null, ms.map(function (m) { return +m.total || 0; }));
+    var nr = has(lg.rivals) ? +lg.rivals : ms.length - 1, me = ms.filter(function (m) { return m.is_me; })[0];
+    var h = '<p class="x-wk__sum">' + (lg.name ? '<span dir="ltr">' + esc(lg.name) + "</span>" : "") +
+      (has(lg.my_rank) ? "<span>رتبه‌ی تو <b>" + aiN(lg.my_rank) + "</b> از " + aiN(ms.length) + "</span>" : "") +
+      (lg.gw != null ? '<span class="x-wk__tag" dir="ltr">GW ' + en(lg.gw) + "</span>" : "") + "</p>";
+    h += '<div class="x-lg" role="list" aria-label="جدول لیگ"><div class="x-lg__g x-lg__hd" aria-hidden="true"><span>رتبه</span><span>مدیر</span><span>کل</span><span>هفته</span><span>فاصله</span><span>بعدی</span></div>';
+    h += ms.map(function (m) {
+      var r = +m.rank, lr = +m.last_rank, mv = "";
+      if (r > 0 && lr > 0 && lr !== r) mv = '<span class="x-lg__mv ' + (lr > r ? "is-up" : "is-down") + '" aria-label="' + (lr > r ? "صعود " : "سقوط ") + en(Math.abs(lr - r)) + ' پله">' + (lr > r ? "▲" : "▼") + en(Math.abs(lr - r)) + "</span>";
+      var gap = lead - (+m.total || 0);
+      var cells = '<span class="x-lg__rk" dir="ltr">' + en(m.rank) + mv + "</span>" +
+        '<span class="x-lg__nm"><b dir="ltr">' + esc(m.name || "") + '</b><small dir="ltr">' + esc(m.team_name || "") + "</small></span>" +
+        '<span class="x-lg__tot" dir="ltr">' + en(m.total) + "</span>" +
+        '<span dir="ltr">' + en(m.gw_points) + "</span>" +
+        '<span class="x-lg__mu" dir="ltr">' + (gap > 0 ? "−" + en(gap) : "—") + "</span>" +
+        '<span dir="ltr">' + (has(m.pred_next) ? en(m.pred_next, 1) : "—") + "</span>";
+      if (m.is_me) return '<div class="x-lg__it is-me" role="listitem"><div class="x-lg__g">' + cells + "</div></div>";
+      var id = "x-lg-" + esc(String(m.entry)), op = !!lgOpen[m.entry], xi = lgXI(m), cu = arr(m.chips_used).filter(function (c) { return c && c.name; });
+      var cap = m.captain ? nmE(m.captain) : "—";
+      var body = (xi.length ? '<p><span class="x-lg__k">ترکیب</span>' + xi.map(function (n) { return nmE(n) + (n === m.captain ? " (C)" : ""); }).join("، ") + "</p>" : "") +
+        '<p><span class="x-lg__k">کاپیتان</span>' + cap + (me && me.captain && m.captain === me.captain ? ' <span class="x-wk__mine">مثل تو</span>' : "") + "</p>" +
+        '<p><span class="x-lg__k">چیپ‌ها</span>' + (cu.length ? cu.map(function (c) { return esc(CHNM[c.name] || c.name) + (c.gw != null ? ' <bdi dir="ltr">GW ' + en(c.gw) + "</bdi>" : ""); }).join("، ") : "هنوز استفاده نکرده") +
+        (m.active_chip ? ' · <b>فعال: ' + esc(CHNM[m.active_chip] || m.active_chip) + "</b>" : "") + "</p>" +
+        ((has(m.team_value) || has(m.transfers_total)) ? '<p class="x-fpl__note">' + [has(m.team_value) ? "ارزش تیم " + aiP(m.team_value) : "", has(m.bank) ? "بانک " + aiP(m.bank) : "", has(m.transfers_total) ? aiN(m.transfers_total) + " انتقال در فصل" : ""].filter(Boolean).join(" · ") + "</p>" : "");
+      return '<div class="x-lg__it" role="listitem"><button type="button" class="x-lg__r x-lg__g" data-lg="' + esc(String(m.entry)) + '" aria-expanded="' + op + '" aria-controls="' + id + '">' + cells + "</button>" +
+        '<div class="x-lu' + (op ? " is-open" : "") + '" id="' + id + '"' + (op ? "" : " inert") + '><div><div class="x-lg__x">' + body + "</div></div></div></div>";
+    }).join("") + "</div>";
+    h += '<p class="x-fpl__note">فاصله = اختلاف با صدر · بعدی = پیش‌بینی هفته‌ی بعد · روی ردیف هر رقیب بزن تا ترکیبش باز شود</p>';
+    var own = function (n) { return '<span class="x-lg__own" dir="ltr">' + en(n) + "/" + en(nr) + "</span>"; };
+    var rc = lg.rival_captains && typeof lg.rival_captains === "object" ? Object.keys(lg.rival_captains).map(function (k) { return [k, +lg.rival_captains[k] || 0]; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
+    if (rc.length) h += '<p class="x-lg__sub">کاپیتان رقبا</p><ul class="x-an__chips">' + rc.map(function (c) {
+      return '<li class="x-an__chip' + (me && me.captain === c[0] ? " is-mine" : "") + '">' + nmE(c[0]) + own(c[1]) + "</li>";
+    }).join("") + "</ul>" + (me && me.captain ? '<p class="x-fpl__note">کاپیتان تو: ' + nmE(me.captain) + "</p>" : "");
+    var df = lg.differentials && typeof lg.differentials === "object" ? lg.differentials : {};
+    var dc = function (p, cls) {
+      return '<li class="x-an__chip' + cls + '"' + (has(p.total5) ? ' title="5 هفته ' + en(p.total5, 1) + '"' : "") + ">" + nmE(p.name) + (p.team ? ' <span dir="ltr">' + esc(p.team) + "</span>" : "") + own(p.rivals_owning) +
+        (has(p.pred_next) ? ' · <bdi dir="ltr">' + en(p.pred_next, 1) + "</bdi>" : "") + "</li>";
+    };
+    var mine = arr(df.mine).filter(function (p) { return p && p.name; }), th = arr(df.threats).filter(function (p) { return p && p.name; });
+    if (mine.length) h += '<p class="x-lg__sub">برگ برنده‌های من</p><ul class="x-an__chips">' + mine.map(function (p) { return dc(p, " is-up"); }).join("") + "</ul>";
+    if (th.length) h += '<p class="x-lg__sub">تهدیدها</p><ul class="x-an__chips">' + th.map(function (p) { return dc(p, " is-down"); }).join("") + "</ul>";
+    if (mine.length || th.length) h += '<p class="x-fpl__note">عدد کسری = چند رقیب این بازیکن را دارند · بعد از نقطه پیش‌بینی هفته‌ی بعد</p>';
+    if (lg.note_fa) h += '<p class="x-fpl__note">' + esc(lg.note_fa) + "</p>";
+    return h;
+  }
+  /* «بازیکنان»: every player's prediction; filters re-render only the list, «بیشتر» appends */
+  var plPos = "all", plMax = 0, plSort = "next", plShow = 30, plRows = [], plTop = 1, plSrc = null;
+  function plMine() { var o = {}; if (FPLAI && !aiBad(FPLAI.my_team)) arr(FPLAI.my_team.players).forEach(function (p) { if (p && p.id != null) o[p.id] = 1; }); return o; }
+  function plFilter() {
+    var ps = arr(FPLAI && FPLAI.players);
+    if (plSrc !== ps) { plSrc = ps; plTop = 1; ps.forEach(function (p) { arr(p && p.pred).forEach(function (v) { if (+v > plTop) plTop = +v; }); }); }
+    plRows = ps.filter(function (p) { return p && p.name && (plPos === "all" || p.pos === plPos) && (!plMax || +p.price <= plMax + 1e-9); });
+    var k = plSort === "next" ? function (p) { return +arr(p.pred)[0] || 0; } : function (p) { return +p.total5 || 0; };
+    plRows.sort(function (a, b) { return k(b) - k(a); });
+  }
+  function plRow(p, mine) {
+    var pr = arr(p.pred).slice(0, 5), gws = arr(FPLAI.gws);
+    var bars = pr.map(function (v, i) {
+      v = +v || 0; var hh = Math.max(2, Math.round(v / plTop * 30));
+      return '<span class="x-pl__b' + (v ? "" : " is-zero") + '" title="GW ' + en(gws[i]) + ": " + en(v, 1) + '"><small>' + en(v, 1) + '</small><i style="height:' + hh + 'px"></i></span>';
+    }).join("");
+    var m = !!mine[p.id];
+    return '<li' + (m ? ' class="is-mine"' : "") + '><div class="x-pl__m"><div class="x-wk__row"><b dir="ltr">' + esc(p.name) + '</b><span class="x-fpl__tm" dir="ltr">' + esc(p.team || "") + "</span>" +
+      (m ? '<span class="x-wk__mine">تیم من</span>' : "") + "</div>" +
+      '<p class="x-pl__f"><bdi dir="ltr">' + esc(p.pos || "") + "</bdi> · " + aiP(p.price) + " · مالکیت <bdi dir=\"ltr\">" + en(p.own, 1) + "%</bdi> · 5 هفته <b>" + aiN(p.total5) + "</b></p></div>" +
+      '<div class="x-pl__bars" role="img" aria-label="پیش‌بینی 5 هفته: ' + pr.map(function (v) { return en(v, 1); }).join("، ") + '">' + bars + "</div></li>";
+  }
+  function plList() {
+    var mine = plMine(), n = Math.min(plShow, plRows.length);
+    if (!plRows.length) return '<p class="x-fpl__muted" style="margin-top:12px">بازیکنی با این فیلتر نیست</p>';
+    return '<ul class="x-pl" id="x-pl-ul">' + plRows.slice(0, n).map(function (p) { return plRow(p, mine); }).join("") + "</ul>" + plMoreBtn();
+  }
+  function plMoreBtn() {
+    var left = plRows.length - Math.min(plShow, plRows.length);
+    return left > 0 ? '<div class="x-pl__more" id="x-pl-more"><button type="button" data-plmore>بیشتر <bdi dir="ltr">(' + en(left) + ")</bdi></button></div>" : "";
+  }
+  function aiPlayers(j) {
+    if (!arr(j.players).length) return aiSoon();
+    plFilter();
+    var gws = arr(j.gws).slice(0, 5);
+    var grp = function (k, opts, cur) {
+      return '<div class="x-pf" role="group" aria-label="' + k + '"><span class="x-pf__k">' + k + "</span>" + opts.map(function (o) {
+        return '<button type="button" data-pf="' + o[0] + '" data-v="' + o[1] + '" aria-pressed="' + (String(cur) === String(o[1])) + '">' + o[2] + "</button>";
+      }).join("") + "</div>";
+    };
+    return grp("پست", [["pos", "all", "همه"], ["pos", "GK", "GK"], ["pos", "DEF", "DEF"], ["pos", "MID", "MID"], ["pos", "FWD", "FWD"]], plPos) +
+      grp("قیمت", [["max", 0, "همه"], ["max", 5, '<bdi dir="ltr">≤£5</bdi>'], ["max", 6.5, '<bdi dir="ltr">≤£6.5</bdi>'], ["max", 8, '<bdi dir="ltr">≤£8</bdi>']], plMax) +
+      grp("مرتب", [["sort", "next", "هفته‌ی بعد"], ["sort", "t5", "جمع 5 هفته"]], plSort) +
+      (gws.length ? '<div class="x-pl__hd" aria-hidden="true" style="margin-top:10px"><span>پیش‌بینی امتیاز هر هفته</span><span class="x-pl__bars">' + gws.map(function (g) { return "<span>" + en(g) + "</span>"; }).join("") + "</span></div>" : "") +
+      '<div id="x-pl-box">' + plList() + "</div>";
+  }
+  function fplAiTab() {
+    var S = [["an", "تحلیل"], ["tr", "ترنسفر"], ["xi", "ترکیب"], ["lg", "لیگ"], ["pl", "بازیکنان"]], j = FPLAI, h = "";
+    h += '<div class="x-aiseg" role="group" aria-label="بخش‌های هوش فانتزی">' + S.map(function (s) {
+      return '<button type="button" data-aisec="' + s[0] + '" aria-pressed="' + (fplAiSec === s[0]) + '">' + s[1] + "</button>";
+    }).join("") + "</div>";
+    if (fplAiSec === "an") {
+      var an = fplAn(FPL && FPL.analysis);
+      h += an ? '<div class="x-ai__card">' + an + "</div>" : aiCard("تحلیل هفته", aiSoon());
+    } else if (fplAiSec === "tr") {
+      h += aiCard("ترنسفر", j ? aiTransfers(j) : aiSoon());
+      h += aiCard("بررسی پست‌ها", j ? aiPositions(j.my_team) : aiSoon());
+    } else if (fplAiSec === "xi") {
+      h += aiCard("ترکیب هفته‌ی بعد", j ? aiLineup(j) : aiSoon());
+      h += aiCard("چیپ‌ها", j ? aiChips(j.chips) : aiSoon());
+    } else if (fplAiSec === "lg") {
+      h += aiCard("لیگ", j ? aiLeague(j) : aiSoon());
+    } else {
+      h += aiCard("پیش‌بینی بازیکنان", j ? aiPlayers(j) : aiSoon());
+    }
+    return h + '<p class="x-ai__foot">پیش‌بینی‌ها با مدل آموزش‌دیده روی فصل‌های قبل؛ ممکن است فرم‌های داغ را کمتر نشان دهد.</p>';
+  }
   function renderFpl() {
     var el = $("x-fpl");
     if (!el) return;
@@ -11706,12 +12018,13 @@
     h += "</div>";
 
     var ov = j.overview && typeof j.overview === "object" ? j.overview : null;
-    if (ov) {
-      h += '<div class="x-ftab" role="tablist" aria-label="نمای کارت فانتزی">' +
-        '<button type="button" role="tab" data-tab="team" aria-selected="' + (fplTab !== "week") + '">تیم من</button>' +
-        '<button type="button" role="tab" data-tab="week" aria-selected="' + (fplTab === "week") + '">خلاصه هفته' + (ov.gw != null ? " " + fa(ov.gw) : "") + "</button></div>";
-    }
-    if (ov && fplTab === "week") h += fplWeek(ov);
+    if (!ov && fplTab === "week") fplTab = "team";
+    h += '<div class="x-ftab" role="tablist" aria-label="نمای کارت فانتزی">' +
+      '<button type="button" role="tab" data-tab="team" aria-selected="' + (fplTab === "team") + '">تیم من</button>' +
+      (ov ? '<button type="button" role="tab" data-tab="week" aria-selected="' + (fplTab === "week") + '">خلاصه هفته' + (ov.gw != null ? " " + fa(ov.gw) : "") + "</button>" : "") +
+      '<button type="button" role="tab" data-tab="ai" aria-selected="' + (fplTab === "ai") + '">هوش فانتزی</button></div>';
+    if (fplTab === "ai") h += fplAiTab();
+    else if (ov && fplTab === "week") h += fplWeek(ov);
     else {
     if (squad.length) {
       var idx = squad.map(function (p, i) { return { p: p, i: i }; });
@@ -11762,6 +12075,32 @@
   $("x-fpl").addEventListener("click", function (e) {
     var tb = e.target.closest("[data-tab]");
     if (tb) { if (fplTab !== tb.dataset.tab) { fplTab = tb.dataset.tab; renderFpl(); var nb = $("x-fpl").querySelector('[data-tab="' + fplTab + '"]'); if (nb) nb.focus(); } return; }
+    var sb = e.target.closest("[data-aisec]");
+    if (sb) { if (fplAiSec !== sb.dataset.aisec) { fplAiSec = sb.dataset.aisec; renderFpl(); var ns = $("x-fpl").querySelector('[data-aisec="' + fplAiSec + '"]'); if (ns) ns.focus(); } return; }
+    var lr = e.target.closest("[data-lg]");
+    if (lr) {
+      var en_ = lr.dataset.lg, lb = $("x-lg-" + en_), o = !lgOpen[en_];
+      if (o) lgOpen[en_] = 1; else delete lgOpen[en_];
+      lr.setAttribute("aria-expanded", String(o));
+      if (lb) { lb.classList.toggle("is-open", o); if (o) lb.removeAttribute("inert"); else lb.setAttribute("inert", ""); }
+      return;
+    }
+    var pf = e.target.closest("[data-pf]");
+    if (pf) {
+      var k = pf.dataset.pf, v = pf.dataset.v;
+      if (k === "pos") plPos = v; else if (k === "max") plMax = +v || 0; else plSort = v;
+      plShow = 30;
+      pf.parentNode.querySelectorAll("[data-pf]").forEach(function (b) { b.setAttribute("aria-pressed", String(b === pf)); });
+      plFilter();
+      var bx = $("x-pl-box"); if (bx) bx.innerHTML = plList();
+      return;
+    }
+    if (e.target.closest("[data-plmore]")) {
+      var ul = $("x-pl-ul"), mb = $("x-pl-more"), from = plShow; plShow += 30;
+      if (ul) { var mine = plMine(); ul.insertAdjacentHTML("beforeend", plRows.slice(from, plShow).map(function (p) { return plRow(p, mine); }).join("")); }
+      if (mb) { var nb2 = plMoreBtn(); if (nb2) { mb.outerHTML = nb2; var nb3 = $("x-pl-more"); if (nb3) nb3.querySelector("button").focus(); } else mb.remove(); }
+      return;
+    }
     var ab = e.target.closest("[data-an]");
     if (ab) {
       var box = $("x-an-more"); fplAnOpen = !fplAnOpen;
@@ -11775,7 +12114,17 @@
     openFp(b.dataset.p, b);
   });
   function fplUse(j) { if (!fplOk(j)) return; FPL = j; renderFpl(); }
+  /* FPL AI (data/fpl_ai.json): fetched alongside fpl.json on the same 5-minute cycle; the tab shows a calm placeholder until it arrives */
+  function aiOk(j) { return j && typeof j === "object" && !!(j.optimizer || j.my_team || j.chips || j.league || j.players); }
+  function loadFplAi() {
+    if (!LIVE_OK || fplAiBusy) return; fplAiBusy = true;
+    fetch("data/fpl_ai.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { fplAiBusy = false; if (!aiOk(j)) return; var same = FPLAI && FPLAI.generated_at && FPLAI.generated_at === j.generated_at; FPLAI = j; if (!same && fplTab === "ai") renderFpl(); })
+      .catch(function () { fplAiBusy = false; });
+  }
   function loadFpl(force) {
+    loadFplAi();
     if (!LIVE_OK) { if (!FPL) fplUse(fplInline()); return Promise.resolve(); }
     if (fplBusy && !force) return Promise.resolve(); fplBusy = true; fplAt = Date.now();
     var t = setTimeout(function () { if (!FPL) fplUse(fplInline()); }, 6000);
