@@ -110,6 +110,9 @@
       .x-scene__star { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #fff; animation: x-twinkle var(--d, 4s) ease-in-out var(--dl, 0s) infinite; }
       .x-scene__star.is-big { width: 3px; height: 3px; }
       @keyframes x-twinkle { 0%, 100% { opacity: .9; transform: scale(1); } 50% { opacity: .3; transform: scale(.55); } }
+      /* orbs sit over the sky only: the mountains, hills, meadow, clouds, tree and weather layers (all later in the DOM) paint over them */
+      .x-scene__orb { z-index: auto; }
+      .x-scene__clouds, .x-scene__grove, .x-scene__fx, .x-scene__wxl, .x-scene__occ, .x-scene__dim { z-index: 1; }
       .x-scene__orb { width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; left: var(--x-ox, 50%); top: var(--x-oy, 50%); transition: opacity 2s ease; }
       .x-scene__sun { background: var(--x-sun, #fff2cf); box-shadow: 0 0 0 6px color-mix(in srgb, var(--x-sun, #fff2cf) 28%, transparent), 0 0 34px 10px color-mix(in srgb, var(--x-sun, #fff2cf) 45%, transparent); }
       .x-scene__moon { width: 22px; height: 22px; margin: -11px 0 0 -11px; background: transparent; box-shadow: inset -7px 3px 0 0 #f3eed8; filter: drop-shadow(0 0 6px rgba(243, 238, 216, .45)); }
@@ -1267,7 +1270,8 @@
             function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
             function ease(t) { return t * t * (3 - 2 * t); }
             function fmt(loc, o) { o.timeZone = TZ; return new Intl.DateTimeFormat(loc, o); }
-            function arc(t) { var e = Math.sin(Math.PI * clamp(t)); return { x: 8 + 62 * clamp(t), y: 80 - 70 * Math.pow(e, 0.7), e: e }; }
+            /* left-side arc, clear of the date block: rises at 40% from behind the ridge, peaks ~10% from top at 23%, sets at 6% behind the hills */
+            function arc(t) { var e = Math.sin(Math.PI * clamp(t)); return { x: 40 - 34 * clamp(t), y: 90 - 80 * Math.pow(e, 0.7), e: e }; }
             var seed = 7;
             function rnd(a, b) { seed = (seed * 16807) % 2147483647; return a + (b - a) * ((seed - 1) / 2147483646); }
             /* occasions by Persian date in Tehran: line under the Gregorian date, decorations on the bottom edge */
