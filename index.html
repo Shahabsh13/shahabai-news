@@ -924,7 +924,7 @@
       .x-hdr__in .x-bell[aria-pressed="true"]::before { border-color: var(--x-accent); background: var(--x-accent-soft); }
       .x-hdr__in .x-icon svg:not(.x-off__ring) { width: 20px; height: 20px; display: block; grid-area: 1 / 1; margin: 0; stroke-width: 1.75; }
       /* one icon per button: state rules win over the display:block above */
-      .x-hdr__in .x-theme svg.x-moon, :root[data-theme="dark"] .x-hdr__in .x-theme svg.x-sun,
+      :root:not([data-theme="dark"]) .x-hdr__in .x-theme svg.x-moon, :root[data-theme="dark"] .x-hdr__in .x-theme svg.x-sun,
       .x-hdr__in .x-bell svg.x-bell__on, .x-hdr__in .x-bell[aria-pressed="true"] svg.x-bell__off,
       .x-hdr__in .x-off svg.x-off__ok, .x-hdr__in .x-off[data-st="done"] svg.x-off__get,
       .x-hdr__in .x-icon svg[hidden] { display: none !important; }
