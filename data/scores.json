@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T14:08:02.872699Z",
+ "generated_at": "2026-12-04T14:38:04.915876Z",
  "window": {
   "from": "2026-11-29T00:00:00Z",
-  "to": "2026-12-06T14:08:02.872699Z"
+  "to": "2026-12-06T14:38:04.915876Z"
  },
  "leagues": [
   {
@@ -871,13 +871,13 @@
      "id": "irn-deae6d72-08ef-4778-935c-bdda28ad799d",
      "league": "irn",
      "date": "2026-12-04T12:30:00Z",
-     "status": "live",
-     "status_text": "شروع نیمه دوم",
-     "minute": 71,
+     "status": "finished",
+     "status_text": "پایان",
+     "minute": null,
      "home": {
       "name": "نساجی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/06/06/Nassaji.png?width=72&q=100",
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "چادرملو اردکان",
@@ -923,8 +923,15 @@
        "minute": "46'",
        "type": "sub",
        "team": "away",
-       "player_in": "محمدطاها طباطبایی",
-       "player_out": "محمدحسین خسروی"
+       "player_in": "سجاد مشهدی",
+       "player_out": "پوریا بالی لاشک"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "احمدرضا محمدنژاد",
+       "player_out": "جواد آقایی‌پور"
       }
      ],
      "images": [
@@ -1020,7 +1027,13 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "احمدرضا محمدنژاد",
+         "num": 10,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -1107,8 +1120,8 @@
      "league": "irn",
      "date": "2026-12-04T12:45:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 78,
      "home": {
       "name": "مس شهربابک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/mes.png?width=72&q=100",
@@ -1140,7 +1153,7 @@
        "type": "sub",
        "team": "away",
        "player_in": "لوی بن حسین",
-       "player_out": "سیامک نعمتی"
+       "player_out": "علیرضا علیزاده"
       },
       {
        "minute": "48'",
@@ -1148,12 +1161,43 @@
        "team": "away",
        "player": "مجتبی فخریان",
        "assist": "بنیامین علیپور"
+      },
+      {
+       "minute": "60'",
+       "type": "yellow",
+       "team": "home",
+       "player": "سجاد جعفری"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "محسن سفیدچقایی",
+       "player_out": "سجاد جعفری"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "امیررضا ولی‌پور",
+       "player_out": "مجید علیاری"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "محمدامین وهاب‌زاده شهربابکی",
+       "player_out": "همایون افتخاری"
       }
      ],
      "images": [
       {
        "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADMycAAlHGmVA.jpg",
        "caption": "🏟 مس شهربابک [۱]-۰ گل‌گهر ⚽️ روستایی 🔴 دقیقه ۹"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADTycAAlHGmVA.jpg",
+       "caption": "🏟🔸مس شهربابک ۱-[۱] گل‌گهر🔸 ⚽️ مجتبی فخریان 🔴 دقیقه ۴۸"
       }
      ],
      "videos": [
@@ -1161,6 +1205,11 @@
        "url": "https://static.football360.ir/nesta2/media/posts_media/AgADMycAAlHGmVA.mp4",
        "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADMycAAlHGmVA.jpg",
        "title": "🏟 مس شهربابک [۱]-۰ گل‌گهر ⚽️ روستایی 🔴 دقیقه ۹"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADTycAAlHGmVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADTycAAlHGmVA.jpg",
+       "title": "🏟🔸مس شهربابک ۱-[۱] گل‌گهر🔸 ⚽️ مجتبی فخریان 🔴 دقیقه ۴۸"
       }
      ],
      "link": "https://football360.ir/match/95da9e49-7425-4d8c-a4f5-77cf3c34f719/لیگ-برتر-ایران-مس-شهربابک-گل-گهر",
@@ -1225,7 +1274,23 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "محسن سفیدچقایی",
+         "num": 77,
+         "pos": "AM"
+        },
+        {
+         "name": "زبیر نیک‌نفس",
+         "num": 14,
+         "pos": "AM"
+        },
+        {
+         "name": "محمدامین وهاب‌زاده شهربابکی",
+         "num": 37,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -1286,7 +1351,28 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "بنیامین علیپور",
+         "num": 22,
+         "pos": "AM"
+        },
+        {
+         "name": "لوی بن حسین",
+         "num": 99,
+         "pos": "AM"
+        },
+        {
+         "name": "پدرام قاضی‌پور",
+         "num": 19,
+         "pos": "AM"
+        },
+        {
+         "name": "امیررضا ولی‌پور",
+         "num": 30,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
@@ -1297,16 +1383,16 @@
      "date": "2026-12-04T12:45:00Z",
      "status": "live",
      "status_text": "شروع نیمه دوم",
-     "minute": 56,
+     "minute": 85,
      "home": {
       "name": "پرسپولیس",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28730.png?width=72&q=100",
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "سپاهان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28733.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "round": "15",
      "venue": null,
@@ -1330,12 +1416,77 @@
        "type": "yellow",
        "team": "home",
        "player": "مجید عیدی"
+      },
+      {
+       "minute": "61'",
+       "type": "goal",
+       "team": "away",
+       "player": "کسری طاهری",
+       "assist": null
+      },
+      {
+       "minute": "65'",
+       "type": "yellow",
+       "team": "home",
+       "player": "تیوی بیفوما"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "عباس حبیبی",
+       "player_out": "کسری طاهری"
+      },
+      {
+       "minute": "72'",
+       "type": "yellow",
+       "team": "away",
+       "player": "احسان حاجی‌صفی"
+      },
+      {
+       "minute": "75'",
+       "type": "penalty",
+       "team": "home",
+       "player": "تیوی بیفوما"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "امیرحسین محمودی",
+       "player_out": "تیوی بیفوما"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "علی علیپور",
+       "player_out": "پوریا شهرآبادی"
+      },
+      {
+       "minute": "84'",
+       "type": "goal",
+       "team": "home",
+       "player": "علی علیپور",
+       "assist": "محمدمهدی محبی"
       }
      ],
      "images": [
       {
        "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADMicAAlHGmVA.jpg",
        "caption": "🏟 پرسپولیس [۱]-۰ سپاهان ⚽️ پوریا شهرآبادی 🔴 دقیقه ۱۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADUScAAlHGmVA.jpg",
+       "caption": "زارع اشتباه کرد، کسری رحم نکرد! 🏟🔸پرسپولیس ۱-[۱] سپاهان🔸 ⚽️ کسری طاهری 🔴 دقیقه ۶۱"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADVycAAlHGmVA.jpg",
+       "caption": "پنالتی دوم را گل کرد 🏟🔸پرسپولیس [۲]-۱ سپاهان🔸 ⚽️ بیفوما 🔴 دقیقه ۷۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADWycAAlHGmVA.jpg",
+       "caption": "دقیق‌ترین ضربه ممکن! 🏟🔸پرسپولیس [۳]-۱ سپاهان🔸 ⚽️ علیپور 🔴 دقیقه ۸۴"
       }
      ],
      "videos": [
@@ -1343,6 +1494,21 @@
        "url": "https://static.football360.ir/nesta2/media/posts_media/AgADMicAAlHGmVA.mp4",
        "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADMicAAlHGmVA.jpg",
        "title": "🏟 پرسپولیس [۱]-۰ سپاهان ⚽️ پوریا شهرآبادی 🔴 دقیقه ۱۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADUScAAlHGmVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADUScAAlHGmVA.jpg",
+       "title": "زارع اشتباه کرد، کسری رحم نکرد! 🏟🔸پرسپولیس ۱-[۱] سپاهان🔸 ⚽️ کسری طاهری 🔴 دقیقه ۶۱"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADVycAAlHGmVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADVycAAlHGmVA.jpg",
+       "title": "پنالتی دوم را گل کرد 🏟🔸پرسپولیس [۲]-۱ سپاهان🔸 ⚽️ بیفوما 🔴 دقیقه ۷۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADWycAAlHGmVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADWycAAlHGmVA.jpg",
+       "title": "دقیق‌ترین ضربه ممکن! 🏟🔸پرسپولیس [۳]-۱ سپاهان🔸 ⚽️ علیپور 🔴 دقیقه ۸۴"
       }
      ],
      "link": "https://football360.ir/match/ca66b96e-38d6-474c-8fd9-8a2c89902be0/لیگ-برتر-ایران-پرسپولیس-سپاهان",
@@ -1407,7 +1573,18 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "امیرحسین محمودی",
+         "num": 34,
+         "pos": "AM"
+        },
+        {
+         "name": "علی علیپور",
+         "num": 9,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -1473,6 +1650,16 @@
          "name": "یاسین جرجانی",
          "num": 41,
          "pos": "AM"
+        },
+        {
+         "name": "کاوه رضایی",
+         "num": 9,
+         "pos": "AM"
+        },
+        {
+         "name": "عباس حبیبی",
+         "num": 81,
+         "pos": "AM"
         }
        ]
       }
@@ -1484,8 +1671,8 @@
      "league": "irn",
      "date": "2026-12-04T13:00:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 68,
      "home": {
       "name": "آلومینیوم اراک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/10/29/Aluminium_Arak_Logo.png?width=72&q=100",
@@ -1510,6 +1697,20 @@
        "type": "yellow",
        "team": "away",
        "player": "حجت احمدی"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "امیرعلی صادقی",
+       "player_out": "سعید صادقی"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "عرفان خدادادیان",
+       "player_out": "امیر نوری"
       }
      ],
      "images": [],
@@ -1576,7 +1777,13 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "امیرعلی صادقی",
+         "num": 7,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -22540,9 +22747,9 @@
      "id": "ksa.1-401900863",
      "league": "ksa.1",
      "date": "2026-12-04T12:40Z",
-     "status": "live",
-     "status_text": "68'",
-     "minute": "68'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Neom SC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
@@ -22551,7 +22758,7 @@
      "away": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "King Khalid Sport City Stadium",
@@ -22627,13 +22834,55 @@
        "team": "away",
        "player": "Antoin Bikoula",
        "assist": null
+      },
+      {
+       "minute": "68'",
+       "type": "goal",
+       "team": "away",
+       "player": "Julien Domingues",
+       "assist": null
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Muhannad Al-Saad",
+       "player_out": "Khalil Al-Absi"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abbas Al Hassan",
+       "player_out": "Faisal Al-Ghamdi"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ahmed Al Anazi",
+       "player_out": "Abdulmalik Al Oyayari"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sultan Al-Shehri",
+       "player_out": "Julien Domingues"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Yaseen Al Zubaidi",
+       "player_out": "Antoin Bikoula"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900863",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -22650,7 +22899,8 @@
          "name": "Abdulmalik Al Oyayari",
          "num": "15",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Islam Hawsawi",
@@ -22682,13 +22932,15 @@
          "name": "Khalil Al-Absi",
          "num": "14",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Faisal Al-Ghamdi",
          "num": "8",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Georgios Masouras",
@@ -22714,7 +22966,8 @@
          "name": "Ahmed Al Anazi",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulrhman Daghreeri",
@@ -22726,7 +22979,8 @@
          "name": "Abbas Al Hassan",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Valentin Vada",
@@ -22764,7 +23018,8 @@
          "name": "Muhannad Al-Saad",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -22824,13 +23079,15 @@
          "name": "Julien Domingues",
          "num": "22",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Antoin Bikoula",
          "num": "77",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Muhammad Sawan",
@@ -22850,7 +23107,8 @@
          "name": "Yaseen Al Zubaidi",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rakan Jaman",
@@ -22886,7 +23144,8 @@
          "name": "Sultan Al-Shehri",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulrahman Al-Dossari",
@@ -22904,17 +23163,17 @@
      "league": "ksa.1",
      "date": "2026-12-04T12:55Z",
      "status": "live",
-     "status_text": "53'",
-     "minute": "53'",
+     "status_text": "83'",
+     "minute": "83'",
      "home": {
       "name": "Al Khaleej",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Al Ittihad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Prince Mohammed Bin Fahd Stadium",
@@ -22944,6 +23203,41 @@
        "team": "away",
        "player_in": "Ahmed Al-Julaydan",
        "player_out": "Muhannad Al-Shanqiti"
+      },
+      {
+       "minute": "60'",
+       "type": "goal",
+       "team": "home",
+       "player": "Mansour Hamzi",
+       "assist": null
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "George Ilenikhena",
+       "player_out": "Marwan Al-Sahafi"
+      },
+      {
+       "minute": "72'",
+       "type": "goal",
+       "team": "away",
+       "player": "Youssef En-Nesyri",
+       "assist": null
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ali Al Shaafi",
+       "player_out": "Mohammed Khubrani"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Muath",
+       "player_out": "Abdi Faris"
       }
      ],
      "images": [],
@@ -22991,7 +23285,8 @@
          "name": "Mohammed Khubrani",
          "num": "3",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Mansour Hamzi",
@@ -23065,7 +23360,8 @@
          "name": "Ali Al Shaafi",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nawaf Al Saadi",
@@ -23101,7 +23397,8 @@
          "name": "Abdi Faris",
          "num": "25",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Ahmed Al Ghamdi",
@@ -23149,7 +23446,8 @@
          "name": "Marwan Al-Sahafi",
          "num": "22",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -23170,7 +23468,8 @@
          "name": "Muath",
          "num": "42",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Saleh Al-Shehri",
@@ -23206,7 +23505,8 @@
          "name": "George Ilenikhena",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
