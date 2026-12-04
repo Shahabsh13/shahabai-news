@@ -22,6 +22,7 @@
         --x-ink: #1f2421; --x-ink-2: #5b615c; --x-rule: rgba(31, 36, 33, 0.12);
         --x-accent: #4e5f42; --x-accent-soft: #e4e9dc; --x-shadow: 0 1px 2px rgba(31,36,33,.04), 0 10px 30px -12px rgba(31,36,33,.12);
         --x-fog: 247, 244, 238; --x-hdr: 64px; --x-ease: cubic-bezier(.22,.8,.24,1);
+        --x-sbar: 44px; --x-shadow-1: 0 2px 10px -3px rgba(31,36,33,.12);
         --x-font: "Vazirmatn", Vazir, Tahoma, "Segoe UI", system-ui, sans-serif;
         --ios-spring: cubic-bezier(.32,.72,0,1); --ios-out: cubic-bezier(.4,0,1,1);
       }
@@ -29,18 +30,18 @@
         --x-paper: #131614; --x-paper-2: #1a1e1b; --x-card: #1d221f;
         --x-ink: #ebe7de; --x-ink-2: #a5aaa2; --x-rule: rgba(235, 231, 222, 0.12);
         --x-accent: #aac198; --x-accent-soft: #283124; --x-shadow: 0 1px 2px rgba(0,0,0,.2), 0 12px 30px -14px rgba(0,0,0,.5);
-        --x-fog: 19, 22, 20;
+        --x-fog: 19, 22, 20; --x-shadow-1: 0 2px 10px -3px rgba(0,0,0,.4);
       }
       html.lenis, html.lenis body { height: auto; }
       .lenis.lenis-smooth { scroll-behavior: auto !important; }
-      html { scroll-padding-top: calc(var(--x-hdr) + 60px); }
+      html { scroll-padding-top: calc(var(--x-hdr) + var(--x-sbar) + 60px); }
       body { font: 400 16px/1.8 var(--x-font); background: var(--x-paper); color: var(--x-ink); transition: background-color .4s, color .4s; }
       body a { text-decoration: none; }
       .x-wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
 
       /* progress + header */
       .x-progress { position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 60; background: var(--x-accent); transform-origin: right; transform: scaleX(0); }
-      .x-hdr { position: fixed; inset: 0 0 auto 0; z-index: 50; height: var(--x-hdr); background: rgba(var(--x-fog), .82); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--x-rule); transition: transform .45s var(--x-ease), background-color .4s; }
+      .x-hdr { position: fixed; inset: 0 0 auto 0; z-index: 50; height: var(--x-hdr); background: rgba(var(--x-fog), .97); border-bottom: 1px solid var(--x-rule); transition: transform .45s var(--x-ease), background-color .4s; }
       .x-hdr-hidden .x-hdr { transform: translateY(-100%); }
       .x-hdr__in { height: 100%; display: flex; align-items: center; gap: 16px; }
       .x-logo { font-weight: 800; font-size: 21px; letter-spacing: -.01em; display: flex; align-items: center; gap: 8px; white-space: nowrap; min-height: 44px; }
@@ -72,13 +73,13 @@
       .x-archive { position: fixed; inset: 0; z-index: 90; background: var(--x-paper); color: var(--x-ink); height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; outline: none; transform: translateX(100%); visibility: hidden; transition: transform .38s var(--x-ease), visibility 0s linear .38s; }
       .x-archive.is-open { transform: none; visibility: visible; transition: transform .38s var(--x-ease); }
       .x-archive__in { width: min(720px, 100% - 32px); margin-inline: auto; }
-      .x-archive__bar { position: sticky; top: 0; z-index: 2; background: rgba(var(--x-fog), .92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--x-rule); padding-top: env(safe-area-inset-top); }
+      .x-archive__bar { position: sticky; top: 0; z-index: 2; background: rgba(var(--x-fog), .97); border-bottom: 1px solid var(--x-rule); padding-top: env(safe-area-inset-top); }
       .x-archive__bar .x-archive__in { display: flex; align-items: center; gap: 12px; height: var(--x-hdr); }
       .x-archive__bar h2 { font-size: 20px; font-weight: 800; }
       .x-archive__bar p { margin-inline-start: auto; font-size: 13px; color: var(--x-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .x-archive__list { display: flex; flex-direction: column; gap: 12px; padding: 20px 0; }
       .x-archive__list > p { color: var(--x-ink-2); text-align: center; padding: 40px 0; }
-      .x-archive__row { display: block; width: 100%; text-align: start; font: inherit; color: inherit; background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; padding: 18px 20px; box-shadow: var(--x-shadow); cursor: pointer; transition: border-color .25s, box-shadow .25s, transform .2s; }
+      .x-archive__row { display: block; width: 100%; text-align: start; font: inherit; color: inherit; background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; padding: 18px 20px; box-shadow: var(--x-shadow-1); contain: layout paint; content-visibility: auto; contain-intrinsic-size: auto 96px; cursor: pointer; transition: border-color .25s, box-shadow .25s, transform .2s; }
       @media (hover: hover) { .x-archive__row:hover { border-color: var(--x-accent); } }
       .x-archive__row:active { transform: scale(.985); }
       .x-archive__row:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
@@ -101,8 +102,8 @@
       .x-daylink { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-inline-start: 2px; font-size: 13px; font-weight: 700; color: var(--x-accent); text-decoration: underline !important; text-underline-offset: 3px; }
 
       /* scene banner: code-drawn sky by Tehran time and Iranian season */
-      .x-scene { position: relative; display: block; height: 150px; margin-top: calc(var(--x-hdr) + 14px); border-radius: 18px; overflow: hidden; isolation: isolate; background-color: var(--x-sky-a, #a9cfee); background-image: linear-gradient(to bottom, var(--x-sky-a, #a9cfee), var(--x-sky-b, #e3f0f8)); contain: layout paint; user-select: none; -webkit-user-select: none; }
-      @media (min-width: 640px) { .x-scene { height: 170px; } }
+      .x-scene { position: sticky; top: calc(var(--x-hdr) + var(--x-sbar) - 150px); z-index: 45; transition: transform .45s var(--x-ease); display: block; height: 150px; margin-top: calc(var(--x-hdr) + 14px); border-radius: 18px; overflow: hidden; isolation: isolate; background-color: var(--x-sky-a, #a9cfee); background-image: linear-gradient(to bottom, var(--x-sky-a, #a9cfee), var(--x-sky-b, #e3f0f8)); contain: layout paint; user-select: none; -webkit-user-select: none; }
+      @media (min-width: 640px) { .x-scene { height: 170px; top: calc(var(--x-hdr) + var(--x-sbar) - 170px); } }
       .x-scene > * { position: absolute; }
       .x-scene__stars, .x-scene__clouds, .x-scene__fx { inset: 0; pointer-events: none; }
       .x-scene__stars { opacity: var(--x-stars, 0); transition: opacity 2s ease; }
@@ -165,7 +166,7 @@
       .x-scene__wxl { inset: 0; pointer-events: none; }
       .x-scene__upd { display: block; font-size: 12px; font-weight: 400; line-height: 1.5; opacity: .6; }
       .x-scene__upd[hidden] { display: none; }
-      .x-scene__wx { bottom: 10px; inset-inline-start: 12px; z-index: 2; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-family: var(--x-font); font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--x-sc-ink, #14213d); background: rgba(255, 255, 255, .28); border: 1px solid rgba(255, 255, 255, .35); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: color 1s ease; }
+      .x-scene__wx { bottom: 10px; inset-inline-start: 12px; z-index: 2; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-family: var(--x-font); font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--x-sc-ink, #14213d); background: rgba(255, 255, 255, .28); border: 1px solid rgba(255, 255, 255, .35); transition: color 1s ease; }
       .x-scene__wx[hidden] { display: none; }
       @media (min-width: 640px) { .x-scene__wx { bottom: 12px; inset-inline-start: 16px; } }
       .x-scene__cloud.is-grey { background: rgba(196, 202, 212, .92); opacity: calc(.3 + var(--x-clouds, 0) * .7); }
@@ -176,7 +177,15 @@
       .x-scene__flash { position: absolute; inset: 0; background: #fff; opacity: 0; animation: x-flash 13s linear infinite; }
       @keyframes x-flash { 0%, 90%, 100% { opacity: 0; } 90.6% { opacity: .28; } 91.4% { opacity: 0; } 92.2% { opacity: .16; } 93% { opacity: 0; } }
       @media (prefers-reduced-motion: reduce) { .x-scene__flash { display: none; } }
-      .x-scene.is-paused *, .x-scene.is-paused *::before, .x-scene.is-paused *::after { animation-play-state: paused !important; }
+      .x-scene.is-paused *, .x-scene.is-paused *::before, .x-scene.is-paused *::after,
+      .x-scene.is-collapsed *, .x-scene.is-collapsed *::before, .x-scene.is-collapsed *::after,
+      .x-scene.is-off *, .x-scene.is-off *::before, .x-scene.is-off *::after { animation-play-state: paused !important; }
+      /* collapse on scroll: the banner sticks with its bottom 44px under the header; a sky veil fades over the landscape and the date and pill glide into the strip (transform and opacity only, set from the scroll handler) */
+      .x-scene__veil { inset: 0; pointer-events: none; opacity: 0; will-change: opacity; background-image: linear-gradient(to bottom, var(--x-sky-a, #a9cfee) calc(100% - var(--x-sbar)), var(--x-sky-b, #e3f0f8)); }
+      .x-scene__date { transform-origin: 100% 0; will-change: transform; }
+      [dir="ltr"] .x-scene__date { transform-origin: 0 0; }
+      .x-scene__wx { will-change: transform; }
+      .x-hdr-hidden .x-scene { transform: translateY(calc(-1 * var(--x-hdr))); }
       /* scene occasions: small decorations on the bottom edge, clear of the tree and lamp */
       .x-scene__occ { left: 34%; right: 84px; bottom: 0; height: 52px; display: flex; align-items: flex-end; justify-content: center; gap: 6%; pointer-events: none; direction: ltr; }
       .x-scene__occ > svg { position: relative; display: block; flex: none; margin-bottom: 3px; overflow: visible; }
@@ -200,8 +209,8 @@
       .x-search input:focus { border-color: var(--x-accent); box-shadow: 0 0 0 4px var(--x-accent-soft); }
       .x-search svg { position: absolute; right: 16px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--x-ink-2); pointer-events: none; }
 
-      .x-chips { position: sticky; top: var(--x-hdr); z-index: 40; background: rgba(var(--x-fog), .9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--x-rule); transition: top .45s var(--x-ease), background-color .4s; }
-      .x-hdr-hidden .x-chips { top: 0; }
+      .x-chips { position: sticky; top: calc(var(--x-hdr) + var(--x-sbar)); z-index: 40; background: rgba(var(--x-fog), .97); border-bottom: 1px solid var(--x-rule); transition: top .45s var(--x-ease), background-color .4s; }
+      .x-hdr-hidden .x-chips { top: var(--x-sbar); }
       .x-chips__row { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
       .x-chips__row::-webkit-scrollbar { display: none; }
       .x-chip { flex: none; scroll-snap-align: start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-card); color: var(--x-ink); font: 500 14px var(--x-font); cursor: pointer; transition: background-color .25s, color .25s, border-color .25s, transform .2s; white-space: nowrap; }
@@ -212,7 +221,7 @@
       .x-chip[aria-pressed="true"] span { background: var(--x-paper); color: var(--x-ink); }
 
       /* lead */
-      .x-lead { margin-top: 28px; display: grid; grid-template-columns: 1.35fr 1fr; background: var(--x-card); border-radius: 28px; overflow: hidden; box-shadow: var(--x-shadow); border: 1px solid var(--x-rule); transition: transform .5s var(--x-ease), box-shadow .5s; }
+      .x-lead { margin-top: 28px; display: grid; grid-template-columns: 1.35fr 1fr; background: var(--x-card); border-radius: 28px; overflow: hidden; box-shadow: var(--x-shadow-1); border: 1px solid var(--x-rule); transition: transform .5s var(--x-ease), box-shadow .5s; }
       @media (hover: hover) { .x-lead:hover { transform: translateY(-3px); } }
       .x-lead[hidden] { display: none; }
       .x-lead__media { position: relative; min-height: 340px; overflow: hidden; background: var(--x-paper-2); }
@@ -227,7 +236,7 @@
       .x-grid { display: flex; gap: 22px; align-items: flex-start; padding: 28px 0 24px; min-height: 200px; }
       .x-col { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
       .x-card { display: block; background: var(--x-card); border-radius: 22px; overflow: hidden; border: 1px solid var(--x-rule); box-shadow: var(--x-shadow); transition: transform .45s var(--x-ease), box-shadow .45s var(--x-ease), background-color .4s; }
-      @media (hover: hover) { .x-card:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(31,36,33,.05), 0 22px 40px -18px rgba(31,36,33,.22); } }
+      @media (hover: hover) { .x-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px -8px rgba(31,36,33,.2); } }
       .x-card:focus-visible, .x-lead:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
       .x-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--x-paper-2); }
       .x-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--x-ease), opacity .6s; }
@@ -895,7 +904,7 @@
       .x-offline::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .6; }
       .x-offline[hidden] { display: none; }
       /* offline: a frosted card 10px under the header, with a notch pointing at the download icon */
-      .x-strip { --x-nx: 50%; position: fixed; top: calc(var(--x-hdr) + 10px); left: 12px; right: 12px; z-index: 49; box-sizing: border-box; padding: 8px 14px; display: flex; align-items: center; gap: 12px; background: rgba(var(--x-fog), .82); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border: 0; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.12); color: var(--x-ink); font-family: var(--x-font); outline: none; transform-origin: var(--x-nx) -8px; transition: background-color .4s; }
+      .x-strip { --x-nx: 50%; position: fixed; top: calc(var(--x-hdr) + 10px); left: 12px; right: 12px; z-index: 49; box-sizing: border-box; padding: 8px 14px; display: flex; align-items: center; gap: 12px; background: rgba(var(--x-fog), .97); border: 0; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.12); color: var(--x-ink); font-family: var(--x-font); outline: none; transform-origin: var(--x-nx) -8px; transition: background-color .4s; }
       .x-strip[hidden] { display: none; }
       /* the notch's fill: a triangle standing on the card's top edge, same surface */
       .x-strip::before { content: ""; position: absolute; bottom: 100%; left: calc(var(--x-nx) - 7px); width: 14px; height: 8px; background: rgba(var(--x-fog), .82); clip-path: polygon(50% 0, 100% 100%, 0 100%); pointer-events: none; transition: background-color .4s; }
@@ -944,12 +953,12 @@
       .x-motion .x-anim-now { transition: none !important; }
       /* ---------- polish: header and chip bar after ~24px of scroll ---------- */
       .x-hdr { background: rgba(var(--x-fog), 1); transition: transform .45s var(--x-ease), background-color .2s ease-out; }
-      .x-anim-scrolled .x-hdr { background: rgba(var(--x-fog), .82); }
+      .x-anim-scrolled .x-hdr { background: rgba(var(--x-fog), .97); }
       .x-hdr::after, .x-chips::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; background: linear-gradient(to bottom, rgba(31, 36, 33, .07), rgba(31, 36, 33, 0)); opacity: 0; transition: opacity .2s ease-out; pointer-events: none; }
       :root[data-theme="dark"] .x-hdr::after, :root[data-theme="dark"] .x-chips::after { background: linear-gradient(to bottom, rgba(0, 0, 0, .22), rgba(0, 0, 0, 0)); }
       .x-anim-scrolled:not(.x-anim-chipstuck) .x-hdr::after, .x-anim-chipstuck .x-chips::after { opacity: 1; }
       /* ---------- polish: cards ---------- */
-      .x-card { border-radius: 18px; border-color: transparent; box-shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 4px 14px rgba(0, 0, 0, .05); }
+      .x-card { border-radius: 18px; border-color: transparent; box-shadow: 0 2px 10px -3px rgba(0, 0, 0, .09); contain: layout paint; content-visibility: auto; contain-intrinsic-size: auto 340px; }
       :root[data-theme="dark"] .x-card { border-color: var(--x-rule); box-shadow: none; }
       .x-media { border-radius: 17px 17px 0 0; }
       .x-media:not(.x-media--tile)::after { content: ""; position: absolute; inset: auto 0 0 0; height: 45%; background: linear-gradient(to top, rgba(0, 0, 0, .07), rgba(0, 0, 0, 0)); pointer-events: none; }
@@ -1158,6 +1167,7 @@
         <div class="x-scene__fx" id="x-scene-fx" aria-hidden="true"></div>
         <div class="x-scene__wxl" id="x-scene-wxl" aria-hidden="true"></div>
         <div class="x-scene__occ" id="x-scene-occ" aria-hidden="true"></div>
+        <div class="x-scene__veil" id="x-scene-veil" aria-hidden="true"></div>
         <div class="x-scene__dim" aria-hidden="true"></div>
         <p class="x-scene__date" aria-hidden="true"><span class="x-scene__fa" id="x-scene-fa"></span><span class="x-scene__en" id="x-scene-en" lang="en"></span><span class="x-scene__upd" id="x-scene-upd" hidden></span></p>
         <span class="x-scene__wx" id="x-scene-wx" aria-hidden="true" hidden></span>
@@ -1393,6 +1403,7 @@
             document.addEventListener("visibilitychange", function () {
               var hidden = document.visibilityState === "hidden";
               sc.classList.toggle("is-paused", hidden);
+              if (!hidden && window.xSceneMeasure) window.xSceneMeasure();
               if (hidden) clearTimeout(timer); else { update(); schedule(); loadWx(); }
             });
           })();
@@ -1699,7 +1710,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.1,
-        "selected_by": 12.1,
+        "selected_by": 12.0,
         "mine": false,
         "id": 229,
         "form": -0.5,
@@ -3840,7 +3851,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 15.9,
+          "selected_by": 16.0,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4372,7 +4383,7 @@
           "pos": "FWD",
           "pos_fa": "مهاجم",
           "price": 15.7,
-          "selected_by": 76.4,
+          "selected_by": 76.5,
           "mine": true,
           "id": 411,
           "form": 5.2,
@@ -4481,7 +4492,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.6,
+        "selected_by": 29.7,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -4573,6 +4584,112 @@
             "points": 10,
             "minutes": 90,
             "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          }
+        ],
+        "change": 0.1
+      },
+      {
+        "name": "Barnes",
+        "team": "NEW",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_4-66.webp",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 6.2,
+        "selected_by": 16.0,
+        "mine": false,
+        "id": 453,
+        "form": 8.2,
+        "ep_next": 8.2,
+        "total_points": 75,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "BRE",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 17,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "EVE",
+            "home": true,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "FUL",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "ARS",
+            "home": true,
+            "points": 7,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 1
+          },
+          {
+            "gw": 12,
+            "opp": "BHA",
+            "home": false,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 1
+          },
+          {
+            "gw": 13,
+            "opp": "MUN",
+            "home": true,
+            "points": 15,
+            "minutes": 90,
+            "goals": 2,
             "assists": 0,
             "cs": 0,
             "bonus": 3
@@ -4682,112 +4799,6 @@
             "assists": 0,
             "cs": 0,
             "bonus": 0
-          }
-        ],
-        "change": 0.1
-      },
-      {
-        "name": "Barnes",
-        "team": "NEW",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_4-66.webp",
-        "pos": "MID",
-        "pos_fa": "هافبک",
-        "price": 6.2,
-        "selected_by": 15.9,
-        "mine": false,
-        "id": 453,
-        "form": 8.2,
-        "ep_next": 8.2,
-        "total_points": 75,
-        "status": "a",
-        "chance": null,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "SUN",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 15,
-            "opp": "IPS",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 16,
-            "opp": "BRE",
-            "home": false,
-            "fdr": 4
-          },
-          {
-            "gw": 17,
-            "opp": "MCI",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 18,
-            "opp": "NFO",
-            "home": true,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "EVE",
-            "home": true,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "FUL",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "ARS",
-            "home": true,
-            "points": 7,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 1
-          },
-          {
-            "gw": 12,
-            "opp": "BHA",
-            "home": false,
-            "points": 9,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 1
-          },
-          {
-            "gw": 13,
-            "opp": "MUN",
-            "home": true,
-            "points": 15,
-            "minutes": 90,
-            "goals": 2,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
           }
         ],
         "change": 0.1
@@ -5117,7 +5128,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 8.5,
+        "selected_by": 8.6,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -5331,7 +5342,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.6,
+        "selected_by": 47.5,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -5437,7 +5448,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.7,
-        "selected_by": 43.3,
+        "selected_by": 43.2,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -5649,7 +5660,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 23.7,
+        "selected_by": 23.6,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -5755,7 +5766,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 4.8,
-        "selected_by": 22.8,
+        "selected_by": 22.7,
         "mine": false,
         "id": 31,
         "form": 2.5,
@@ -5861,7 +5872,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 20.1,
+        "selected_by": 20.0,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6181,7 +6192,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 15.9,
+        "selected_by": 16.0,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -6278,7 +6289,7 @@
             "bonus": 3
           }
         ],
-        "count": 726393
+        "count": 741319
       },
       {
         "name": "Wirtz",
@@ -6287,7 +6298,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.6,
+        "selected_by": 29.7,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -6384,7 +6395,7 @@
             "bonus": 3
           }
         ],
-        "count": 484929
+        "count": 493339
       },
       {
         "name": "Hill",
@@ -6393,7 +6404,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 8.5,
+        "selected_by": 8.6,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -6490,7 +6501,7 @@
             "bonus": 0
           }
         ],
-        "count": 218874
+        "count": 223718
       },
       {
         "name": "Calvert-Lewin",
@@ -6499,7 +6510,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.1,
-        "selected_by": 21.6,
+        "selected_by": 21.7,
         "mine": false,
         "id": 346,
         "form": 5.0,
@@ -6596,7 +6607,7 @@
             "bonus": 0
           }
         ],
-        "count": 177170
+        "count": 182397
       },
       {
         "name": "Tavernier",
@@ -6605,7 +6616,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.9,
-        "selected_by": 37.8,
+        "selected_by": 37.9,
         "mine": true,
         "id": 68,
         "form": 5.5,
@@ -6702,7 +6713,7 @@
             "bonus": 0
           }
         ],
-        "count": 161305
+        "count": 164818
       }
     ],
     "transfers_out": [
@@ -6713,7 +6724,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.6,
+        "selected_by": 47.5,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6810,7 +6821,7 @@
             "bonus": 0
           }
         ],
-        "count": 517435
+        "count": 527942
       },
       {
         "name": "Palmer",
@@ -6819,7 +6830,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 20.1,
+        "selected_by": 20.0,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6916,7 +6927,7 @@
             "bonus": 0
           }
         ],
-        "count": 333868
+        "count": 340346
       },
       {
         "name": "Cherki",
@@ -6925,7 +6936,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 23.7,
+        "selected_by": 23.6,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -7022,7 +7033,7 @@
             "bonus": 0
           }
         ],
-        "count": 257440
+        "count": 262057
       },
       {
         "name": "Calafiori",
@@ -7031,7 +7042,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.7,
-        "selected_by": 43.3,
+        "selected_by": 43.2,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -7128,7 +7139,7 @@
             "bonus": 0
           }
         ],
-        "count": 231919
+        "count": 235953
       },
       {
         "name": "Konsa",
@@ -7137,7 +7148,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 4.8,
-        "selected_by": 22.8,
+        "selected_by": 22.7,
         "mine": false,
         "id": 31,
         "form": 2.5,
@@ -7234,18 +7245,18 @@
             "bonus": 0
           }
         ],
-        "count": 210972
+        "count": 214465
       }
     ]
   },
-  "generated_at": "2026-12-04T17:08:37.495324Z",
+  "generated_at": "2026-12-04T17:38:33.191581Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8737752,
+  "overall_rank": 8737751,
   "total_points": 582,
   "gw": 13,
   "gw_points": 56,
-  "gw_rank": 1405602,
+  "gw_rank": 1405601,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -7383,7 +7394,7 @@
       "ep_next": 7.5,
       "total_points": 68,
       "gw_points": 8,
-      "selected_by": 8.5,
+      "selected_by": 8.6,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7719,7 +7730,7 @@
       "ep_next": 5.5,
       "total_points": 77,
       "gw_points": 1,
-      "selected_by": 37.8,
+      "selected_by": 37.9,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8055,7 +8066,7 @@
       "ep_next": 11.0,
       "total_points": 77,
       "gw_points": 10,
-      "selected_by": 29.6,
+      "selected_by": 29.7,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8167,7 +8178,7 @@
       "ep_next": 6.0,
       "total_points": 76,
       "gw_points": 2,
-      "selected_by": 31.6,
+      "selected_by": 31.7,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8391,7 +8402,7 @@
       "ep_next": 5.2,
       "total_points": 89,
       "gw_points": 8,
-      "selected_by": 76.4,
+      "selected_by": 76.5,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8727,7 +8738,7 @@
       "ep_next": 2.5,
       "total_points": 55,
       "gw_points": 0,
-      "selected_by": 23.7,
+      "selected_by": 23.6,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8839,7 +8850,7 @@
       "ep_next": 1.8,
       "total_points": 58,
       "gw_points": 0,
-      "selected_by": 43.3,
+      "selected_by": 43.2,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -9280,20 +9291,91 @@
   function unlockScroll() { root.style.overflow = ""; doc.body.style.overflow = ""; if (window.lenis && window.lenis.start) window.lenis.start(); }
 
   /* ---------- scroll: progress, header, parallax ---------- */
-  var bar = $("x-progress"), lastY = window.pageYOffset, ticking = false;
-  var xAnimHdr = doc.querySelector(".x-hdr"), xAnimChips = doc.querySelectorAll(".x-chips");
+  /* every layout read happens here, outside scroll frames (load, resize, ResizeObserver); the scroll frame only writes */
+  var bar = $("x-progress"), lastY = window.pageYOffset, ticking = false, xMax = 0, xLastP = -1, xLastBar = -1;
+  var xAnimChips = doc.querySelectorAll(".x-chips"), xStuckSet = [], xChipIO = null, xHdrPx = 64, xSbarPx = 44;
+  var xSc = $("x-scene"), xScDate = xSc && xSc.querySelector(".x-scene__date"), xScFa = $("x-scene-fa"), xScEn = $("x-scene-en"), xScUpd = $("x-scene-upd"), xScWx = $("x-scene-wx"), xScVeil = $("x-scene-veil");
+  var xSB = { S: 120, ty: 100, s: .85, tx: 0 };
+  function xSceneMeasure() {
+    var cs = getComputedStyle(root);
+    xHdrPx = parseFloat(cs.getPropertyValue("--x-hdr")) || 64;
+    xSbarPx = parseFloat(cs.getPropertyValue("--x-sbar")) || 44;
+    xMax = doc.documentElement.scrollHeight - window.innerHeight;
+    if (xSc && xScDate && xScFa) {
+      var H = xSc.offsetHeight, W = xSc.offsetWidth, T0 = xScDate.offsetTop, faH = xScFa.offsetHeight || 28;
+      var fs = parseFloat(getComputedStyle(xScFa).fontSize) || 19, s = Math.min(1, 16 / fs);
+      xSB.S = Math.max(1, H + 14 - xSbarPx);
+      xSB.s = s;
+      xSB.ty = (H - xSbarPx) + (xSbarPx - faH * s) / 2 - T0;
+      xSB.tx = 0;
+      if (xScWx && !xScWx.hidden) {
+        var rtl = getComputedStyle(xSc).direction === "rtl", ww = xScWx.offsetWidth, l = xScWx.offsetLeft;
+        var inset = rtl ? W - (l + ww) : l, d = Math.max(0, W - 2 * inset - ww);
+        xSB.tx = rtl ? -d : d;
+      }
+    }
+    xChipObserve();
+    xLastP = -1; xLastBar = -1;
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }
+  window.xSceneMeasure = xSceneMeasure;
+  /* chip bar "stuck" state from an IntersectionObserver instead of reading rects on scroll */
+  function xChipObserve() {
+    if (!("IntersectionObserver" in window)) return;
+    if (xChipIO) xChipIO.disconnect();
+    var edge = Math.round(xHdrPx + xSbarPx + 1);
+    xChipIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var r = e.boundingClientRect, i = xStuckSet.indexOf(e.target);
+        var stuck = r.height > 0 && e.intersectionRatio < 1 && r.top <= edge && r.bottom > 0;
+        if (stuck && i < 0) xStuckSet.push(e.target); else if (!stuck && i >= 0) xStuckSet.splice(i, 1);
+      });
+      root.classList.toggle("x-anim-chipstuck", xStuckSet.length > 0 && window.pageYOffset > 24);
+    }, { rootMargin: "-" + edge + "px 0px 0px 0px", threshold: [0, 1] });
+    for (var ci = 0; ci < xAnimChips.length; ci++) xChipIO.observe(xAnimChips[ci]);
+  }
+  function xSceneApply(y) {
+    if (!xSc) return;
+    var p = reduce ? (y > 8 ? 1 : 0) : Math.min(1, Math.max(0, y / xSB.S));
+    p = Math.round(p * 1000) / 1000;
+    if (p === xLastP) return;
+    xLastP = p;
+    var fade = Math.max(0, 1 - p * 2.5);
+    if (xScDate) xScDate.style.transform = p ? "translateY(" + (p * xSB.ty).toFixed(1) + "px) scale(" + (1 - p * (1 - xSB.s)).toFixed(3) + ")" : "";
+    if (xScEn) xScEn.style.opacity = p ? fade * .8 : "";
+    if (xScUpd) xScUpd.style.opacity = p ? fade * .6 : "";
+    if (xScWx) xScWx.style.transform = p ? "translateX(" + (p * xSB.tx).toFixed(1) + "px) scale(" + (1 - p * .08).toFixed(3) + ")" : "";
+    if (xScVeil) xScVeil.style.opacity = Math.min(1, Math.max(0, (p - .1) / .8));
+    xSc.classList.toggle("is-collapsed", p >= 1);
+  }
   function onScroll() {
-    var y = window.pageYOffset, max = doc.documentElement.scrollHeight - window.innerHeight;
-    var xStuck = false;
-    if (y > 24) { var xHh = xAnimHdr ? xAnimHdr.offsetHeight : 0; for (var ci = 0; ci < xAnimChips.length; ci++) { var cr = xAnimChips[ci].getBoundingClientRect(); if (cr.height && cr.top <= xHh + 1) { xStuck = true; break; } } }
+    var y = window.pageYOffset;
     root.classList.toggle("x-anim-scrolled", y > 24);
-    root.classList.toggle("x-anim-chipstuck", xStuck);
-    bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
+    if (y <= 24) root.classList.remove("x-anim-chipstuck"); else if (xStuckSet.length) root.classList.add("x-anim-chipstuck");
+    var b = xMax > 0 ? Math.round(Math.min(1, y / xMax) * 1000) / 1000 : 0;
+    if (b !== xLastBar) { xLastBar = b; bar.style.transform = "scaleX(" + b + ")"; }
+    xSceneApply(y);
     if (y > 160 && y > lastY + 4 && !aOpen && !oOpen) root.classList.add("x-hdr-hidden");
     else if (y < lastY - 4 || y < 160) root.classList.remove("x-hdr-hidden");
     lastY = y; ticking = false;
   }
   window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  var xMeasureRaf = 0;
+  function xMeasureSoon() { if (!xMeasureRaf) xMeasureRaf = requestAnimationFrame(function () { xMeasureRaf = 0; xSceneMeasure(); }); }
+  window.addEventListener("resize", xMeasureSoon, { passive: true });
+  window.addEventListener("load", xMeasureSoon);
+  if ("ResizeObserver" in window) {
+    var xRO = new ResizeObserver(function () {
+      var m = doc.documentElement.scrollHeight - window.innerHeight;
+      if (m !== xMax) { xMax = m; xLastBar = -1; }
+    });
+    xRO.observe(doc.body);
+    if (xScWx) new ResizeObserver(xMeasureSoon).observe(xScWx);
+  }
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(xMeasureSoon);
+  /* banner animations pause while it is scrolled off-screen (e.g. behind a full-screen view) */
+  if (xSc && "IntersectionObserver" in window) new IntersectionObserver(function (es) { xSc.classList.toggle("is-off", !es[es.length - 1].isIntersecting); }).observe(xSc);
+  xSceneMeasure();
   onScroll();
 
   /* smooth anchor scrolling (Lenis when present, native otherwise) */
@@ -9458,7 +9540,7 @@
     saveView(); buildChips(); render(false);
     if (curTab === "results") setTab("news", { noScroll: true });
     closeArchive(false, true);
-    scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + 8);
+    scrollToEl(doc.querySelector(".x-tools"), doc.querySelector(".x-hdr").offsetHeight + xSbarPx + 8);
   });
 
   /* ---------- unread markers: read ids in localStorage "newsRead" (memory fallback) ---------- */
@@ -9722,7 +9804,7 @@
   }
   function listTop() {
     var bar = doc.querySelector(".x-chips"), hdr = root.classList.contains("x-hdr-hidden") ? 0 : doc.querySelector(".x-hdr").offsetHeight;
-    scrollToEl($("x-newsbody"), bar.offsetHeight + hdr + 8);
+    scrollToEl($("x-newsbody"), bar.offsetHeight + hdr + xSbarPx + 8);
   }
   /* chip view change (تازه‌ها / همه / دسته‌ها): crossfade + 12px slide, RTL (forward enters from the left) */
   var xVOrder = { "new": 0, all: 1, cat: 2 }, xVEnd = null, xVNoFlip = false;
@@ -11162,7 +11244,7 @@
 
   /* ---------- in-place tabs: news / results, synced with #news / #results ---------- */
   var views = $("x-views"), paneN = $("x-pane-news"), segWrap = doc.querySelector(".x-segwrap"), curTab = "news", tabPushed = false, swapEnd = null;
-  function tabsOffset() { return doc.querySelector(".x-hdr").offsetHeight + 8; }
+  function tabsOffset() { return doc.querySelector(".x-hdr").offsetHeight + xSbarPx + 8; }
   function scrollToTabs() { scrollToEl(segWrap, tabsOffset()); }
   function swapPanes(from, to, dir, anim) {
     if (swapEnd) swapEnd();
