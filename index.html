@@ -112,16 +112,23 @@
       @keyframes x-twinkle { 0%, 100% { opacity: .9; transform: scale(1); } 50% { opacity: .3; transform: scale(.55); } }
       /* orbs sit over the sky only: the mountains, hills, meadow, clouds, tree and weather layers (all later in the DOM) paint over them */
       .x-scene__orb { z-index: auto; }
-      .x-scene__clouds, .x-scene__grove, .x-scene__fx, .x-scene__wxl, .x-scene__occ, .x-scene__dim { z-index: 1; }
+      /* clouds stay in the sky layer (z auto, after the orbs and before the land in the DOM): behind mountain, hills, tree, lamp and fauna */
+      .x-scene__grove, .x-scene__fx, .x-scene__wxl, .x-scene__occ, .x-scene__dim { z-index: 1; }
       .x-scene__orb { width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; left: var(--x-ox, 50%); top: var(--x-oy, 50%); transition: opacity 2s ease; }
       .x-scene__sun { background: var(--x-sun, #fff2cf); box-shadow: 0 0 0 6px color-mix(in srgb, var(--x-sun, #fff2cf) 28%, transparent), 0 0 34px 10px color-mix(in srgb, var(--x-sun, #fff2cf) 45%, transparent); }
       .x-scene__moon { width: 22px; height: 22px; margin: -11px 0 0 -11px; background: transparent; box-shadow: inset -7px 3px 0 0 #f3eed8; filter: drop-shadow(0 0 6px rgba(243, 238, 216, .45)); }
-      .x-scene__cloud { position: absolute; left: var(--x, 10%); top: var(--y, 20%); width: 74px; height: 20px; border-radius: 20px; background: rgba(255, 255, 255, .85); opacity: var(--x-clouds, 0); transition: opacity 2s ease; animation: x-drift var(--d, 110s) linear var(--dl, 0s) infinite; }
-      .x-scene__cloud::before, .x-scene__cloud::after { content: ""; position: absolute; border-radius: 50%; background: inherit; }
-      .x-scene__cloud::before { width: 30px; height: 30px; left: 12px; top: -14px; }
-      .x-scene__cloud::after { width: 38px; height: 38px; right: 10px; top: -20px; }
-      .x-scene__cloud.is-small { transform: scale(.7); }
-      @keyframes x-drift { from { transform: translateX(-40vw); } to { transform: translateX(110vw); } }
+      /* clouds: soft SVG cumulus drawn by the scene script; faded where the date sits (top right, RTL start) */
+      .x-scene__clouds { opacity: var(--x-clo, .9); transition: opacity 2s ease; -webkit-mask-image: radial-gradient(340px 130px at 100% 0, rgba(0, 0, 0, .16) 62%, #000 100%); mask-image: radial-gradient(340px 130px at 100% 0, rgba(0, 0, 0, .16) 62%, #000 100%); }
+      .x-cl { position: absolute; left: 0; top: var(--y, 20%); width: 100%; height: 0; will-change: transform; animation: x-cdrift var(--d, 60s) linear var(--dl, 0s) infinite; }
+      .x-cl > svg { position: absolute; right: 100%; top: 0; display: block; width: var(--w, 90px); height: auto; overflow: visible; opacity: var(--o, 1); }
+      @keyframes x-cdrift { from { transform: translateX(0); } to { transform: translateX(calc(100% + var(--w, 90px))); } }
+      /* parked cumulus: sit over Damavand's top (behind it) and sway a little */
+      .x-cl.x-cl--park { left: var(--px, 40%); width: 0; animation: x-cpark var(--d, 120s) ease-in-out var(--dl, 0s) infinite alternate; }
+      .x-cl--park > svg { right: auto; left: 0; transform: translateX(-50%); }
+      @keyframes x-cpark { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+      /* overcast: one grey layer over most of the upper sky in rain, drizzle, snow and storm */
+      .x-cl-ovc { position: absolute; left: 0; top: 0; width: 100%; height: 64%; opacity: .95; }
+      .x-cl-ovc > svg { display: block; width: 100%; height: 100%; overflow: visible; }
       /* countryside: Damavand, Alborz ridges, meadow, one tree and a street lamp; colors set by the sky script */
       .x-scene__alborz { left: 0; bottom: 12%; width: 100%; height: 30%; display: block; opacity: .75; }
       .x-scene__peak { left: 42%; bottom: 12%; height: 60%; width: auto; aspect-ratio: 16 / 5; transform: translateX(-50%); display: block; }
@@ -210,7 +217,6 @@
       .x-scene__wx { bottom: 10px; inset-inline-start: 12px; z-index: 2; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-family: var(--x-font); font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--x-sc-ink, #14213d); background: var(--x-wx-bg, #eef3f8); border: 1px solid rgba(255, 255, 255, .35); transition: color 1s ease; }
       .x-scene__wx[hidden] { display: none; }
       @media (min-width: 640px) { .x-scene__wx { bottom: 12px; inset-inline-start: 16px; } }
-      .x-scene__cloud.is-grey { background: rgba(196, 202, 212, .92); opacity: calc(.3 + var(--x-clouds, 0) * .7); }
       .x-scene__rain { position: absolute; top: -24px; left: var(--x, 50%); width: 1px; height: 14px; border-radius: 1px; background: linear-gradient(to bottom, transparent, var(--x-rain, rgba(220, 230, 245, .6))); transform: translate(0, var(--sy, 60px)) rotate(14deg); animation: x-rain var(--d, .9s) linear var(--dl, 0s) infinite; }
       .x-scene__rain.is-light { height: 10px; opacity: .65; }
       @keyframes x-rain { from { transform: translate(0, -10px) rotate(14deg); } to { transform: translate(-48px, 200px) rotate(14deg); } }
@@ -390,7 +396,8 @@
       }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-        .x-scene__cloud { transform: none !important; }
+        .x-cl { transform: translateX(calc(var(--p, .5) * (100% + var(--w, 90px)))) !important; }
+        .x-cl.x-cl--park { transform: none !important; }
       }
       /* results (football) */
       .x-seg { display: inline-flex; gap: 4px; padding: 4px; margin-top: 24px; border-radius: 999px; background: var(--x-paper-2); border: 1px solid var(--x-rule); }
@@ -1111,11 +1118,7 @@
         </div>
         <div class="x-scene__orb x-scene__moon" id="x-scene-moon" aria-hidden="true"></div>
         <div class="x-scene__orb x-scene__sun" id="x-scene-sun" aria-hidden="true"></div>
-        <div class="x-scene__clouds" aria-hidden="true">
-          <i class="x-scene__cloud" style="--x:20%;--y:26%;--d:120s;--dl:-40s"></i>
-          <i class="x-scene__cloud is-small" style="--x:5%;--y:44%;--d:150s;--dl:-95s"></i>
-          <i class="x-scene__cloud is-small" style="--x:40%;--y:16%;--d:175s;--dl:-130s"></i>
-        </div>
+        <div class="x-scene__clouds" id="x-scene-clouds" aria-hidden="true"></div>
         <svg class="x-scene__alborz" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
           <path style="fill:var(--x-alborz, #9fb2c4)" d="M0 30C20 24 40 20 62 22S100 14 124 18 150 24 170 26H230C250 22 270 12 296 14S330 22 350 18 384 16 400 20V40H0Z" />
         </svg>
@@ -1348,12 +1351,68 @@
               }
               return "";
             }
+            /* clouds: [kind (c cumulus, f flat stratocumulus, w wisp), width px, height px, top %, seconds per crossing (sway for parked), opacity, parked left % (optional)] */
+            var CLS = {
+              clear: [["w", 140, 12, 8, 88, .7], ["c", 84, 34, 22, 74, .95], ["c", 62, 26, 40, 60, .93]],
+              cloudy: [["w", 170, 12, 5, 90, .65], ["w", 120, 10, 12, 84, .55], ["f", 340, 40, 34, 66, .92], ["c", 210, 74, 12, 26, .95, 33], ["c", 176, 62, 19, 31, .94, 55], ["c", 190, 66, 3, 58, .95], ["c", 150, 52, 22, 74, .93], ["c", 120, 42, 40, 50, .92]],
+              wet: [["f", 360, 40, 20, 70, .95], ["c", 170, 52, 10, 64, .95], ["f", 280, 36, 33, 56, .95], ["f", 240, 30, 46, 46, .93]],
+              fog: [["f", 320, 34, 30, 80, .7], ["f", 260, 30, 42, 62, .65]]
+            }, CLP = [.15, .62, .38, .85, .05, .5];
+            function crnd(s) { return function () { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+            function el(x, y, a, b) { return '<ellipse cx="' + f1(x) + '" cy="' + f1(y) + '" rx="' + f1(a) + '" ry="' + f1(b) + '"/>'; }
+            /* lumpy body: puffs of uneven sizes along a hump, smaller lumps on their tops, one broad ellipse along the flat base */
+            function puffs(W, H, flat, r) {
+              var base = H * .82, n = Math.max(5, Math.round(W / (flat ? 18 : 14))), P = [], i, t, pr, ry, b, s;
+              for (i = 0; i < n; i++) {
+                t = (i + .5 + (r() - .5) * .7) / n;
+                pr = Math.pow(Math.sin(Math.PI * Math.min(.98, Math.max(.02, t))), flat ? .5 : 1);
+                ry = Math.min(base / 1.9, H * (flat ? .16 + .2 * pr : .12 + .4 * pr) * (.7 + .6 * r()));
+                P.push([W * (.06 + .88 * t), base - ry * (.45 + .35 * r()), ry * (1.15 + .9 * r()), ry]);
+              }
+              for (i = 0; i < Math.round(n * .5); i++) {
+                b = P[1 + Math.floor(r() * (n - 2))]; s = b[3] * (.3 + .3 * r());
+                P.push([b[0] + (r() - .5) * b[2], b[1] - b[3] * (.5 + .25 * r()), s * (1.1 + .6 * r()), s]);
+              }
+              P.push([W / 2, base - H * .05, W * .44, H * .11]);
+              return { P: P, base: base };
+            }
+            function cloudSvg(c, i, r) {
+              var W = c[1], H = c[2], j, p, lo = "", md = "", hi = "", o = '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '">';
+              if (c[0] === "w") {
+                for (j = 0; j < 6; j++) { var cx = W * (.12 + .76 * r()); hi += el(cx, H * (.3 + .4 * r()) + (.5 - cx / W) * 3, W * (.12 + .16 * r()), 1 + 1.6 * r()); }
+                return o + '<g filter="url(#x-clw)" style="fill:var(--x-cl-hi)">' + hi + "</g></svg>";
+              }
+              var S = puffs(W, H, c[0] === "f", r), id = "x-clc" + i;
+              for (j = 0; j < S.P.length; j++) {
+                p = S.P[j];
+                lo += el(p[0], p[1], p[2], p[3]);
+                md += el(p[0], p[1] - p[3] * .18, p[2] * .94, p[3] * .86);
+                if (p[1] - p[3] < S.base - H * .45) hi += el(p[0] - p[2] * .08, p[1] - p[3] * .38, p[2] * .62, p[3] * .5);
+              }
+              return o + '<clipPath id="' + id + '"><rect x="-20" y="' + -H + '" width="' + (W + 40) + '" height="' + f1(S.base + H * 1.02) + '"/></clipPath>' +
+                '<g filter="url(#x-clf)"><g clip-path="url(#' + id + ')"><g style="fill:var(--x-cl-lo)">' + lo + '</g><g style="fill:var(--x-cl-md)">' + md + '</g><g style="fill:var(--x-cl-hi)">' + hi + "</g></g></g></svg>";
+            }
+            function clouds() {
+              var key = /rain|drizzle|storm|snow/.test(WX) ? "wet" : WX === "fog" ? "fog" : WX === "cloudy" ? "cloudy" : "clear", L = CLS[key].slice(), r = crnd(11 + key.length * 97), h, i, c, d;
+              if (WX === "storm") L.push(["c", 140, 46, 28, 80, .95]);
+              h = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="x-clf" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="0.8"/></filter><filter id="x-clw" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="1.2"/></filter><filter id="x-clv" x="-5%" y="-10%" width="110%" height="130%"><feGaussianBlur stdDeviation="1.4"/></filter></svg>';
+              if (/rain|drizzle|storm|snow/.test(WX)) {
+                var ob = "", ox;
+                for (ox = -10; ox <= 410; ox += 22 + 14 * r()) ob += el(ox, 66 + 8 * r(), 20 + 14 * r(), 10 + 8 * r());
+                h += '<div class="x-cl-ovc"><svg viewBox="0 0 400 100" preserveAspectRatio="none"><g filter="url(#x-clv)"><rect x="-10" y="-10" width="420" height="76" style="fill:var(--x-cl-md)"/><g style="fill:var(--x-cl-lo)">' + ob + "</g></g></svg></div>";
+              }
+              for (i = 0; i < L.length; i++) {
+                c = L[i]; d = WX === "wind" ? Math.max(40, c[4] * .65) : c[4];
+                h += '<div class="x-cl' + (c[6] != null ? " x-cl--park" : "") + '" style="--y:' + c[3] + "%;--w:" + c[1] + "px;--d:" + d.toFixed(0) + "s;--dl:-" + (CLP[i % 6] * d).toFixed(1) + "s;--p:" + CLP[i % 6] + ";--o:" + c[5] + (c[6] != null ? ";--px:" + c[6] + "%" : "") + '">' + cloudSvg(c, i, r) + "</div>";
+              }
+              document.getElementById("x-scene-clouds").innerHTML = h;
+            }
             function particles(ss, pet) {
               var fx = document.getElementById("x-scene-fx"), h = "", w = "", i, n;
               /* snow reuses the winter flakes; rain, storm and fog clear the season layer; Nowruz forces petals */
               var kind = pet ? "spring" : WX === "snow" ? "winter" : /rain|drizzle|storm|fog/.test(WX) ? "" : ss;
               seed = 7;
-              if (WX === "cloudy") w = '<i class="x-scene__cloud is-grey" style="--x:55%;--y:20%;--d:140s;--dl:-60s"></i><i class="x-scene__cloud is-grey is-small" style="--x:30%;--y:36%;--d:165s;--dl:-20s"></i>';
+              clouds();
               if (WX === "fog") for (i = 0; i < 3; i++) w += '<i class="x-scene__mist" style="--y:' + (30 + i * 20) + '%;--d:' + (26 + i * 9) + 's;--dl:-' + (i * 7) + 's"></i>';
               if (WX === "rain" || WX === "storm" || WX === "drizzle") {
                 var lt = WX === "drizzle", rn = lt ? 8 : 14;
@@ -1378,8 +1437,6 @@
                 }
               }
               fx.innerHTML = h;
-              var clouds = sc.querySelectorAll(".x-scene__cloud");
-              for (n = 1; n < clouds.length; n++) if (!clouds[n].classList.contains("is-grey")) clouds[n].style.display = kind === "summer" && WX !== "cloudy" ? "none" : "";
             }
             /* Damavand: skyline height every 4 units across the 320-wide mountain box */
             var SKY = [94,89.7,86.6,84.5,83.3,82.8,82.3,81.7,80.9,79.5,77.9,76,74.1,72.2,70.4,68.6,66.8,65.2,63.3,61.2,59.1,56.5,54,51.2,48.4,46.1,43.6,41.4,38.9,36.7,34.3,31.6,28.9,26.1,23.1,19.6,15.9,13.4,13.9,12.8,12,14.7,17.2,19.4,21.2,22.8,24.2,25.4,27,28.8,31,33.5,36.6,39.4,42.3,45.5,48.5,51.2,54,56.2,58.2,60.5,62.5,64.5,66.4,68.2,70.3,72.3,74.3,76.1,77.9,79.8,81.4,83.2,84.9,86.6,88.6,90.2,92.2,94.2,96.2];
@@ -1525,7 +1582,7 @@
               while (k < KEYS.length - 2 && m >= KEYS[k + 1][0]) k++;
               var A = KEYS[k], B = KEYS[k + 1], t = ease(clamp((m - A[0]) / Math.max(1, B[0] - A[0])));
               var top = mix(rgb(A[1]), rgb(B[1]), t), bot = mix(rgb(A[2]), rgb(B[2]), t), black = [8, 12, 24];
-              var dz = { cloudy: .3, fog: .4, drizzle: .4, rain: .45, snow: .3, storm: .55 }[WX] || 0;
+              var dz = { cloudy: .42, fog: .4, drizzle: .4, rain: .45, snow: .3, storm: .55 }[WX] || 0;
               if (dz) { var gt = (top[0] + top[1] + top[2]) / 3, gb = (bot[0] + bot[1] + bot[2]) / 3; top = mix(top, [gt, gt, gt], dz); bot = mix(bot, [gb, gb, gb], dz); }
               var mid = mix(top, bot, .55);
               var L = lum(top), day = clamp((L - .12) / .3), bright = L > .36;
@@ -1582,7 +1639,17 @@
               s.setProperty("--x-an-night", css(mix([14, 16, 26], top, .18)));
               s.setProperty("--x-night", clamp((.22 - L) / .1).toFixed(2));
               s.setProperty("--x-stars", clamp((.1 - L) / .08).toFixed(2));
-              s.setProperty("--x-clouds", (day * .9).toFixed(2));
+              /* clouds take the light: warm at sunrise and sunset, grey-blue and faint at night, greyer and heavier with weather */
+              /* day: white tops over a grey-blue underside, darker in rain and storm; night: moonlit edges a little lighter than the body */
+              var und = WX === "storm" ? [109, 117, 128] : /rain|drizzle/.test(WX) ? [143, 154, 168] : WX === "snow" ? [170, 180, 192] : [197, 208, 220];
+              var tw = clamp(1 - Math.abs(day - .55) * 2.2);
+              var chi = mix(mix([255, 255, 255], [168, 178, 202], nt), bot, .28 * tw);
+              var clo = mix(mix(und, mix(und, NB, .62), nt), bot, .14 * tw);
+              var cmd = { storm: .55, rain: .45, drizzle: .45, snow: .35 }[WX] || .3;
+              s.setProperty("--x-cl-hi", css(chi));
+              s.setProperty("--x-cl-md", css(mix(chi, clo, cmd)));
+              s.setProperty("--x-cl-lo", css(clo));
+              s.setProperty("--x-clo", (.6 + .4 * day).toFixed(2));
               s.setProperty("--x-snowcap", (.8 + .2 * day).toFixed(2));
               s.setProperty("--x-bird", day > .5 ? "#2f3b4c" : "rgba(225,230,245,.7)");
               s.setProperty("--x-rain", bright ? "rgba(55,75,105,.55)" : "rgba(220,230,245,.6)");
@@ -1593,7 +1660,9 @@
               var sun = document.getElementById("x-scene-sun"), moon = document.getElementById("x-scene-moon");
               var p = arc((m - 330) / 750);
               var so = clamp((m - 320) / 25) * clamp((1090 - m) / 25), lamp = 1 - so;
-              sun.style.opacity = so.toFixed(2);
+              /* overcast, rain, snow and storm hide the sun and moon to a faint glow */
+              var veil = /rain|drizzle|storm|snow/.test(WX) ? .15 : WX === "fog" ? .3 : 1;
+              sun.style.opacity = (so * veil).toFixed(2);
               /* street lamp: on from sunset to sunrise, following the sun */
               s.setProperty("--x-lamp", lamp.toFixed(2));
               s.setProperty("--x-bulb", css(mix(rgb("#cfcab8"), rgb("#ffd36a"), lamp)));
@@ -1602,7 +1671,7 @@
               sun.style.setProperty("--x-oy", p.y.toFixed(2) + "%");
               s.setProperty("--x-sun", css(mix(rgb("#ffb46a"), rgb("#fff4d8"), clamp(p.e * 2))));
               var mm = m >= 1080 ? m - 1080 : m + 360, q = arc(mm / 690);
-              moon.style.opacity = (clamp((mm - 10) / 25) * clamp((680 - mm) / 25)).toFixed(2);
+              moon.style.opacity = (clamp((mm - 10) / 25) * clamp((680 - mm) / 25) * veil).toFixed(2);
               moon.style.setProperty("--x-ox", q.x.toFixed(2) + "%");
               moon.style.setProperty("--x-oy", q.y.toFixed(2) + "%");
               /* the date: Persian solar with weekday, then Gregorian in English */
@@ -1616,7 +1685,7 @@
               var fe = document.getElementById("x-scene-fa"), ee = document.getElementById("x-scene-en");
               if (fe.textContent !== fa) fe.textContent = fa;
               if (ee.textContent !== en) ee.textContent = en;
-              var we = document.getElementById("x-scene-wx"), of = OCCFA[oc] || "", wf = of || WXFA[WX] || "";
+              var we = document.getElementById("x-scene-wx"), of = OCCFA[oc] || "", wf = of;
               if (we.textContent !== wf) we.textContent = wf;
               we.hidden = !wf;
               var label = "امروز " + fa + " · " + en + (of ? " · " + of : "") + (WXFA[WX] ? " · هوای تنکابن " + WXFA[WX] : "");
