@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T13:38:02.439281Z",
+ "generated_at": "2026-12-04T14:08:02.872699Z",
  "window": {
   "from": "2026-11-29T00:00:00Z",
-  "to": "2026-12-06T13:38:02.439281Z"
+  "to": "2026-12-06T14:08:02.872699Z"
  },
  "leagues": [
   {
@@ -872,8 +872,8 @@
      "league": "irn",
      "date": "2026-12-04T12:30:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 71,
      "home": {
       "name": "نساجی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/06/06/Nassaji.png?width=72&q=100",
@@ -907,11 +907,24 @@
        "player": "هومن ربیع‌زاده"
       },
       {
+       "minute": "45'+2",
+       "type": "yellow",
+       "team": "away",
+       "player": "محمدرضا حسینی"
+      },
+      {
        "minute": "45'+3",
        "type": "goal",
        "team": "home",
        "player": "علی‌اصغر اعرابی",
        "assist": "افشین صادقی"
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "محمدطاها طباطبایی",
+       "player_out": "محمدحسین خسروی"
       }
      ],
      "images": [
@@ -1068,7 +1081,23 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "سجاد مشهدی",
+         "num": 88,
+         "pos": "AM"
+        },
+        {
+         "name": "محمدطاها طباطبایی",
+         "num": 16,
+         "pos": "AM"
+        },
+        {
+         "name": "امیرحسین کلباسی",
+         "num": 82,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
@@ -1078,8 +1107,8 @@
      "league": "irn",
      "date": "2026-12-04T12:45:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 44,
+     "status_text": "پایان نیمه اول",
+     "minute": 45,
      "home": {
       "name": "مس شهربابک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/mes.png?width=72&q=100",
@@ -1088,7 +1117,7 @@
      "away": {
       "name": "گل گهر",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/08/10/389880_small.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "round": "15",
      "venue": null,
@@ -1099,6 +1128,26 @@
        "team": "home",
        "player": "امیر روستایی",
        "assist": "مجید تاجیک"
+      },
+      {
+       "minute": "42'",
+       "type": "yellow",
+       "team": "away",
+       "player": "محمدرضا بردبار"
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "لوی بن حسین",
+       "player_out": "سیامک نعمتی"
+      },
+      {
+       "minute": "48'",
+       "type": "goal",
+       "team": "away",
+       "player": "مجتبی فخریان",
+       "assist": "بنیامین علیپور"
       }
      ],
      "images": [
@@ -1247,8 +1296,8 @@
      "league": "irn",
      "date": "2026-12-04T12:45:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 56,
      "home": {
       "name": "پرسپولیس",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28730.png?width=72&q=100",
@@ -1435,8 +1484,8 @@
      "league": "irn",
      "date": "2026-12-04T13:00:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 35,
+     "status_text": "پایان نیمه اول",
+     "minute": 45,
      "home": {
       "name": "آلومینیوم اراک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/10/29/Aluminium_Arak_Logo.png?width=72&q=100",
@@ -1455,6 +1504,12 @@
        "type": "yellow",
        "team": "home",
        "player": "مهران موسوی"
+      },
+      {
+       "minute": "42'",
+       "type": "yellow",
+       "team": "away",
+       "player": "حجت احمدی"
       }
      ],
      "images": [],
@@ -22486,17 +22541,17 @@
      "league": "ksa.1",
      "date": "2026-12-04T12:40Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+5'",
+     "status_text": "68'",
+     "minute": "68'",
      "home": {
       "name": "Neom SC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "King Khalid Sport City Stadium",
@@ -22537,6 +22592,41 @@
        "type": "yellow",
        "team": "home",
        "player": "Islam Hawsawi"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulaziz Al Othman",
+       "player_out": "Islam Hawsawi"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Valentin Vada",
+       "player_out": "Ala Al-Hajji"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulrahman Al-Dossari",
+       "player_out": "John Buckley"
+      },
+      {
+       "minute": "62'",
+       "type": "goal",
+       "team": "home",
+       "player": "Abdulaziz Al Othman",
+       "assist": null
+      },
+      {
+       "minute": "65'",
+       "type": "goal",
+       "team": "away",
+       "player": "Antoin Bikoula",
+       "assist": null
       }
      ],
      "images": [],
@@ -22566,13 +22656,15 @@
          "name": "Islam Hawsawi",
          "num": "27",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Ala Al-Hajji",
          "num": "18",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Malang Sarr",
@@ -22640,7 +22732,8 @@
          "name": "Valentin Vada",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Haroune Camara",
@@ -22652,7 +22745,8 @@
          "name": "Abdulaziz Al Othman",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Khalid Al Rammah",
@@ -22723,7 +22817,8 @@
          "name": "John Buckley",
          "num": "6",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Julien Domingues",
@@ -22797,7 +22892,8 @@
          "name": "Abdulrahman Al-Dossari",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -22808,8 +22904,8 @@
      "league": "ksa.1",
      "date": "2026-12-04T12:55Z",
      "status": "live",
-     "status_text": "43'",
-     "minute": "43'",
+     "status_text": "53'",
+     "minute": "53'",
      "home": {
       "name": "Al Khaleej",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
@@ -22835,6 +22931,19 @@
        "team": "away",
        "player": "Youssef En-Nesyri",
        "assist": null
+      },
+      {
+       "minute": "45'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jan-Carlo Simic"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ahmed Al-Julaydan",
+       "player_out": "Muhannad Al-Shanqiti"
       }
      ],
      "images": [],
@@ -22985,7 +23094,8 @@
          "name": "Muhannad Al-Shanqiti",
          "num": "13",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Abdi Faris",
@@ -23053,7 +23163,8 @@
          "name": "Ahmed Al-Julaydan",
          "num": "32",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Muath",
