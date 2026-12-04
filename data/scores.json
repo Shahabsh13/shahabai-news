@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T22:08:04.797474Z",
+ "generated_at": "2026-12-04T22:38:03.550558Z",
  "window": {
   "from": "2026-11-29T00:00:00Z",
-  "to": "2026-12-06T22:08:04.797474Z"
+  "to": "2026-12-06T22:38:03.550558Z"
  },
  "leagues": [
   {
@@ -27962,9 +27962,9 @@
      "id": "por.1-401885376",
      "league": "por.1",
      "date": "2026-12-04T20:15Z",
-     "status": "live",
-     "status_text": "87'",
-     "minute": "87'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
@@ -28108,13 +28108,27 @@
        "team": "away",
        "player_in": "Israel Ayuma",
        "player_out": "Samuel Bamba"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Geny Catamo",
+       "player_out": "Luís Guilherme"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ibrahima Ba",
+       "player_out": "Luis Suárez"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885376",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -28174,13 +28188,15 @@
          "name": "Luis Suárez",
          "num": "97",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Luis Guilherme",
          "num": "31",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Flávio Gonçalves",
@@ -28207,13 +28223,15 @@
          "name": "Geny Catamo",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ibrahima Ba",
          "num": "55",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Georgios Vagiannidis",
