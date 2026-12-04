@@ -127,6 +127,8 @@
       .x-scene__snowcap { opacity: var(--x-snowcap, .9); }
       .x-scene__peak stop { transition: stop-color 2s ease; }
       .x-scene__relief { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .x-peak-ribs { opacity: .9; }
+      .x-scene[data-ss="winter"] .x-peak-ribs { opacity: .5; }
       .x-scene__flowers { left: 0; bottom: 0; width: 100%; height: 14%; pointer-events: none; opacity: var(--x-dayv, 1); }
       .x-scene__flowers > i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: var(--c, #fff); }
       .x-scene__tuft { bottom: var(--b, 9%); left: var(--x, 30%); width: 12px; height: 10px; overflow: visible; transform-origin: 50% 100%; animation: x-blade var(--x-wd, 6s) ease-in-out var(--dl, 0s) infinite alternate; }
@@ -1081,43 +1083,62 @@
         </svg>
         <svg class="x-scene__peak" viewBox="0 0 320 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
           <defs>
-            <path id="x-peak-shape" d="M0 100C38 98.5 70 91 90 77C96 73 100 70.4 106 70.6C112 70.8 115 67 119 61C131 43 143 25 151 13.4Q154.5 12.2 157.4 12.6L159.2 14.6L161.2 14.4L162.8 12.6Q166 12.1 169 13C175 23 183 38 194 53C211 76 248 93 300 99L320 100Z" />
+            <!-- silhouette traced from a photo of the peak: long concave flanks, a small summit plateau, a shoulder low on the left -->
+            <path id="x-peak-shape" d="M0 100L0 94C1 93 3.6 89.7 6 88C8.4 86.3 11.2 84.7 14.3 83.7C17.4 82.7 21.3 82.9 24.8 82.2C28.3 81.5 30 81.8 35.3 79.8C40.5 77.8 49.3 73.4 56.3 70.2C63.3 67 70.3 64.5 77.3 60.6C84.3 56.8 91.3 51.4 98.3 47.1C105.3 42.8 113 38.6 119.3 34.6C125.6 30.6 131.5 26.6 136.1 23.1C140.7 19.7 143.8 15.4 146.6 13.9C149.4 12.4 150.7 14.2 152.9 13.9C155.1 13.6 157.8 11.6 160 12C162.2 12.4 163.3 14.6 166.3 16.3C169.3 18 174 20.4 178.1 22.1C182.2 23.8 186.8 24.8 190.7 26.4C194.5 28 197 29.1 201.2 31.7C205.4 34.4 210.7 38.5 215.9 42.3C221.2 46.1 225.7 50.1 232.7 54.3C239.7 58.5 249.8 63.3 257.9 67.3C265.9 71.3 274 75.2 281 78.4C288 81.6 293.5 83.6 300 86.6C306.5 89.6 316.7 94.6 320 96.2L320 100Z" />
             <clipPath id="x-peak-clip"><use href="#x-peak-shape" /></clipPath>
-            <!-- lit flank upper left, shadow flank right, soft edge along the summit-to-base divide -->
-            <linearGradient id="x-peak-rock" gradientUnits="userSpaceOnUse" x1="166" y1="64" x2="198" y2="48">
+            <!-- the season's snow, so the rock ribs show only inside it -->
+            <clipPath id="x-snow-clip"><path id="x-snow-clip-d" d="M0 0H320V30H0Z" /></clipPath>
+            <!-- lit flank left, shadow flank right -->
+            <linearGradient id="x-peak-rock" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="205" y2="0">
               <stop offset="0" style="stop-color:var(--x-peak-lit, #a3b4c4)" />
-              <stop offset=".35" style="stop-color:var(--x-peak, #8ea3b6)" />
+              <stop offset=".45" style="stop-color:var(--x-peak, #8ea3b6)" />
               <stop offset="1" style="stop-color:var(--x-peak-sh, #6d8094)" />
             </linearGradient>
-            <linearGradient id="x-peak-snow" gradientUnits="userSpaceOnUse" x1="166" y1="64" x2="198" y2="48">
+            <!-- lower slopes take the season's colour -->
+            <linearGradient id="x-peak-slope" gradientUnits="userSpaceOnUse" x1="0" y1="34" x2="0" y2="92">
+              <stop offset="0" style="stop-color:var(--x-slope, #7f8a5a)" stop-opacity="0" />
+              <stop offset=".4" style="stop-color:var(--x-slope, #7f8a5a)" stop-opacity=".72" />
+              <stop offset="1" style="stop-color:var(--x-slope, #7f8a5a)" stop-opacity=".95" />
+            </linearGradient>
+            <linearGradient id="x-peak-shade" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="260" y2="0">
+              <stop offset="0" style="stop-color:var(--x-peak-lit, #a3b4c4)" stop-opacity=".45" />
+              <stop offset=".38" style="stop-color:var(--x-peak-lit, #a3b4c4)" stop-opacity="0" />
+              <stop offset=".5" style="stop-color:var(--x-peak-sh, #6d8094)" stop-opacity="0" />
+              <stop offset="1" style="stop-color:var(--x-peak-sh, #6d8094)" stop-opacity=".6" />
+            </linearGradient>
+            <linearGradient id="x-peak-snow" gradientUnits="userSpaceOnUse" x1="150" y1="30" x2="178" y2="22">
               <stop offset="0" style="stop-color:var(--x-snow-lit, #fbfcfe)" />
               <stop offset="1" style="stop-color:var(--x-snow-sh, #cfdbe8)" />
             </linearGradient>
+            <linearGradient id="x-peak-wishade" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="290" y2="0">
+              <stop offset="0" style="stop-color:var(--x-wi-shade, #6f86a8)" stop-opacity="0" />
+              <stop offset=".35" style="stop-color:var(--x-wi-shade, #6f86a8)" stop-opacity=".22" />
+              <stop offset="1" style="stop-color:var(--x-wi-shade, #6f86a8)" stop-opacity=".36" />
+            </linearGradient>
             <linearGradient id="x-peak-haze" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" style="stop-color:var(--x-alborz, #9fb2c4)" stop-opacity="0" />
-              <stop offset="1" style="stop-color:var(--x-alborz, #9fb2c4)" stop-opacity=".55" />
+              <stop offset="1" style="stop-color:var(--x-alborz, #9fb2c4)" stop-opacity=".28" />
             </linearGradient>
           </defs>
           <use href="#x-peak-shape" fill="url(#x-peak-rock)" />
+          <rect clip-path="url(#x-peak-clip)" x="0" y="30" width="320" height="70" fill="url(#x-peak-slope)" />
+          <!-- ravines and lit ridges fanning down the lower slopes, drawn by the scene script -->
+          <g class="x-scene__relief" id="x-peak-gullies" clip-path="url(#x-peak-clip)"></g>
+          <rect clip-path="url(#x-peak-clip)" x="0" y="0" width="320" height="100" fill="url(#x-peak-shade)" />
+          <!-- snow traced from a photo of the peak; winter adds a soft snowy base under it -->
+          <path class="x-scene__snowcap" id="x-scene-snowsoft" clip-path="url(#x-peak-clip)" fill="url(#x-peak-snow)" fill-opacity=".5" d="" />
           <path class="x-scene__snowcap" id="x-scene-snowcap" clip-path="url(#x-peak-clip)" fill="url(#x-peak-snow)" d="M0 0H320V30H0Z" />
-          <g class="x-scene__relief" clip-path="url(#x-peak-clip)">
-            <g stroke="#0c1424" stroke-opacity=".16" stroke-width=".7">
-              <path d="M158.3 16C152 27 137 50 108 84" />
-              <path d="M159.3 15C156.5 25 150 45 137.9 74" />
-              <path d="M159.9 14C159.5 22 158.6 36 156.6 58" />
-              <path d="M160.2 14C161.5 22 164 40 170 66" />
-              <path d="M160.9 15C165 26 174 47 194.3 80" />
-              <path d="M162.4 17C170 29 186 52 221.5 88" />
-            </g>
-            <g stroke="#fff" stroke-opacity=".14" stroke-width=".6">
-              <path d="M158.7 16C155.5 24 148 41 133.4 66" />
-              <path d="M159.6 15C158.8 21 157 33 153.3 52" />
-              <path d="M160.6 15C162 21 164.5 31 169.8 48" stroke-opacity=".07" />
-              <path d="M162 17C166.5 26 176 43 194.8 70" stroke-opacity=".07" />
-              <path d="M96 76.6C100 73.6 103 72 106 71.6" stroke-opacity=".12" />
-            </g>
-          </g>
+          <!-- shaded, bluish snow along the right skyline -->
+          <path class="x-scene__snowcap" id="x-scene-snowstrip" clip-path="url(#x-peak-clip)" style="fill:var(--x-snow-blue, #dfe6f0)" d="" />
+          <!-- winter: soft blue shade over the right half, and a few ravines showing faintly through the snow -->
+          <rect class="x-on-wi" clip-path="url(#x-peak-clip)" x="0" y="0" width="320" height="100" fill="url(#x-peak-wishade)" />
+          <g class="x-scene__relief x-on-wi" id="x-peak-gullies-wi" clip-path="url(#x-peak-clip)"></g>
+          <!-- thin dark rock ribs running down the snowfield below the summit, drawn by the scene script -->
+          <g clip-path="url(#x-peak-clip)"><g class="x-peak-ribs" id="x-peak-ribs" clip-path="url(#x-snow-clip)"></g></g>
           <rect clip-path="url(#x-peak-clip)" x="0" y="74" width="320" height="26" fill="url(#x-peak-haze)" />
+          <!-- foothill ridge in front of the right flank -->
+          <path style="fill:var(--x-foot, #4d6236)" d="M172 100C186 96.6 202 91.6 216 87.6C228 84.2 238 81.4 247 79.6C254 78.2 258.6 77.6 263 76.6C268 75.6 272.6 75.4 277 75.8C283 76.2 288.4 77.2 294 79C302 81.6 311 85.6 320 89.4V100Z" />
+          <path fill="#fff" fill-opacity=".07" d="M216 87.6C228 84.2 238 81.4 247 79.6C254 78.2 258.6 77.6 263 76.6C268 75.6 272.6 75.4 277 75.8C270 76.8 262 78.8 252 81.2C240 84 228 87 216 89.4Z" />
         </svg>
         <svg class="x-scene__meadow" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
           <path style="fill:var(--x-meadow2, #9bd486)" d="M0 16C60 8 120 10 180 15S300 20 400 10V40H0Z" />
@@ -1314,29 +1335,125 @@
               var clouds = sc.querySelectorAll(".x-scene__cloud");
               for (n = 1; n < clouds.length; n++) if (!clouds[n].classList.contains("is-grey")) clouds[n].style.display = kind === "summer" && WX !== "cloudy" ? "none" : "";
             }
-            /* Damavand's snow line by season: a jagged edge at depth S, pulled up on the ridges and
-               streaking down the gullies (same lines as the relief strokes), clipped to the mountain */
-            function snowD(S) {
-              var a = (S - 12) / 62, G = [-.42, -.22, -.05, .12, .3, .46], R = [-.32, -.12, .2, .38], d = "M0 0H320V" + S, i = 0, j, x, y, dx;
-              function gx(k, yy) { return 160 + k * (yy - 12) * (1 + (yy - 12) / 100); }
-              for (x = 320; x >= 0; x -= 3, i++) {
-                y = S + (((i * 7) % 5) - 2) * (.45 + .9 * a) + (i % 4 ? 0 : 1.1);
-                for (j = 0; j < R.length; j++) { dx = Math.abs(x - gx(R[j], S)); if (dx < 5 + 3 * a) y -= (1.4 + 3.5 * a) * (1 - dx / (5 + 3 * a)); }
-                d += "L" + x + " " + Math.max(13, y).toFixed(1);
+            /* Damavand: skyline height every 4 units across the 320-wide mountain box */
+            var SKY = [94,89.7,86.6,84.5,83.3,82.8,82.3,81.7,80.9,79.5,77.9,76,74.1,72.2,70.4,68.6,66.8,65.2,63.3,61.2,59.1,56.5,54,51.2,48.4,46.1,43.6,41.4,38.9,36.7,34.3,31.6,28.9,26.1,23.1,19.6,15.9,13.4,13.9,12.8,12,14.7,17.2,19.4,21.2,22.8,24.2,25.4,27,28.8,31,33.5,36.6,39.4,42.3,45.5,48.5,51.2,54,56.2,58.2,60.5,62.5,64.5,66.4,68.2,70.3,72.3,74.3,76.1,77.9,79.8,81.4,83.2,84.9,86.6,88.6,90.2,92.2,94.2,96.2];
+            function skyY(x) { x = Math.max(0, Math.min(319.9, x)); var i = Math.floor(x / 4), t = x / 4 - i; return SKY[i] + (SKY[i + 1] - SKY[i]) * t; }
+            function qb(a, b, c, t) { return (1 - t) * (1 - t) * a + 2 * (1 - t) * t * b + t * t * c; }
+            function f1(v) { return v.toFixed(1); }
+            /* fixed noise in -.5..+.5, so the ragged edges are the same on every load */
+            function hn(v) { var s = Math.sin(v * 12.9898 + 78.233) * 43758.5453; return s - Math.floor(s) - .5; }
+            /* ravines: start, bend, end, width, darkness; few, irregular, mostly low, fanning out toward the base */
+            var RV = [[64,73,57,85,45,98,1.7,.2],[97,57,91,76,78,99,2.4,.24],[122,67,119,83,113,100,1.9,.18],[141,80,140,90,137,100,1.4,.15],[177,55,183,74,195,100,2.6,.28],[207,63,217,79,233,96,2.1,.24],[251,74,261,84,276,94,1.6,.2]];
+            /* winter: the ravines that still show through the snow */
+            var RVW = [1, 4, 5, 6];
+            /* lit ridge highlights on the left flank: start, bend, end, width, strength */
+            var RG = [[84,61,78,77,67,95,1.2,.2],[109,52,105,71,97,93,1.4,.17],[133,61,131,78,127,97,1,.13]];
+            /* a tapered, slightly jagged band along a quadratic curve; g shapes the width from top (0) to bottom (1) */
+            function band(r, w0, k, g) {
+              var L = [], R = [], i, t, x, y, tx, ty, l, w, n = 14;
+              for (i = 0; i <= n; i++) {
+                t = i / n; x = qb(r[0], r[2], r[4], t) + Math.sin(t * 5 + k) * .6; y = qb(r[1], r[3], r[5], t);
+                tx = 2 * (1 - t) * (r[2] - r[0]) + 2 * t * (r[4] - r[2]); ty = 2 * (1 - t) * (r[3] - r[1]) + 2 * t * (r[5] - r[3]); l = Math.hypot(tx, ty) || 1;
+                w = w0 * g(t);
+                var a = w * (1 + .45 * hn(k * 31 + i)), b = w * (1 + .45 * hn(k * 17 + i + 50));
+                L.push(f1(x + ty / l * a) + " " + f1(y - tx / l * a));
+                R.unshift(f1(x - ty / l * b) + " " + f1(y + tx / l * b));
               }
-              d += "Z";
-              for (j = 0; j < G.length; j++) {
-                var L = (5 + 18 * a) * (j % 2 ? .7 : 1), w = 1.6 + 1.8 * a, y0 = S - 2, ym = S + L * .5, yt = S + L;
-                var c0 = gx(G[j], y0), cm = gx(G[j], ym), ct = gx(G[j], yt);
-                d += "M" + (c0 + w).toFixed(1) + " " + y0 + "L" + (cm + w * .45).toFixed(1) + " " + ym.toFixed(1) + "L" + ct.toFixed(1) + " " + yt.toFixed(1) + "L" + (cm - w * .5).toFixed(1) + " " + (ym + 1.2).toFixed(1) + "L" + (c0 - w).toFixed(1) + " " + y0 + "Z";
+              return "M" + L.join("L") + "L" + R.join("L") + "Z";
+            }
+            function widen(t) { return .1 + .9 * Math.sin(Math.PI * .5 * Math.min(1, t * 1.3)); }
+            function spindle(t) { return .15 + .85 * Math.sin(Math.PI * t); }
+            (function () {
+              var h = "", hw = "", j, r;
+              for (j = 0; j < RV.length; j++) {
+                r = RV[j];
+                h += '<path style="fill:var(--x-rock, #4f5d6e)" fill-opacity="' + r[7] + '" d="' + band(r, r[6] / 2, j, widen) + '"/>';
+                if (RVW.indexOf(j) > -1) hw += '<path style="fill:var(--x-wi-shade, #6f86a8)" fill-opacity="' + (r[7] * .9).toFixed(2) + '" d="' + band(r, r[6] / 2.4, j, widen) + '"/>';
+              }
+              for (j = 0; j < RG.length; j++) { r = RG[j]; h += '<path fill="#fff" fill-opacity="' + r[7] + '" d="' + band(r, r[6] / 2, j + 9, spindle) + '"/>'; }
+              document.getElementById("x-peak-gullies").innerHTML = h;
+              document.getElementById("x-peak-gullies-wi").innerHTML = hw;
+            })();
+            /* rock ribs below the summit: start x, start y, lean, width, end at the traced (autumn) snow, lowest end, darkness.
+               The first is the main rib, running from the summit into the dark rock notch; all are clipped to the snow */
+            var RB = [[151,19,-.02,4.6,33,72,.92],[162.5,21,.2,2.6,36,50,.8],[140,27,-.32,2.2,41,44,.75],[175,25,.36,2,29,57,.72]];
+            function ribsH(K) {
+              var h = "", j, i, r, y1, n, t, y, x, w, L, R;
+              for (j = 0; j < RB.length; j++) {
+                r = RB[j]; y1 = Math.min(12 + (r[4] - 12) * K, r[5]);
+                if (y1 - r[1] < 4) continue;
+                n = Math.max(4, Math.round((y1 - r[1]) / 1.8)); L = []; R = [];
+                for (i = 0; i <= n; i++) {
+                  t = i / n; y = r[1] + (y1 - r[1]) * t;
+                  x = r[0] + r[2] * (y - r[1]) + Math.sin((y - r[1]) * .33 + j * 2) * .7;
+                  w = r[3] / 2 * (t < .2 ? .3 + .7 * t / .2 : 1 - .9 * Math.pow((t - .2) / .8, 1.3));
+                  L.push(f1(x - w * (1 + .5 * hn(j * 40 + i))) + " " + f1(y));
+                  R.unshift(f1(x + w * (1 + .5 * hn(j * 40 + i + 20))) + " " + f1(y + .4 * hn(j * 7 + i)));
+                }
+                h += '<path style="fill:var(--x-rock, #4f5d6e)" fill-opacity="' + r[6] + '" d="M' + L.join("L") + "L" + R.join("L") + 'Z"/>';
+              }
+              return h;
+            }
+            /* snow traced from a photo of the peak (921 wide, summit at 447,117), mapped with the silhouette's own scale.
+               Each season stretches it down from the summit: y' = 117 + (y - 117) * k */
+            var PS = 320 / 921;
+            function px(x) { return 160 + (x - 447) * PS; }
+            function py(y, k) { return 12 + (y - 117) * k * PS; }
+            /* the main snow's lower edge, left tip to right end; the traced upper edge runs along the skyline, so it is filled to the sky */
+            var SNOW = [203,241,211,241,222,233,231,237,237,231,240,238,251,239,245,234,259,226,261,230,282,223,283,227,275,237,280,231,290,230,288,217,291,223,296,224,299,233,303,222,298,214,317,209,311,223,317,220,325,213,328,202,336,211,331,215,330,224,321,230,321,243,335,234,326,230,357,217,361,218,356,225,373,214,372,203,378,209,385,207,400,188,421,174,433,184,436,196,439,191,447,194,448,198,463,195,456,198,464,211,454,240,458,245,469,235,466,228,472,227,471,232,480,224,477,219,482,217,479,210,484,206,482,191,490,193,488,188,491,185,499,186,495,179,497,171,488,164,496,163,500,168,535,178,518,155,541,158];
+            var PATCH = [[510,191,492,189,498,201,480,236,484,238,489,233,485,230,487,225,495,227,496,212,515,197],[365,201,365,216,360,213,340,218,359,201],[520,211,527,220,539,222,528,217,527,211]];
+            function pts(a, k) { var p = [], i; for (i = 0; i < a.length; i += 2) p.push([px(a[i]), py(a[i + 1], k)]); return p; }
+            /* every piece wound the same way, so overlapping pieces add up instead of cutting holes */
+            function ser(p) {
+              var A = 0, i, s = "";
+              for (i = 0; i < p.length; i++) A += p[i][0] * p[(i + 1) % p.length][1] - p[(i + 1) % p.length][0] * p[i][1];
+              if (A < 0) p = p.slice().reverse();
+              for (i = 0; i < p.length; i++) s += (i ? "L" : "M") + f1(p[i][0]) + " " + f1(p[i][1]);
+              return s + "Z";
+            }
+            /* snow by season, P = [k, right end of the skyline strip in photo x] */
+            function snowD(P) {
+              var k = P[0], wi = k >= 1.8, p = pts(SNOW, k), x0 = p[0][0], y0 = p[0][1], xr = p[p.length - 1][0], xl, d, j;
+              /* the left tip runs out to the skyline (in winter, into the snowy base) instead of ending in a straight cut */
+              xl = wi ? x0 - 6 : x0 - Math.max(0, y0 - skyY(x0)) * 1.6;
+              p.unshift([xl, wi ? baseY(xl, 0) - 1 : skyY(xl) - .5]);
+              p.push([xr, -2], [xl, -2]);
+              d = ser(p);
+              if (k > .8 && !wi) for (j = 0; j < PATCH.length; j++) d += ser(pts(PATCH[j], k));
+              /* winter: near-full cover down to an irregular, lobed base */
+              if (wi) d += baseD(78, 0);
+              return d;
+            }
+            function baseY(x, ph, B) { return (B || 78) + 3.2 * Math.sin(x * .071 + .6 + ph) + 2.1 * Math.sin(x * .163 + 2.1 + ph) + 1.2 * Math.sin(x * .37 + .4) + .5 * hn(x + ph); }
+            function baseD(B, ph) {
+              var p = [[0, -2], [320, -2]], x;
+              for (x = 320; x >= 0; x -= 2) p.push([x, baseY(x, ph, B)]);
+              return ser(p);
+            }
+            /* shaded snow along the right skyline from photo x 518, thinning and breaking into pieces toward its end */
+            function stripD(P) {
+              var k = P[0], a0 = px(510), L = px(P[1]) - a0, tf = Math.min(1.2, .6 + .4 * k), PC = [[0, .55], [.6, .74], [.79, .88], [.92, 1]], d = "", j, i, n, u, x, th, top, bot;
+              for (j = 0; j < PC.length; j++) {
+                n = Math.max(3, Math.round((PC[j][1] - PC[j][0]) * L / 1.4)); top = []; bot = [];
+                for (i = 0; i <= n; i++) {
+                  u = PC[j][0] + (PC[j][1] - PC[j][0]) * i / n; x = a0 + L * u;
+                  /* 10 to 18 photo px thick, irregular below, thinning toward the end and tapering at each break */
+                  th = PS * tf * (14 + 3 * Math.sin(x * .31 + 1) + 2.4 * Math.sin(x * .83) + 1 * hn(x * 3.1)) * (1 - .72 * u);
+                  th *= Math.min(1, (i / n) * (PC[j][1] - PC[j][0]) * L / 3 + .15);
+                  th *= Math.min(1, ((n - i) / n) * (PC[j][1] - PC[j][0]) * L / 3 + .15);
+                  top.push(f1(x) + " " + f1(skyY(x) - 1.5));
+                  bot.unshift(f1(x) + " " + f1(skyY(x) + Math.max(.4, th)));
+                }
+                d += "M" + top.join("L") + "L" + bot.join("L") + "Z";
               }
               return d;
             }
+            /* meadow, meadow 2, crown, crown 2, blade, snow, mountain's lower slopes, foothill, bare rock lit and shadow */
             var LAND = {
-              spring: ["#7cc46a", "#9bd486", "#93d27c", "#6aaf5a", "#4f9a45", 46],
-              summer: ["#9fb54a", "#b9c76a", "#3f8f3e", "#2e7231", "#7e9a3a", 22],
-              autumn: ["#c39a4c", "#d4b06a", "#e27a2c", "#bf452b", "#9c7a36", 34],
-              winter: ["#e8eff7", "#d5e1ee", "#93d27c", "#6aaf5a", "#4f9a45", 74]
+              spring: ["#7cc46a", "#9bd486", "#93d27c", "#6aaf5a", "#4f9a45", [1.35, 740], "#5f8446", "#3f6b3a", ["#71825a", "#4b5a3d"]],
+              summer: ["#9fb54a", "#b9c76a", "#3f8f3e", "#2e7231", "#7e9a3a", [.55, 610], "#6e7246", "#4d6236", ["#7b7b5b", "#54573f"]],
+              autumn: ["#c39a4c", "#d4b06a", "#e27a2c", "#bf452b", "#9c7a36", [1, 700], "#736649", "#6b5a34", ["#7d7461", "#5b5546"]],
+              winter: ["#e8eff7", "#d5e1ee", "#93d27c", "#6aaf5a", "#4f9a45", [2, 921], "#7f8a98", "#cdd7e2", ["#8c929b", "#5f6775"]]
             }, landSs = "";
             function update() {
               var now = new Date(), m = 720, pm = 0;
@@ -1371,16 +1488,23 @@
               s.setProperty("--x-sky-b", css(bot));
               /* countryside: mountains take the sky's tint, the land darkens toward night blue */
               var LD = LAND[ss], nt = 1 - day, NB = [12, 18, 38];
-              if (landSs !== ss) { landSs = ss; sc.setAttribute("data-ss", ss); document.getElementById("x-scene-snowcap").setAttribute("d", snowD(LD[5])); }
+              if (landSs !== ss) { landSs = ss; sc.setAttribute("data-ss", ss); document.getElementById("x-scene-snowcap").setAttribute("d", snowD(LD[5])); document.getElementById("x-snow-clip-d").setAttribute("d", snowD(LD[5])); document.getElementById("x-scene-snowsoft").setAttribute("d", LD[5][0] >= 1.8 ? baseD(83, 1.3) : ""); document.getElementById("x-scene-snowstrip").setAttribute("d", stripD(LD[5])); document.getElementById("x-peak-ribs").innerHTML = ribsH(LD[5][0]); }
               function land(h) { return css(mix(mix(rgb(h), mid, .12), NB, nt * .74)); }
               s.setProperty("--x-alborz", css(mix(mid, black, .16)));
               /* Damavand: the lit flank picks up the low sky (warm at dawn and dusk, blue at night), the shadow flank cools */
-              var pk = mix(mid, black, .3), snl = mix(mix([255, 253, 250], bot, .26), mid, nt * .45);
+              /* bare rock takes the season's colour, lit left and shadowed right, with a touch of the sky and darkening at night */
+              var rkL = mix(mix(rgb(LD[8][0]), bot, .1), NB, nt * .62), rkS = mix(mix(mix(rgb(LD[8][1]), [40, 60, 110], .08), mid, .06), NB, nt * .68);
+              var pk = mix(rkL, rkS, .5), snl = mix(mix([255, 255, 255], bot, .07), mid, nt * .45);
               s.setProperty("--x-peak", css(pk));
-              s.setProperty("--x-peak-lit", css(mix(mix(pk, bot, .34), [255, 255, 255], .06 * day)));
-              s.setProperty("--x-peak-sh", css(mix(mix(pk, black, .24), [40, 60, 110], .12)));
+              s.setProperty("--x-peak-lit", css(rkL));
+              s.setProperty("--x-peak-sh", css(rkS));
               s.setProperty("--x-snow-lit", css(snl));
-              s.setProperty("--x-snow-sh", css(mix(mix(snl, [118, 140, 182], .3), black, nt * .18)));
+              s.setProperty("--x-snow-blue", css(mix(mix([223, 230, 240], bot, .07), mid, nt * .45)));
+              s.setProperty("--x-snow-sh", css(mix(mix(snl, [150, 172, 212], .3), black, nt * .18)));
+              s.setProperty("--x-rock", css(mix(mix(rkS, black, .45), [40, 50, 72], .08)));
+              s.setProperty("--x-wi-shade", css(mix([100, 124, 166], NB, nt * .5)));
+              s.setProperty("--x-slope", css(mix(mix(rgb(LD[6]), mid, .3), NB, nt * .6)));
+              s.setProperty("--x-foot", css(mix(mix(rgb(LD[7]), mid, .18), NB, nt * .7)));
               s.setProperty("--x-meadow", land(LD[0]));
               s.setProperty("--x-meadow2", land(LD[1]));
               /* tree: highlight takes the sky's light (warm at sunset, cool blue at night), shadow sinks toward dark */
@@ -1402,7 +1526,7 @@
               s.setProperty("--x-night", clamp((.22 - L) / .1).toFixed(2));
               s.setProperty("--x-stars", clamp((.1 - L) / .08).toFixed(2));
               s.setProperty("--x-clouds", (day * .9).toFixed(2));
-              s.setProperty("--x-snowcap", (.55 + .35 * day).toFixed(2));
+              s.setProperty("--x-snowcap", (.8 + .2 * day).toFixed(2));
               s.setProperty("--x-bird", day > .5 ? "#2f3b4c" : "rgba(225,230,245,.7)");
               s.setProperty("--x-rain", bright ? "rgba(55,75,105,.55)" : "rgba(220,230,245,.6)");
               s.setProperty("--x-sc-ink", bright ? "#14213d" : "#fff");
@@ -1632,7 +1756,7 @@
     <script type="application/json" id="deadlines-fallback">
 {"updated":"2026-12-02","note":"موعد پایه قانونی است؛ تمدیدها با اطلاعیه سازمان امور مالیاتی و تأمین اجتماعی اعلام می‌شوند.","source":"https://www.maliano.ir/tax-calendar/1405","items":[{"title":"مالیات حقوق آبان","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آبان","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق آذر","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آذر","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده پاییز ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق دی","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه دی","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق بهمن","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه بهمن","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده زمستان ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق اسفند","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه اسفند","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"اظهارنامه عملکرد ۱۴۰۵ صاحبان مشاغل","kind":"اظهارنامه و پرداخت","who":"صاحبان مشاغل","date":"2027-06-21","date_fa":"۳۱ خرداد ۱۴۰۶","basis":"ماده ۱۰۰ ق.م.م"},{"title":"اظهارنامه عملکرد اشخاص حقوقی (سال مالی منتهی به اسفند ۱۴۰۵)","kind":"اظهارنامه و پرداخت","who":"اشخاص حقوقی","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۱۱۰ ق.م.م"},{"title":"اظهارنامه درآمد اجاره املاک ۱۴۰۵","kind":"اظهارنامه","who":"موجران","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۸۰ ق.م.م"}]}
     </script>
-    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-04T17:08:18.077208Z", "window_hours": 120, "count": 2093, "feed_errors": [], "items": [{"id": "58e4f0facf567823", "title": "‘What a Long Time Coming’: Lennon Stella Reveals 2027 Headlining Tour Dates", "url": "https://www.rollingstone.com/music/music-news/lennon-stella-2027-tour-dates-1235670030", "source": "Rolling Stone Music", "published_at": "2026-12-04T17:08:18Z", "summary": "The singer-songwriter released her new album, Sleeping Lion , last fall", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "url", "title_fa": "\"What a Long Timeing\": لنون استلا تاریخ های تور 2027 را فاش می کند", "summary_fa": "این خواننده و ترانه سرا آلبوم جدید خود را با نام Sleeping Lion در پاییز گذشته منتشر کرد"}, {"id": "88473fe506aedc81", "title": "‘Legend of Zelda’ Star Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In the Olympic Village’", "url": "https://variety.com/2026/film/news/legend-of-zelda-bo-bragason-apple-in-the-olympic-village-1236965757", "source": "Variety", "published_at": "2026-12-04T17:00:00Z", "summary": "Bo Bragason is set for a lead role in the film “In the Olympic Village” that is currently in the works at Apple. It was previously reported that Nick Robinson would also star in the rom-com, which will be directed by Marc Webb. Michael H. Weber and Scott Neustadter are writing from a script by […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Bo-Bragason-headshot-hi-res-e1796398911205.jpeg", "status": "needs_review", "cat_by": "url", "title_fa": "ستاره «افسانه زلدا» بو براگاسون به نیک رابینسون در اپل رام کام «در دهکده المپیک» پیوست.", "summary_fa": "بو براگاسون قرار است نقش اصلی فیلم «در دهکده المپیک» را بازی کند که در حال حاضر در اپل در دست ساخت است. قبلاً گزارش شده بود که نیک رابینسون نیز در رام کام که توسط مارک وب کارگردانی خواهد شد، بازی خواهد کرد. مایکل اچ وبر و اسکات نوستادتر در حال نوشتن بر اساس فیلمنامه ای از […]"}, {"id": "ebd9e3e486ab2c37", "title": "‘Child of the Rouge’ Acquired by Mubi Ahead of Bill Nighy-Hosted London Screening With Director Taz F. Stark", "url": "https://variety.com/2026/biz/news/child-of-the-rouge-taz-f-stark-directorial-debut-1236963496", "source": "Variety", "published_at": "2026-12-04T17:00:00Z", "summary": "Taz F. Stark wrote a film, assembled an entire cast and crew and made it to his first day on set as a director. A little weary and filled with first-day jitters, he turned to his script supervisor and asked, “Now what?” That’s when the script supervisor responded: “Say, action!” This was just the start […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/IMG_7019.png", "status": "needs_review", "cat_by": "src", "title_fa": "«فرزند سرخابی» توسط موبی پیش از نمایش در لندن به میزبانی بیل نای با کارگردانی تاز اف استارک خریداری شد.", "summary_fa": "تاز اف استارک یک فیلم نوشت، کل بازیگران و گروه را گرد هم آورد و به اولین روز خود در صحنه فیلمبرداری به عنوان کارگردان رسید. کمی خسته و پر از ناراحتی های روز اول، به ناظر فیلمنامه خود برگشت و پرسید: \"حالا چی؟\" این زمانی بود که ناظر فیلمنامه پاسخ داد: \"بگو، عمل کن!\" این تازه شروع بود […]"}, {"id": "5418d15eba0c563a", "title": "Katseye Reflects on Their ‘Wild’ Ride, From Being in the Public Eye to Protecting Their Peace", "url": "https://variety.com/2026/music/news/katseye-reflects-wild-ride-public-eye-protecting-peace-1236958342", "source": "Variety", "published_at": "2026-12-04T17:00:00Z", "summary": "Katseye member Lara Raj has several theories on why the pop group has vaulted to global acclaim over the past few years. But she zeroes in on one main reason: “It’s just such a celebration of all of our different cultures,” says Raj, speaking on a break from their international “Wildworld” arena tour. “You’re seeing […]", "category": "موسیقی", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/Katseye-Hitmakers.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "Katseye در مورد سواری \"وحشی\" خود، از حضور در انظار عمومی تا محافظت از صلح آنها فکر می کند", "summary_fa": "لارا راج، عضو Katseye، چندین نظریه در مورد اینکه چرا این گروه پاپ طی چند سال گذشته مورد تحسین جهانی قرار گرفته است، دارد. اما او به یک دلیل اصلی اشاره می‌کند: راج که در یک وقفه از تور بین‌المللی «Wildworld» در عرصه بین‌المللی صحبت می‌کند، می‌گوید: «این جشنی است برای همه فرهنگ‌های مختلف ما. «شما در حال مشاهده […]"}, {"id": "044fdcafe6e9f460", "title": "The 10 Biggest Music Law Stories of 2026", "url": "https://www.billboard.com/lists/biggest-music-law-stories-2026-ai-bad-bunny-live-nation-bts", "source": "Billboard", "published_at": "2026-12-04T17:00:00Z", "summary": "From the AI wars to the Live Nation trial, this year’s biggest legal stories offered a window into the most pressing issues for today’s music business.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "10 بزرگترین داستان حقوقی موسیقی 2026", "summary_fa": "از جنگ‌های هوش مصنوعی تا محاکمه Live Nation، بزرگترین داستان‌های حقوقی امسال دریچه‌ای به مبرم‌ترین مسائل برای تجارت موسیقی امروزی ارائه کردند."}, {"id": "92c183be807fabb5", "title": "Viva La Lisa! Inside Lisa’s Custom Everything Styling for her 12 Day Vegas Residency", "url": "https://www.vogue.com/article/styling-the-tour-lisa", "source": "Vogue", "published_at": "2026-12-04T17:00:00Z", "summary": "Lisa gives us an inside look at her styling for her Las Vegas residency.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": "https://assets.vogue.com/photos/6b119464f5a7f355b11087e1/master/pass/vogue-styling-the-tour-lisa-blackpink.jpeg", "status": "needs_review", "cat_by": "src", "title_fa": "زنده باد لا لیزا! Inside Lisa’s Custom Everything Styling برای اقامت ۱۲ روزه او در وگاس", "summary_fa": "لیزا نگاهی درونی به استایل خود برای اقامتش در لاس وگاس به ما می دهد."}, {"id": "52d3d85e7c7b1839", "title": "Q3 2026 Earnings: Denim Fit Updates and Marketing Campaigns Drive Growth", "url": "https://wwd.com/sourcing-journal/sj-denim/american-eagle-womens-denim-calvin-klein-q3-earnings-1239479559", "source": "WWD", "published_at": "2026-12-04T17:00:00Z", "summary": "Denim takeaways from recent earnings calls.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "درآمد سه ماهه سوم 2026: به‌روزرسانی‌های جین فیت و کمپین‌های بازاریابی باعث رشد می‌شوند", "summary_fa": "برداشت های جین از تماس های اخیر درآمد."}, {"id": "820412a8ac0e8ef9", "title": "Critics Choice Awards 2027 Nominations: (Updating Live)", "url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818", "source": "Variety", "published_at": "2026-12-04T16:55:24Z", "summary": "The critics are weighing in. Nominations for the 32nd annual Critics Choice Awards will be announced today at noon ET/9 a.m. PT. The presentation will stream live on E!, USA Network, CriticsChoice.com, E! Online and the social channels of the Critics Choice Association and E! With 10 best picture slots and six nominees in most […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/04/Critics-Choice-1.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "نامزدهای جوایز انتخاب منتقدان 2027: (به روز رسانی زنده)", "summary_fa": "منتقدان در حال بررسی هستند. نامزدهای سی و دومین دوره جوایز سالانه منتخب منتقدان امروز در ظهر ET/9 صبح PT اعلام خواهند شد. ارائه به صورت زنده در E!، USA Network، CriticsChoice.com، E! آنلاین و کانال های اجتماعی انجمن انتخاب منتقدان و ای! با 10 اسلات بهترین عکس و شش نامزد در اکثر […]"}, {"id": "8a2b5dc7fc5e3c7a", "title": "کاری کردند به پرسپولیس ببازیم!/ فقط جلوی استقلال حقمان باخت بود", "url": "https://www.khabarvarzeshi.com/news/565578/%DA%A9%D8%A7%D8%B1%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF-%D8%A8%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A8%D8%A7%D8%B2%DB%8C%D9%85-%D9%81%D9%82%D8%B7-%D8%AC%D9%84%D9%88%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AD%D9%82%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA-%D8%A8%D9%88%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-04T16:55:01Z", "summary": "احسان حاج‌صفی، کاپیتان سپاهان بعد از شکست برابر پرسپولیس به شدت از داوری انتقاد کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457084.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "کاری کردند به پرسپولیس ببازیم!/ فقط جلوی استقلال حقمان باخت بود", "summary_fa": "احسان حاج‌صفی، کاپیتان سپاهان بعد از شکست برابر پرسپولیس به شدت از داوری انتقاد کرد."}, {"id": "7e031dfe934d146d", "title": "اجرای طرح های آبرسانی و پیگیری حقابه حبله‌رود/ سیلوی ۱۰۰ هزار تنی گرمسار آماده بهره برداری", "url": "https://www.isna.ir/news/1405091309120/%D8%B7%D8%B1%D8%AD-%D8%A2%D8%A8%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%DA%AF%D8%B1%D9%85%D8%B3%D8%A7%D8%B1-%D9%88-%D8%A2%D8%B1%D8%A7%D8%AF%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%A7%D8%AC%D8%B1%D8%A7-%D8%B4%D8%AF-%D8%B3%DB%8C%D9%84%D9%88%DB%8C-%DB%B1%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1", "source": "ایسنا سیاسی", "published_at": "2026-12-04T16:54:46Z", "summary": "نماینده مردم گرمسار و آرادان در مجلس شورای اسلامی از آغاز ساخت لوله‌های طرح آبرسانی گرمسار و آرادان، پیگیری تأمین ۲۰۰ میلیارد تومان اعتبار جدید، تداوم مطالبه حقابه حبله‌رود، تکمیل سیلوی ۱۰۰ هزار تنی و پیشرفت طرح‌های راه‌سازی منطقه خبر داد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/10/24/4/64026461.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "اجرای طرح های آبرسانی و پیگیری حقابه حبله‌رود/ سیلوی ۱۰۰ هزار تنی گرمسار آماده بهره برداری", "summary_fa": "نماینده مردم گرمسار و آرادان در مجلس شورای اسلامی از آغاز ساخت لوله‌های طرح آبرسانی گرمسار و آرادان، پیگیری تأمین ۲۰۰ میلیارد تومان اعتبار جدید، تداوم مطالبه حقابه حبله‌رود، تکمیل سیلوی ۱۰۰ هزار تنی و پیشرفت طرح‌های راه‌سازی منطقه خبر داد."}, {"id": "2bcb4f2834a37153", "title": "پایان اجلاس اکو در تهران با تصویب بیانیه تهران/نقشه راه جدید همکاری اقتصادی ۱۰ کشور منطقه", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312531-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A7%D8%AC%D9%84%D8%A7%D8%B3-%D8%A7%DA%A9%D9%88-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%86%D9%82%D8%B4%D9%87-%D8%B1%D8%A7%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87", "source": "دنیای اقتصاد", "published_at": "2026-12-04T16:53:55Z", "summary": "رئیس جمهور بیانیه پایانی نشست سران اکو در تهران را قرائت کرد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "پایان اجلاس اکو در تهران با تصویب بیانیه تهران/نقشه راه جدید همکاری اقتصادی ۱۰ کشور منطقه", "summary_fa": "رئیس جمهور بیانیه پایانی نشست سران اکو در تهران را قرائت کرد."}, {"id": "ff8fec88636ee0d5", "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria", "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T16:52:39Z", "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg", "status": "needs_review", "title_fa": "از آدیداس تا سازمان ملل: چرا هنر موزاییک به اختلاف بین مراکش و الجزایر دامن می زند؟", "summary_fa": "با وجود مخالفت شدید مراکش، آژانس فرهنگی سازمان ملل، کاشی زلیج را به عنوان بخشی از میراث الجزایر به رسمیت می شناسد.", "cat_by": "src"}, {"id": "46c16ac33ebafefa", "title": "دقیقی: سهم من از پیروزی نساجی کم‌ترین بود/ بازیکنانم فوق‌العاده تلاش کردند", "url": "https://www.isna.ir/news/1405091309116/%D8%AF%D9%82%DB%8C%D9%82%DB%8C-%D8%B3%D9%87%D9%85-%D9%85%D9%86-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%DA%A9%D9%85-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86%D9%85-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%87", "source": "ایسنا ورزشی", "published_at": "2026-12-04T16:51:16Z", "summary": "سرمربی نساجی مازندران پس از پیروزی برابر چادرملو اردکان، گفت: موفقیت در لیگ برتر نیازمند نگاه بلندمدت است و نباید نتیجه یک مسابقه بر روند کاری تیم تأثیر بگذارد.", "category": "سایر ورزش‌ها", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/10/30/4/64034107.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "دقیقی: سهم من از پیروزی نساجی کم‌ترین بود/ بازیکنانم فوق‌العاده تلاش کردند", "summary_fa": "سرمربی نساجی مازندران پس از پیروزی برابر چادرملو اردکان، گفت: موفقیت در لیگ برتر نیازمند نگاه بلندمدت است و نباید نتیجه یک مسابقه بر روند کاری تیم تأثیر بگذارد."}, {"id": "f6d557f2d5703b44", "title": "GB News loses legal challenge over £100,000 Ofcom fine", "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss", "source": "BBC Entertainment", "published_at": "2026-12-04T16:48:06Z", "summary": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f2/live/8393d750-effb-11f1-9413-21c989950c18.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "GB News چالش قانونی بیش از 100000 پوند جریمه Ofcom را از دست می دهد", "summary_fa": "یک قاضی تلاش خود را برای این استدلال رد می کند که با نمایشی که فقط ریشی سوناک دارد، کد پخش را نقض نکرده است."}, {"id": "f59cca3519025a0b", "title": "اجلاس اکو زمینه‌ساز انعقاد قراردادهای اقتصادی شد", "url": "https://www.mehrnews.com/news/7032303/%D8%A7%D8%AC%D9%84%D8%A7%D8%B3-%D8%A7%DA%A9%D9%88-%D8%B2%D9%85%DB%8C%D9%86%D9%87-%D8%B3%D8%A7%D8%B2-%D8%A7%D9%86%D8%B9%D9%82%D8%A7%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%B4%D8%AF", "source": "مهر سیاسی", "published_at": "2026-12-04T16:47:35Z", "summary": "دبیر هجدهمین اجلاس سران اکو گفت در اجلاس تهران قراردادی امضا نشد، اما زمینه انعقاد قراردادهای اقتصادی فراهم شد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2020/11/24/4/3610062.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "اجلاس اکو زمینه‌ساز انعقاد قراردادهای اقتصادی شد", "summary_fa": "دبیر هجدهمین اجلاس سران اکو گفت در اجلاس تهران قراردادی امضا نشد، اما زمینه انعقاد قراردادهای اقتصادی فراهم شد."}, {"id": "5d5b3f634b3fc156", "title": "ویدیو| از اول فصل گفتم شیطنت‌هایی وجود دارد/ هواداران پرسپولیس حق دارند ولی یک چیزی را بدانند...", "url": "https://www.khabarvarzeshi.com/news/565577/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%A7%D8%B2-%D8%A7%D9%88%D9%84-%D9%81%D8%B5%D9%84-%DA%AF%D9%81%D8%AA%D9%85-%D8%B4%DB%8C%D8%B7%D9%86%D8%AA-%D9%87%D8%A7%DB%8C%DB%8C-%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3", "source": "خبرورزشی", "published_at": "2026-12-04T16:47:14Z", "summary": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر سپاهان از هواداران درخواست کرد تا صبر بیشتری داشته باشند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457029.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| از اول فصل گفتم شیطنت‌هایی وجود دارد/ هواداران پرسپولیس حق دارند ولی یک چیزی را بدانند...", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر سپاهان از هواداران درخواست کرد تا صبر بیشتری داشته باشند."}, {"id": "0f274f89d5ee0d07", "title": "فیلم| با محسن هاشمی؛ از زمان بازنگری در سیاست هسته‌ای تا راهکار خروج از وضعیت «نه جنگ و نه صلح»", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312525-%D9%81%DB%8C%D9%84%D9%85-%D8%A8%D8%A7-%D9%85%D8%AD%D8%B3%D9%86-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D8%A7%D8%B2-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%87%D8%B3%D8%AA%D9%87-%D8%A7%DB%8C-%D8%AA%D8%A7-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%86%D9%87-%D8%AC%D9%86%DA%AF-%D9%86%D9%87-%D8%B5%D9%84%D8%AD", "source": "دنیای اقتصاد", "published_at": "2026-12-04T16:46:07Z", "summary": "محسن هاشمی رفسنجانی در گفت‌وگوی خود با اقتصادنیوز تاکید کرد: باید روی سیاست های کلان انرژی هسته ای، محور مقاومت و رابطه با غربی ها مخصوصا رابطه با آمریکا بازنگری کنیم. آینده کشور راهی جز این ندارد.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "فیلم| با محسن هاشمی؛ از زمان بازنگری در سیاست هسته‌ای تا راهکار خروج از وضعیت «نه جنگ و نه صلح»", "summary_fa": "محسن هاشمی رفسنجانی در گفت‌وگوی خود با اقتصادنیوز تاکید کرد: باید روی سیاست های کلان انرژی هسته ای، محور مقاومت و رابطه با غربی ها مخصوصا رابطه با آمریکا بازنگری کنیم. آینده کشور راهی جز این ندارد."}, {"id": "6c2ff607cad80345", "title": "تیکدری: هم قسم شده‌ بودیم سپاهان را ببریم", "url": "https://www.isna.ir/news/1405091309114/%D8%AA%DB%8C%DA%A9%D8%AF%D8%B1%DB%8C-%D9%87%D9%85-%D9%82%D8%B3%D9%85-%D8%B4%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%DB%8C%D9%85-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D8%A8%D8%B1%DB%8C%D9%85", "source": "ایسنا ورزشی", "published_at": "2026-12-04T16:45:02Z", "summary": "مدافع تیم فوتبال پرسپولیس می‌گوید این تیم هم قسم شده بود برابر سپاهان به برتری برسد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": null, "status": "needs_review", "cat_by": "kw", "title_fa": "تیکدری: هم قسم شده‌ بودیم سپاهان را ببریم", "summary_fa": "مدافع تیم فوتبال پرسپولیس می‌گوید این تیم هم قسم شده بود برابر سپاهان به برتری برسد."}, {"id": "b9de5bf1e059f928", "title": "ویدیو| تارتار: انتقادها برای بازیکنان پرسپولیس به انگیزه تبدیل شد", "url": "https://www.khabarvarzeshi.com/news/565576/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84", "source": "خبرورزشی", "published_at": "2026-12-04T16:44:00Z", "summary": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر سپاهان از نقش پررنگ هواداران گفت.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457029.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| تارتار: انتقادها برای بازیکنان پرسپولیس به انگیزه تبدیل شد", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر سپاهان از نقش پررنگ هواداران گفت."}, {"id": "73342b3a1299bd33", "title": "پیشنهاد تازه پاکستان به ایران و آمریکا / مذاکرات در اسلام‌آباد برگزار می‌شود؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312524-%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D8%AA%D8%A7%D8%B2%D9%87-%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T16:43:03Z", "summary": "دفتر نخست‌وزیری پاکستان اعلام کرد که این کشور آماده میزبانی مذاکرات بین ایران و آمریکا است و از طرفین می‌خواهد به اسلام‌آباد سفر کنند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "پیشنهاد تازه پاکستان به ایران و آمریکا / مذاکرات در اسلام‌آباد برگزار می‌شود؟", "summary_fa": "دفتر نخست‌وزیری پاکستان اعلام کرد که این کشور آماده میزبانی مذاکرات بین ایران و آمریکا است و از طرفین می‌خواهد به اسلام‌آباد سفر کنند."}, {"id": "9a386e763dfdb7e8", "title": "۱۰ سال گذشت| صدرنشین عزیزم دقت کن", "url": "https://www.khabarvarzeshi.com/news/565443/%D8%AF%D9%87-%D8%B3%D8%A7%D9%84-%DA%AF%D8%B0%D8%B4%D8%AA-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%B9%D8%B2%DB%8C%D8%B2%D9%85-%D8%AF%D9%82%D8%AA-%DA%A9%D9%86", "source": "خبرورزشی", "published_at": "2026-12-04T16:43:00Z", "summary": "عکس جلد روزنامه خبرورزشی در تاریخ ۱۳ آذر سال ۱۳۹۵ را ملاحظه می‌کنید.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457080.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "۱۰ سال گذشت| صدرنشین عزیزم دقت کن", "summary_fa": "عکس جلد روزنامه خبرورزشی در تاریخ ۱۳ آذر سال ۱۳۹۵ را ملاحظه می‌کنید."}, {"id": "638fa12ac9418957", "title": "بیانیه تهران اهداف همکاری اقتصادی اکو تا ۲۰۳۵ را ترسیم کرد", "url": "https://www.mehrnews.com/news/7032298/%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%DA%A9%D9%88-%D8%AA%D8%A7-%DB%B2%DB%B0%DB%B3%DB%B5-%D8%B1%D8%A7-%D8%AA%D8%B1%D8%B3%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF", "source": "مهر سیاسی", "published_at": "2026-12-04T16:42:39Z", "summary": "دبیر اجرایی اجلاس سران اکو گفت بیانیه تهران اهداف همکاری اقتصادی اعضا تا سال ۲۰۳۵ را در حوزه‌هایی چون تجارت، ترانزیت و امنیت انرژی ترسیم کرده است.", "category": "اقتصاد، طلا و ارز", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2025/08/29/4/5657411.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "بیانیه تهران اهداف همکاری اقتصادی اکو تا ۲۰۳۵ را ترسیم کرد", "summary_fa": "دبیر اجرایی اجلاس سران اکو گفت بیانیه تهران اهداف همکاری اقتصادی اعضا تا سال ۲۰۳۵ را در حوزه‌هایی چون تجارت، ترانزیت و امنیت انرژی ترسیم کرده است."}, {"id": "f80532c1f07f2b55", "title": "چرا سپاهان مقابل پرسپولیس، استقلال و تراکتور باخت؟", "url": "https://www.isna.ir/news/1405091309112/%DA%86%D8%B1%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7%D8%AE%D8%AA", "source": "ایسنا ورزشی", "published_at": "2026-12-04T16:42:35Z", "summary": "احسان حاج‌صفی، کاپیتان تیم فوتبال سپاهان درباره این‌که به چه علت تیمش مقابل تیم‌های مدعی مانند استقلال، تراکتور و پرسپولیس موفق نیست و شکست می‌خورد، بیان کرد: مقابل تراکتور حق‌مان شکست نبود، در دیدار مقابل استقلال خوب نبودیم و باید می‌باختیم و امروز مقابل پرسپولیس نیز حق تیم ما شکست نبود و عملکرد خوبی داشتیم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2024/09/29/4/63190292.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "چرا سپاهان مقابل پرسپولیس، استقلال و تراکتور باخت؟", "summary_fa": "احسان حاج‌صفی، کاپیتان تیم فوتبال سپاهان درباره این‌که به چه علت تیمش مقابل تیم‌های مدعی مانند استقلال، تراکتور و پرسپولیس موفق نیست و شکست می‌خورد، بیان کرد: مقابل تراکتور حق‌مان شکست نبود، در دیدار مقابل استقلال خوب نبودیم و باید می‌باختیم و امروز مقابل پرسپولیس نیز حق تیم ما شکست نبود و عملکرد خوبی داشتیم."}, {"id": "309034043c89eae8", "title": "Velardi Returns With Men’s Collection Rooted in Modern Classics", "url": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345", "source": "WWD", "published_at": "2026-12-04T16:41:24Z", "summary": "The award-winning designer has been working for other brands since shuttering his label in 2013.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "Velardi با مجموعه مردانه که ریشه در کلاسیک مدرن دارد بازمی‌گردد", "summary_fa": "این طراح برنده جایزه از زمان بستن برچسب خود در سال 2013 برای برندهای دیگر کار کرده است."}, {"id": "4d0d74455f9ed37d", "title": "آپدیت جدید ویندوز ۱۱ باعث از کار افتادن برخی از کامپیوترها می‌شود", "url": "https://www.zoomit.ir/os/472423-windows-11-boot-freeze-driver", "source": "زومیت", "published_at": "2026-12-04T16:40:00Z", "summary": "مایکروسافت تأیید کرد به‌روزرسانی‌های جدید ویندوز ۱۱ به‌دلیل ناسازگاری با درایورهای قدیمی، برخی کامپیوترها را از کار می‌اندازند.", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/windows-11-new-features-laptop-6afd4cf92314debea39c0fc4?w=1920&q=75", "status": "needs_review", "cat_by": "src", "title_fa": "آپدیت جدید ویندوز ۱۱ باعث از کار افتادن برخی از کامپیوترها می‌شود", "summary_fa": "مایکروسافت تأیید کرد به‌روزرسانی‌های جدید ویندوز ۱۱ به‌دلیل ناسازگاری با درایورهای قدیمی، برخی کامپیوترها را از کار می‌اندازند."}, {"id": "a4dba213badab191", "title": "افشین قطبی: بازگشتم به ایران؟ بعد از ۳۰ سال به خاطر او برگشتم/ مردها معمولاً دوست دارند خودشان را مقابل بانوان نشان دهند/ ایرانی‌ها از ورق آهن هم چیزی می‌سازند", "url": "https://www.khabarvarzeshi.com/news/565574/%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA%D9%85-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%DB%B3%DB%B0-%D8%B3%D8%A7%D9%84-%D8%A8%D9%87-%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%88-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA%D9%85", "source": "خبرورزشی", "published_at": "2026-12-04T16:39:23Z", "summary": "افشین قطبی، سرمربی جدید ملوان در نشست خبری پیش از بازی با فولاد به صورت مفصل با خبرنگاران گفت و گو کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457083.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "افشین قطبی: بازگشتم به ایران؟ بعد از ۳۰ سال به خاطر او برگشتم/ مردها معمولاً دوست دارند خودشان را مقابل بانوان نشان دهند/ ایرانی‌ها از ورق آهن هم چیزی می‌سازند", "summary_fa": "افشین قطبی، سرمربی جدید ملوان در نشست خبری پیش از بازی با فولاد به صورت مفصل با خبرنگاران گفت و گو کرد."}, {"id": "45a1dd202f6a3d1b", "title": "عراقچی: تحریم‌ها و محاصره‌ها نتوانستند ایران را منزوی کنند/ تنگه هرمز می‌تواند به‌سرعت باز شود اگر...", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312522-%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D9%87%D8%A7-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D9%87%D8%A7-%D9%86%D8%AA%D9%88%D8%A7%D9%86%D8%B3%D8%AA%D9%86%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D9%85%D9%86%D8%B2%D9%88%DB%8C-%DA%A9%D9%86%D9%86%D8%AF-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D9%87-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A8%D8%A7%D8%B2-%D8%B4%D9%88%D8%AF-%D8%A7%DA%AF%D8%B1", "source": "دنیای اقتصاد", "published_at": "2026-12-04T16:38:56Z", "summary": "سیدعباس عراقچی گفت: ایران طرحی را روی میز گذاشته که در آن خواسته‌هایی لحاظ شده است. در صورت مورد توجه قرار گرفتن این خواسته‌ها، تنگه هرمز می‌تواند به‌سرعت باز شود و مذاکرات برای دستیابی به توافق نهایی آغاز شود.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "عراقچی: تحریم‌ها و محاصره‌ها نتوانستند ایران را منزوی کنند/ تنگه هرمز می‌تواند به‌سرعت باز شود اگر...", "summary_fa": "سیدعباس عراقچی گفت: ایران طرحی را روی میز گذاشته که در آن خواسته‌هایی لحاظ شده است. در صورت مورد توجه قرار گرفتن این خواسته‌ها، تنگه هرمز می‌تواند به‌سرعت باز شود و مذاکرات برای دستیابی به توافق نهایی آغاز شود."}, {"id": "f47c1eb46bcfb6df", "title": "Multiverse shrinks a leading robot AI model to run on an 8GB board - The Next Web", "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW94RW0yQmRqRjRoR2lObnMzNmZQRmVhZ2N1WnhkSVYxQVdBcnRvRHB3SEtMOU9Nd1dULWdybGc0WEpMYmVXUWJGdTNYVXA1SHZOM2RPcElPSkVfclVpYUpvYkxOMWxvUkFQczFrcW84aGg4djFtQUJQVlVmcmZvQ2JXd3pWTUJFZWc?oc=5", "source": "Google News — AI", "published_at": "2026-12-04T16:38:07Z", "summary": "Multiverse shrinks a leading robot AI model to run on an 8GB board The Next Web", "category": "هوش مصنوعی", "src_cat": "هوش مصنوعی", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "Multiverse یک مدل هوش مصنوعی ربات پیشرو را کوچک می کند تا روی برد 8 گیگابایتی اجرا شود - The Next Web", "summary_fa": "Multiverse یک مدل هوش مصنوعی ربات پیشرو را کوچک می کند تا روی یک برد 8 گیگابایتی The Next Web اجرا شود"}, {"id": "bcaa9bc06fe3ac2f", "title": "واکنش خدابنده‌لو به حواشی پنالتی مقابل سپاهان", "url": "https://www.isna.ir/news/1405091309109/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AE%D8%AF%D8%A7%D8%A8%D9%86%D8%AF%D9%87-%D9%84%D9%88-%D8%A8%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86", "source": "ایسنا ورزشی", "published_at": "2026-12-04T16:37:58Z", "summary": "محمد خدابنده‌لو، هافبک میانی تیم فوتبال پرسپولیس در واکنش به حواشی قبل از زدن پنالتی تیمش مقابل سپاهان، گفت: این مسائل طبیعی است و آن‌ها قصد داشتند تمرکز بیفوما را به هم بزنند که موفق هم شدند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2024/11/21/4/63255962.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "واکنش خدابنده‌لو به حواشی پنالتی مقابل سپاهان", "summary_fa": "محمد خدابنده‌لو، هافبک میانی تیم فوتبال پرسپولیس در واکنش به حواشی قبل از زدن پنالتی تیمش مقابل سپاهان، گفت: این مسائل طبیعی است و آن‌ها قصد داشتند تمرکز بیفوما را به هم بزنند که موفق هم شدند."}, {"id": "1514b95ea5709a96", "title": "Ventana Sur Prizes: ‘Portrait Huaco,’ ‘The Damned,’ ‘All These Days’ and ‘Diamond’ Win Big", "url": "https://variety.com/2026/film/global/ventana-sur-prizes-huaco-retrato-the-damned-diamond-1236965819", "source": "Variety", "published_at": "2026-12-04T16:35:30Z", "summary": "Always frontrunners, coming to market with buzzy titles, three fast emerging Latin American female talents – Peru’s Melina León, Colombia’s Estefanía Piñeres Duque and Bolivia’s Yashira Jordan – won big Friday at the 2026 edition of Ventana Sur, Latin America’s foremost market and meet. Among the most prized films this year, they were joined in […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Portrait-Huaco.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "جوایز ونتانا سور: «پرتره هوآکو»، «نفرین شده»، «همه این روزها» و «الماس» برنده بزرگی شدند.", "summary_fa": "همیشه پیشتازان، که با عناوین پرهیاهو به بازار می آیند، سه استعداد زن آمریکایی لاتین که به سرعت در حال ظهور هستند - ملینا لئون از پرو، استفانیا پینرس دوک از کلمبیا و یاشیرا جردن از بولیوی - برنده جمعه بزرگ در نسخه 2026 Ventana Sur، بازار برتر آمریکای لاتین و من شدند. در میان فیلم‌های پرفروش امسال، آنها در […]"}], "slim": true}</script>
+    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-04T18:08:17.400598Z", "window_hours": 120, "count": 2153, "feed_errors": [{"source": "دیجیاتو", "error": "The read operation timed out"}], "items": [{"id": "8fe548ccfe93b459", "title": "Ron Perlman Slams John Wayne Airport Renaming as ‘Cancel Culture’: ‘Grow a F—ing Pair’", "url": "https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779", "source": "Variety", "published_at": "2026-12-04T18:03:45Z", "summary": "Ron Perlman rides with The Duke. The “Sons of Anarchy” star went on “Piers Morgan Uncensored” and was asked about the recent decision to remove John Wayne’s name from the Orange County airport, which the county’s board of supervisors voted into effect on Dec. 1. The change was motivated by racially insensitive things Wayne said […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/P105528Z.jpg", "status": "needs_review", "title_fa": "ران پرلمن از تغییر نام فرودگاه جان وین به «لغو فرهنگ» انتقاد می‌کند: «جفت جفت رشد کن»", "summary_fa": "ران پرلمن با دوک سوار می شود. ستاره «پسران هرج و مرج» در «پیرز مورگان بدون سانسور» رفت و از او در مورد تصمیم اخیر برای حذف نام جان وین از فرودگاه اورنج کانتی، که هیئت ناظران این شهرستان در 1 دسامبر به اجرا گذاشتند، پرسیده شد.", "cat_by": "url"}, {"id": "923db579e16c163d", "title": "برگزیدگان بخش فضای باز و دیگرگونه‌های اجرایی جشنواره تئاتر کودک و نوجوان معرفی شدند", "url": "https://www.isna.ir/news/1405091309149/%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D8%AE%D8%B4-%D9%81%D8%B6%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2-%D9%88-%D8%AF%DB%8C%DA%AF%D8%B1%DA%AF%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9", "source": "ایسنا فرهنگ و هنر", "published_at": "2026-12-04T18:03:06Z", "summary": "برگزیدگان بخش فضای باز و دیگرگونه‌های اجرایی سی‌ویکمین جشنواره بین‌المللی تئاتر کودک و نوجوان همدان در رشته‌های آهنگسازی، طراحی لباس و فضا، بازیگری زن و مرد، کارگردانی و طرح و ایده معرفی شدند و جوایز خود را در قالب لوح تقدیر، جایزه نقدی، دیپلم افتخار و تندیس جشنواره دریافت کردند.", "category": "موسیقی", "src_cat": "مد و پوشاک", "cat_by": "src", "image_url": "https://cdn.isna.ir/d/2026/12/04/4/64081633.jpg", "status": "needs_review", "title_fa": "برگزیدگان بخش فضای باز و دیگرگونه‌های اجرایی جشنواره تئاتر کودک و نوجوان معرفی شدند", "summary_fa": "برگزیدگان بخش فضای باز و دیگرگونه‌های اجرایی سی‌ویکمین جشنواره بین‌المللی تئاتر کودک و نوجوان همدان در رشته‌های آهنگسازی، طراحی لباس و فضا، بازیگری زن و مرد، کارگردانی و طرح و ایده معرفی شدند و جوایز خود را در قالب لوح تقدیر، جایزه نقدی، دیپلم افتخار و تندیس جشنواره دریافت کردند."}, {"id": "28edbd41679f26a4", "title": "Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’", "url": "https://variety.com/2026/film/columns/harrison-ford-avengers-doomsday-better-red-than-dead-1236965489", "source": "Variety", "published_at": "2026-12-04T18:02:28Z", "summary": "Harrison Ford is just one of the many MCU veterans who may or may not be in “Avengers: Doomsday.” Speculation ramped up when Ford’s Marvel movie, “Captain America: Brave New World,” was among the 15 titles in marvel.com’s list of “curated selection of films and TV series” to “dive into” ahead of the theatrical release […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/2026-Paley-Honors-Fall-Gala-MCDCAAM-WD012-1000.jpg", "status": "needs_review", "title_fa": "هریسون فورد در مورد حضور در فیلم Avengers: Doomsday: Better Red Than Dead بازی می کند", "summary_fa": "هریسون فورد تنها یکی از بسیاری از کهنه سربازان MCU است که ممکن است در «انتقام جویان: روز قیامت» حضور داشته باشند یا نباشند. گمانه‌زنی‌ها زمانی افزایش یافت که فیلم مارول فورد، «کاپیتان آمریکا: دنیای جدید شجاع»، در میان 15 عنوان در فهرست «گزیده‌ای از فیلم‌ها و سریال‌های تلویزیونی» مارول دات کام قرار گرفت که باید پیش از اکران در سینما به آن‌ها بپردازند.", "cat_by": "url"}, {"id": "1504cb05d28afec0", "title": "پیش‌بینی بورس شنبه ۱۴ آذر ۱۴۰۵ / قدرت‌نمایی خریداران در آخرین روز هفته و امید به تداوم صعود بازار", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312567-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D9%82%D8%AF%D8%B1%D8%AA-%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A8%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1", "source": "دنیای اقتصاد", "published_at": "2026-12-04T18:01:05Z", "summary": "ورود بیش از ۶ هزار میلیارد تومان پول حقیقی و برتری خریداران، چشم‌انداز بورس در آغاز هفته را مثبت کرده است.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "پیش‌بینی بورس شنبه ۱۴ آذر ۱۴۰۵ / قدرت‌نمایی خریداران در آخرین روز هفته و امید به تداوم صعود بازار", "summary_fa": "ورود بیش از ۶ هزار میلیارد تومان پول حقیقی و برتری خریداران، چشم‌انداز بورس در آغاز هفته را مثبت کرده است.", "cat_by": "src"}, {"id": "ce6ab6d76c450af0", "title": "غفوری: به توانایی خودم اعتماد دارم/ سعی می‌کنم که تجربه خودم را به جوانان انتقال بدهم", "url": "https://www.isna.ir/news/1405091309148/%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%A8%D9%87-%D8%AA%D9%88%D8%A7%D9%86%D8%A7%DB%8C%DB%8C-%D8%AE%D9%88%D8%AF%D9%85-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D9%85-%D8%B3%D8%B9%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D9%85-%DA%A9%D9%87-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%AE%D9%88%D8%AF%D9%85", "source": "ایسنا ورزشی", "published_at": "2026-12-04T18:00:04Z", "summary": "وریا غفوری، سرمربی شمس آذر در نشست خبری پیش از بازی برابر ملوان گفت: زمان کافی را برای تغییر تیم نداشتم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/27/4/64071512.jpg", "status": "needs_review", "title_fa": "غفوری: به توانایی خودم اعتماد دارم/ سعی می‌کنم که تجربه خودم را به جوانان انتقال بدهم", "summary_fa": "وریا غفوری، سرمربی شمس آذر در نشست خبری پیش از بازی برابر ملوان گفت: زمان کافی را برای تغییر تیم نداشتم.", "cat_by": "src"}, {"id": "b4b0df50c53c4c44", "title": "وریا غفوری: تسلیت برای جان باختگان کشتی تجاری مروارید/ ریسک بزرگی کردم", "url": "https://www.khabarvarzeshi.com/news/565585/%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%DA%AF%D8%A7%D9%86-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%B1%DB%8C%D8%B3%DA%A9-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C", "source": "خبرورزشی", "published_at": "2026-12-04T18:00:00Z", "summary": "سرمربی شمس آذر قزوین می‌گوید برای پیدا کردن شناخت کافی از تیمش نیاز به زمان دارد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/11/27/4/455943.jpg", "status": "needs_review", "title_fa": "وریا غفوری: تسلیت برای جان باختگان کشتی تجاری مروارید/ ریسک بزرگی کردم", "summary_fa": "سرمربی شمس آذر قزوین می‌گوید برای پیدا کردن شناخت کافی از تیمش نیاز به زمان دارد.", "cat_by": "ai"}, {"id": "c1ec2f4ebd8345a4", "title": "John Turturro to Be Honored at Palm Springs International Film Awards (EXCLUSIVE)", "url": "https://variety.com/2026/film/news/john-turturro-honored-palm-springs-film-awards-1236965128", "source": "Variety", "published_at": "2026-12-04T18:00:00Z", "summary": "The Palm Springs International Film Awards will honor John Turturro with the career achievement award, celebrating his career that spans more than four decades. Most recently starring in “The Only Living Pickpocket in New York,” Turturro’s film credits also include “Barton Fink,” “Do the Right Thing,” “The Batman,” “The Big Lebowski” and “Quiz Show,” the […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/John_Turturro_Credit-Taylor-Jewell.jpg", "status": "needs_review", "title_fa": "جان تورتورو در جوایز بین‌المللی فیلم پالم اسپرینگز تجلیل می‌شود (اختصاصی)", "summary_fa": "جوایز بین‌المللی فیلم پالم اسپرینگز، جان تورتورو را با جایزه دستاورد حرفه‌ای تجلیل می‌کند و فعالیت او را که بیش از چهار دهه طول می‌کشد جشن می‌گیرد. اخیراً با بازی در «تنها جیب بر زنده در نیویورک»، تیتراژ فیلم تورتورو نیز شامل «بارتون فینک»، «کار درست را انجام بده»، «بتمن»، «لبوفسکی بزرگ» و «نمایش کوئیز» است.", "cat_by": "url"}, {"id": "620da41c81d751e2", "title": "قطبی: از شناخت مازیار نسبت به ملوان کمک خواهم گرفت/ ملوان در قلب من باشگاهی بزرگ بوده است", "url": "https://www.isna.ir/news/1405091309146/%D9%82%D8%B7%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA-%D9%85%D8%A7%D8%B2%DB%8C%D8%A7%D8%B1-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D9%85%D9%84%D9%88%D8%A7%D9%86-%DA%A9%D9%85%DA%A9-%D8%AE%D9%88%D8%A7%D9%87%D9%85-%DA%AF%D8%B1%D9%81%D8%AA-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%AF%D8%B1", "source": "ایسنا ورزشی", "published_at": "2026-12-04T17:57:30Z", "summary": "افشین قطبی، سرمربی ملوان در نشست خبری پیش از بازی برابر شمس آذر گفت: وقتی چند روز پیش این فرصت برای من فراهم شد که سرمربی ملوان شوم، خیلی زود تصمیم گرفتم، زیرا احساس کردم این کار از قلبم می‌آید و می‌توانم برای مردم ایران و به‌ویژه منطقه انزلی کاری انجام دهم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2023/04/15/4/62579498.jpg", "status": "needs_review", "title_fa": "قطبی: از شناخت مازیار نسبت به ملوان کمک خواهم گرفت/ ملوان در قلب من باشگاهی بزرگ بوده است", "summary_fa": "افشین قطبی، سرمربی ملوان در نشست خبری پیش از بازی برابر شمس آذر گفت: وقتی چند روز پیش این فرصت برای من فراهم شد که سرمربی ملوان شوم، خیلی زود تصمیم گرفتم، زیرا احساس کردم این کار از قلبم می‌آید و می‌توانم برای مردم ایران و به‌ویژه منطقه انزلی کاری انجام دهم.", "cat_by": "ai"}, {"id": "a0514da9ca58ab11", "title": "خبرورزشی‌گردی| ستارگان آفریقا؟ از مدرسه فوتبال حریف تدارکاتی ایران را جور کردیم/ از امارات تهدید کردم، همان‌جا ۵ ماه حقوق مربیان را واریز کردند", "url": "https://www.khabarvarzeshi.com/news/565446/%DA%A9%DB%8C%D8%B1%D9%88%D8%B4-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C-%D8%B3%D8%AA%D8%A7%D8%B1%DA%AF%D8%A7%D9%86-%D8%A2%D9%81%D8%B1%DB%8C%D9%82%D8%A7-%D8%A7%D8%B2-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AD%D8%B1%DB%8C%D9%81-%D8%AA%D8%AF%D8%A7%D8%B1%DA%A9%D8%A7%D8%AA%DB%8C-%D8%AC%D9%88%D8%B1-%DA%A9%D8%B1%D8%AF%DB%8C%D9%85", "source": "خبرورزشی", "published_at": "2026-12-04T17:57:00Z", "summary": "کارلوس کیروش ۸ سال قبل در مورد بازی کردن تیم ملی ایران با یک مدرسه فوتبال به اسم دیدار تدارکاتی دست افشاگری زد!", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2022/11/28/4/244403.jpg", "status": "needs_review", "title_fa": "خبرورزشی‌گردی| ستارگان آفریقا؟ از مدرسه فوتبال حریف تدارکاتی ایران را جور کردیم/ از امارات تهدید کردم، همان‌جا ۵ ماه حقوق مربیان را واریز کردند", "summary_fa": "کارلوس کیروش ۸ سال قبل در مورد بازی کردن تیم ملی ایران با یک مدرسه فوتبال به اسم دیدار تدارکاتی دست افشاگری زد!", "cat_by": "kw"}, {"id": "46ec0ca0ebe4b02a", "title": "A fifth of all iOS apps are now optimized for the iPhone Duo", "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php", "source": "GSMArena", "published_at": "2026-12-04T17:54:02Z", "summary": "Apple just hit another milestone in its iPhone Duo app optimization push. Just two weeks ago we got confirmation that 200,000 apps were ready to take advantage of the foldable iPhone’s display, Apple SVP of Worldwide Marketing Greg Joswiak verified that the figure has now doubled and stands at over 400,000 apps. This development comes exactly 6 weeks after the Duo became available at the end of October. And now at 400,000+!— Greg Joswiak (@gregjoz) December 4, 2026 This means that over a fifth of all iOS apps (21%) are now iPhone Duo-ready. You’ll find these apps carrying a “Made...", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "title_fa": "یک پنجم از تمام برنامه های iOS اکنون برای iPhone Duo بهینه شده اند", "summary_fa": "اپل به تازگی به یک نقطه عطف دیگر در تلاش برای بهینه سازی اپلیکیشن آیفون Duo خود رسیده است. فقط دو هفته پیش تأیید کردیم که 200000 برنامه برای استفاده از نمایشگر تاشو آیفون آماده هستند، معاون اپل در بخش بازاریابی جهانی Greg Joswiak تأیید کرد که این رقم اکنون دو برابر شده و به بیش از 400000 برنامه رسیده است. این توسعه دقیقاً 6 هفته پس از عرضه Duo در پایان اکتبر انجام شد", "cat_by": "ai"}, {"id": "3aaf99ad830719cd", "title": "Tommy Bahama to Host Blue Jacket Fashion Show Kickoff Event", "url": "https://wwd.com/menswear-news/mens-lifestyle/tommy-bahama-blue-jacket-fashion-show-prostate-cancer-1239480710", "source": "WWD", "published_at": "2026-12-04T17:47:04Z", "summary": "A cocktail party will be held at the brand’s Fifth Avenue store on Wednesday.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "تامی باهاما میزبان مراسم آغاز نمایش مد ژاکت آبی است", "summary_fa": "روز چهارشنبه یک کوکتل در فروشگاه خیابان پنجم این برند برگزار می شود.", "cat_by": "src"}, {"id": "59cd3733ebc2c61e", "title": "مدنی‌زاده: مرزهای ایران بسته نیستند / ایران در سخت‌ترین شرایط تحریمی هم منزوی نیست+فیلم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312556-%D9%85%D8%AF%D9%86%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%AE%D8%AA-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85%DB%8C-%D9%87%D9%85-%D9%85%D9%86%D8%B2%D9%88%DB%8C-%D9%86%DB%8C%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-04T17:45:42Z", "summary": "وزیر اقتصاد از آغاز روند بازگشایی مرزهایی خبر داد که به دلایل امنیتی به‌طور موقت بسته شده بودند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "مدنی‌زاده: مرزهای ایران بسته نیستند / ایران در سخت‌ترین شرایط تحریمی هم منزوی نیست+فیلم", "summary_fa": "وزیر اقتصاد از آغاز روند بازگشایی مرزهایی خبر داد که به دلایل امنیتی به‌طور موقت بسته شده بودند.", "cat_by": "ai"}, {"id": "f9d635c338cc128b", "title": "پرسپولیس با این اسلحه پنهان قهرمان است/ گرا سبیل گذاشته؟ احتمالا دوست ایرانی پیدا کرده", "url": "https://www.khabarvarzeshi.com/news/565583/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B3%D9%84%D8%AD%D9%87-%D9%BE%D9%86%D9%87%D8%A7%D9%86-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA", "source": "خبرورزشی", "published_at": "2026-12-04T17:45:00Z", "summary": "محسن خلیلی، مدیر پرسپولیس بعد از پیروزی برابر سپاهان از حمایت هواداران قدردانی کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457094.jpg", "status": "needs_review", "title_fa": "پرسپولیس با این اسلحه پنهان قهرمان است/ گرا سبیل گذاشته؟ احتمالا دوست ایرانی پیدا کرده", "summary_fa": "محسن خلیلی، مدیر پرسپولیس بعد از پیروزی برابر سپاهان از حمایت هواداران قدردانی کرد.", "cat_by": "kw"}, {"id": "de97792df2ecaa71", "title": "گوشی شیائومی ۱۸ برای اولین‌بار قدرت‌نمایی کرد", "url": "https://www.zoomit.ir/mobile/472398-xiaomi-18-geekbench-specs-leak", "source": "زومیت", "published_at": "2026-12-04T17:45:00Z", "summary": "گوشی پرچمدار شیائومی ۱۸ پیش از رونمایی رسمی در بنچمارک گیک‌بنچ رؤیت شد و مشخصات سخت‌افزاری آن لو رفت.", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/xiaomi-18-pro-max-smartphone-6ae596af2b7fe0e7849f85de?w=1920&q=75", "status": "needs_review", "title_fa": "گوشی شیائومی ۱۸ برای اولین‌بار قدرت‌نمایی کرد", "summary_fa": "گوشی پرچمدار شیائومی ۱۸ پیش از رونمایی رسمی در بنچمارک گیک‌بنچ رؤیت شد و مشخصات سخت‌افزاری آن لو رفت.", "cat_by": "url"}, {"id": "f758df49ccff9c24", "title": "معرفی برگزیدگان بخش مسابقه تئاتر نوجوان جشنواره بین‌المللی تئاتر کودک و نوجوان", "url": "https://www.isna.ir/news/1405091309141/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D8%AE%D8%B4-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%86%D9%88%D8%AC%D9%88%D8%A7%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1", "source": "ایسنا فرهنگ و هنر", "published_at": "2026-12-04T17:43:38Z", "summary": "برگزیدگان بخش مسابقه تئاتر نوجوان سی‌ویکمین جشنواره بین‌المللی تئاتر کودک و نوجوان همدان در رشته‌های آهنگسازی، طراحی لباس، طراحی صحنه، طراحی پوستر و بروشور، بازیگری زن و مرد، نمایشنامه‌نویسی و کارگردانی معرفی شدند و جوایز خود را در قالب لوح تقدیر، جایزه نقدی، دیپلم افتخار و تندیس جشنواره دریافت کردند.", "category": "موسیقی", "src_cat": "مد و پوشاک", "cat_by": "src", "image_url": "https://cdn.isna.ir/d/2026/12/04/4/64081620.jpg", "status": "needs_review", "title_fa": "معرفی برگزیدگان بخش مسابقه تئاتر نوجوان جشنواره بین‌المللی تئاتر کودک و نوجوان", "summary_fa": "برگزیدگان بخش مسابقه تئاتر نوجوان سی‌ویکمین جشنواره بین‌المللی تئاتر کودک و نوجوان همدان در رشته‌های آهنگسازی، طراحی لباس، طراحی صحنه، طراحی پوستر و بروشور، بازیگری زن و مرد، نمایشنامه‌نویسی و کارگردانی معرفی شدند و جوایز خود را در قالب لوح تقدیر، جایزه نقدی، دیپلم افتخار و تندیس جشنواره دریافت کردند."}, {"id": "0edff28c4fc1b298", "title": "Denim PV Looks Ahead and Rebrands Its Format for the Next Editions", "url": "https://wwd.com/fashion-news/denim/denim-premiere-vision-trends-economic-outlook-1239480470", "source": "WWD", "published_at": "2026-12-04T17:42:15Z", "summary": "Moving forward, the fair will transition to a single annual event encompassing the entire denim value chain, from fiber to finished product, while also engaging consumers.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "جین PV به آینده نگاه می کند و قالب خود را برای نسخه های بعدی تغییر می دهد", "summary_fa": "با حرکت رو به جلو، این نمایشگاه به یک رویداد سالانه تبدیل می‌شود که کل زنجیره ارزش جین، از الیاف تا محصول نهایی را در بر می‌گیرد و در عین حال مشتریان را نیز درگیر می‌کند.", "cat_by": "src"}, {"id": "642c30d0aaa2d5c5", "title": "How Genesco’s 4.0 Journeys Store Concept Continues to Fuel the Business", "url": "https://wwd.com/footwear-news/shoe-industry-news/journeys-concept-store-footprint-market-share-genesco-teen-1239479871", "source": "WWD", "published_at": "2026-12-04T17:41:53Z", "summary": "The 4.0 Journeys concept store, with its larger footprint, has the opportunity to capture a market 6 to 7 times more than the banner's current share.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "چگونه مفهوم 4.0 Journeys Store Genesco به تقویت تجارت ادامه می دهد", "summary_fa": "فروشگاه مفهومی 4.0 Journeys، با ردپای بزرگتر خود، این فرصت را دارد که 6 تا 7 برابر بیشتر از سهم فعلی بنر، بازاری را به خود اختصاص دهد.", "cat_by": "src"}, {"id": "9776474b7213e36b", "title": "تهران؛ پل اتصال آسیای مرکزی به خلیج فارس", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4312557-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%BE%D9%84-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D9%87-%D8%AE%D9%84%DB%8C%D8%AC-%D9%81%D8%A7%D8%B1%D8%B3", "source": "دنیای اقتصاد", "published_at": "2026-12-04T17:40:42Z", "summary": "دنیای اقتصاد: در شرایطی که تحریم‌ها و فشارهای ژئوپلیتیک تلاش برای محدودسازی مناسبات خارجی ایران را تشدید کرده‌اند، برگزاری هجدهمین اجلاس سران سازمان همکاری اقتصادی (اکو) در تهران، فرصتی فراتر از یک رویداد دیپلماتیک برای بازتعریف نقش اقتصادی و ترانزیتی ایران در منطقه فراهم کرده است.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "تهران؛ پل اتصال آسیای مرکزی به خلیج فارس", "summary_fa": "دنیای اقتصاد: در شرایطی که تحریم‌ها و فشارهای ژئوپلیتیک تلاش برای محدودسازی مناسبات خارجی ایران را تشدید کرده‌اند، برگزاری هجدهمین اجلاس سران سازمان همکاری اقتصادی (اکو) در تهران، فرصتی فراتر از یک رویداد دیپلماتیک برای بازتعریف نقش اقتصادی و ترانزیتی ایران در منطقه فراهم کرده است.", "cat_by": "ai"}, {"id": "402d381be9e762f8", "title": "معرفی برترین‌های اتومبیلرانی دریفت قهرمانی ایران", "url": "https://www.isna.ir/news/1405091309140/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AA%D9%88%D9%85%D8%A8%DB%8C%D9%84%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1%DB%8C%D9%81%D8%AA-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "source": "ایسنا ورزشی", "published_at": "2026-12-04T17:40:21Z", "summary": "پیست آزادی امروز میزبان رقابت مهارت ماهرترین رانندگان در نخستین راند کارپارک دریفت قهرمانی کشور بود.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2025/04/25/4/63434599.jpg", "status": "needs_review", "title_fa": "معرفی برترین‌های اتومبیلرانی دریفت قهرمانی ایران", "summary_fa": "پیست آزادی امروز میزبان رقابت مهارت ماهرترین رانندگان در نخستین راند کارپارک دریفت قهرمانی کشور بود.", "cat_by": "src"}, {"id": "21c3c864141d2f94", "title": "Trump overcomes O'Sullivan to reach UK semi-finals", "url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-04T17:39:13Z", "summary": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "title_fa": "ترامپ با غلبه بر اوسالیوان به نیمه نهایی انگلیس رسید", "summary_fa": "جاد ترامپ با شکست رونی اوسالیوان 6-4 پیروز شد و به نیمه نهایی مسابقات قهرمانی بریتانیا در یورک باربیکن راه یافت.", "cat_by": "src"}, {"id": "47ce7a7d8970e868", "title": "Shawn Levy on Breaking ‘Star Wars’ ‘Rules’ With ‘Starfighter’ and How Ryan Gosling’s On-Set Improv Shaped His ‘Audacious’ Character", "url": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848", "source": "Variety", "published_at": "2026-12-04T17:37:41Z", "summary": "Shawn Levy has been spending a lot of time online since the first teaser for “Star Wars: Starfighter” dropped, poring over fan theories and reaction videos to his upcoming Ryan Gosling-led entry in the franchise. “The internet is super fucking smart, and I love it, actually,” Levy told Variety on Thursday night at the American […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308168146.jpg", "status": "needs_review", "title_fa": "شاون لوی در مورد شکستن «قوانین» «جنگ ستارگان» با «ستارگان» و اینکه چگونه پیشرفت سر صحنه رایان گاسلینگ شخصیت «جسور» او را شکل داد", "summary_fa": "شاون لوی از زمان انتشار اولین تیزر «جنگ ستارگان: جنگنده ستارگان» زمان زیادی را به صورت آنلاین سپری کرده است و تئوری‌های طرفداران و ویدئوهای واکنش به ورود آینده‌اش به رهبری رایان گاسلینگ در این فرنچایز را بررسی می‌کند. لوی پنجشنبه شب در مجله آمریکایی ورایتی گفت: «اینترنت فوق العاده هوشمند است و من واقعاً آن را دوست دارم.", "cat_by": "url"}, {"id": "38800b5ace124935", "title": "Famous Footwear to Close 50 Underperforming Stores by Year-End", "url": "https://wwd.com/footwear-news/shoe-industry-news/famous-footwear-stores-closures-2026-1239480716", "source": "WWD", "published_at": "2026-12-04T17:37:40Z", "summary": "This comes as net sales at the retailer decreased 3.3 percent in the third quarter to $405.1 million", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "کفش های معروف تا پایان سال 50 فروشگاه با عملکرد ضعیف را می بندند", "summary_fa": "این در حالی است که فروش خالص در این خرده فروش 3.3 درصد در سه ماهه سوم کاهش یافته و به 405.1 میلیون دلار رسیده است.", "cat_by": "src"}, {"id": "7983912b8eb5ae9d", "title": "Reform deputy calls for transparency after zoo award", "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss", "source": "BBC Science", "published_at": "2026-12-04T17:37:23Z", "summary": "He is calling for information on the grant approval process and a potential conflict of interest.", "category": "علم و فضا", "src_cat": "علم و فضا", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3ea/live/19238650-f004-11f1-9c9e-5f99ba2fa060.jpg", "status": "needs_review", "title_fa": "معاون اصلاحات خواستار شفافیت پس از جایزه باغ وحش شد", "summary_fa": "او خواستار کسب اطلاعات در مورد روند تصویب کمک مالی و تضاد منافع احتمالی است.", "cat_by": "src"}, {"id": "e9c9f913f9e17b13", "title": "Delivery Is Becoming a Sales Driver for Dollar General", "url": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680", "source": "WWD", "published_at": "2026-12-04T17:33:45Z", "summary": "The discount retailer estimates that approximately 75 percent of its total delivery sales were incremental in its third quarter.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "تحویل در حال تبدیل شدن به یک محرک فروش برای دلار عمومی است", "summary_fa": "خرده فروش تخفیف تخمین می زند که تقریباً 75 درصد از کل فروش تحویل آن در سه ماهه سوم افزایشی بوده است.", "cat_by": "src"}, {"id": "2324b77a65576a9c", "title": "تقابل آزمون و قایدی به سود تیم سردار تمام شد", "url": "https://www.isna.ir/news/1405091309136/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D9%88-%D9%82%D8%A7%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87-%D8%B3%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D8%AA%D9%85%D8%A7%D9%85-%D8%B4%D8%AF", "source": "ایسنا ورزشی", "published_at": "2026-12-04T17:32:58Z", "summary": "شباب الاهلی در هفته دهم لیگ امارات توانست با یک گل میزبان خود النصر را شکست دهد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/09/14/4/63973247.jpg", "status": "needs_review", "title_fa": "تقابل آزمون و قایدی به سود تیم سردار تمام شد", "summary_fa": "شباب الاهلی در هفته دهم لیگ امارات توانست با یک گل میزبان خود النصر را شکست دهد.", "cat_by": "src"}, {"id": "70e043270dd2b458", "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France", "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T17:30:48Z", "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg", "status": "needs_review", "title_fa": "انگلیس و فرانسه می گویند که ادعاهای روسیه در مورد برنهام-ماکرون یک \"پایین جدید\" است", "summary_fa": "دو دولت ادعاهای مسکو مبنی بر تماس فاش شده بین رهبران خود و احضار سفرای خود را محکوم می کنند.", "cat_by": "src"}, {"id": "24780e062c053dc6", "title": "‘Iron Man’ Was Pulled From the Game Awards After Trailer Leak - Bloomberg.com", "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWEFuOHFTLTV4bzUyMVNoZ3JrcnE0THZWUWZMWWRtVlF0SWJSellzdl9qX3ZERTJ3YWVhbC1VV0RLeDlfQkw4a1RqVkl0N2hPOGd4czhwcFRLSVg2TFBtUGY5b2FKb1ZMWWpDSG1GNkZlRWJLa2ZtMlVWQk5aWFZEc3FoQ1dKa0tnaUtYUkNxTnNWN0VGMkt2ekM5SlJDRWhDRnlLcDVqbkNycTlrdURSb1UwNndEamRCSXc4?oc=5", "source": "Google News — video game industry", "published_at": "2026-12-04T17:30:37Z", "summary": "‘Iron Man’ Was Pulled From the Game Awards After Trailer Leak Bloomberg.com", "category": "صنعت بازی", "src_cat": "صنعت بازی", "image_url": null, "status": "needs_review", "title_fa": "«مرد آهنی» پس از افشای تریلر - Bloomberg.com از جوایز بازی کنار گذاشته شد", "summary_fa": "«مرد آهنی» پس از افشای تریلر Bloomberg.com از جوایز بازی کنار گذاشته شد", "cat_by": "src"}, {"id": "1a4599bd53a5f111", "title": "نه استقلال و نه پرسپولیس؛ مهدی تارتار برنده اصلی هفته تسویه‌حساب‌های شخصی است!", "url": "https://www.khabarvarzeshi.com/news/565570/%D9%86%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%86%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%B1%D9%86%D8%AF%D9%87-%D8%A7%D8%B5%D9%84%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%87%D8%A7%DB%8C", "source": "خبرورزشی", "published_at": "2026-12-04T17:30:00Z", "summary": "برنده اصلی جدال‌های فوق حساس هفته پانزدهم، مهدی تارتار روی نیمکت پرسپولیس بود که با بردن سپاهان، دهان مخالفانش را بست و بهانه مهمشان را گرفت.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/456986.jpg", "status": "needs_review", "title_fa": "نه استقلال و نه پرسپولیس؛ مهدی تارتار برنده اصلی هفته تسویه‌حساب‌های شخصی است!", "summary_fa": "برنده اصلی جدال‌های فوق حساس هفته پانزدهم، مهدی تارتار روی نیمکت پرسپولیس بود که با بردن سپاهان، دهان مخالفانش را بست و بهانه مهمشان را گرفت.", "cat_by": "kw"}, {"id": "9ff0f52adbf2a477", "title": "از ویاس تا ریتالین؛ قرص‌های تمرکز افراد سالم را پرکارتر می‌کنند یا کارآمدتر؟", "url": "https://www.zoomit.ir/health-medical/472421-focus-pills-benefits-risks-featured", "source": "زومیت", "published_at": "2026-12-04T17:30:00Z", "summary": "قرص‌های محرک شاید بیش از توانایی فکرکردن، میل به ادامه‌دادن کار را تغییر دهند؛ تفاوتی که زیر فشار درس و کار، معنای تازه‌ای می‌یابد.", "category": "علم و فضا", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/focus-pills-study-laptop-books-6b12ab305d43564940a9144e?w=1920&q=75", "status": "needs_review", "title_fa": "از ویاس تا ریتالین؛ قرص‌های تمرکز افراد سالم را پرکارتر می‌کنند یا کارآمدتر؟", "summary_fa": "قرص‌های محرک شاید بیش از توانایی فکرکردن، میل به ادامه‌دادن کار را تغییر دهند؛ تفاوتی که زیر فشار درس و کار، معنای تازه‌ای می‌یابد.", "cat_by": "ai"}, {"id": "88a8962830734995", "title": "ابداع دانشمندان چینی: کلاه تحریک مغزی که می‌تواند سرعت یادگیری را افزایش دهد", "url": "https://digiato.com/interdisciplinary/chinese-brain-stimulation-cap-improves-learning", "source": "دیجیاتو", "published_at": "2026-12-04T17:30:00Z", "summary": "یک جلسه ۲۰ دقیقه‌ای با این دستگاه، علاوه بر بهبود یادگیری، نشانه‌های افسردگی خفیف را نیز در برخی شرکت‌کنندگان کاهش داد. The post ابداع دانشمندان چینی: کلاه تحریک مغزی که می‌تواند سرعت یادگیری را افزایش دهد appeared first on دیجیاتو .", "category": "علم و فضا", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "ابداع دانشمندان چینی: کلاه تحریک مغزی که می‌تواند سرعت یادگیری را افزایش دهد", "summary_fa": "یک جلسه ۲۰ دقیقه‌ای با این دستگاه، علاوه بر بهبود یادگیری، نشانه‌های افسردگی خفیف را نیز در برخی شرکت‌کنندگان کاهش داد. The post ابداع دانشمندان چینی: کلاه تحریک مغزی که می‌تواند سرعت یادگیری را افزایش دهد appeared first on دیجیاتو ."}], "slim": true}</script>
     <script type="application/json" id="fpl-fallback">{
   "overview": {
     "gw": 13,
@@ -2397,7 +2521,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 5.6,
-        "selected_by": 3.2,
+        "selected_by": 3.1,
         "mine": false,
         "id": 295,
         "form": 8.2,
@@ -2718,7 +2842,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 4.0,
-        "selected_by": 2.1,
+        "selected_by": 2.0,
         "mine": false,
         "id": 282,
         "form": 0.8,
@@ -3039,7 +3163,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 5.3,
-        "selected_by": 1.7,
+        "selected_by": 1.6,
         "mine": false,
         "id": 167,
         "form": 4.5,
@@ -3788,7 +3912,7 @@
           "pos": "DEF",
           "pos_fa": "مدافع",
           "price": 5.2,
-          "selected_by": 5.8,
+          "selected_by": 5.9,
           "mine": false,
           "id": 566,
           "form": 6.0,
@@ -3896,7 +4020,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 16.0,
+          "selected_by": 16.1,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4643,7 +4767,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 16.0,
+        "selected_by": 16.1,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -4961,7 +5085,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.3,
-        "selected_by": 11.2,
+        "selected_by": 11.3,
         "mine": false,
         "id": 334,
         "form": 5.2,
@@ -5173,7 +5297,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 8.6,
+        "selected_by": 8.7,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -5279,7 +5403,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.2,
-        "selected_by": 5.8,
+        "selected_by": 5.9,
         "mine": false,
         "id": 566,
         "form": 6.0,
@@ -5387,7 +5511,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.5,
+        "selected_by": 47.4,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6237,7 +6361,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 16.0,
+        "selected_by": 16.1,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -6334,7 +6458,7 @@
             "bonus": 3
           }
         ],
-        "count": 741319
+        "count": 755226
       },
       {
         "name": "Wirtz",
@@ -6440,7 +6564,7 @@
             "bonus": 3
           }
         ],
-        "count": 493339
+        "count": 501338
       },
       {
         "name": "Hill",
@@ -6449,7 +6573,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 8.6,
+        "selected_by": 8.7,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -6546,7 +6670,7 @@
             "bonus": 0
           }
         ],
-        "count": 223718
+        "count": 228408
       },
       {
         "name": "Calvert-Lewin",
@@ -6652,7 +6776,7 @@
             "bonus": 0
           }
         ],
-        "count": 182397
+        "count": 187342
       },
       {
         "name": "Tavernier",
@@ -6758,7 +6882,7 @@
             "bonus": 0
           }
         ],
-        "count": 164818
+        "count": 168262
       }
     ],
     "transfers_out": [
@@ -6769,7 +6893,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.5,
+        "selected_by": 47.4,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6866,7 +6990,7 @@
             "bonus": 0
           }
         ],
-        "count": 527942
+        "count": 538022
       },
       {
         "name": "Palmer",
@@ -6972,7 +7096,7 @@
             "bonus": 0
           }
         ],
-        "count": 340346
+        "count": 346325
       },
       {
         "name": "Cherki",
@@ -7078,7 +7202,7 @@
             "bonus": 0
           }
         ],
-        "count": 262057
+        "count": 266408
       },
       {
         "name": "Calafiori",
@@ -7184,7 +7308,7 @@
             "bonus": 0
           }
         ],
-        "count": 235953
+        "count": 239869
       },
       {
         "name": "Konsa",
@@ -7290,14 +7414,14 @@
             "bonus": 0
           }
         ],
-        "count": 214465
+        "count": 217848
       }
     ]
   },
-  "generated_at": "2026-12-04T17:38:33.191581Z",
+  "generated_at": "2026-12-04T18:18:35.484795Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8737751,
+  "overall_rank": 8737747,
   "total_points": 582,
   "gw": 13,
   "gw_points": 56,
@@ -7439,7 +7563,7 @@
       "ep_next": 7.5,
       "total_points": 68,
       "gw_points": 8,
-      "selected_by": 8.6,
+      "selected_by": 8.7,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8335,7 +8459,7 @@
       "ep_next": 4.2,
       "total_points": 70,
       "gw_points": 2,
-      "selected_by": 29.8,
+      "selected_by": 29.7,
       "status": "a",
       "chance": 100,
       "news": "",
