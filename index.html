@@ -1208,7 +1208,7 @@
             function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
             function ease(t) { return t * t * (3 - 2 * t); }
             function fmt(loc, o) { o.timeZone = TZ; return new Intl.DateTimeFormat(loc, o); }
-            function arc(t) { var e = Math.sin(Math.PI * clamp(t)); return { x: 8 + 62 * clamp(t), y: 80 - 62 * e, e: e }; }
+            function arc(t) { var e = Math.sin(Math.PI * clamp(t)); return { x: 8 + 62 * clamp(t), y: 80 - 70 * Math.pow(e, 0.7), e: e }; }
             var seed = 7;
             function rnd(a, b) { seed = (seed * 16807) % 2147483647; return a + (b - a) * ((seed - 1) / 2147483646); }
             /* occasions by Persian date in Tehran: line under the Gregorian date, decorations on the bottom edge */
