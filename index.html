@@ -11330,12 +11330,15 @@
   }
   $("x-rdays").addEventListener("click", function (e) { var b = e.target.closest("[data-rday]"); if (!b) return; if (b.dataset.rday === rDay) { xCenter(this, true); return; } goDay(b.dataset.rday); });
   /* swipe the list: finger right = later day, left = earlier (RTL); follows the finger, rubber-bands at the ends */
-  (function () {
-    var L = $("x-r-list"), sx = 0, sy = 0, lock = 0, w = 1, x = 0, lastX = 0, lastT = 0, vx = 0, idx = -1, blockAt = 0;
+  xSwipe($("x-r-list"), { n: function () { return RDAYS.length; }, idx: function () { return rDayIdx(rDay); }, has: function (i) { return !!RDAYS[i]; }, go: function (i, o) { goDay(RDAYS[i].key, o); } });
+  /* shared horizontal swipe (days in «نتایج», leagues in «جدول»): o.ok(dir) may refuse a direction, e.g. a sideways-scrolling table not yet at its edge */
+  function xSwipe(L, o) {
+    var sx = 0, sy = 0, lock = 0, w = 1, x = 0, lastX = 0, lastT = 0, vx = 0, idx = -1, blockAt = 0, ok0 = null;
     function rubber(d) { var a = Math.abs(d); return (d < 0 ? -1 : 1) * (1 - 1 / (a * 0.55 / w + 1)) * w; }
     L.addEventListener("touchstart", function (e) {
-      if (e.touches.length !== 1 || RDAYS.length < 2) { lock = -1; return; }
+      if (e.touches.length !== 1 || o.n() < 2) { lock = -1; return; }
       var t = e.touches[0]; sx = t.clientX; sy = t.clientY; lock = 0; x = 0; vx = 0; lastX = sx; lastT = e.timeStamp;
+      ok0 = o.edge ? o.edge(e.target) : null;
     }, { passive: true });
     L.addEventListener("touchmove", function (e) {
       if (lock < 0 || e.touches.length !== 1) return;
@@ -11343,9 +11346,10 @@
       if (!lock) {
         if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
         if (Math.abs(dx) <= Math.abs(dy)) { lock = -1; return; }
+        if (ok0 && !ok0(dx > 0 ? 1 : -1)) { lock = -1; return; }
         lock = 1; if (L._xs) L._xs.finish();
         if (L.getAnimations) L.getAnimations().forEach(xInCancel);
-        w = L.offsetWidth || 1; idx = rDayIdx(rDay); sx = t.clientX; lastX = sx; lastT = e.timeStamp; dx = 0;
+        w = L.offsetWidth || 1; idx = o.idx(); sx = t.clientX; lastX = sx; lastT = e.timeStamp; dx = 0;
         /* clipped the same way for both directions while dragging (no sideways overflow on either side) */
         L.parentNode.classList.add("x-isw");
       }
@@ -11353,16 +11357,16 @@
       var dt = e.timeStamp - lastT;
       if (dt > 0) vx = 0.8 * ((t.clientX - lastX) / dt) + 0.2 * vx;
       lastX = t.clientX; lastT = e.timeStamp;
-      x = RDAYS[idx + (dx > 0 ? 1 : -1)] ? dx : rubber(dx);
+      x = o.has(idx + (dx > 0 ? 1 : -1)) ? dx : rubber(dx);
       if (!reduce) L.style.transform = x ? "translateX(" + x + "px)" : "";
     }, { passive: false });
     function end(e) {
       if (lock !== 1) { lock = 0; return; }
       lock = 0; blockAt = Date.now();
-      var dir = x > 0 ? 1 : -1, nx = RDAYS[idx + dir];
+      var dir = x > 0 ? 1 : -1, nx = o.has(idx + dir);
       var go = e.type === "touchend" && nx && x !== 0 && (Math.abs(x) > w * 0.25 || (Math.abs(vx) > 0.5 && vx > 0 === x > 0));
       var host = L.parentNode;
-      if (go) { goDay(nx.key, { fromX: x }); if (!L._xs) { L.style.transform = ""; host.classList.remove("x-isw"); } }
+      if (go) { o.go(idx + dir, { fromX: x }); if (!L._xs) { L.style.transform = ""; host.classList.remove("x-isw"); } }
       else if (x && !reduce && L.animate) {
         /* no adjacent day / not far enough: spring back from the current offset */
         var f = x, a = L.animate([{ transform: "translateX(" + f + "px)" }, { transform: "none" }], { duration: 350, easing: xInSpring() });
@@ -11374,7 +11378,7 @@
     L.addEventListener("touchend", end); L.addEventListener("touchcancel", end);
     /* a swipe never opens the match under the finger */
     L.addEventListener("click", function (e) { if (Date.now() - blockAt < 400) { e.stopPropagation(); e.preventDefault(); } }, true);
-  })();
+  }
   $("x-r-list").addEventListener("click", function (e) { var b = e.target.closest(".x-m"); if (b && MATCH[b.dataset.mid]) openMatch(MATCH[b.dataset.mid], b); });
   /* broken logos and photos hide quietly */
   function imgFail(e) { var t = e.target; if (t.tagName !== "IMG") return; var f = t.closest(".x-gal figure"); if (f) f.remove(); else if (!t.closest(".x-vid")) t.style.visibility = "hidden"; }
@@ -11542,10 +11546,34 @@
   $("x-tlgs").addEventListener("click", function (e) {
     var b = e.target.closest("[data-lg]"); if (!b) return;
     if (b.dataset.lg === stLg) { xCenter(this, true); return; }
-    var a = lgIdx(stLg), n = lgIdx(b.dataset.lg);
-    stLg = b.dataset.lg;
-    xInSwap(xTw, renderTable, n > a ? 1 : -1);
+    goLg(b.dataset.lg);
+  });
+  function goLg(c, o) {
+    var a = lgIdx(stLg), n = lgIdx(c);
+    if (c === stLg || n < 0) return;
+    stLg = c;
+    xInSwap(xTw, renderTable, n > a ? 1 : -1, o);
     renderLgRow(true, true);
+  }
+  /* swipe the tables like the days: finger right = next league in the pill order, left = previous (RTL) */
+  xSwipe(xTw, {
+    n: function () { return ST ? ST.length : 0; }, idx: function () { return lgIdx(stLg); },
+    has: function (i) { return !!(ST && ST[i]); }, go: function (i, o) { goLg(ST[i].code, o); },
+    /* a sideways-scrolling table only hands over once it sits at its edge in the swipe direction */
+    edge: function (t) {
+      var s = [];
+      for (var el = t; el && el !== xTw; el = el.parentNode) {
+        if (el.nodeType === 1 && el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) s.push({ el: el, l: el.scrollLeft, m: el.scrollWidth - el.clientWidth, rtl: getComputedStyle(el).direction === "rtl" });
+      }
+      if (!s.length) return null;
+      return function (dir) {
+        return s.every(function (q) {
+          /* finger right reveals the left side: the scroller must already be at its leftmost */
+          var min = q.rtl ? -q.m : 0, max = q.rtl ? 0 : q.m;
+          return dir > 0 ? q.l <= min + 1 : q.l >= max - 1;
+        });
+      };
+    }
   });
   $("x-tbl").addEventListener("click", function (e) {
     var b = e.target.closest(".x-tr"); if (!b) return;
