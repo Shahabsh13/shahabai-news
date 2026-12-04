@@ -24,9 +24,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Cache categoriser model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/fastembed
+          key: fastembed-minilm-l12-v1
       - name: Collect recent RSS items
+        env:
+          FASTEMBED_CACHE_PATH: ~/.cache/fastembed
         run: |
-          pip install --quiet trafilatura
+          pip install --quiet trafilatura fastembed
           python scripts/collect_news.py
       - name: Commit updated news data
         run: |

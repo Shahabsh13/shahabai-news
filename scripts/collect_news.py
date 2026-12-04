@@ -181,6 +181,16 @@ def translate_batch(texts):
     flush(group)
     return out
 
+GATE_MARKS = ("Transferring to the website", "در حال انتقال به سایت", "در ﺣﺎل اﻧﺘﻘﺎل")
+
+def is_gate(text):
+    """Anti-bot waiting pages (e.g. ISNA/ArvanCloud) are not article text."""
+    return any(m in (text or "") for m in GATE_MARKS)
+
+def kw_category(title, summary, _=None):
+    r = category_for(title, summary, "__none__")
+    return None if r == "__none__" else r
+
 def fetch_body(url):
     """Fetch the article's main text (BBC and other direct links). Google News links are skipped."""
     if "news.google.com" in url:
@@ -191,6 +201,8 @@ def fetch_body(url):
         if not html:
             return ""
         text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
+        if is_gate(text):
+            return ""
         return text[:MAX_BODY_CHARS].strip()
     except Exception:
         return ""
@@ -252,7 +264,7 @@ def main():
                     "id": hashlib.sha256(link.encode("utf-8")).hexdigest()[:16],
                     "title": title, "url": link, "source": source_name,
                     "published_at": published.isoformat().replace("+00:00", "Z") if published else None,
-                    "summary": summary[:1200], "category": fallback if only_kw else category_for(title, summary, fallback),
+                    "summary": summary[:1200], "category": fallback, "src_cat": fallback, **({"cat_by": "src"} if only_kw else {}),
                     "image_url": find_image(entry), "status": "needs_review"
                 })
                 added += 1
@@ -272,9 +284,13 @@ def main():
     merged = {}
     for item in list(previous.values()) + collected:
         old = merged.get(item["url"]) or previous.get(item["url"]) or {}
-        for key in ("title_fa", "summary_fa", "body", "body_fa", "body_tried"):
+        for key in ("title_fa", "summary_fa", "body", "body_fa", "body_tried", "cat_by", "src_cat"):
             if old.get(key) and not item.get(key):
                 item[key] = old[key]
+        if old.get("cat_by") and item.get("cat_by") == old.get("cat_by"):
+            item["category"] = old.get("category", item.get("category"))
+        if is_gate(item.get("body")) or is_gate(item.get("body_fa")):
+            item["body"] = ""; item["body_fa"] = ""; item["body_tried"] = True
         merged[item["url"]] = item
     renamed = {"حسابداری و مالیات": "مالیات و حسابداری", "طلا و ارز": "اقتصاد، طلا و ارز"}
     for item in merged.values():
@@ -299,6 +315,14 @@ def main():
         if title_key:
             seen_titles.add(title_key)
         unique.append(item)
+
+    # Light AI categoriser for new items (keywords > URL path > model > source default).
+    try:
+        from classify import classify
+        n = classify(unique, kw_category)
+        print(f"Categorised {n} new items")
+    except Exception as exc:
+        print("categoriser skipped:", exc)
 
     # Time budget so the Action never hits its timeout; unfinished items are
     # enriched on the next run (translations are kept across runs).
