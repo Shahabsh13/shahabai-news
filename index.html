@@ -125,6 +125,8 @@
       .x-scene__meadow { left: 0; bottom: 0; width: 100%; height: 28%; display: block; }
       .x-scene__alborz path, .x-scene__peak path, .x-scene__meadow path, .x-scene__grove path, .x-scene__grove circle, .x-scene__grove rect { transition: fill 2s ease, stroke 2s ease; }
       .x-scene__snowcap { opacity: var(--x-snowcap, .9); }
+      .x-scene__peak stop { transition: stop-color 2s ease; }
+      .x-scene__relief { fill: none; stroke-linecap: round; stroke-linejoin: round; }
       .x-scene__flowers { left: 0; bottom: 0; width: 100%; height: 14%; pointer-events: none; opacity: var(--x-dayv, 1); }
       .x-scene__flowers > i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: var(--c, #fff); }
       .x-scene__tuft { bottom: var(--b, 9%); left: var(--x, 30%); width: 12px; height: 10px; overflow: visible; transform-origin: 50% 100%; animation: x-blade var(--x-wd, 6s) ease-in-out var(--dl, 0s) infinite alternate; }
@@ -1078,10 +1080,44 @@
           <path style="fill:var(--x-alborz, #9fb2c4)" d="M0 30C20 24 40 20 62 22S100 14 124 18 150 24 170 26H230C250 22 270 12 296 14S330 22 350 18 384 16 400 20V40H0Z" />
         </svg>
         <svg class="x-scene__peak" viewBox="0 0 320 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-          <defs><clipPath id="x-peak-clip"><path d="M0 100C70 96 112 74 140 30C146 20 150 14 152 12Q160 15 168 12C170 14 174 20 180 30C208 74 250 96 320 100Z" /></clipPath></defs>
-          <path style="fill:var(--x-peak, #8ea3b6)" d="M0 100C70 96 112 74 140 30C146 20 150 14 152 12Q160 15 168 12C170 14 174 20 180 30C208 74 250 96 320 100Z" />
-          <path class="x-scene__snowcap" id="x-scene-snowcap" clip-path="url(#x-peak-clip)" style="fill:var(--x-snowc, #f6f9fc)" d="M0 0H320V30H0Z" />
-          <path fill="#000" opacity=".13" d="M160 13.5Q166 12.6 168 12C170 14 174 20 180 30C208 74 250 96 320 100H214C196 72 176 40 160 13.5Z" />
+          <defs>
+            <path id="x-peak-shape" d="M0 100C38 98.5 70 91 90 77C96 73 100 70.4 106 70.6C112 70.8 115 67 119 61C131 43 143 25 151 13.4Q154.5 12.2 157.4 12.6L159.2 14.6L161.2 14.4L162.8 12.6Q166 12.1 169 13C175 23 183 38 194 53C211 76 248 93 300 99L320 100Z" />
+            <clipPath id="x-peak-clip"><use href="#x-peak-shape" /></clipPath>
+            <!-- lit flank upper left, shadow flank right, soft edge along the summit-to-base divide -->
+            <linearGradient id="x-peak-rock" gradientUnits="userSpaceOnUse" x1="166" y1="64" x2="198" y2="48">
+              <stop offset="0" style="stop-color:var(--x-peak-lit, #a3b4c4)" />
+              <stop offset=".35" style="stop-color:var(--x-peak, #8ea3b6)" />
+              <stop offset="1" style="stop-color:var(--x-peak-sh, #6d8094)" />
+            </linearGradient>
+            <linearGradient id="x-peak-snow" gradientUnits="userSpaceOnUse" x1="166" y1="64" x2="198" y2="48">
+              <stop offset="0" style="stop-color:var(--x-snow-lit, #fbfcfe)" />
+              <stop offset="1" style="stop-color:var(--x-snow-sh, #cfdbe8)" />
+            </linearGradient>
+            <linearGradient id="x-peak-haze" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" style="stop-color:var(--x-alborz, #9fb2c4)" stop-opacity="0" />
+              <stop offset="1" style="stop-color:var(--x-alborz, #9fb2c4)" stop-opacity=".55" />
+            </linearGradient>
+          </defs>
+          <use href="#x-peak-shape" fill="url(#x-peak-rock)" />
+          <path class="x-scene__snowcap" id="x-scene-snowcap" clip-path="url(#x-peak-clip)" fill="url(#x-peak-snow)" d="M0 0H320V30H0Z" />
+          <g class="x-scene__relief" clip-path="url(#x-peak-clip)">
+            <g stroke="#0c1424" stroke-opacity=".16" stroke-width=".7">
+              <path d="M158.3 16C152 27 137 50 108 84" />
+              <path d="M159.3 15C156.5 25 150 45 137.9 74" />
+              <path d="M159.9 14C159.5 22 158.6 36 156.6 58" />
+              <path d="M160.2 14C161.5 22 164 40 170 66" />
+              <path d="M160.9 15C165 26 174 47 194.3 80" />
+              <path d="M162.4 17C170 29 186 52 221.5 88" />
+            </g>
+            <g stroke="#fff" stroke-opacity=".14" stroke-width=".6">
+              <path d="M158.7 16C155.5 24 148 41 133.4 66" />
+              <path d="M159.6 15C158.8 21 157 33 153.3 52" />
+              <path d="M160.6 15C162 21 164.5 31 169.8 48" stroke-opacity=".07" />
+              <path d="M162 17C166.5 26 176 43 194.8 70" stroke-opacity=".07" />
+              <path d="M96 76.6C100 73.6 103 72 106 71.6" stroke-opacity=".12" />
+            </g>
+          </g>
+          <rect clip-path="url(#x-peak-clip)" x="0" y="74" width="320" height="26" fill="url(#x-peak-haze)" />
         </svg>
         <svg class="x-scene__meadow" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
           <path style="fill:var(--x-meadow2, #9bd486)" d="M0 16C60 8 120 10 180 15S300 20 400 10V40H0Z" />
@@ -1278,11 +1314,23 @@
               var clouds = sc.querySelectorAll(".x-scene__cloud");
               for (n = 1; n < clouds.length; n++) if (!clouds[n].classList.contains("is-grey")) clouds[n].style.display = kind === "summer" && WX !== "cloudy" ? "none" : "";
             }
-            /* Damavand's snow line by season: a ragged edge at depth S, clipped to the cone */
+            /* Damavand's snow line by season: a jagged edge at depth S, pulled up on the ridges and
+               streaking down the gullies (same lines as the relief strokes), clipped to the mountain */
             function snowD(S) {
-              var d = "M0 0H320V" + S, a = (S - 12) / 60, i = 0;
-              for (var x = 310; x >= 0; x -= 10, i++) d += "L" + x + " " + (S + (((i * 7) % 5) * 1.4 - 2 + (i % 3 ? 0 : 6)) * Math.max(.35, a)).toFixed(1);
-              return d + "Z";
+              var a = (S - 12) / 62, G = [-.42, -.22, -.05, .12, .3, .46], R = [-.32, -.12, .2, .38], d = "M0 0H320V" + S, i = 0, j, x, y, dx;
+              function gx(k, yy) { return 160 + k * (yy - 12) * (1 + (yy - 12) / 100); }
+              for (x = 320; x >= 0; x -= 3, i++) {
+                y = S + (((i * 7) % 5) - 2) * (.45 + .9 * a) + (i % 4 ? 0 : 1.1);
+                for (j = 0; j < R.length; j++) { dx = Math.abs(x - gx(R[j], S)); if (dx < 5 + 3 * a) y -= (1.4 + 3.5 * a) * (1 - dx / (5 + 3 * a)); }
+                d += "L" + x + " " + Math.max(13, y).toFixed(1);
+              }
+              d += "Z";
+              for (j = 0; j < G.length; j++) {
+                var L = (5 + 18 * a) * (j % 2 ? .7 : 1), w = 1.6 + 1.8 * a, y0 = S - 2, ym = S + L * .5, yt = S + L;
+                var c0 = gx(G[j], y0), cm = gx(G[j], ym), ct = gx(G[j], yt);
+                d += "M" + (c0 + w).toFixed(1) + " " + y0 + "L" + (cm + w * .45).toFixed(1) + " " + ym.toFixed(1) + "L" + ct.toFixed(1) + " " + yt.toFixed(1) + "L" + (cm - w * .5).toFixed(1) + " " + (ym + 1.2).toFixed(1) + "L" + (c0 - w).toFixed(1) + " " + y0 + "Z";
+              }
+              return d;
             }
             var LAND = {
               spring: ["#7cc46a", "#9bd486", "#93d27c", "#6aaf5a", "#4f9a45", 46],
@@ -1326,8 +1374,13 @@
               if (landSs !== ss) { landSs = ss; sc.setAttribute("data-ss", ss); document.getElementById("x-scene-snowcap").setAttribute("d", snowD(LD[5])); }
               function land(h) { return css(mix(mix(rgb(h), mid, .12), NB, nt * .74)); }
               s.setProperty("--x-alborz", css(mix(mid, black, .16)));
-              s.setProperty("--x-peak", css(mix(mid, black, .3)));
-              s.setProperty("--x-snowc", css(mix(mix([250, 252, 255], bot, .22), mid, nt * .45)));
+              /* Damavand: the lit flank picks up the low sky (warm at dawn and dusk, blue at night), the shadow flank cools */
+              var pk = mix(mid, black, .3), snl = mix(mix([255, 253, 250], bot, .26), mid, nt * .45);
+              s.setProperty("--x-peak", css(pk));
+              s.setProperty("--x-peak-lit", css(mix(mix(pk, bot, .34), [255, 255, 255], .06 * day)));
+              s.setProperty("--x-peak-sh", css(mix(mix(pk, black, .24), [40, 60, 110], .12)));
+              s.setProperty("--x-snow-lit", css(snl));
+              s.setProperty("--x-snow-sh", css(mix(mix(snl, [118, 140, 182], .3), black, nt * .18)));
               s.setProperty("--x-meadow", land(LD[0]));
               s.setProperty("--x-meadow2", land(LD[1]));
               /* tree: highlight takes the sky's light (warm at sunset, cool blue at night), shadow sinks toward dark */
