@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T12:38:04.017559Z",
+ "generated_at": "2026-12-04T13:08:03.653997Z",
  "window": {
   "from": "2026-11-29T00:00:00Z",
-  "to": "2026-12-06T12:38:04.017559Z"
+  "to": "2026-12-06T13:08:03.653997Z"
  },
  "leagues": [
   {
@@ -873,11 +873,11 @@
      "date": "2026-12-04T12:30:00Z",
      "status": "live",
      "status_text": "نیمه اول",
-     "minute": 1,
+     "minute": 33,
      "home": {
       "name": "نساجی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/06/06/Nassaji.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "چادرملو اردکان",
@@ -886,9 +886,34 @@
      },
      "round": "15",
      "venue": null,
-     "events": [],
-     "images": [],
-     "videos": [],
+     "events": [
+      {
+       "minute": "13'",
+       "type": "yellow",
+       "team": "away",
+       "player": "محمدحسین خسروی"
+      },
+      {
+       "minute": "27'",
+       "type": "goal",
+       "team": "home",
+       "player": "صادق بوصبیح",
+       "assist": "افشین صادقی"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADLycAAlHGmVA.jpg",
+       "caption": "🏟 نساجی [۱]-۰ چادرملو ⚽️ صادق آلبوصبیح 🔴 دقیقه ۲۷"
+      }
+     ],
+     "videos": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADLycAAlHGmVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADLycAAlHGmVA.jpg",
+       "title": "🏟 نساجی [۱]-۰ چادرملو ⚽️ صادق آلبوصبیح 🔴 دقیقه ۲۷"
+      }
+     ],
      "link": "https://football360.ir/match/deae6d72-08ef-4778-935c-bdda28ad799d/لیگ-برتر-ایران-نساجی-چادرملو-اردکان",
      "lang": "fa",
      "lineups": {
@@ -903,12 +928,12 @@
         {
          "name": "علیرضا آراسته",
          "num": 17,
-         "pos": "LB"
+         "pos": "LCB"
         },
         {
          "name": "بهروز نوروزی‌فرد",
          "num": 26,
-         "pos": "LCB"
+         "pos": "CB"
         },
         {
          "name": "هومن ربیع‌زاده",
@@ -918,22 +943,22 @@
         {
          "name": "ابوالفضل کوهی",
          "num": 2,
-         "pos": "RB"
+         "pos": "RWB"
         },
         {
          "name": "صادق بوصبیح",
          "num": 23,
-         "pos": "LDM"
+         "pos": "RDM"
         },
         {
          "name": "کوروش اژدهاکش",
          "num": 99,
-         "pos": "RDM"
+         "pos": "LDM"
         },
         {
          "name": "فراز امامعلی",
          "num": 88,
-         "pos": "LAM"
+         "pos": "LWB"
         },
         {
          "name": "علی‌اصغر اعرابی",
@@ -943,7 +968,7 @@
         {
          "name": "افشین صادقی",
          "num": 8,
-         "pos": "AM"
+         "pos": "LAM"
         },
         {
          "name": "جواد آقایی‌پور",
@@ -969,32 +994,32 @@
         {
          "name": "سیروس صادقیان",
          "num": 5,
-         "pos": "CB"
+         "pos": "RCB"
         },
         {
          "name": "محمدرضا حسینی",
          "num": 4,
-         "pos": "RCB"
+         "pos": "RB"
         },
         {
          "name": "رودریگو آلبورنو اورتگا",
          "num": 6,
-         "pos": "LWB"
+         "pos": "LB"
         },
         {
          "name": "پوریا بالی لاشک",
          "num": 30,
-         "pos": "RWB"
+         "pos": "RAM"
         },
         {
          "name": "محمدحسین خسروی",
          "num": 78,
-         "pos": "LDM"
+         "pos": "RDM"
         },
         {
          "name": "مبین قوجقی",
          "num": 14,
-         "pos": "RDM"
+         "pos": "LDM"
         },
         {
          "name": "رضا میرزایی",
@@ -1004,7 +1029,7 @@
         {
          "name": "رضا محمود‌آبادی",
          "num": 13,
-         "pos": "RAM"
+         "pos": "AM"
         },
         {
          "name": "رنه بوبوی",
@@ -1021,68 +1046,352 @@
      "id": "irn-95da9e49-7425-4d8c-a4f5-77cf3c34f719",
      "league": "irn",
      "date": "2026-12-04T12:45:00Z",
-     "status": "scheduled",
-     "status_text": "آغاز نشده",
-     "minute": null,
+     "status": "live",
+     "status_text": "نیمه اول",
+     "minute": 11,
      "home": {
       "name": "مس شهربابک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/mes.png?width=72&q=100",
-      "score": null
+      "score": 1
      },
      "away": {
       "name": "گل گهر",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/08/10/389880_small.png?width=72&q=100",
-      "score": null
+      "score": 0
      },
      "round": "15",
      "venue": null,
-     "events": [],
+     "events": [
+      {
+       "minute": "9'",
+       "type": "goal",
+       "team": "home",
+       "player": "امیر روستایی",
+       "assist": "مجید تاجیک"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/95da9e49-7425-4d8c-a4f5-77cf3c34f719/لیگ-برتر-ایران-مس-شهربابک-گل-گهر",
-     "lang": "fa"
+     "lang": "fa",
+     "lineups": {
+      "home": {
+       "formation": null,
+       "start": [
+        {
+         "name": "آیدین قویدل",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "اکبر کربلایی سروشک",
+         "num": 17,
+         "pos": "LB"
+        },
+        {
+         "name": "فریبرز گرامی",
+         "num": 4,
+         "pos": "LCB"
+        },
+        {
+         "name": "محمد آژیر",
+         "num": 21,
+         "pos": "RCB"
+        },
+        {
+         "name": "محمدجواد پورعوضی مورو",
+         "num": 7,
+         "pos": "RB"
+        },
+        {
+         "name": "سجاد جعفری",
+         "num": 40,
+         "pos": "LDM"
+        },
+        {
+         "name": "علیرضا عنایت‌زاده",
+         "num": 5,
+         "pos": "RDM"
+        },
+        {
+         "name": "همایون افتخاری",
+         "num": 23,
+         "pos": "LM"
+        },
+        {
+         "name": "مجید تاجیک",
+         "num": 8,
+         "pos": "RM"
+        },
+        {
+         "name": "امیر روستایی",
+         "num": 9,
+         "pos": "LS"
+        },
+        {
+         "name": "عارف قزل",
+         "num": 19,
+         "pos": "RS"
+        }
+       ],
+       "subs": []
+      },
+      "away": {
+       "formation": null,
+       "start": [
+        {
+         "name": "فرزین گروسیان",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "احمدرضا زنده‌روح",
+         "num": 60,
+         "pos": "LCB"
+        },
+        {
+         "name": "عرفان معصومی",
+         "num": 6,
+         "pos": "CB"
+        },
+        {
+         "name": "سهیل صحرایی",
+         "num": 76,
+         "pos": "RCB"
+        },
+        {
+         "name": "امیر جعفری صیقلانی",
+         "num": 14,
+         "pos": "LWB"
+        },
+        {
+         "name": "سیامک نعمتی",
+         "num": 88,
+         "pos": "RWB"
+        },
+        {
+         "name": "علیرضا علیزاده",
+         "num": 4,
+         "pos": "LDM"
+        },
+        {
+         "name": "محمدرضا بردبار",
+         "num": 16,
+         "pos": "RDM"
+        },
+        {
+         "name": "امید عالیشاه",
+         "num": 9,
+         "pos": "AM"
+        },
+        {
+         "name": "مجتبی فخریان",
+         "num": 7,
+         "pos": "LS"
+        },
+        {
+         "name": "مجید علیاری",
+         "num": 10,
+         "pos": "RS"
+        }
+       ],
+       "subs": []
+      }
+     },
+     "detail_ok": true
     },
     {
      "id": "irn-ca66b96e-38d6-474c-8fd9-8a2c89902be0",
      "league": "irn",
      "date": "2026-12-04T12:45:00Z",
-     "status": "scheduled",
-     "status_text": "آغاز نشده",
-     "minute": null,
+     "status": "live",
+     "status_text": "نیمه اول",
+     "minute": 17,
      "home": {
       "name": "پرسپولیس",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28730.png?width=72&q=100",
-      "score": null
+      "score": 1
      },
      "away": {
       "name": "سپاهان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28733.png?width=72&q=100",
-      "score": null
+      "score": 0
      },
      "round": "15",
      "venue": null,
-     "events": [],
-     "images": [],
-     "videos": [],
+     "events": [
+      {
+       "minute": "15'",
+       "type": "goal",
+       "team": "home",
+       "player": "پوریا شهرآبادی",
+       "assist": "محمدمهدی محبی"
+      },
+      {
+       "minute": "16'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "یاسین جرجانی",
+       "player_out": "هادی محمدی"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADMicAAlHGmVA.jpg",
+       "caption": "🏟 پرسپولیس [۱]-۰ سپاهان ⚽️ پوریا شهرآبادی 🔴 دقیقه ۱۵"
+      }
+     ],
+     "videos": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADMicAAlHGmVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADMicAAlHGmVA.jpg",
+       "title": "🏟 پرسپولیس [۱]-۰ سپاهان ⚽️ پوریا شهرآبادی 🔴 دقیقه ۱۵"
+      }
+     ],
      "link": "https://football360.ir/match/ca66b96e-38d6-474c-8fd9-8a2c89902be0/لیگ-برتر-ایران-پرسپولیس-سپاهان",
-     "lang": "fa"
+     "lang": "fa",
+     "lineups": {
+      "home": {
+       "formation": null,
+       "start": [
+        {
+         "name": "پیام نیازمند",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "مهدی تیکدری‌نژاد",
+         "num": 8,
+         "pos": "LB"
+        },
+        {
+         "name": "حسین ابرقویی",
+         "num": 5,
+         "pos": "LCB"
+        },
+        {
+         "name": "محمدمهدی زارع",
+         "num": 4,
+         "pos": "RCB"
+        },
+        {
+         "name": "مجید عیدی",
+         "num": 20,
+         "pos": "RB"
+        },
+        {
+         "name": "محمد خدابنده‌لو",
+         "num": 77,
+         "pos": "LDM"
+        },
+        {
+         "name": "پویا پورعلی",
+         "num": 66,
+         "pos": "RDM"
+        },
+        {
+         "name": "تیوی بیفوما",
+         "num": 23,
+         "pos": "LS"
+        },
+        {
+         "name": "محمد عمری",
+         "num": 7,
+         "pos": "LM"
+        },
+        {
+         "name": "محمدمهدی محبی",
+         "num": 10,
+         "pos": "RM"
+        },
+        {
+         "name": "پوریا شهرآبادی",
+         "num": 21,
+         "pos": "RS"
+        }
+       ],
+       "subs": []
+      },
+      "away": {
+       "formation": null,
+       "start": [
+        {
+         "name": "سید حسین حسینی",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "احسان حاجی‌صفی",
+         "num": 28,
+         "pos": "LB"
+        },
+        {
+         "name": "محمدامین حزباوی",
+         "num": 5,
+         "pos": "LCB"
+        },
+        {
+         "name": "هادی محمدی",
+         "num": 2,
+         "pos": "RCB"
+        },
+        {
+         "name": "آریا یوسفی",
+         "num": 14,
+         "pos": "RB"
+        },
+        {
+         "name": "امید نورافکن",
+         "num": 19,
+         "pos": "RDM"
+        },
+        {
+         "name": "عارف حاجی‌عیدی",
+         "num": 6,
+         "pos": "LDM"
+        },
+        {
+         "name": "مهدی لیموچی",
+         "num": 7,
+         "pos": "LAM"
+        },
+        {
+         "name": "محمدمهدی لطفی",
+         "num": 79,
+         "pos": "RAM"
+        },
+        {
+         "name": "آرش رضاوند",
+         "num": 88,
+         "pos": "AM"
+        },
+        {
+         "name": "کسری طاهری",
+         "num": 70,
+         "pos": "ST"
+        }
+       ],
+       "subs": []
+      }
+     },
+     "detail_ok": true
     },
     {
      "id": "irn-cf2c412e-3748-4cdf-bccd-6953d08fab11",
      "league": "irn",
      "date": "2026-12-04T13:00:00Z",
-     "status": "scheduled",
-     "status_text": "آغاز نشده",
-     "minute": null,
+     "status": "live",
+     "status_text": "نیمه اول",
+     "minute": 2,
      "home": {
       "name": "آلومینیوم اراک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/10/29/Aluminium_Arak_Logo.png?width=72&q=100",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "پیکان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2025/07/27/peykan.png?width=72&q=100",
-      "score": null
+      "score": 0
      },
      "round": "15",
      "venue": null,
@@ -1090,7 +1399,132 @@
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/cf2c412e-3748-4cdf-bccd-6953d08fab11/لیگ-برتر-ایران-آلومینیوم-اراک-پیکان",
-     "lang": "fa"
+     "lang": "fa",
+     "lineups": {
+      "home": {
+       "formation": null,
+       "start": [
+        {
+         "name": "محمد خلیفه",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "امیرمحمد کریمی",
+         "num": 14,
+         "pos": "LB"
+        },
+        {
+         "name": "مهران موسوی",
+         "num": 15,
+         "pos": "LCB"
+        },
+        {
+         "name": "امیر هوشمند",
+         "num": 4,
+         "pos": "RCB"
+        },
+        {
+         "name": "مهدی مهدوی",
+         "num": 13,
+         "pos": "RB"
+        },
+        {
+         "name": "محمود مطلق‌زاده",
+         "num": 6,
+         "pos": "DM"
+        },
+        {
+         "name": "امیرحسین امانی‌پور",
+         "num": 99,
+         "pos": "LCM"
+        },
+        {
+         "name": "امیر نوری",
+         "num": 5,
+         "pos": "RCM"
+        },
+        {
+         "name": "سعید صادقی",
+         "num": 21,
+         "pos": "LW"
+        },
+        {
+         "name": "بهرام گودرزی",
+         "num": 2,
+         "pos": "RW"
+        },
+        {
+         "name": "رضا جبیره",
+         "num": 10,
+         "pos": "ST"
+        }
+       ],
+       "subs": []
+      },
+      "away": {
+       "formation": null,
+       "start": [
+        {
+         "name": "حسین پورحمیدی",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "جعفر اسدی",
+         "num": 61,
+         "pos": "LB"
+        },
+        {
+         "name": "امیرحسین غلامی",
+         "num": 2,
+         "pos": "LCB"
+        },
+        {
+         "name": "نیما احمدی",
+         "num": 44,
+         "pos": "RCB"
+        },
+        {
+         "name": "صائب محبی",
+         "num": 6,
+         "pos": "RB"
+        },
+        {
+         "name": "فرشید باقری",
+         "num": 14,
+         "pos": "LDM"
+        },
+        {
+         "name": "علی دهقان",
+         "num": 66,
+         "pos": "RDM"
+        },
+        {
+         "name": "مهدی نجفی",
+         "num": 8,
+         "pos": "LAM"
+        },
+        {
+         "name": "عرفان جمشیدی",
+         "num": 77,
+         "pos": "RAM"
+        },
+        {
+         "name": "سامان نریمان‌جهان",
+         "num": 9,
+         "pos": "AM"
+        },
+        {
+         "name": "حجت احمدی",
+         "num": 7,
+         "pos": "ST"
+        }
+       ],
+       "subs": []
+      }
+     },
+     "detail_ok": true
     },
     {
      "id": "irn-c24503a9-eef2-4c4a-9b2e-24ce5831bb50",
@@ -1140,6 +1574,31 @@
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/540f9812-6a60-46ff-8fbe-746b028c8f2a/لیگ-برتر-ایران-صنعت-نفت-خیبر-خرمآباد",
+     "lang": "fa"
+    },
+    {
+     "id": "irn-2c188667-fbb5-468e-98df-c01c69e4104a",
+     "league": "irn",
+     "date": "2026-12-06T13:00:00Z",
+     "status": "scheduled",
+     "status_text": "آغاز نشده",
+     "minute": null,
+     "home": {
+      "name": "فجر سپاسی",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/10/27/300px-Fajr_Sr_U1QxqBs.png?width=72&q=100",
+      "score": null
+     },
+     "away": {
+      "name": "استقلال خوزستان",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/esteg.png?width=72&q=100",
+      "score": null
+     },
+     "round": "15",
+     "venue": null,
+     "events": [],
+     "images": [],
+     "videos": [],
+     "link": "https://football360.ir/match/2c188667-fbb5-468e-98df-c01c69e4104a/لیگ-برتر-ایران-فجر-سپاسی-استقلال-خوزستان",
      "lang": "fa"
     }
    ],
@@ -21965,18 +22424,18 @@
      "id": "ksa.1-401900863",
      "league": "ksa.1",
      "date": "2026-12-04T12:40Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "28'",
+     "minute": "28'",
      "home": {
       "name": "Neom SC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "King Khalid Sport City Stadium",
@@ -21984,32 +22443,557 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900863",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Luís Maximiano",
+         "num": "81",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Abdulmalik Al Oyayari",
+         "num": "15",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Islam Hawsawi",
+         "num": "27",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Ala Al-Hajji",
+         "num": "18",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Malang Sarr",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Nathan Zeze",
+         "num": "44",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Khalil Al-Absi",
+         "num": "14",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Faisal Al-Ghamdi",
+         "num": "8",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Georgios Masouras",
+         "num": "7",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Alexandre Lacazette",
+         "num": "91",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Mohannad Abu Taha",
+         "num": "19",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Ahmed Al Anazi",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrhman Daghreeri",
+         "num": "33",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abbas Al Hassan",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Valentin Vada",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Haroune Camara",
+         "num": "70",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulaziz Al Othman",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Khalid Al Rammah",
+         "num": "75",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Al Dossari",
+         "num": "55",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Muhannad Al-Saad",
+         "num": "77",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Hamed Al-Shanqiti",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Ramzi Solan",
+         "num": "15",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Shaquille Pinas",
+         "num": "38",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Seydouba Cissé",
+         "num": "8",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Edgaras Utkus",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Mansour Camara",
+         "num": "25",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Iker Kortajarena",
+         "num": "10",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "John Buckley",
+         "num": "6",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Julien Domingues",
+         "num": "22",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Antoin Bikoula",
+         "num": "77",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Muhammad Sawan",
+         "num": "70",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Adi",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yaseen Al Zubaidi",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rakan Jaman",
+         "num": "52",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Samer Al-Marwani",
+         "num": "88",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Al Rashdi",
+         "num": "67",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Al Obaid",
+         "num": "47",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Alshammari",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sultan Al-Shehri",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Al-Dossari",
+         "num": "39",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ksa.1-401900866",
      "league": "ksa.1",
      "date": "2026-12-04T12:55Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "13'",
+     "minute": "13'",
      "home": {
       "name": "Al Khaleej",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
-      "score": null
+      "score": 1
      },
      "away": {
       "name": "Al Ittihad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Prince Mohammed Bin Fahd Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "10'",
+       "type": "own_goal",
+       "team": "home",
+       "player": "Danilo Pereira"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900866",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Anthony Moris",
+         "num": "49",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Ahmad Asiri",
+         "num": "13",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Rebocho",
+         "num": "5",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Omar Mascarell",
+         "num": "8",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Abdullah Al Hafith",
+         "num": "17",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Mohammed Khubrani",
+         "num": "3",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Mansour Hamzi",
+         "num": "15",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Miguel Silva",
+         "num": "19",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Joshua King",
+         "num": "7",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Angelo Fulgini",
+         "num": "10",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Musa Barrow",
+         "num": "99",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Thamer Al Khaibri",
+         "num": "90",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hussain Ahmed Al Issa",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marwan Al Haidari",
+         "num": "96",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Majed Kanabah",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saeed Al Hamsal",
+         "num": "39",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saleh Al-Jamaan",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ali Al Shaafi",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nawaf Al Saadi",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mateo Benegas",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Predrag Rajkovic",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Muhannad Al-Shanqiti",
+         "num": "13",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Abdi Faris",
+         "num": "25",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Ahmed Al Ghamdi",
+         "num": "27",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Jan-Carlo Simic",
+         "num": "4",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Danilo Pereira",
+         "num": "2",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Georginio Wijnaldum",
+         "num": "23",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Dion Lopy",
+         "num": "30",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Youssef En-Nesyri",
+         "num": "21",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Houssem Aouar",
+         "num": "10",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Marwan Al-Sahafi",
+         "num": "22",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Mohammed Hazazi",
+         "num": "33",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ahmed Al-Julaydan",
+         "num": "32",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Muath",
+         "num": "42",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saleh Al-Shehri",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Alabsi",
+         "num": "50",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rakan Kaabi",
+         "num": "60",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ahmed Sharahili",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Suhaib Al Hawsawi",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "George Ilenikhena",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ksa.1-401900869",
