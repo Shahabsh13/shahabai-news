@@ -668,6 +668,8 @@
       :root[data-theme="dark"] { --x-green-bg: #243326; }
       .x-fpl { margin-top: 28px; background: var(--x-card); border: 1px solid var(--x-rule); border-radius: 22px; box-shadow: var(--x-shadow); padding: 16px 18px 6px; font-size: 14px; line-height: 1.8; transition: background-color .4s; }
       .x-fpl[hidden] { display: none; }
+      .x-fpl-solo > #x-grid, .x-fpl-solo > #x-lead { display: none !important; }
+      .x-fpl-solo > .x-fpl { margin-bottom: 24px; }
       .x-cathead:not([hidden]) + .x-tax[hidden] + .x-fpl, .x-tax:not([hidden]) + .x-fpl { margin-top: 14px; }
       .x-fpl__top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
       .x-fpl__name { font-size: 17px; font-weight: 800; }
@@ -12150,7 +12152,8 @@
     if (!el) return;
     var on = !!FPL && state.cat === FPLCAT && !isHidden(FPLCAT);
     el.hidden = !on;
-    if (!on) return;
+    var nbody = $("x-newsbody");
+    if (!on) { if (nbody) nbody.classList.remove("x-fpl-solo"); return; }
     var j = FPL, h = "", dl = parseDate(j.deadline), squad = Array.isArray(j.squad) ? j.squad : [];
     var stats = [];
     if (j.overall_rank != null) stats.push("رتبه کل " + num(j.overall_rank, 0));
@@ -12162,6 +12165,8 @@
 
     var ov = j.overview && typeof j.overview === "object" ? j.overview : null;
     if (!ov && fplTab === "week") fplTab = "team";
+    /* the fantasy news below the card belongs to «تیم من» only */
+    if (nbody) nbody.classList.toggle("x-fpl-solo", fplTab !== "team");
     h += '<div class="x-ftab" role="tablist" aria-label="نمای کارت فانتزی">' +
       '<button type="button" role="tab" data-tab="team" aria-selected="' + (fplTab === "team") + '">تیم من</button>' +
       (ov ? '<button type="button" role="tab" data-tab="week" aria-selected="' + (fplTab === "week") + '">خلاصه هفته' + (ov.gw != null ? " " + fa(ov.gw) : "") + "</button>" : "") +
