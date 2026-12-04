@@ -1,11 +1,11 @@
 // Shahab News service worker: shell stale-while-revalidate, data network-first with offline copy, news images from the offline image cache.
-const CACHE = 'shahab-news-v61';
+const CACHE = 'shahab-news-v62';
 const DATA = 'shahab-data';   // persistent: data/*.json + live prices
 const IMG = 'shahab-img';     // persistent: news images saved by the download button (page manages it)
 const KEEP = [CACHE, DATA, IMG];
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hark.css', './hark.js', './hero-mist.jpg'];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))));
+  e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})))));
   self.skipWaiting();
 });
 self.addEventListener('activate', e => {
@@ -30,7 +30,7 @@ self.addEventListener('fetch', e => {
       // stale-while-revalidate: open instantly from cache, refresh copy in background
       const key = req.mode === 'navigate' ? './index.html' : req;
       e.respondWith(caches.open(CACHE).then(c => c.match(key).then(hit => {
-        const net = fetch(req).then(res => { if (res && res.ok) c.put(key, res.clone()); return res; });
+        const net = fetch(req.mode === 'navigate' ? new Request(req.url, { cache: 'no-cache', credentials: 'same-origin' }) : new Request(req, { cache: 'no-cache' })).then(res => { if (res && res.ok) c.put(key, res.clone()); return res; });
         if (hit) { e.waitUntil(net.catch(() => {})); return hit; }
         return net.catch(() => c.match('./index.html'));
       })));

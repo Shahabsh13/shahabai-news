@@ -493,6 +493,14 @@
       .x-archive__in > .x-prefsbtn + .x-archive__list { padding-top: 12px; }
       .x-prefsbtn[hidden] { display: none; }
       .x-prefsbtn[aria-busy="true"] { opacity: .55; pointer-events: none; }
+      /* ---------- version / update row in the menu ---------- */
+      .x-prefsbtn.x-upd { cursor: default; padding-inline-end: 8px; }
+      .x-prefsbtn.x-upd:active { transform: none; }
+      @media (hover: hover) { .x-prefsbtn.x-upd:hover { border-color: var(--x-rule); } }
+      .x-upd__btn { margin-inline-start: auto; flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--x-rule); background: var(--x-paper-2); color: var(--x-ink); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s; }
+      .x-upd__btn:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-upd__btn.is-ready { background: var(--x-accent); border-color: var(--x-accent); color: var(--x-paper); }
+      .x-upd__btn:disabled { opacity: .6; cursor: default; }
       /* ---------- personalise sheet ---------- */
       .x-prefs .x-modal__panel { max-width: 560px; padding: 12px 20px 24px; }
       .x-prefs__grab { width: 40px; height: 4px; border-radius: 4px; background: var(--x-rule); margin: 0 auto 6px; }
@@ -1391,6 +1399,11 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 12 5 5L18 6M12 16l1 1 9-11"/></svg>
           <span><b>همه را خوانده‌شده کن</b><small id="x-readall-note">خبر خوانده‌نشده‌ای نیست</small></span>
         </button>
+        <div class="x-prefsbtn x-upd" id="x-upd-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg>
+          <span><b>نسخه و به‌روزرسانی</b><small id="x-upd-state" aria-live="polite">در حال بررسی…</small></span>
+          <button class="x-upd__btn" id="x-upd-btn" type="button">دریافت آپدیت</button>
+        </div>
         <div class="x-archive__list" id="x-archive-list"><p>در حال بارگذاری…</p></div>
         <nav class="x-archive__foot" aria-label="پیوندها">
           <a href="#x-news">همه‌ی خبرها</a>
@@ -3721,7 +3734,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 15.7,
+          "selected_by": 15.9,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -4362,7 +4375,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.5,
+        "selected_by": 29.6,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -4574,7 +4587,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 15.7,
+        "selected_by": 15.9,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -5212,7 +5225,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.8,
+        "selected_by": 47.6,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -5424,7 +5437,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.2,
-        "selected_by": 35.2,
+        "selected_by": 35.1,
         "mine": false,
         "id": 166,
         "form": 4.2,
@@ -5742,7 +5755,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 20.2,
+        "selected_by": 20.1,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6062,7 +6075,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 15.7,
+        "selected_by": 15.9,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -6159,7 +6172,7 @@
             "bonus": 3
           }
         ],
-        "count": 712644
+        "count": 726393
       },
       {
         "name": "Wirtz",
@@ -6168,7 +6181,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 29.5,
+        "selected_by": 29.6,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -6265,7 +6278,7 @@
             "bonus": 3
           }
         ],
-        "count": 477087
+        "count": 484929
       },
       {
         "name": "Hill",
@@ -6371,7 +6384,7 @@
             "bonus": 0
           }
         ],
-        "count": 214499
+        "count": 218874
       },
       {
         "name": "Calvert-Lewin",
@@ -6477,7 +6490,7 @@
             "bonus": 0
           }
         ],
-        "count": 172436
+        "count": 177170
       },
       {
         "name": "Tavernier",
@@ -6583,7 +6596,7 @@
             "bonus": 0
           }
         ],
-        "count": 157955
+        "count": 161305
       }
     ],
     "transfers_out": [
@@ -6594,7 +6607,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 47.8,
+        "selected_by": 47.6,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6691,7 +6704,7 @@
             "bonus": 0
           }
         ],
-        "count": 507694
+        "count": 517435
       },
       {
         "name": "Palmer",
@@ -6700,7 +6713,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 20.2,
+        "selected_by": 20.1,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6797,7 +6810,7 @@
             "bonus": 0
           }
         ],
-        "count": 327965
+        "count": 333868
       },
       {
         "name": "Cherki",
@@ -6903,7 +6916,7 @@
             "bonus": 0
           }
         ],
-        "count": 253272
+        "count": 257440
       },
       {
         "name": "Calafiori",
@@ -7009,7 +7022,7 @@
             "bonus": 0
           }
         ],
-        "count": 228178
+        "count": 231919
       },
       {
         "name": "Konsa",
@@ -7115,14 +7128,14 @@
             "bonus": 0
           }
         ],
-        "count": 207769
+        "count": 210972
       }
     ]
   },
-  "generated_at": "2026-12-04T16:38:46.362110Z",
+  "generated_at": "2026-12-04T17:08:37.495324Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8737754,
+  "overall_rank": 8737752,
   "total_points": 582,
   "gw": 13,
   "gw_points": 56,
@@ -7936,7 +7949,7 @@
       "ep_next": 11.0,
       "total_points": 77,
       "gw_points": 10,
-      "selected_by": 29.5,
+      "selected_by": 29.6,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -11883,7 +11896,95 @@
     <script>
 (function () {
   try {
-    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(function () {});
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http") && !/amazonaws\.com$/.test(location.hostname)) navigator.serviceWorker.register("sw.js").catch(function () {});
+  } catch (e) {}
+  /* ---------- version + update (menu row, auto reload on a new worker, silent update checks) ---------- */
+  try {
+    var swOK = "serviceWorker" in navigator && location.protocol.startsWith("http") && !/amazonaws\.com$/.test(location.hostname);
+    var reloading = false;
+    function reloadNow() { if (reloading) return; reloading = true; location.reload(); }
+    function silentUpdate() {
+      if (!swOK) return;
+      navigator.serviceWorker.getRegistration().then(function (reg) { if (reg) return reg.update(); }).catch(function () {});
+    }
+    if (swOK) {
+      /* one reload when a newly activated worker takes over; skip the very first install and guard against loops */
+      var hadCtrl = !!navigator.serviceWorker.controller, KEY = "shahab-sw-reload";
+      var onCtrl = function () {
+        navigator.serviceWorker.removeEventListener("controllerchange", onCtrl);
+        if (!hadCtrl) return;
+        var last = 0; try { last = +sessionStorage.getItem(KEY) || 0; } catch (e) {}
+        if (Date.now() - last < 15000) return;
+        try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+        reloadNow();
+      };
+      navigator.serviceWorker.addEventListener("controllerchange", onCtrl);
+      if (document.readyState === "complete") silentUpdate(); else window.addEventListener("load", silentUpdate);
+      document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") silentUpdate(); });
+    }
+
+    var row = document.getElementById("x-upd-row"), st = document.getElementById("x-upd-state"), ub = document.getElementById("x-upd-btn"), archEl = document.getElementById("x-archive");
+    if (row && st && ub) {
+      var LABEL = "دریافت آپدیت", busy = false, inst = null, lat = null;
+      var RX = /^shahab-news-v(\d+)$/;
+      function installed() {
+        if (!window.caches) return Promise.resolve(null);
+        return caches.keys().then(function (ks) {
+          var max = null;
+          ks.forEach(function (k) { var m = RX.exec(k); if (m && (max === null || +m[1] > max)) max = +m[1]; });
+          return max;
+        }, function () { return null; });
+      }
+      function latest() {
+        if (!swOK) return Promise.resolve(null);
+        return fetch("sw.js", { cache: "no-store" }).then(function (r) {
+          if (!r.ok) throw 0;
+          return r.text();
+        }).then(function (t) { var m = /shahab-news-v(\d+)/.exec(t); return m ? +m[1] : null; }, function () { return null; });
+      }
+      function v(n) { return '<bdi dir="ltr" lang="en">' + (n === null ? "—" : "v" + n) + "</bdi>"; }
+      function show() {
+        var ready = inst !== null && lat !== null && lat > inst;
+        if (lat === null) st.innerHTML = v(inst) + " · بررسی نشد";
+        else if (ready) st.innerHTML = '<bdi dir="ltr" lang="en">v' + inst + " → v" + lat + "</bdi> آماده‌ست";
+        else st.innerHTML = v(inst) + " · آخرین نسخه";
+        ub.classList.toggle("is-ready", ready);
+      }
+      function check() {
+        return Promise.all([installed(), latest()]).then(function (r) { inst = r[0]; lat = r[1]; if (!busy) show(); });
+      }
+      function restore() { busy = false; ub.disabled = false; ub.textContent = LABEL; show(); }
+      function purge() {
+        if (!window.caches) return Promise.resolve();
+        return caches.keys().then(function (ks) {
+          return Promise.all(ks.filter(function (k) { return k.indexOf("shahab-news-v") === 0; }).map(function (k) { return caches.delete(k); }));
+        }).catch(function () {});
+      }
+      ub.addEventListener("click", function () {
+        if (busy) return;
+        busy = true; ub.disabled = true; ub.textContent = "در حال دریافت…";
+        var t0 = Date.now();
+        if (swOK) navigator.serviceWorker.addEventListener("controllerchange", function () { if (busy) reloadNow(); }, { once: true });
+        var upd = swOK ? navigator.serviceWorker.getRegistration().then(function (reg) { if (reg) return reg.update(); }).catch(function () {}) : Promise.resolve();
+        Promise.all([check(), upd]).then(function () {
+          if (inst !== null && lat !== null && lat <= inst) {
+            ub.textContent = "آخرین نسخه است ✓";
+            setTimeout(restore, 2200);
+            return;
+          }
+          setTimeout(function () {
+            if (reloading) return;
+            if (inst !== null && lat !== null && lat > inst) purge().then(reloadNow);
+            else restore();
+          }, Math.max(0, 8000 - (Date.now() - t0)));
+        });
+      });
+      if (archEl) {
+        new MutationObserver(function () { if (archEl.classList.contains("is-open")) check(); })
+          .observe(archEl, { attributes: true, attributeFilter: ["class"] });
+      }
+      check();
+    }
   } catch (e) {}
   try {
     var btn = document.getElementById("x-install"), deferred = null;
