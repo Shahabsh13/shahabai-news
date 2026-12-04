@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T21:38:02.824388Z",
+ "generated_at": "2026-12-04T22:08:04.797474Z",
  "window": {
   "from": "2026-11-29T00:00:00Z",
-  "to": "2026-12-06T21:38:02.824388Z"
+  "to": "2026-12-06T22:08:04.797474Z"
  },
  "leagues": [
   {
@@ -12292,18 +12292,18 @@
      "id": "esp.1-401882786",
      "league": "esp.1",
      "date": "2026-12-04T20:00Z",
-     "status": "live",
-     "status_text": "74'",
-     "minute": "74'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Alavés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Espanyol",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Mendizorrotza",
@@ -12369,6 +12369,77 @@
        "team": "away",
        "player_in": "Jofre Carreras",
        "player_out": "Pere Milla"
+      },
+      {
+       "minute": "76'",
+       "type": "goal",
+       "team": "away",
+       "player": "Roberto Fernández",
+       "assist": "Javi Hernández"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ander Guevara"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rafel Bauzà",
+       "player_out": "Alejandro Santiago"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Quilindschy Hartman",
+       "player_out": "Roberto Fernández because of an injury"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Miguel Rodríguez",
+       "player_out": "Antonio Blanco"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Quilindschy Hartman"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "red",
+       "team": "away",
+       "player": "Omar El Hilali"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Edu Expósito"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Miguel Rodríguez"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Toni Martínez",
+       "assist": null
+      },
+      {
+       "minute": "90'+9'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Mariano Díaz"
       }
      ],
      "images": [
@@ -12379,12 +12450,20 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/56f5ae76-361d-4275-bc39-9f04c8934d60/56f5ae76-361d-4275-bc39-9f04c8934d60.jpg",
        "caption": "Clemens Riedel slots in the goal for Espanyol"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/353cec08-48ea-4cff-adba-f09579dc28f1/353cec08-48ea-4cff-adba-f09579dc28f1.jpg",
+       "caption": "Roberto Fernández finds the back of the net for Espanyol"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/e95659e2-7899-42b5-93d9-47617671a748/e95659e2-7899-42b5-93d9-47617671a748.jpg",
+       "caption": "Toni Martínez scores from the spot"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882786",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -12458,7 +12537,8 @@
          "name": "Antonio Blanco",
          "num": "8",
          "pos": "AM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -12503,7 +12583,8 @@
          "name": "Miguel Rodríguez",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Youssef Lekhedim",
@@ -12552,7 +12633,8 @@
          "name": "Alejandro Santiago",
          "num": "36",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Tyrhys Dolan",
@@ -12595,7 +12677,8 @@
          "name": "Roberto Fernández",
          "num": "9",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Pere Milla",
@@ -12641,7 +12724,8 @@
          "name": "Rafael Bauza",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Unai Núñez",
@@ -12673,7 +12757,8 @@
          "name": "Quilindschy Hartman",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pol Lozano",
@@ -19258,9 +19343,9 @@
      "id": "fra.1-401876378",
      "league": "fra.1",
      "date": "2026-12-04T19:45Z",
-     "status": "live",
-     "status_text": "90'+5'",
-     "minute": "90'+5'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Toulouse",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
@@ -19378,7 +19463,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401876378",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -27878,12 +27963,12 @@
      "league": "por.1",
      "date": "2026-12-04T20:15Z",
      "status": "live",
-     "status_text": "56'",
-     "minute": "56'",
+     "status_text": "87'",
+     "minute": "87'",
      "home": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Maritimo",
@@ -27937,6 +28022,92 @@
        "team": "home",
        "player": "Luis Guilherme",
        "assist": "João Simões"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Pedro Lima",
+       "player_out": "João Simões"
+      },
+      {
+       "minute": "60'",
+       "type": "goal",
+       "team": "home",
+       "player": "Maxi Araújo",
+       "assist": null
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Maurice Boakye",
+       "player_out": "Adrián Butzke"
+      },
+      {
+       "minute": "62'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Rodrigo Andrade"
+      },
+      {
+       "minute": "70'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Gábor Szalai"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Maxime Dominguez",
+       "player_out": "Tomás Tavares"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Simo Bouzaidi",
+       "player_out": "Rodrigo Andrade"
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Samuel Bamba"
+      },
+      {
+       "minute": "78'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Vladan Danilovic"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nestory Irankunda",
+       "player_out": "Flávio Gonçalves"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Igor Julião"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mons Bassouamina",
+       "player_out": "Vladan Danilović"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Israel Ayuma",
+       "player_out": "Samuel Bamba"
       }
      ],
      "images": [],
@@ -27990,7 +28161,8 @@
          "name": "João Simões",
          "num": "8",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Silas Andersen",
@@ -28014,7 +28186,8 @@
          "name": "Flávio Gonçalves",
          "num": "58",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -28076,7 +28249,8 @@
          "name": "Pedro Lima",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rui Silva",
@@ -28088,7 +28262,8 @@
          "name": "Nestory Irankunda",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -28105,7 +28280,8 @@
          "name": "Tomas Tavares",
          "num": "15",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Nilton",
@@ -28135,25 +28311,29 @@
          "name": "Samuel Bamba",
          "num": "27",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Rodrigo Andrade",
          "num": "6",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Adrián Butzke",
          "num": "17",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Vladan Danilovic",
          "num": "18",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Martín Tejón",
@@ -28173,13 +28353,15 @@
          "name": "Simo",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mons Bassouamina",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gonçalo Tabuaço",
@@ -28197,13 +28379,15 @@
          "name": "Maxime Dominguez",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Maurice Boakye",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Bryan Limbombe",
@@ -28221,7 +28405,8 @@
          "name": "Israel Ayuma",
          "num": "66",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nathanael Ogbeta",
