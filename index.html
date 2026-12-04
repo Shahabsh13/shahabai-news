@@ -904,7 +904,8 @@
       .x-hlrow { position: relative; isolation: isolate; }
       .x-hl { position: absolute; left: 0; top: 0; width: 0; height: 0; border-radius: 999px; z-index: 0; pointer-events: none; scroll-snap-align: none !important; transition: transform 300ms var(--ios-spring), width 300ms var(--ios-spring); }
       .x-rdays > .x-hl { background: var(--x-ink); }
-      .x-rseg > .x-hl { background: var(--x-card); box-shadow: var(--x-shadow); }
+      .x-rseg > .x-hl { background: var(--x-card); }
+      .x-hl { box-shadow: none; filter: none; }
       .x-hlrow > button { position: relative; }
       .x-rdays.x-hlrow { scroll-snap-type: none; }
       /* the pill is the only selected fill, always: chips draw their own surface on ::before, beneath it */
@@ -1182,14 +1183,14 @@
     <script type="application/json" id="deadlines-fallback">
 {"updated":"2026-12-02","note":"موعد پایه قانونی است؛ تمدیدها با اطلاعیه سازمان امور مالیاتی و تأمین اجتماعی اعلام می‌شوند.","source":"https://www.maliano.ir/tax-calendar/1405","items":[{"title":"مالیات حقوق آبان","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آبان","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق آذر","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آذر","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده پاییز ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق دی","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه دی","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق بهمن","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه بهمن","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده زمستان ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق اسفند","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه اسفند","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"اظهارنامه عملکرد ۱۴۰۵ صاحبان مشاغل","kind":"اظهارنامه و پرداخت","who":"صاحبان مشاغل","date":"2027-06-21","date_fa":"۳۱ خرداد ۱۴۰۶","basis":"ماده ۱۰۰ ق.م.م"},{"title":"اظهارنامه عملکرد اشخاص حقوقی (سال مالی منتهی به اسفند ۱۴۰۵)","kind":"اظهارنامه و پرداخت","who":"اشخاص حقوقی","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۱۱۰ ق.م.م"},{"title":"اظهارنامه درآمد اجاره املاک ۱۴۰۵","kind":"اظهارنامه","who":"موجران","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۸۰ ق.م.م"}]}
     </script>
-    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-03T18:08:09.859434Z", "window_hours": 120, "count": 1231, "feed_errors": [], "items": [{"id": "e03dad254d2cf5e7", "title": "After Breaking Records With ‘The Odyssey,’ Glendale’s Historic Alex Theatre Prepares for 70mm Screenings of ‘Dune 3’", "url": "https://variety.com/2026/film/features/alex-theatre-dune-3-70mm-1236963698", "source": "Variety", "published_at": "2026-12-03T18:06:10Z", "summary": "It’s no secret that cinema is back — especially in the Los Angeles area. For the Alex Theatre in Glendale, Calif., that resurgence means more than just getting people back into the theater. Earlier this year, the historic venue became the highest-grossing theater to host 70mm screenings of Christopher Nolan’s “The Odyssey” — a notable […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Marquee_Box-Office27.jpg", "status": "needs_review", "title_fa": "تئاتر تاریخی الکس گلندیل پس از شکستن رکوردها با «اودیسه» برای نمایش 70 میلی متری «تلماسه 3» آماده می شود.", "summary_fa": "بر کسی پوشیده نیست که سینما بازگشته است - به ویژه در منطقه لس آنجلس. برای تئاتر الکس در گلندیل، کالیفرنیا، این تجدید حیات به معنای بیش از بازگشت مردم به تئاتر است. در اوایل سال جاری، این مکان تاریخی به پردرآمدترین سالنی تبدیل شد که میزبان نمایش‌های ۷۰ میلی‌متری فیلم «ادیسه» کریستوفر نولان بود – یک نمایش قابل توجه […]"}, {"id": "9467dbfa3081fb1f", "title": "FPL notes: Maresca on City rotation, Cherki + Anderson injury", "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-maresca-on-city-rotation-cherki-anderson-injury", "source": "Fantasy Football Scout", "published_at": "2026-12-03T18:05:00Z", "summary": "Plus, Antoine Semenyo returns to the Man City squad The post FPL notes: Maresca on City rotation, Cherki + Anderson injury appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout .", "category": "فانتزی لیگ برتر", "image_url": null, "status": "needs_review", "title_fa": "یادداشت های FPL: مارسکا در چرخش سیتی، مصدومیت چرکی + اندرسون", "summary_fa": "بعلاوه، آنتوان سمنیو به تیم من سیتی بازگشت. پست FPL خاطرنشان می کند: مارسکا در چرخش سیتی، مصدومیت چرکی + اندرسون اولین بار در بهترین نکات FPL، مشاوره، اخبار تیم، انتخاب ها و آمار از فانتزی فوتبال اسکاوت ظاهر شد."}, {"id": "e393b497eb9c7cf8", "title": "یاسر آسانی: بدون شما هیچی نیستیم! +عکس", "url": "https://www.khabarvarzeshi.com/news/565479/%DB%8C%D8%A7%D8%B3%D8%B1-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D8%B4%D9%85%D8%A7-%D9%87%DB%8C%DA%86%DB%8C-%D9%86%DB%8C%D8%B3%D8%AA%DB%8C%D9%85-%D8%B9%DA%A9%D8%B3", "source": "خبرورزشی", "published_at": "2026-12-03T18:03:00Z", "summary": "یاسر آسانی، بازیکن استقلال پس از برد تیمش مقابل ذوب آهن از هواداران این تیم تشکر کرد.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/11/03/4/452650.jpg", "status": "needs_review", "title_fa": "یاسر آسانی: بدون شما هیچی نیستیم! +عکس", "summary_fa": "یاسر آسانی، بازیکن استقلال پس از برد تیمش مقابل ذوب آهن از هواداران این تیم تشکر کرد."}, {"id": "77533ea5d1c840fb", "title": "David Jason says online allegations of being a 'sexual predator' are 'nasty and false'", "url": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss", "source": "BBC Entertainment", "published_at": "2026-12-03T18:02:18Z", "summary": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".", "category": "سینما و سریال", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg", "status": "needs_review", "title_fa": "دیوید جیسون می‌گوید ادعاهای آنلاین مبنی بر «شکارچی جنسی» «زننده و نادرست» هستند.", "summary_fa": "ستاره The Only Fools and Horses می‌گوید که می‌خواهد در مورد شایعات آنلاین که «همه دروغ هستند» را درست کند."}, {"id": "e65024ab68853c8b", "title": "How is El Niño impacting global weather?", "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss", "source": "BBC Science", "published_at": "2026-12-03T18:02:08Z", "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.", "category": "علم و فضا", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "title_fa": "ال نینو چگونه بر آب و هوای جهانی تأثیر می گذارد؟", "summary_fa": "به گفته سازمان آب و هوا و اقلیم سازمان ملل، پدیده آب و هوا سیل و گرمای شدید بیشتری را به همراه خواهد داشت."}, {"id": "ff3ee701acbdec43", "title": "Motorola Signature 27 in for review", "url": "https://www.gsmarena.com/motorola_signature_27_in_for_review-news-75758.php", "source": "GSMArena", "published_at": "2026-12-03T18:02:02Z", "summary": "Well, it took its sweet time, but the Motorola Signature 27 finally landed at our office door. And as the cliche goes, it was well worth the wait. We'll get into it right after we unbox this Moto, but it's special. Ours is the PANTONE Capulet Olive, and there's also the PANTONE Coal Smoke. Both come in a single 12/512GB configuration that costs €1,700 on Amazon (or €1,900 on Motorola's own website, but you get the Moto Sound Flow, which is worth €200, for free). Inside the box, you get a USB-C cable and a Qi2-slash-MagSafe-enabled case. You'd need to supply your own charger; the phone...", "category": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "title_fa": "موتورولا Signature 27 برای بررسی", "summary_fa": "خوب، زمان شیرینی گذشت، اما موتورولا Signature 27 سرانجام در دفتر ما قرار گرفت. و همانطور که کلیشه می گوید، ارزش صبر کردن را داشت. ما بلافاصله پس از جعبه گشایی این Moto وارد آن می شویم، اما خاص است. مال ما PANTONE Capulet Olive است و دود زغال سنگ PANTONE نیز وجود دارد. هر دو در یک پیکربندی 12/512 گیگابایتی عرضه می شوند که قیمت آن در آمازون 1700 یورو (یا در وب سایت خود موتورولا 1900 یورو است."}, {"id": "b00afeebfaaff409", "title": "آیا می‌توان تجربه انسانی را به هوش مصنوعی سپرد؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4312383-%D8%A2%DB%8C%D8%A7-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-03T18:00:00Z", "summary": "دنیای اقتصاد: آیا پاسخ افراد به یک سؤال، به هویت کسی که آن را می‌پرسد بستگی دارد؟", "category": "هوش مصنوعی", "image_url": null, "status": "needs_review", "title_fa": "آیا می‌توان تجربه انسانی را به هوش مصنوعی سپرد؟", "summary_fa": "دنیای اقتصاد: آیا پاسخ افراد به یک سؤال، به هویت کسی که آن را می‌پرسد بستگی دارد؟"}, {"id": "0709aa276e5b2c06", "title": "Horror Anthology Film ‘Fresh Meat’ Acquired by Shudder (EXCLUSIVE)", "url": "https://variety.com/2026/film/news/horror-anthology-film-fresh-meat-acquired-shudder-1236962704", "source": "Variety", "published_at": "2026-12-03T18:00:00Z", "summary": "Shudder has acquired exclusive streaming rights to James A. Janisse and Chelsea Rebecca’s horror anthology film “Fresh Meat.” The movie arrives on Shudder Dec. 18. Produced by Hades Films and Janisse and Rebecca’s Dead Meat banner, “Fresh Meat” combines 13 original horror shorts pulled from 550 submissions from global filmmakers. Janisse also wrote and directed […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/FreshMeat_1080x566.jpg", "status": "needs_review", "title_fa": "فیلم گلچین ترسناک «گوشت تازه» به دست شادر (اختصاصی)", "summary_fa": "Shudder حقوق پخش انحصاری فیلم گلچین ترسناک جیمز ای. جانیس و چلسی ربکا \"گوشت تازه\" را به دست آورده است. فیلم در 18 دسامبر منتشر می‌شود. «گوشت تازه» که توسط هادس فیلمز و جنیس و ربکا بنر گوشت مرده تولید شده است، 13 فیلم کوتاه ترسناک اصلی را که از 550 فیلم ارسالی فیلم‌سازان جهانی تهیه شده است، ترکیب می‌کند. جنیس همچنین نویسندگی و کارگردانی […]"}, {"id": "944150b43b446306", "title": "‘Bob’s Burgers’ Creator Sets New Animated Series at Hulu Starring Ebon Moss-Bachrach and Glenn Close", "url": "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897", "source": "Variety", "published_at": "2026-12-03T18:00:00Z", "summary": "Bob Belcher, meet Atlas Beacon. Atlas is the main character, voiced by Ebon Moss-Bachrach, in a new adult animated series from “Bob’s Burgers” creator Loren Bouchard that has just been ordered to series by Hulu. Glenn Close is also among the stars in the untitled show, which comes from 20th Television Animation and takes on […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Loren-Bouchard-Ebon-Moss-Bachrach-Glenn-Close.jpg", "status": "needs_review", "title_fa": "خالق «Bob’s Burgers» مجموعه انیمیشن جدیدی را در Hulu با بازی ایبون ماس-باچراخ و گلن کلوز تنظیم می کند.", "summary_fa": "باب بلچر، اطلس بیکن را ملاقات کنید. اطلس شخصیت اصلی با صداپیشگی Ebon Moss-Bachrach در یک مجموعه انیمیشن بزرگسال جدید از خالق \"Bob's Burgers\" لورن بوچارد است که به تازگی توسط Hulu سفارش داده شده است. گلن کلوز نیز یکی از ستاره‌های این نمایش بدون عنوان است که از بیستمین انیمیشن تلویزیونی می‌آید و […]"}, {"id": "5172db83380f99bd", "title": "‘NCIS: New York’ and ‘Cupertino’ Renewed at CBS for Season 2", "url": "https://variety.com/2026/tv/news/ncis-new-york-cupertino-renewed-season-2-cbs-1236964549", "source": "Variety", "published_at": "2026-12-03T18:00:00Z", "summary": "CBS has given Season 2 orders to two of its freshman dramas, “NCIS: New York” and “Cupertino.” Both are now set to return for the 2027-2028 TV season. Early renewals come as both “NCIS: New York” and “Cupertino” have performed well for the Eye, as the No. 1 and No. 2 new broadcast series of […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/NCIS-New-York-Cupertino.jpg", "status": "needs_review", "title_fa": "«NCIS: New York» و «Cupertino» در CBS برای فصل 2 تمدید شدند", "summary_fa": "سی‌بی‌اس سفارش‌های فصل ۲ را به دو درام سال اول خود داده است، «NCIS: New York» و «Cupertino». هر دو اکنون قرار است برای فصل تلویزیونی 2027-2028 بازگردند. تمدید زودهنگام از آنجایی صورت می‌گیرد که هر دو «NCIS: New York» و «Cupertino» عملکرد خوبی برای چشم داشتند، به‌عنوان سریال‌های پخش جدید شماره 1 و شماره 2 […]"}, {"id": "81b1f6cbad99c829", "title": "Charli xcx on Giving ‘Wuthering Heights’ Soundtrack Its Moment at Intimate, Orchestral Concert: ‘I Wanted to Honor the Album’ (EXCLUSIVE)", "url": "https://variety.com/2026/music/global/charli-xcx-wuthering-heights-album-show-orchestra-1236964125", "source": "Variety", "published_at": "2026-12-03T18:00:00Z", "summary": "Charli xcx thought she’d never perform most of the songs from her “Wuthering Heights” album. But that all changed on Wednesday night, when she brought the sonically lush record — a companion to Emerald Fennell’s gothic fantasy film released in February — to life at London’s new Apple Music Hall, complete with a 30-piece, all-women […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/L1031264.jpg", "status": "needs_review", "title_fa": "چارلی xcx درباره موسیقی متن فیلم «بلندی‌های بادگیر» در لحظه‌های خود در کنسرت ارکسترال و صمیمی: «من می‌خواستم به آلبوم افتخار کنم» (انحصاری)", "summary_fa": "چارلی xcx فکر می‌کرد که هرگز اکثر آهنگ‌های آلبوم «بلندی‌های بادگیر» خود را اجرا نخواهد کرد. اما همه چیز در چهارشنبه شب تغییر کرد، زمانی که او رکورد پرطرفدار صوتی - همراهی با فیلم فانتزی گوتیک Emerald Fenell که در فوریه منتشر شد - در سالن جدید اپل موزیک لندن، با یک 30 قطعه، تماماً زنانه، زنده شد."}, {"id": "380cfafbabe45b8c", "title": "‘Harry Potter’ Actor Hannah Chinn to Play Tina Brown in BBC Journalism Drama ‘Dragon Slayers’", "url": "https://variety.com/2026/tv/global/hannah-chinn-tina-brown-dragon-slayers-harry-potter-1236964071", "source": "Variety", "published_at": "2026-12-03T18:00:00Z", "summary": "“Harry Potter” star Hannah Chinn is set to play Tina Brown in upcoming BBC drama “Dragon Slayers.”Chinn plays Harry’s mother Lily Potter in the upcoming HBO drama. In “Dragon Slayers,” a six-part series about former Sunday Times editor Sir Harold Evans, she will star opposite Matthew Rhys (“Widow’s Bay,” “The Americans”), who was previously announced […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Hannah-Chinn-Tina-Brown.jpg", "status": "needs_review", "title_fa": "هانا چین بازیگر «هری پاتر» در نقش تینا براون در درام روزنامه نگاری بی بی سی «اژدها کشان» بازی می کند.", "summary_fa": "هانا چین، ستاره «هری پاتر» قرار است نقش تینا براون را در درام آینده بی‌بی‌سی «قاتلان اژدها» ایفا کند. چین نقش لیلی پاتر مادر هری را در درام آینده HBO بازی می‌کند. در «اژدها کشان»، یک مجموعه شش قسمتی درباره سردبیر سابق ساندی تایمز، سر هارولد ایوانز، او در کنار متیو ریس («خلیج بیوه»، «آمریکایی ها») بازی خواهد کرد که قبلا اعلام شده بود […]"}, {"id": "70cd3ac56bfda6df", "title": "Inside King Charles’ Netflix Doc ‘The Trust,’ About His Youth Charity and ‘Unique Relationship’ With Its Most Famous Alumnus Idris Elba", "url": "https://variety.com/2026/film/global/inside-king-charles-netflix-doc-the-trust-with-idris-elba-1236961228", "source": "Variety", "published_at": "2026-12-03T18:00:00Z", "summary": "In the buddy action comedy “Heads of State,” released in 2025, Idris Elba starred opposite John Cena as rival world leaders. A year on, Elba is appearing in “The Trust,” but this time he’s dialled things up by switching his co-star from a wrestler-turned-actor to an actual, bona fide head of state: King Charles. The […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/173A3124_zigpPHjH-Edit.jpg", "status": "needs_review", "title_fa": "Inside King Charles Netflix Doc \"The Trust\" درباره خیریه جوانان و \"رابطه منحصر به فرد\" با مشهورترین فارغ التحصیل آن ادریس البا", "summary_fa": "در کمدی اکشن دوستانه \"سران دولت\" که در سال 2025 منتشر شد، ادریس البا در کنار جان سینا در نقش رهبران رقیب جهان بازی کرد. یک سال بعد، البا در «اعتماد» ظاهر می‌شود، اما این بار با تغییر همبازی‌اش از یک کشتی‌گیر تبدیل به بازیگر به یک رئیس دولت واقعی و با حسن نیت، یعنی شاه چارلز، همه چیز را برطرف کرد. […]"}, {"id": "09d3ca29841ef6cf", "title": "ویدیو| مهدی طارمی با این پاس گل ۵ بازیکن را از بازی خارج کرد! (الوحده - الوصل)", "url": "https://www.khabarvarzeshi.com/news/565485/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D9%85%D9%87%D8%AF%DB%8C-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D8%A8%D8%A7-%D8%A7%DB%8C%D9%86-%D9%BE%D8%A7%D8%B3-%DA%AF%D9%84-%DB%B5-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AE%D8%A7%D8%B1%D8%AC-%DA%A9%D8%B1%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-03T17:58:00Z", "summary": "مهدی طارمی با یک پاس گل عالی ۵ بازیکن الوحده را از جریان بازی خارج کرد تا نیکولاس خیمنس گل اول الوصل را وارد دروازه حریف کند. الوصل بازی را دو بر یک پیروز شد.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/03/4/456968.jpg", "status": "needs_review", "title_fa": "ویدیو| مهدی طارمی با این پاس گل ۵ بازیکن را از بازی خارج کرد! (الوحده - الوصل)", "summary_fa": "مهدی طارمی با یک پاس گل عالی ۵ بازیکن الوحده را از جریان بازی خارج کرد تا نیکولاس خیمنس گل اول الوصل را وارد دروازه حریف کند. الوصل بازی را دو بر یک پیروز شد."}, {"id": "d633aafacb74760d", "title": "Aknvas Pre-Fall 2027: Fantasy Summer in the City", "url": "https://wwd.com/runway/pre-fall-2027/new-york/aknvas/review", "source": "WWD", "published_at": "2026-12-03T17:57:31Z", "summary": "Christian Juul Nielsen indulged his fanciful vernacular, finding inspiration in Manhattan’s flower district and business opportunity in occasion dressing.", "category": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "آکنواس پیش از پاییز 2027: تابستان فانتزی در شهر", "summary_fa": "کریستین ژول نیلسن از زبان بومی تخیلی خود لذت برد و از محله گل منهتن الهام گرفت و فرصت های تجاری در لباس های مناسبتی پیدا کرد."}, {"id": "d3793f48a4345c7c", "title": "ادعای جدید سنتکام درباره محاصره دریایی ایران", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312395-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B3%D9%86%D8%AA%DA%A9%D8%A7%D9%85-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "source": "دنیای اقتصاد", "published_at": "2026-12-03T17:55:50Z", "summary": "سنتکام درباره محاصره دریایی ایرانی مدعی شد که تا امروز ۳ دسامبر مسیر ۱۶۳ کشتی تجاری را تغییر داده و آنها را مجبور به بازگشت به مبدأ کرده است.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "ادعای جدید سنتکام درباره محاصره دریایی ایران", "summary_fa": "سنتکام درباره محاصره دریایی ایرانی مدعی شد که تا امروز ۳ دسامبر مسیر ۱۶۳ کشتی تجاری را تغییر داده و آنها را مجبور به بازگشت به مبدأ کرده است."}, {"id": "7913b13f6be03477", "title": "ویدیو| این چمن افتضاح منجر به اعتراض استقلال و ذوب آهن شد", "url": "https://www.khabarvarzeshi.com/news/565483/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%A7%DB%8C%D9%86-%DA%86%D9%85%D9%86-%D8%A7%D9%81%D8%AA%D8%B6%D8%A7%D8%AD-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D8%B4%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-03T17:50:02Z", "summary": "استقلال در هفته پانزدهم لیگ برتر میهمان ذوب آهن بود و این بازی را دو بر یک پیروز شد. وضعیت بد چمن فولادشهر اعتراض اعضای دو تیم را در پی داشت.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/03/4/456967.jpg", "status": "needs_review", "title_fa": "ویدیو| این چمن افتضاح منجر به اعتراض استقلال و ذوب آهن شد", "summary_fa": "استقلال در هفته پانزدهم لیگ برتر میهمان ذوب آهن بود و این بازی را دو بر یک پیروز شد. وضعیت بد چمن فولادشهر اعتراض اعضای دو تیم را در پی داشت."}, {"id": "44e8b03cc199a70b", "title": "چشم‌بسته با اره‌برقی سیب‌های میان دهان انسان‌ها را بریدند؛ رکوردی وحشت‌آور در گینس!", "url": "https://www.zoomit.ir/zoomplus/472355-blindfolded-chainsaw-apple-guinness-record", "source": "زومیت", "published_at": "2026-12-03T17:50:00Z", "summary": "سه رزمی‌کار هندی با بریدن ۲۳ سیب که میان دهان دو نفر قرار داشتند، با اره‌برقی و چشمان بسته، رکوردی دلهره‌آور در گینس ثبت کردند.", "category": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/guinness-world-record-apple-cutting-6b111b9a6d51bb055ac2bae7?w=1920&q=75", "status": "needs_review", "title_fa": "چشم‌بسته با اره‌برقی سیب‌های میان دهان انسان‌ها را بریدند؛ رکوردی وحشت‌آور در گینس!", "summary_fa": "سه رزمی‌کار هندی با بریدن ۲۳ سیب که میان دهان دو نفر قرار داشتند، با اره‌برقی و چشمان بسته، رکوردی دلهره‌آور در گینس ثبت کردند."}, {"id": "52727beaeeb77eac", "title": "هوش مصنوعی جدید گوگل، بدون اینترنت به پزشکان کمک می‌کند؛ از تحلیل تصاویر تا بررسی سوابق بیمار", "url": "https://www.zoomit.ir/health-medical/472383-google-medgemma-2-medical-ai-model", "source": "زومیت", "published_at": "2026-12-03T17:49:09Z", "summary": "گوگل از هوش مصنوعی پزشکی مدجما ۲ با قابلیت تحلیل تصاویر و بررسی سوابق بیماران رونمایی کرد؛ مدلی که حتی بدون اینترنت روی گوشی اجرا می‌شود.", "category": "هوش مصنوعی", "image_url": "https://api2.zoomit.ir/media/medgemma-2-google-medical-ai-6b11a9ca55704601f3348800?w=1920&q=75", "status": "needs_review", "title_fa": "هوش مصنوعی جدید گوگل، بدون اینترنت به پزشکان کمک می‌کند؛ از تحلیل تصاویر تا بررسی سوابق بیمار", "summary_fa": "گوگل از هوش مصنوعی پزشکی مدجما ۲ با قابلیت تحلیل تصاویر و بررسی سوابق بیماران رونمایی کرد؛ مدلی که حتی بدون اینترنت روی گوشی اجرا می‌شود."}, {"id": "fd0c96c85cfab64b", "title": "Grant Gustin to Lead Medical Drama ‘Diplomatic Immunity’ at USA Network", "url": "https://variety.com/2026/tv/news/grant-gustin-leads-diplomatic-immunity-1236963932", "source": "Variety", "published_at": "2026-12-03T17:48:45Z", "summary": "Grant Gustin is set to lead the cast of “Diplomatic Immunity,” an upcoming medical drama at USA Network written by Matt Corman and Chris Ord (“Covert Affairs,” “Daredevil: Born Again”). “The Flash” actor will star as Dr. Zach Taylor, a “dedicated midwestern doctor who says what he feels and believes,” per the official description. “After […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/Grant-Gustin_Photo-Credit-Ted-Ely-1-e1796318974680.jpeg", "status": "needs_review", "title_fa": "گرانت گاستین درام پزشکی «مصونیت دیپلماتیک» را در شبکه ایالات متحده رهبری خواهد کرد", "summary_fa": "گرانت گاستین قرار است هدایت بازیگران «مصونیت دیپلماتیک» را برعهده بگیرد، یک درام پزشکی آینده در شبکه USA به نویسندگی مت کورمن و کریس اورد («امور مخفی»، «دردویل: دوباره متولد شده»). طبق توضیحات رسمی، بازیگر «فلش» در نقش دکتر زک تیلور، یک «پزشک متعهد غرب میانه که آنچه را که احساس می‌کند و باور دارد، می‌گوید» بازی خواهد کرد. «پس از […]"}, {"id": "c495f1efa9d4b58c", "title": "یارانه 2 میلیونی به حساب مادران واریز شد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312392-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D8%A8%D9%87-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%D8%A7%D8%AF%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%DB%8C%D8%B2-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-03T17:45:39Z", "summary": "معاون رفاه و امور اقتصادی وزارت تعاون از واریز اعتبار مرحله هشتم «کارت امید مادر» خبر داد.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "یارانه 2 میلیونی به حساب مادران واریز شد", "summary_fa": "معاون رفاه و امور اقتصادی وزارت تعاون از واریز اعتبار مرحله هشتم «کارت امید مادر» خبر داد."}, {"id": "4ab8c5f1ade42281", "title": "عراقچی: بدهی‌های سوریه به ایران تا زمان تسویه کامل پابرجاست", "url": "https://www.mehrnews.com/news/7031530/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%A8%D8%AF%D9%87%DB%8C-%D9%87%D8%A7%DB%8C-%D8%B3%D9%88%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B2%D9%85%D8%A7%D9%86-%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%DA%A9%D8%A7%D9%85%D9%84-%D9%BE%D8%A7%D8%A8%D8%B1%D8%AC%D8%A7%D8%B3%D8%AA", "source": "مهر سیاسی", "published_at": "2026-12-03T17:43:07Z", "summary": "وزیر امور خارجه کشورمان در پاسخ به اظهارات وزیر دارایی سوریه تاکید کرد: بدهی‌های این کشور به ایران تا زمان تسویه کامل همچنان پابرجا هستند.", "category": "سیاست", "image_url": "https://media.mehrnews.com/d/2026/12/03/4/6288329.jpg", "status": "needs_review", "title_fa": "عراقچی: بدهی‌های سوریه به ایران تا زمان تسویه کامل پابرجاست", "summary_fa": "وزیر امور خارجه کشورمان در پاسخ به اظهارات وزیر دارایی سوریه تاکید کرد: بدهی‌های این کشور به ایران تا زمان تسویه کامل همچنان پابرجا هستند."}, {"id": "872baad5c3c077b2", "title": "پرسپولیس - سپاهان؛ مسابقه‌ای که بدون تبلیغ، ورزشگاه را پر و خیابان را خالی می‌کند/ صدر جدول و تاریخ بازی بزرگ، زیر سایه سرنوشت نیمکت!", "url": "https://www.khabarvarzeshi.com/news/565478/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B1%D8%A7-%D9%BE%D8%B1-%D9%88-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86", "source": "خبرورزشی", "published_at": "2026-12-03T17:41:57Z", "summary": "تقابل سپاهان و پرسپولیس، در هر زمان و مکان و عنوان، از آن بازی‌ها در فوتبال ماست که نیازی به هیچ دلیلی برای گرم کردن تنور رقابت ندارد!", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2021/07/06/4/148271.jpg", "status": "needs_review", "title_fa": "پرسپولیس - سپاهان؛ مسابقه‌ای که بدون تبلیغ، ورزشگاه را پر و خیابان را خالی می‌کند/ صدر جدول و تاریخ بازی بزرگ، زیر سایه سرنوشت نیمکت!", "summary_fa": "تقابل سپاهان و پرسپولیس، در هر زمان و مکان و عنوان، از آن بازی‌ها در فوتبال ماست که نیازی به هیچ دلیلی برای گرم کردن تنور رقابت ندارد!"}, {"id": "2cb72be74fbf20d3", "title": "مدال نقره ملی پوشان نجات غریق ایران در رقابت‌های قهرمانی جهان", "url": "https://www.isna.ir/news/1405091208628/%D9%85%D8%AF%D8%A7%D9%84-%D9%86%D9%82%D8%B1%D9%87-%D9%85%D9%84%DB%8C-%D9%BE%D9%88%D8%B4%D8%A7%D9%86-%D9%86%D8%AC%D8%A7%D8%AA-%D8%BA%D8%B1%DB%8C%D9%82-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D9%87%D8%A7%D9%86", "source": "ایسنا ورزشی", "published_at": "2026-12-03T17:41:27Z", "summary": "تیم ملی نجات‌غریق ایران در رقابت‌های قهرمانی جهان آفریقای جنوبی در ماده پرتاب طناب، موفق به کسب مدال نقره و جابجایی رکورد ملی شد.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/03/4/64080208.jpg", "status": "needs_review", "title_fa": "مدال نقره ملی پوشان نجات غریق ایران در رقابت‌های قهرمانی جهان", "summary_fa": "تیم ملی نجات‌غریق ایران در رقابت‌های قهرمانی جهان آفریقای جنوبی در ماده پرتاب طناب، موفق به کسب مدال نقره و جابجایی رکورد ملی شد."}, {"id": "2ae1114c6f51bf12", "title": "Kate Middleton Embraces the Holidays With Subtle, Seasonal Color", "url": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-rnas-yeovilton-visit-outfit-coat-1239478592", "source": "WWD", "published_at": "2026-12-03T17:40:25Z", "summary": "The Princess of Wales joined Prince William for a visit to RNAS Yeovilton on Thursday.", "category": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "کیت میدلتون تعطیلات را با رنگ های ظریف و فصلی پذیرفته است", "summary_fa": "شاهزاده خانم ولز روز پنجشنبه برای بازدید از RNAS Yeovilton به شاهزاده ویلیام پیوست."}, {"id": "3fddaca293249a88", "title": "آلمان «سوپر هوی» اروپایی می‌سازد؛ موشکی ۱۰۰ متری و چندبارمصرف با ظرفیت حمل ۵۰ تن", "url": "https://www.zoomit.ir/space/472380-isar-aerospace-spectrum-super-heavy-rocket", "source": "زومیت", "published_at": "2026-12-03T17:40:00Z", "summary": "ایزار ایرواسپیس از برنامه ساخت موشک ۱۰۱ متری اسپکتروم سوپر هوی با ظرفیت حمل ۵۰ تن محموله به مدار نزدیک زمین رونمایی کرد.", "category": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/spectrum-super-heavy-2-c-isar-aerospace-6b11a25955704601f33487de?w=1920&q=75", "status": "needs_review", "title_fa": "آلمان «سوپر هوی» اروپایی می‌سازد؛ موشکی ۱۰۰ متری و چندبارمصرف با ظرفیت حمل ۵۰ تن", "summary_fa": "ایزار ایرواسپیس از برنامه ساخت موشک ۱۰۱ متری اسپکتروم سوپر هوی با ظرفیت حمل ۵۰ تن محموله به مدار نزدیک زمین رونمایی کرد."}, {"id": "7f6da4c627f5da8c", "title": "Zendaya Gave Up ‘Euphoria’ Producer Credit Due to ‘Tough’ Season 3 and Practiced ‘Dune 3’ Language on HBO Set: ‘It Was Better for Me Not to Be as Involved’", "url": "https://variety.com/2026/tv/news/zendaya-euphoria-producer-credit-season-3-tough-1236964277", "source": "Variety", "published_at": "2026-12-03T17:38:59Z", "summary": "When “Euphoria” Season 3 aired on HBO earlier this year, eagle-eyed viewers noticed the series’ Emmy-winning star Zendaya was no longer credited as an executive producer. The actor finally explained why in a new Vogue cover story, saying the show’s grueling final season arc for Rue resulted in her needing some distance from her other […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2025/02/Euphoria-Season-3.jpg", "status": "needs_review", "title_fa": "زندایا به دلیل فصل سوم «Tough» از اعتبار تهیه‌کننده «Euphoria» صرف نظر کرد و زبان «Dune 3» را در مجموعه HBO تمرین کرد: «برای من بهتر بود که در آن شرکت نکنم»", "summary_fa": "زمانی که «Euphoria» فصل 3 اوایل سال جاری از HBO پخش شد، بینندگان چشم عقاب متوجه شدند که زندایا، ستاره برنده امی سریال، دیگر به عنوان تهیه‌کننده اجرایی شناخته نمی‌شود. این بازیگر در نهایت علت را در یک داستان جلد جدید Vogue توضیح داد و گفت که طاقت فرسای فصل آخر سریال برای Rue باعث شد که او به فاصله‌ای از دیگران نیاز داشته باشد."}, {"id": "10841b1c8b0ec98f", "title": "فرج‌وند: آمریکا و اسرائیل باید در قبال جنایات جنگی خود پاسخگو باشند", "url": "https://www.mehrnews.com/news/7031524/%D9%81%D8%B1%D8%AC-%D9%88%D9%86%D8%AF-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1-%D9%82%D8%A8%D8%A7%D9%84-%D8%AC%D9%86%D8%A7%DB%8C%D8%A7%D8%AA-%D8%AC%D9%86%DA%AF%DB%8C-%D8%AE%D9%88%D8%AF-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88", "source": "مهر سیاسی", "published_at": "2026-12-03T17:38:27Z", "summary": "سفیر ایران در لاهه گفت: با تشریح ابعاد جنایات ارتکابی آمریکا و رژیم صهیونیستی علیه ملت ایران، خواستار پاسخگویی عاملان این جنایات و پایان دادن به برخورد گزینشی با عدالت کیفری بین‌المللی شد.", "category": "سیاست", "image_url": "https://media.mehrnews.com/d/2026/12/03/4/6288325.jpg", "status": "needs_review", "title_fa": "فرج‌وند: آمریکا و اسرائیل باید در قبال جنایات جنگی خود پاسخگو باشند", "summary_fa": "سفیر ایران در لاهه گفت: با تشریح ابعاد جنایات ارتکابی آمریکا و رژیم صهیونیستی علیه ملت ایران، خواستار پاسخگویی عاملان این جنایات و پایان دادن به برخورد گزینشی با عدالت کیفری بین‌المللی شد."}, {"id": "f65ec192bdd5e1c0", "title": "مدارس در 2 استان دیگر تعطیل شد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312394-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-03T17:36:56Z", "summary": "مدارس در زنجان و آذربایجان غربی در روزهای شنبه و یکشنبه 14 و 15 آذر غیر حضوری هستند.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "مدارس در 2 استان دیگر تعطیل شد", "summary_fa": "مدارس در زنجان و آذربایجان غربی در روزهای شنبه و یکشنبه 14 و 15 آذر غیر حضوری هستند."}, {"id": "6541a1ab1cad1282", "title": "Trump sinks 'incredible' back-to-back shots to beat O'Connor", "url": "https://www.bbc.co.uk/sport/snooker/videos/c6z74yljp4lqo?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-03T17:36:33Z", "summary": "Watch Judd Trump cap a victory over Joe O'Connor in style to earn a place in the UK Championship quarter-finals where he will face eight-time champion Ronnie O'Sullivan.", "category": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a663/live/ab91c030-ef3f-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "title_fa": "ترامپ برای شکست دادن اوکانر، شوت های \"باورنکردنی\" پشت سر هم انجام می دهد", "summary_fa": "جاد ترامپ را تماشا کنید که با پیروزی مقابل جو اوکانر در یک چهارم نهایی مسابقات قهرمانی بریتانیا حضور پیدا می کند، جایی که او با قهرمان هشت بار رونی اوسالیوان روبرو می شود."}], "slim": true}</script>
+    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-04T16:08:08.435729Z", "window_hours": 120, "count": 2035, "feed_errors": [], "items": [{"id": "50f7861f43c21c7e", "title": "خبر جدید درباره تعطیلی مدارس تهران/ کدام مقاطع تحصیلی غیرحضوری شد؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312513-%D8%AE%D8%A8%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%A9%D8%AF%D8%A7%D9%85-%D9%85%D9%82%D8%A7%D8%B7%D8%B9-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T16:06:59Z", "summary": "مدارس ابتدایی استان تهران با تصمیم کمیته بحران و با هدف قطع زنجیره انتقال آنفلوآنزا، روزهای شنبه و یکشنبه ۱۴ و ۱۵ آذرماه به‌صورت مجازی برگزار می‌شود.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "خبر جدید درباره تعطیلی مدارس تهران/ کدام مقاطع تحصیلی غیرحضوری شد؟", "summary_fa": "مدارس ابتدایی استان تهران با تصمیم کمیته بحران و با هدف قطع زنجیره انتقال آنفلوآنزا، روزهای شنبه و یکشنبه ۱۴ و ۱۵ آذرماه به‌صورت مجازی برگزار می‌شود."}, {"id": "92058240df15e2a7", "title": "‘Practical Magical 2’ Sets HBO Max Streaming Release Date", "url": "https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740", "source": "Variety", "published_at": "2026-12-04T16:05:31Z", "summary": "“Practical Magic 2” will cast a spell on HBO Max and begin streaming on Dec. 11 after earning $68 million at the domestic box office and $105 million worldwide. Sandra Bullock and Nicole Kidman’s sequel to the 1998 original movie hit theaters on Sept. 11. Directed by Susanne Bier, the film picks up 25 years […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/09/MCDPRMA_WB002.jpg", "status": "needs_review", "title_fa": "«Practical Magical 2» تاریخ انتشار HBO Max Streaming را تعیین می‌کند", "summary_fa": "«جادوی عملی 2» پس از کسب 68 میلیون دلار در باکس آفیس داخلی و 105 میلیون دلار در سراسر جهان، در HBO Max طلسم می‌شود و در 11 دسامبر شروع به پخش می‌کند. ادامه فیلم ساندرا بولاک و نیکول کیدمن در سال 1998 در 11 سپتامبر اکران شد. این فیلم به کارگردانی سوزان بیر به مدت 25 سال ادامه دارد."}, {"id": "c58d0d6f2ce320f8", "title": "کام تلخ پرسپولیس بعد از پیروزی شیرین!", "url": "https://www.khabarvarzeshi.com/news/565568/%DA%A9%D8%A7%D9%85-%D8%AA%D9%84%D8%AE-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86", "source": "خبرورزشی", "published_at": "2026-12-04T16:04:11Z", "summary": "ستاره کلیدی پرسپولیس بازی بعدی تیمش را از دست داد.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457066.jpg", "status": "needs_review", "title_fa": "کام تلخ پرسپولیس بعد از پیروزی شیرین!", "summary_fa": "ستاره کلیدی پرسپولیس بازی بعدی تیمش را از دست داد."}, {"id": "fa37abaf732ad0f1", "title": "خلیلی: هواداران اسلحه پنهان پرسپولیس هستند", "url": "https://www.isna.ir/news/1405091309088/%D8%AE%D9%84%DB%8C%D9%84%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D9%84%D8%AD%D9%87-%D9%BE%D9%86%D9%87%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D8%B3%D8%AA%D9%86%D8%AF", "source": "ایسنا ورزشی", "published_at": "2026-12-04T16:03:12Z", "summary": "مدیر تیم فوتبال پرسپولیس می‌گوید هواداران این تیم اسلحه پنهان سرخ‌ها هستند.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/04/07/4/63797371.jpg", "status": "needs_review", "title_fa": "خلیلی: هواداران اسلحه پنهان پرسپولیس هستند", "summary_fa": "مدیر تیم فوتبال پرسپولیس می‌گوید هواداران این تیم اسلحه پنهان سرخ‌ها هستند."}, {"id": "ecba83f5e5223fa9", "title": "Producer of the Year, Non-Classical Nominees Discuss the 2027 Class & Why ‘Trying Hard is Back En Vogue’", "url": "https://www.billboard.com/music/awards/grammys-producer-of-the-year-nominees-2027-interviews-1236393808", "source": "Billboard", "published_at": "2026-12-04T16:02:36Z", "summary": "The five hopefuls discuss their reactions to being up for the trophy at the 69th annual Grammy Awards on Feb. 7, 2027.", "category": "موسیقی", "image_url": null, "status": "needs_review", "title_fa": "تهیه کننده سال، نامزدهای غیر کلاسیک در مورد کلاس 2027 بحث می کنند و چرا «سخت کوشش دوباره در مد است»", "summary_fa": "این پنج امید درباره واکنش‌های خود به حضور در شصت و نهمین دوره جوایز گرمی در 7 فوریه 2027 صحبت می‌کنند."}, {"id": "06b92bdca819b0ee", "title": "'No plans' to loan out teenager Dowman - Arteta", "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-04T16:00:12Z", "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.", "category": "فوتبال جهان", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg", "status": "needs_review", "title_fa": "\"هیچ برنامه ای\" برای قرض دادن داومن نوجوان - آرتتا", "summary_fa": "میکل آرتتا، مدیر آرسنال، در پاسخ به این سوال که آیا قهرمان لیگ برتر به دنبال قرض دادن مکس داومن، هافبک نوجوان خود در پنجره نقل و انتقالات ژانویه است، گفت: \"هیچ برنامه ای برای انجام این کار وجود ندارد\"."}, {"id": "cd69da8c6a782581", "title": "بارندگی بیشتر به معنای عبور از بحران آب است؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4312510-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%A8%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%A2%D8%A8-%D8%A7%D8%B3%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-04T16:00:00Z", "summary": "دنیای اقتصاد: افزایش ورودی سدها و بهبود بارندگی‌ها در پاییز ۱۴۰۵، بار دیگر این پرسش را مطرح کرده است که آیا ایران از تنگنای آبی فاصله گرفته یا صرفاً فرصتی موقت برای اصلاح سیاست‌های مصرف و مدیریت منابع به دست آورده است؟ پرونده «راز عبور از تنگنای آبی» به بررسی ضرورت مهار برداشت از آبخوان‌ها، افزایش بهره‌وری و اصلاح حکمرانی آب می‌پردازد.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "بارندگی بیشتر به معنای عبور از بحران آب است؟", "summary_fa": "دنیای اقتصاد: افزایش ورودی سدها و بهبود بارندگی‌ها در پاییز ۱۴۰۵، بار دیگر این پرسش را مطرح کرده است که آیا ایران از تنگنای آبی فاصله گرفته یا صرفاً فرصتی موقت برای اصلاح سیاست‌های مصرف و مدیریت منابع به دست آورده است؟ پرونده «راز عبور از تنگنای آبی» به بررسی ضرورت مهار برداشت از آبخوان‌ها، افزایش بهره‌وری و اصلاح حکمرانی آب می‌پردازد."}, {"id": "4a1a187377fa37af", "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’", "url": "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243", "source": "Variety", "published_at": "2026-12-04T16:00:00Z", "summary": "Gia Coppola will direct Lily Collins as Hollywood icon Audrey Hepburn in “Golightly,” a film about the making of “Breakfast at Tiffany’s.” “Golightly” is being adapted from Sam Wasson’s 2010 bestseller “Fifth Avenue, 5 A.M.: Audrey Hepburn, ‘Breakfast at Tiffany’s’ and the Dawn of the Modern Woman,” which chronicles the production history of the 1961 […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/MixCollage-03-Dec-2026-05-41-PM-7664.jpg", "status": "needs_review", "title_fa": "جیا کاپولا برای کارگردانی لیلی کالینز در نقش آدری هپبورن در فیلم «Breakfast at Tiffany» ساخت فیلم «Golightly»", "summary_fa": "جیا کاپولا کارگردانی لیلی کالینز در نقش آدری هپبورن نماد هالیوود را در «Golightly»، فیلمی درباره ساخت «صبحانه در تیفانی» خواهد داشت. «Golightly» از پرفروش‌ترین اثر سام واسون در سال 2010 اقتباس شده است «خیابان پنجم، ساعت 5 صبح: آدری هپبورن، «صبحانه در تیفانی» و طلوع زن مدرن» که تاریخ تولید سال 1961 را شرح می‌دهد."}, {"id": "8abbd2ede9502e83", "title": "The Roots, Jon Batiste, Juanes, More to Headline Montreux Jazz Festival Miami 2027", "url": "https://www.rollingstone.com/music/music-news/montreux-jazz-festival-miami-the-roots-jon-batiste-juanes-1235669852", "source": "Rolling Stone Music", "published_at": "2026-12-04T16:00:00Z", "summary": "The annual fest will also feature Alfredo Rodríguez and Friends and an intimate tribute to D'Angelo at the Montreux Jam Session", "category": "موسیقی", "image_url": null, "status": "needs_review", "title_fa": "The Roots، Jon Batiste، Juanes، More to Headline Festival Jazz Montreux Miami 2027", "summary_fa": "جشنواره سالانه همچنین آلفردو رودریگز و دوستان و ادای احترام صمیمی به D'Angelo در جلسه جم مونترو برگزار خواهد شد."}, {"id": "64241f7970cb46b6", "title": "What Happens to a Shoebox’s Recycling Fee When Brands Switch to Straw?", "url": "https://wwd.com/sourcing-journal/sustainability/canopy-packaging-epr-non-wood-fiber-1239478569", "source": "WWD", "published_at": "2026-12-04T16:00:00Z", "summary": "Canopy finds most packaging problems treat wood and alternative fibers alike. The UK shows how the choice can affect a brand's bill.", "category": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "وقتی برندها به نی روی می آورند، چه اتفاقی برای هزینه بازیافت یک جعبه کفش می افتد؟", "summary_fa": "Canopy متوجه می شود که اکثر مشکلات بسته بندی چوب و الیاف جایگزین را به طور یکسان درمان می کند. انگلستان نشان می دهد که چگونه این انتخاب می تواند بر صورت حساب یک برند تأثیر بگذارد."}, {"id": "4a99eac59881c281", "title": "FPL Rate My Team surgery with five-time top 1k finisher Tom Freeman", "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-rate-my-team-surgery-with-five-time-top-1k-finisher-tom-freeman-107", "source": "Fantasy Football Scout", "published_at": "2026-12-04T16:00:00Z", "summary": "Ask your questions before Saturday's deadline The post FPL Rate My Team surgery with five-time top 1k finisher Tom Freeman appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout .", "category": "فانتزی لیگ برتر", "image_url": null, "status": "needs_review", "title_fa": "FPL Rate My Team را با تام فریمن که پنج‌بار تام فریمن انجام داد", "summary_fa": "سوالات خود را قبل از پایان ضرب الاجل شنبه بپرسید. پست FPL Rate My Team را با پنج بار تام فریمن بهترین بازیکن 1k اولین بار در بهترین نکات FPL، مشاوره، اخبار تیم، انتخاب ها، و آمار از Fantasy Football Scout ظاهر شد."}, {"id": "a0e3cb73381af0d6", "title": "ویدیو| گل استثنایی پسر رونالدو/ جادوی کریستیانو جونیور ۱۷ ساله؛ روز به روز شبیه‌تر به پدر", "url": "https://www.khabarvarzeshi.com/news/565567/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%DA%AF%D9%84-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C%DB%8C-%D9%BE%D8%B3%D8%B1-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AC%D8%A7%D8%AF%D9%88%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88-%D8%AC%D9%88%D9%86%DB%8C%D9%88%D8%B1", "source": "خبرورزشی", "published_at": "2026-12-04T15:56:08Z", "summary": "کریستیانو جونیور، پسر کریستیانو رونالدو در دیدار امروز النصر مقابل الفتح در لیگ زیر ۱۷ سال یک گل استثنایی به ثمر رساند.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457076.jpg", "status": "needs_review", "title_fa": "ویدیو| گل استثنایی پسر رونالدو/ جادوی کریستیانو جونیور ۱۷ ساله؛ روز به روز شبیه‌تر به پدر", "summary_fa": "کریستیانو جونیور، پسر کریستیانو رونالدو در دیدار امروز النصر مقابل الفتح در لیگ زیر ۱۷ سال یک گل استثنایی به ثمر رساند."}, {"id": "57547fe32bc10cff", "title": "سرمربی لیورپول آماده روزهای پرفشار؛ باید باز هم خوب نتیجه بگیریم", "url": "https://www.khabarvarzeshi.com/news/565562/%D8%A7%DB%8C%D8%B1%D8%A7%D8%A6%D9%88%D9%84%D8%A7-%D9%84%DB%8C%D9%88%D8%B1%D9%BE%D9%88%D9%84-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2-%D9%87%D9%85-%D8%AE%D9%88%D8%A8-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%A8%DA%AF%DB%8C%D8%B1%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-04T15:55:00Z", "summary": "آندونی ایرائولا پیش از دیدار با چلسی از برنامه فشرده لیورپول، اهمیت عمق ترکیب، فرم اخیر تیم و احتمال افزایش فرصت بازی جو گومز صحبت کرد.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457071.jpg", "status": "needs_review", "title_fa": "سرمربی لیورپول آماده روزهای پرفشار؛ باید باز هم خوب نتیجه بگیریم", "summary_fa": "آندونی ایرائولا پیش از دیدار با چلسی از برنامه فشرده لیورپول، اهمیت عمق ترکیب، فرم اخیر تیم و احتمال افزایش فرصت بازی جو گومز صحبت کرد."}, {"id": "ea35155d346b2c78", "title": "پیروزی بزرگ تیم منصوریان در لیگ عراق؛ تنها سه امتیاز با صدر", "url": "https://www.isna.ir/news/1405091309080/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AA%DB%8C%D9%85-%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D9%86%D9%87%D8%A7-%D8%B3%D9%87-%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2-%D8%A8%D8%A7-%D8%B5%D8%AF%D8%B1", "source": "ایسنا ورزشی", "published_at": "2026-12-04T15:55:00Z", "summary": "الزوراء با آمدن منصوریان به کلی متحول شده است و توانست در خانه اربیل با نتیجه سه بر یک به پیروزی برسد تا فاصله‌اش را با صدر جدول رده‌بندی تنها به سه امتیاز کاهش دهد.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/23/4/64066344.jpg", "status": "needs_review", "title_fa": "پیروزی بزرگ تیم منصوریان در لیگ عراق؛ تنها سه امتیاز با صدر", "summary_fa": "الزوراء با آمدن منصوریان به کلی متحول شده است و توانست در خانه اربیل با نتیجه سه بر یک به پیروزی برسد تا فاصله‌اش را با صدر جدول رده‌بندی تنها به سه امتیاز کاهش دهد."}, {"id": "59fcfad81ffd0b63", "title": "لحظه‌ تصویب سند بیانیه‌ اجلاس تهران توسط سران اکو+ فیلم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312512-%D9%84%D8%AD%D8%B8%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B3%D9%86%D8%AF-%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%A7%D8%AC%D9%84%D8%A7%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D9%88%D8%B3%D8%B7-%D8%B3%D8%B1%D8%A7%D9%86-%D8%A7%DA%A9%D9%88-%D9%81%DB%8C%D9%84%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-04T15:54:42Z", "summary": "لحظه‌ تصویب سند بیانیه‌ اجلاس تهران توسط سران کشورهای اکو را مشاهده کنید.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "لحظه‌ تصویب سند بیانیه‌ اجلاس تهران توسط سران اکو+ فیلم", "summary_fa": "لحظه‌ تصویب سند بیانیه‌ اجلاس تهران توسط سران کشورهای اکو را مشاهده کنید."}, {"id": "b18331ee6c806100", "title": "حدادی: از کادر فنی حمایت می‌کنیم/ قرارداد باکیچ هیچ مشکلی ندارد", "url": "https://www.isna.ir/news/1405091309075/%D8%AD%D8%AF%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B2-%DA%A9%D8%A7%D8%AF%D8%B1-%D9%81%D9%86%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%DA%A9%DB%8C%DA%86-%D9%87%DB%8C%DA%86-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF", "source": "ایسنا ورزشی", "published_at": "2026-12-04T15:50:55Z", "summary": "مدیرعامل باشگاه پرسپولیس می‌گوید از کادر فنی تیمش حمایت می‌کند.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2025/06/03/4/63481916.jpg", "status": "needs_review", "title_fa": "حدادی: از کادر فنی حمایت می‌کنیم/ قرارداد باکیچ هیچ مشکلی ندارد", "summary_fa": "مدیرعامل باشگاه پرسپولیس می‌گوید از کادر فنی تیمش حمایت می‌کند."}, {"id": "1d2cab8d11b88ca8", "title": "تارتار: شیطنت‌هایی وجود دارد ولی هربار مو به تنم سیخ می‌شد/ پیراهن پرسپولیس کمتر از تیم ملی نیست/ انتقاد از باقری؟ آقا کریم بی‌نظیر است", "url": "https://www.khabarvarzeshi.com/news/565566/%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%B4%DB%8C%D8%B7%D9%86%D8%AA-%D9%87%D8%A7%DB%8C%DB%8C-%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D9%88%D9%84%DB%8C-%D9%87%D8%B1%D8%A8%D8%A7%D8%B1-%D9%85%D9%88-%D8%A8%D9%87-%D8%AA%D9%86%D9%85-%D8%B3%DB%8C%D8%AE-%D9%85%DB%8C-%D8%B4%D8%AF-%D9%BE%DB%8C%D8%B1%D8%A7%D9%87%D9%86", "source": "خبرورزشی", "published_at": "2026-12-04T15:49:55Z", "summary": "مهدی تارتار، سرمربی پرسپولیس در نشست خبری بعد از بازی با سپاهان از مربیان داخلی حمایت کرد.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457029.jpg", "status": "needs_review", "title_fa": "تارتار: شیطنت‌هایی وجود دارد ولی هربار مو به تنم سیخ می‌شد/ پیراهن پرسپولیس کمتر از تیم ملی نیست/ انتقاد از باقری؟ آقا کریم بی‌نظیر است", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس در نشست خبری بعد از بازی با سپاهان از مربیان داخلی حمایت کرد."}, {"id": "c84e17c8b020b1fa", "title": "نیازمند: با اتحاد سپاهان را بردیم/ هواداران ایمان‌شان را به پرسپولیس نشان دادند", "url": "https://www.isna.ir/news/1405091309071/%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF-%D8%A8%D8%A7-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%AF%DB%8C%D9%85-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D8%B4%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3", "source": "ایسنا ورزشی", "published_at": "2026-12-04T15:45:06Z", "summary": "دروزاه‌بان تیم فوتبال پرسپولیس می‌گوید این تیم با اتحاد برابر سپاهان به برتری رسید.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/02/09/4/63743901.jpg", "status": "needs_review", "title_fa": "نیازمند: با اتحاد سپاهان را بردیم/ هواداران ایمان‌شان را به پرسپولیس نشان دادند", "summary_fa": "دروزاه‌بان تیم فوتبال پرسپولیس می‌گوید این تیم با اتحاد برابر سپاهان به برتری رسید."}, {"id": "064cf9814007b3e8", "title": "Paul Smith Plans to Leave His Estate to Namesake Foundation", "url": "https://wwd.com/sustainability/social-impact/paul-smith-leave-estate-to-foundation-talent-support-1239480239", "source": "WWD", "published_at": "2026-12-04T15:44:59Z", "summary": "The designer vows to transfer assets to the foundation during his lifetime to support emerging creatives.", "category": "مد و پوشاک", "image_url": null, "status": "needs_review", "title_fa": "پل اسمیت قصد دارد املاک خود را به بنیاد همنام واگذار کند", "summary_fa": "این طراح قول داده است که در طول زندگی خود دارایی ها را به بنیاد منتقل کند تا از خلاقان نوظهور حمایت کند."}, {"id": "320511657205e042", "title": "حادثه دریایی در نزدیکی امارات/ آتش سوزی در یک نفتکش", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312509-%D8%AD%D8%A7%D8%AF%D8%AB%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9%DB%8C-%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%86%D9%81%D8%AA%DA%A9%D8%B4", "source": "دنیای اقتصاد", "published_at": "2026-12-04T15:43:54Z", "summary": "حادثه‌ای در فاصله ۹ مایل دریایی در شرق فجیره واقع در امارات متحده عربی به وقوع پیوسته است.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "حادثه دریایی در نزدیکی امارات/ آتش سوزی در یک نفتکش", "summary_fa": "حادثه‌ای در فاصله ۹ مایل دریایی در شرق فجیره واقع در امارات متحده عربی به وقوع پیوسته است."}, {"id": "993d76dafa159bbd", "title": "کارشناسی داوری پرسپولیس - سپاهان/ پنالتی و تکرار پنالتی درست بود؟/ قبل از گل سوم خطا شد؟", "url": "https://www.khabarvarzeshi.com/news/565565/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%88-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA", "source": "خبرورزشی", "published_at": "2026-12-04T15:43:41Z", "summary": "دیدار پرسپولیس و سپاهان با چند صحنه مشکوک داوری همراه بود.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457037.jpg", "status": "needs_review", "title_fa": "کارشناسی داوری پرسپولیس - سپاهان/ پنالتی و تکرار پنالتی درست بود؟/ قبل از گل سوم خطا شد؟", "summary_fa": "دیدار پرسپولیس و سپاهان با چند صحنه مشکوک داوری همراه بود."}, {"id": "cfb7639d32bb3463", "title": "نشست خبری یا آپدیت مصدومیت‌ها؟ آلونسو وضعیت پسرانش را شرح داد!", "url": "https://www.khabarvarzeshi.com/news/565560/%D8%B4%D8%B1%D8%AD-%D8%AD%D8%A7%D9%84-%D9%85%D8%B5%D8%AF%D9%88%D9%85%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A2%D9%84%D9%88%D9%86%D8%B3%D9%88", "source": "خبرورزشی", "published_at": "2026-12-04T15:42:00Z", "summary": "ژابی آلونسو پیش از تقابل با لیورپول، آخرین وضعیت مصدومان چلسی را تشریح کرد؛ ژوائو پدرو غایب خواهد بود و آرون آنسلمینو نیز بار دیگر با مصدومیت مواجه شده است.", "category": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457072.jpg", "status": "needs_review", "title_fa": "نشست خبری یا آپدیت مصدومیت‌ها؟ آلونسو وضعیت پسرانش را شرح داد!", "summary_fa": "ژابی آلونسو پیش از تقابل با لیورپول، آخرین وضعیت مصدومان چلسی را تشریح کرد؛ ژوائو پدرو غایب خواهد بود و آرون آنسلمینو نیز بار دیگر با مصدومیت مواجه شده است."}, {"id": "749d6242a573b160", "title": "Fall Out Boy 2027: Here’s Where to Shop Affordable Twilight of the Punks Tour Tickets Online", "url": "https://www.billboard.com/culture/product-recommendations/fall-out-boy-2027-tour-shop-buy-tickets-online-1236395333", "source": "Billboard", "published_at": "2026-12-04T15:41:55Z", "summary": "Starting on July 13, the iconic emo band hits the road with 20 tour dates across the United States.", "category": "موسیقی", "image_url": null, "status": "needs_review", "title_fa": "Fall Out Boy 2027: اینجاست که از کجا می توان بلیط های تور تور گرگ و میش پانکس را به صورت آنلاین خرید کرد", "summary_fa": "از 13 ژوئیه، گروه نمادین ایمو با 20 تاریخ تور در سراسر ایالات متحده وارد جاده می شود."}, {"id": "eed61d06ca0882ed", "title": "Five killed in explosion at Russian nuclear centre, officials say", "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-04T15:41:38Z", "summary": "Emergency officials say there is \"no threat\" after the incident at a nuclear research and development facility.", "category": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "title_fa": "گزارش ها حاکی از کشته شدن پنج نفر در حادثه جدی در مرکز هسته ای روسیه است", "summary_fa": "یک مرکز تحقیقاتی کلیدی در شهر بسته شده ساروف یک حادثه را گزارش کرده است، اما مقامات محلی می گویند که هیچ دلیلی برای نگرانی وجود ندارد."}, {"id": "3a2690bd38b97542", "title": "تارتار: بازیکنان هجمه‌ها را به انگیزه تبدیل کردند/ روز به یادماندنی مقابل سپاهان رقم خورد", "url": "https://www.isna.ir/news/1405091309068/%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%87%D8%AC%D9%85%D9%87-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF-%D8%B1%D9%88%D8%B2-%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF%D9%85%D8%A7%D9%86%D8%AF%D9%86%DB%8C", "source": "ایسنا ورزشی", "published_at": "2026-12-04T15:41:22Z", "summary": "سرمربی تیم فوتبال پرسپولیس با اشاره به این‌که بازیکنان تیمش هجمه‌ها و انتقادات را به انگیزه و انرژی تبدیل کردند، گفت: امروز با حضور هواداران روز به یادماندنی مقابل سپاهان رقم خورد.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/10/24/4/64027044.jpg", "status": "needs_review", "title_fa": "تارتار: بازیکنان هجمه‌ها را به انگیزه تبدیل کردند/ روز به یادماندنی مقابل سپاهان رقم خورد", "summary_fa": "سرمربی تیم فوتبال پرسپولیس با اشاره به این‌که بازیکنان تیمش هجمه‌ها و انتقادات را به انگیزه و انرژی تبدیل کردند، گفت: امروز با حضور هواداران روز به یادماندنی مقابل سپاهان رقم خورد."}, {"id": "e1487a9e5b026b70", "title": "پرفروش‌ترین دستبند سلامتی بدون نمایشگر جهان را بشناسید", "url": "https://www.zoomit.ir/wearables/472397-fitbit-air-outsells-whoop", "source": "زومیت", "published_at": "2026-12-04T15:40:00Z", "summary": "ردیاب بدون نمایشگر فیت‌بیت ایر با پشت سر گذاشتن رقبایی مانند ووپ و گارمین، صدرنشین فروش سه‌ماهه سوم ۲۰۲۶ شد.", "category": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/health-tracker-fitness-band-strap-6b12580dfd55b14fc1bec23a?w=1920&q=75", "status": "needs_review", "title_fa": "پرفروش‌ترین دستبند سلامتی بدون نمایشگر جهان را بشناسید", "summary_fa": "ردیاب بدون نمایشگر فیت‌بیت ایر با پشت سر گذاشتن رقبایی مانند ووپ و گارمین، صدرنشین فروش سه‌ماهه سوم ۲۰۲۶ شد."}, {"id": "0a7be663358930ac", "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic", "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-04T15:37:59Z", "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.", "category": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg", "status": "needs_review", "title_fa": "اونیل از خریدهای ژانویه می خواهد که سلتیک \"از لحاظ فیزیکی سبک\" را تقویت کنند", "summary_fa": "مارتین اونیل، سرمربی تیم اعتراف می کند که سلتیک از نظر بدنی کمی سبک وزن است و او امیدوار است که برای رفع این مشکل در ژانویه خریدهایی انجام دهد."}, {"id": "966cbe3acc4f26d2", "title": "Emmys Tweak Variety Series and Guest Performer Categories, as TV Academy Reveals 2027 Rule Changes and Calendar", "url": "https://variety.com/2026/tv/news/emmys-tv-academy-2027-rule-changes-calendar-1236965736", "source": "Variety", "published_at": "2026-12-04T15:36:19Z", "summary": "The Television Academy is streamlining the approach to how the Emmy variety series operates and tweaking the definition of a “guest performer.” Those are some of the rule changes the org announced Friday, along with revealing this upcoming year’s awards calendar — the first under its new deal with Amazon’s Prime Video. For the 79th […]", "category": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/09/GettyImages-2294867389.jpg", "status": "needs_review", "title_fa": "در حالی که آکادمی تلویزیونی تغییرات قوانین و تقویم سال 2027 را فاش می کند، مجموعه های متنوع و مهمان نوازندگان را تغییر می دهد.", "summary_fa": "آکادمی تلویزیون در حال ساده‌سازی رویکرد نحوه عملکرد مجموعه‌های متنوع امی و تغییر تعریف «مجری مهمان» است. اینها برخی از تغییرات قوانینی است که سازمان روز جمعه اعلام کرد، همراه با افشای تقویم جوایز سال آینده - اولین مورد تحت قرارداد جدید آن با پرایم ویدیو آمازون. برای هفتاد و نهمین […]"}, {"id": "df8e49c5c87d66e8", "title": "دبیرکل جبهه پایداری انتخاب شد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312508-%D8%AF%D8%A8%DB%8C%D8%B1%DA%A9%D9%84-%D8%AC%D8%A8%D9%87%D9%87-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-04T15:35:13Z", "summary": "علی خضریان دبیرکل جبهه پایداری شد.", "category": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "دبیرکل جبهه پایداری انتخاب شد", "summary_fa": "علی خضریان دبیرکل جبهه پایداری شد."}, {"id": "fb6f50aca24d8467", "title": "پنالتی پرسپولیس و تکرارش درست بود/ بنیادی‌فر عصبی بود", "url": "https://www.isna.ir/news/1405091309065/%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1%D8%B4-%D8%AF%D8%B1%D8%B3%D8%AA-%D8%A8%D9%88%D8%AF-%D8%A8%D9%86%DB%8C%D8%A7%D8%AF%DB%8C-%D9%81%D8%B1-%D8%B9%D8%B5%D8%A8%DB%8C-%D8%A8%D9%88%D8%AF", "source": "ایسنا ورزشی", "published_at": "2026-12-04T15:33:16Z", "summary": "یک کارشناس داوری در واکنش به اتفاقات دیدار پرسپولیس مقابل سپاهان گفت: داور خیلی وقت اضافه کمی تشخیص داد و طبق استاندارد جهانی عمل نکرد.", "category": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/27/4/64071645.jpg", "status": "needs_review", "title_fa": "پنالتی پرسپولیس و تکرارش درست بود/ بنیادی‌فر عصبی بود", "summary_fa": "یک کارشناس داوری در واکنش به اتفاقات دیدار پرسپولیس مقابل سپاهان گفت: داور خیلی وقت اضافه کمی تشخیص داد و طبق استاندارد جهانی عمل نکرد."}], "slim": true}</script>
     <script type="application/json" id="fpl-fallback">{
   "overview": {
     "gw": 13,
-    "finished": false,
-    "data_checked": false,
-    "average": 38,
-    "highest": 110,
+    "finished": true,
+    "data_checked": true,
+    "average": 43,
+    "highest": 111,
     "injuries": [
       {
         "name": "João Pedro",
@@ -1198,7 +1199,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.5,
-        "selected_by": 24.5,
+        "selected_by": 24.2,
         "mine": false,
         "id": 165,
         "form": 0.0,
@@ -1305,7 +1306,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.1,
-        "selected_by": 12.4,
+        "selected_by": 12.1,
         "mine": false,
         "id": 229,
         "form": -0.5,
@@ -1412,7 +1413,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.1,
-        "selected_by": 5.1,
+        "selected_by": 5.0,
         "mine": false,
         "id": 367,
         "form": 0.8,
@@ -1733,7 +1734,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 4.3,
-        "selected_by": 3.9,
+        "selected_by": 3.8,
         "mine": false,
         "id": 204,
         "form": 1.0,
@@ -1834,120 +1835,13 @@
         "news_fa": "آسیب نامشخص - 75٪ احتمال بازی"
       },
       {
-        "name": "Anderson",
-        "team": "MCI",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_43-66.webp",
-        "pos": "MID",
-        "pos_fa": "هافبک",
-        "price": 6.2,
-        "selected_by": 3.5,
-        "mine": false,
-        "id": 481,
-        "form": 4.2,
-        "ep_next": 3.2,
-        "total_points": 44,
-        "status": "d",
-        "chance": 75,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "BRE",
-            "home": false,
-            "fdr": 4
-          },
-          {
-            "gw": 15,
-            "opp": "CHE",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 16,
-            "opp": "HUL",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 17,
-            "opp": "NEW",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "EVE",
-            "home": false,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "BHA",
-            "home": true,
-            "points": 4,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "NFO",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "FUL",
-            "home": true,
-            "points": 10,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
-          },
-          {
-            "gw": 12,
-            "opp": "ARS",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "LEE",
-            "home": true,
-            "points": 3,
-            "minutes": 74,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          }
-        ],
-        "news": "Hip injury - 75% chance of playing",
-        "news_fa": "آسیب دیدگی لگن - 75% احتمال بازی"
-      },
-      {
         "name": "Brobbey",
         "team": "SUN",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 5.6,
-        "selected_by": 3.5,
+        "selected_by": 3.4,
         "mine": false,
         "id": 552,
         "form": 1.0,
@@ -2054,7 +1948,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 5.6,
-        "selected_by": 3.4,
+        "selected_by": 3.2,
         "mine": false,
         "id": 295,
         "form": 8.2,
@@ -2267,8 +2161,8 @@
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
         "pos": "MID",
         "pos_fa": "هافبک",
-        "price": 5.7,
-        "selected_by": 2.4,
+        "price": 5.6,
+        "selected_by": 2.3,
         "mine": false,
         "id": 542,
         "form": 3.8,
@@ -2367,6 +2261,113 @@
         ],
         "news": "Knee injury - Expected back 13 Dec",
         "news_fa": "آسیب زانو - انتظار می رود 13 دسامبر برگردد"
+      },
+      {
+        "name": "Giles",
+        "team": "HUL",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_88-66.webp",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.0,
+        "selected_by": 2.1,
+        "mine": false,
+        "id": 282,
+        "form": 0.8,
+        "ep_next": 0.6,
+        "total_points": 33,
+        "status": "d",
+        "chance": 75,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "BOU",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "TOT",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 17,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 18,
+            "opp": "LEE",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "IPS",
+            "home": true,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "ARS",
+            "home": false,
+            "points": 1,
+            "minutes": 15,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "BHA",
+            "home": true,
+            "points": 1,
+            "minutes": 23,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "CRY",
+            "home": false,
+            "points": 0,
+            "minutes": 13,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "NFO",
+            "home": true,
+            "points": 1,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "news": "Thigh injury - 75% chance of playing",
+        "news_fa": "آسیب دیدگی ران - 75 درصد احتمال بازی"
       },
       {
         "name": "Yalcouyé",
@@ -2476,113 +2477,6 @@
         "news_fa": "آسیب نامشخص - تاریخ بازگشت نامشخص"
       },
       {
-        "name": "Delap",
-        "team": "NFO",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_17-66.webp",
-        "pos": "FWD",
-        "pos_fa": "مهاجم",
-        "price": 5.3,
-        "selected_by": 1.8,
-        "mine": false,
-        "id": 167,
-        "form": 4.5,
-        "ep_next": 0.0,
-        "total_points": 35,
-        "status": "s",
-        "chance": 0,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "BHA",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 15,
-            "opp": "SUN",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "EVE",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 17,
-            "opp": "MUN",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "NEW",
-            "home": false,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "BRE",
-            "home": false,
-            "points": 2,
-            "minutes": 64,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "MCI",
-            "home": true,
-            "points": 13,
-            "minutes": 86,
-            "goals": 2,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
-          },
-          {
-            "gw": 11,
-            "opp": "BOU",
-            "home": false,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "CHE",
-            "home": true,
-            "points": 4,
-            "minutes": 83,
-            "goals": 0,
-            "assists": 1,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "HUL",
-            "home": false,
-            "points": 0,
-            "minutes": 59,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "news": "Suspended until 13 Dec",
-        "news_fa": "تعلیق تا 13 دسامبر"
-      },
-      {
         "name": "Xhaka",
         "team": "SUN",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
@@ -2688,6 +2582,113 @@
         ],
         "news": "Calf injury - Unknown return date",
         "news_fa": "آسیب ساق پا - تاریخ بازگشت نامشخص"
+      },
+      {
+        "name": "Delap",
+        "team": "NFO",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_17-66.webp",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 5.3,
+        "selected_by": 1.7,
+        "mine": false,
+        "id": 167,
+        "form": 4.5,
+        "ep_next": 0.0,
+        "total_points": 35,
+        "status": "s",
+        "chance": 0,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "BHA",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 15,
+            "opp": "SUN",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "MUN",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "NEW",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BRE",
+            "home": false,
+            "points": 2,
+            "minutes": 64,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "MCI",
+            "home": true,
+            "points": 13,
+            "minutes": 86,
+            "goals": 2,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 11,
+            "opp": "BOU",
+            "home": false,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "CHE",
+            "home": true,
+            "points": 4,
+            "minutes": 83,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "HUL",
+            "home": false,
+            "points": 0,
+            "minutes": 59,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "news": "Suspended until 13 Dec",
+        "news_fa": "تعلیق تا 13 دسامبر"
       },
       {
         "name": "Mukiele",
@@ -2806,7 +2807,7 @@
           "pos": "GK",
           "pos_fa": "دروازه‌بان",
           "price": 4.8,
-          "selected_by": 25.7,
+          "selected_by": 25.9,
           "mine": false,
           "id": 109,
           "form": 5.0,
@@ -3337,8 +3338,8 @@
           "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
           "pos": "DEF",
           "pos_fa": "مدافع",
-          "price": 5.1,
-          "selected_by": 5.1,
+          "price": 5.2,
+          "selected_by": 5.7,
           "mine": false,
           "id": 566,
           "form": 6.0,
@@ -3446,7 +3447,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 12.5,
+          "selected_by": 15.6,
           "mine": false,
           "id": 453,
           "form": 8.2,
@@ -3552,7 +3553,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.8,
-          "selected_by": 3.5,
+          "selected_by": 3.6,
           "mine": false,
           "id": 155,
           "form": 5.0,
@@ -3658,7 +3659,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 0.6,
+          "selected_by": 0.7,
           "mine": false,
           "id": 95,
           "form": 7.0,
@@ -3866,13 +3867,119 @@
           "points": 13
         },
         {
+          "name": "Muniz",
+          "team": "FUL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_54-66.webp",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 5.3,
+          "selected_by": 0.5,
+          "mine": false,
+          "id": 271,
+          "form": 7.5,
+          "ep_next": 7.5,
+          "total_points": 36,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 14,
+              "opp": "EVE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 15,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "LEE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "BHA",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "ARS",
+              "home": true,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 9,
+              "opp": "AVL",
+              "home": false,
+              "points": 1,
+              "minutes": 3,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 10,
+              "opp": "NEW",
+              "home": true,
+              "points": 7,
+              "minutes": 25,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 2
+            },
+            {
+              "gw": 11,
+              "opp": "MCI",
+              "home": false,
+              "points": 8,
+              "minutes": 82,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 2
+            },
+            {
+              "gw": 12,
+              "opp": "BOU",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "TOT",
+              "home": false,
+              "points": 9,
+              "minutes": 71,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 3
+            }
+          ],
+          "points": 9
+        },
+        {
           "name": "Haaland",
           "team": "MCI",
           "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_43-66.webp",
           "pos": "FWD",
           "pos_fa": "مهاجم",
           "price": 15.7,
-          "selected_by": 76.3,
+          "selected_by": 76.4,
           "mine": true,
           "id": 411,
           "form": 5.2,
@@ -3970,112 +4077,6 @@
             }
           ],
           "points": 8
-        },
-        {
-          "name": "Isidor",
-          "team": "SUN",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
-          "pos": "FWD",
-          "pos_fa": "مهاجم",
-          "price": 5.3,
-          "selected_by": 0.7,
-          "mine": false,
-          "id": 553,
-          "form": 3.2,
-          "ep_next": 3.2,
-          "total_points": 31,
-          "status": "a",
-          "chance": 100,
-          "fixtures": [
-            {
-              "gw": 14,
-              "opp": "NEW",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 15,
-              "opp": "NFO",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 16,
-              "opp": "CRY",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 17,
-              "opp": "EVE",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 18,
-              "opp": "MUN",
-              "home": false,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 9,
-              "opp": "COV",
-              "home": false,
-              "points": 1,
-              "minutes": 33,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 10,
-              "opp": "CHE",
-              "home": true,
-              "points": 1,
-              "minutes": 23,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 11,
-              "opp": "AVL",
-              "home": false,
-              "points": 2,
-              "minutes": 76,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "TOT",
-              "home": true,
-              "points": 2,
-              "minutes": 75,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "LIV",
-              "home": false,
-              "points": 8,
-              "minutes": 90,
-              "goals": 1,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 2
-            }
-          ],
-          "points": 8
         }
       ]
     },
@@ -4087,7 +4088,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 28.0,
+        "selected_by": 29.4,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -4299,7 +4300,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 12.5,
+        "selected_by": 15.6,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -4405,7 +4406,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.9,
-        "selected_by": 12.2,
+        "selected_by": 12.6,
         "mine": false,
         "id": 480,
         "form": 7.0,
@@ -4505,13 +4506,119 @@
         "change": 0.1
       },
       {
+        "name": "Muharemović",
+        "team": "LEE",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_2-66.webp",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 5.3,
+        "selected_by": 11.1,
+        "mine": false,
+        "id": 334,
+        "form": 5.2,
+        "ep_next": 5.2,
+        "total_points": 67,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "LIV",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "FUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "AVL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BOU",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "TOT",
+            "home": true,
+            "points": 10,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 2
+          },
+          {
+            "gw": 11,
+            "opp": "CHE",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "COV",
+            "home": true,
+            "points": 8,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "MCI",
+            "home": false,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "change": 0.1
+      },
+      {
         "name": "Manzambi",
         "team": "AVL",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.3,
-        "selected_by": 9.2,
+        "selected_by": 9.4,
         "mine": false,
         "id": 53,
         "form": 3.5,
@@ -4617,7 +4724,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 7.2,
+        "selected_by": 8.4,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -4717,48 +4824,48 @@
         "change": 0.1
       },
       {
-        "name": "Ajer",
-        "team": "BRE",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
+        "name": "Silva",
+        "team": "BOU",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
         "pos": "DEF",
         "pos_fa": "مدافع",
-        "price": 4.6,
-        "selected_by": 4.6,
+        "price": 5.2,
+        "selected_by": 5.7,
         "mine": false,
-        "id": 87,
+        "id": 566,
         "form": 6.0,
         "ep_next": 6.0,
-        "total_points": 64,
+        "total_points": 61,
         "status": "a",
         "chance": null,
         "fixtures": [
           {
             "gw": 14,
-            "opp": "MCI",
+            "opp": "HUL",
             "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 15,
-            "opp": "FUL",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "NEW",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 17,
-            "opp": "IPS",
-            "home": false,
             "fdr": 2
           },
           {
-            "gw": 18,
+            "gw": 15,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 16,
             "opp": "COV",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "CRY",
             "home": false,
             "fdr": 2
           }
@@ -4766,6 +4873,28 @@
         "recent": [
           {
             "gw": 9,
+            "opp": "LEE",
+            "home": true,
+            "points": 8,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 2
+          },
+          {
+            "gw": 10,
+            "opp": "IPS",
+            "home": false,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
             "opp": "NFO",
             "home": true,
             "points": 8,
@@ -4776,48 +4905,26 @@
             "bonus": 0
           },
           {
-            "gw": 10,
-            "opp": "BHA",
+            "gw": 12,
+            "opp": "FUL",
             "home": false,
-            "points": 2,
+            "points": 4,
             "minutes": 90,
             "goals": 0,
             "assists": 0,
             "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "EVE",
-            "home": true,
-            "points": 6,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "MUN",
-            "home": false,
-            "points": 14,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 1,
             "bonus": 0
           },
           {
             "gw": 13,
-            "opp": "ARS",
+            "opp": "BHA",
             "home": true,
-            "points": 2,
+            "points": 9,
             "minutes": 90,
             "goals": 0,
             "assists": 0,
-            "cs": 0,
-            "bonus": 0
+            "cs": 1,
+            "bonus": 1
           }
         ],
         "change": 0.1
@@ -4831,7 +4938,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 50.0,
+        "selected_by": 47.9,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -4931,13 +5038,119 @@
         "change": -0.1
       },
       {
+        "name": "Calafiori",
+        "team": "ARS",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 5.7,
+        "selected_by": 43.4,
+        "mine": true,
+        "id": 8,
+        "form": 1.8,
+        "ep_next": 1.8,
+        "total_points": 58,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "BOU",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LIV",
+            "home": false,
+            "points": 6,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "HUL",
+            "home": true,
+            "points": 6,
+            "minutes": 68,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "NEW",
+            "home": false,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MCI",
+            "home": true,
+            "points": 0,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BRE",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "change": -0.1
+      },
+      {
         "name": "N.Jackson",
         "team": "AVL",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.2,
-        "selected_by": 35.6,
+        "selected_by": 35.2,
         "mine": false,
         "id": 166,
         "form": 4.2,
@@ -5043,7 +5256,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 24.6,
+        "selected_by": 23.7,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -5143,13 +5356,119 @@
         "change": -0.1
       },
       {
+        "name": "Konsa",
+        "team": "ARS",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.8,
+        "selected_by": 22.8,
+        "mine": false,
+        "id": 31,
+        "form": 2.5,
+        "ep_next": 2.5,
+        "total_points": 59,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "BOU",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LIV",
+            "home": false,
+            "points": 10,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 2
+          },
+          {
+            "gw": 10,
+            "opp": "HUL",
+            "home": true,
+            "points": 8,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "NEW",
+            "home": false,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MCI",
+            "home": true,
+            "points": 1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BRE",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "change": -0.1
+      },
+      {
         "name": "Palmer",
         "team": "CHE",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_8-66.webp",
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 21.4,
+        "selected_by": 20.2,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -5249,13 +5568,119 @@
         "change": -0.1
       },
       {
+        "name": "Ødegaard",
+        "team": "ARS",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 6.6,
+        "selected_by": 15.4,
+        "mine": true,
+        "id": 15,
+        "form": 4.8,
+        "ep_next": 4.8,
+        "total_points": 58,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 15,
+            "opp": "BOU",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 16,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 17,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "LIV",
+            "home": false,
+            "points": 3,
+            "minutes": 87,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "HUL",
+            "home": true,
+            "points": 11,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 11,
+            "opp": "NEW",
+            "home": false,
+            "points": 5,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "MCI",
+            "home": true,
+            "points": 1,
+            "minutes": 57,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "BRE",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "change": -0.1
+      },
+      {
         "name": "Rice",
         "team": "ARS",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.4,
-        "selected_by": 12.0,
+        "selected_by": 11.9,
         "mine": false,
         "id": 13,
         "form": 1.8,
@@ -5353,324 +5778,6 @@
           }
         ],
         "change": -0.1
-      },
-      {
-        "name": "Cunha",
-        "team": "MUN",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_1-66.webp",
-        "pos": "MID",
-        "pos_fa": "هافبک",
-        "price": 7.7,
-        "selected_by": 5.0,
-        "mine": false,
-        "id": 428,
-        "form": 2.0,
-        "ep_next": 2.0,
-        "total_points": 48,
-        "status": "a",
-        "chance": null,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "COV",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 15,
-            "opp": "CRY",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 16,
-            "opp": "ARS",
-            "home": false,
-            "fdr": 5
-          },
-          {
-            "gw": 17,
-            "opp": "NFO",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "SUN",
-            "home": true,
-            "fdr": 2
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "CHE",
-            "home": false,
-            "points": 2,
-            "minutes": 65,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "AVL",
-            "home": true,
-            "points": 5,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 1,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "LIV",
-            "home": false,
-            "points": 1,
-            "minutes": 45,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "BRE",
-            "home": true,
-            "points": 1,
-            "minutes": 27,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "NEW",
-            "home": false,
-            "points": 1,
-            "minutes": 29,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "change": -0.1
-      },
-      {
-        "name": "Neto",
-        "team": "CHE",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_8-66.webp",
-        "pos": "MID",
-        "pos_fa": "هافبک",
-        "price": 6.5,
-        "selected_by": 4.1,
-        "mine": false,
-        "id": 156,
-        "form": 3.8,
-        "ep_next": 3.8,
-        "total_points": 55,
-        "status": "a",
-        "chance": null,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "LIV",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 15,
-            "opp": "MCI",
-            "home": false,
-            "fdr": 5
-          },
-          {
-            "gw": 16,
-            "opp": "AVL",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 17,
-            "opp": "COV",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 18,
-            "opp": "IPS",
-            "home": false,
-            "fdr": 2
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "MUN",
-            "home": true,
-            "points": 3,
-            "minutes": 86,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "SUN",
-            "home": false,
-            "points": 1,
-            "minutes": 61,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "LEE",
-            "home": true,
-            "points": 1,
-            "minutes": 26,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "NFO",
-            "home": false,
-            "points": 9,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 2,
-            "cs": 0,
-            "bonus": 2
-          },
-          {
-            "gw": 13,
-            "opp": "CRY",
-            "home": true,
-            "points": 4,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 2
-          }
-        ],
-        "change": -0.1
-      },
-      {
-        "name": "Mitchell",
-        "team": "CRY",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_31-66.webp",
-        "pos": "DEF",
-        "pos_fa": "مدافع",
-        "price": 4.3,
-        "selected_by": 3.9,
-        "mine": false,
-        "id": 204,
-        "form": 1.0,
-        "ep_next": 0.8,
-        "total_points": 36,
-        "status": "d",
-        "chance": 75,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "AVL",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 15,
-            "opp": "MUN",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "SUN",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 17,
-            "opp": "ARS",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 18,
-            "opp": "BOU",
-            "home": true,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "TOT",
-            "home": false,
-            "points": 3,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 10,
-            "opp": "LIV",
-            "home": true,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 11,
-            "opp": "COV",
-            "home": false,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "HUL",
-            "home": true,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "CHE",
-            "home": false,
-            "points": 1,
-            "minutes": 49,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "change": -0.1
       }
     ],
     "transfers_in": [
@@ -5681,7 +5788,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 12.5,
+        "selected_by": 15.6,
         "mine": false,
         "id": 453,
         "form": 8.2,
@@ -5778,7 +5885,7 @@
             "bonus": 3
           }
         ],
-        "count": 395279
+        "count": 698104
       },
       {
         "name": "Wirtz",
@@ -5787,7 +5894,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.8,
-        "selected_by": 28.0,
+        "selected_by": 29.4,
         "mine": true,
         "id": 366,
         "form": 11.0,
@@ -5884,7 +5991,7 @@
             "bonus": 3
           }
         ],
-        "count": 301866
+        "count": 468703
       },
       {
         "name": "Hill",
@@ -5893,7 +6000,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 7.2,
+        "selected_by": 8.4,
         "mine": true,
         "id": 60,
         "form": 7.5,
@@ -5990,7 +6097,113 @@
             "bonus": 0
           }
         ],
-        "count": 107593
+        "count": 209591
+      },
+      {
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_2-66.webp",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 6.1,
+        "selected_by": 21.5,
+        "mine": false,
+        "id": 346,
+        "form": 5.0,
+        "ep_next": 5.0,
+        "total_points": 57,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 14,
+            "opp": "IPS",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 15,
+            "opp": "LIV",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "FUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "AVL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 9,
+            "opp": "BOU",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 10,
+            "opp": "TOT",
+            "home": true,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "CHE",
+            "home": false,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "COV",
+            "home": true,
+            "points": 7,
+            "minutes": 76,
+            "goals": 1,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 1
+          },
+          {
+            "gw": 13,
+            "opp": "MCI",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 167493
       },
       {
         "name": "Tavernier",
@@ -5999,7 +6212,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.9,
-        "selected_by": 37.1,
+        "selected_by": 37.8,
         "mine": true,
         "id": 68,
         "form": 5.5,
@@ -6096,113 +6309,7 @@
             "bonus": 0
           }
         ],
-        "count": 88722
-      },
-      {
-        "name": "Evanilson",
-        "team": "BOU",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
-        "pos": "FWD",
-        "pos_fa": "مهاجم",
-        "price": 6.7,
-        "selected_by": 31.1,
-        "mine": true,
-        "id": 79,
-        "form": 6.0,
-        "ep_next": 6.0,
-        "total_points": 76,
-        "status": "a",
-        "chance": null,
-        "fixtures": [
-          {
-            "gw": 14,
-            "opp": "HUL",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 15,
-            "opp": "ARS",
-            "home": false,
-            "fdr": 5
-          },
-          {
-            "gw": 16,
-            "opp": "COV",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 17,
-            "opp": "TOT",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "CRY",
-            "home": false,
-            "fdr": 2
-          }
-        ],
-        "recent": [
-          {
-            "gw": 9,
-            "opp": "LEE",
-            "home": true,
-            "points": 9,
-            "minutes": 75,
-            "goals": 1,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 3
-          },
-          {
-            "gw": 10,
-            "opp": "IPS",
-            "home": false,
-            "points": 9,
-            "minutes": 84,
-            "goals": 1,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
-          },
-          {
-            "gw": 11,
-            "opp": "NFO",
-            "home": true,
-            "points": 6,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "FUL",
-            "home": false,
-            "points": 7,
-            "minutes": 84,
-            "goals": 0,
-            "assists": 1,
-            "cs": 0,
-            "bonus": 2
-          },
-          {
-            "gw": 13,
-            "opp": "BHA",
-            "home": true,
-            "points": 2,
-            "minutes": 78,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          }
-        ],
-        "count": 88441
+        "count": 154359
       }
     ],
     "transfers_out": [
@@ -6213,7 +6320,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 8.1,
-        "selected_by": 50.0,
+        "selected_by": 47.9,
         "mine": false,
         "id": 40,
         "form": 2.8,
@@ -6310,7 +6417,7 @@
             "bonus": 0
           }
         ],
-        "count": 287923
+        "count": 497506
       },
       {
         "name": "Palmer",
@@ -6319,7 +6426,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 9.6,
-        "selected_by": 21.4,
+        "selected_by": 20.2,
         "mine": false,
         "id": 154,
         "form": 2.0,
@@ -6416,7 +6523,7 @@
             "bonus": 0
           }
         ],
-        "count": 200642
+        "count": 321938
       },
       {
         "name": "Cherki",
@@ -6425,7 +6532,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.6,
-        "selected_by": 24.6,
+        "selected_by": 23.7,
         "mine": true,
         "id": 399,
         "form": 2.5,
@@ -6522,7 +6629,7 @@
             "bonus": 0
           }
         ],
-        "count": 156767
+        "count": 248640
       },
       {
         "name": "Calafiori",
@@ -6530,8 +6637,8 @@
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
         "pos": "DEF",
         "pos_fa": "مدافع",
-        "price": 5.8,
-        "selected_by": 44.4,
+        "price": 5.7,
+        "selected_by": 43.4,
         "mine": true,
         "id": 8,
         "form": 1.8,
@@ -6628,7 +6735,7 @@
             "bonus": 0
           }
         ],
-        "count": 129057
+        "count": 224128
       },
       {
         "name": "Konsa",
@@ -6636,8 +6743,8 @@
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
         "pos": "DEF",
         "pos_fa": "مدافع",
-        "price": 4.9,
-        "selected_by": 23.8,
+        "price": 4.8,
+        "selected_by": 22.8,
         "mine": false,
         "id": 31,
         "form": 2.5,
@@ -6734,18 +6841,18 @@
             "bonus": 0
           }
         ],
-        "count": 119063
+        "count": 204420
       }
     ]
   },
-  "generated_at": "2026-12-03T18:38:58.601201Z",
+  "generated_at": "2026-12-04T16:09:03.371759Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8894541,
-  "total_points": 569,
+  "overall_rank": 8737758,
+  "total_points": 582,
   "gw": 13,
-  "gw_points": 43,
-  "gw_rank": 3946915,
+  "gw_points": 56,
+  "gw_rank": 1405603,
   "bank": 0.0,
   "team_value": 102.7,
   "next_gw": 14,
@@ -6755,7 +6862,7 @@
     "name": "Wirtz",
     "team": "LIV",
     "reason": "بیشترین امتیاز پیش‌بینی‌شده (11.0) و فرم 11.0؛ بازی بعد با CHE بیرون",
-    "alt": "Evanilson"
+    "alt": "Hill"
   },
   "sell": [],
   "squad": [
@@ -6767,11 +6874,11 @@
       "pos": "GK",
       "pos_fa": "دروازه‌بان",
       "price": 4.5,
-      "form": 3.8,
-      "ep_next": 3.8,
-      "total_points": 53,
-      "gw_points": 0,
-      "selected_by": 17.6,
+      "form": 4.5,
+      "ep_next": 4.5,
+      "total_points": 56,
+      "gw_points": 3,
+      "selected_by": 17.3,
       "status": "a",
       "chance": null,
       "news": "",
@@ -6857,8 +6964,8 @@
           "gw": 13,
           "opp": "FUL",
           "home": true,
-          "points": 0,
-          "minutes": 0,
+          "points": 3,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -6870,6 +6977,118 @@
       "captain": false,
       "vice": false,
       "slot": 1
+    },
+    {
+      "id": 60,
+      "name": "Hill",
+      "team": "BOU",
+      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.8,
+      "form": 7.5,
+      "ep_next": 7.5,
+      "total_points": 68,
+      "gw_points": 8,
+      "selected_by": 8.4,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 15,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 16,
+          "opp": "COV",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LEE",
+          "home": true,
+          "points": 6,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "IPS",
+          "home": false,
+          "points": 4,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "NFO",
+          "home": true,
+          "points": 14,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 3
+        },
+        {
+          "gw": 12,
+          "opp": "FUL",
+          "home": false,
+          "points": 4,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "BHA",
+          "home": true,
+          "points": 8,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        }
+      ],
+      "fdr3": 3.0,
+      "starter": true,
+      "captain": false,
+      "vice": false,
+      "slot": 2
     },
     {
       "id": 115,
@@ -6978,118 +7197,6 @@
         }
       ],
       "fdr3": 2.3,
-      "starter": true,
-      "captain": false,
-      "vice": false,
-      "slot": 2
-    },
-    {
-      "id": 8,
-      "name": "Calafiori",
-      "team": "ARS",
-      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-      "pos": "DEF",
-      "pos_fa": "مدافع",
-      "price": 5.8,
-      "form": 1.8,
-      "ep_next": 1.8,
-      "total_points": 58,
-      "gw_points": 0,
-      "selected_by": 44.4,
-      "status": "a",
-      "chance": 100,
-      "news": "",
-      "news_fa": "",
-      "fixtures": [
-        {
-          "gw": 14,
-          "opp": "TOT",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 15,
-          "opp": "BOU",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opp": "MUN",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opp": "CRY",
-          "home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opp": "FUL",
-          "home": false,
-          "fdr": 3
-        }
-      ],
-      "recent": [
-        {
-          "gw": 9,
-          "opp": "LIV",
-          "home": false,
-          "points": 6,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "cs": 1,
-          "bonus": 0
-        },
-        {
-          "gw": 10,
-          "opp": "HUL",
-          "home": true,
-          "points": 6,
-          "minutes": 68,
-          "goals": 0,
-          "assists": 0,
-          "cs": 1,
-          "bonus": 0
-        },
-        {
-          "gw": 11,
-          "opp": "NEW",
-          "home": false,
-          "points": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 12,
-          "opp": "MCI",
-          "home": true,
-          "points": 0,
-          "minutes": 45,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 13,
-          "opp": "BRE",
-          "home": false,
-          "points": 0,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        }
-      ],
-      "fdr3": 3.0,
       "starter": true,
       "captain": false,
       "vice": false,
@@ -7219,7 +7326,7 @@
       "ep_next": 5.5,
       "total_points": 77,
       "gw_points": 1,
-      "selected_by": 37.1,
+      "selected_by": 37.8,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7320,18 +7427,18 @@
       "slot": 5
     },
     {
-      "id": 399,
-      "name": "Cherki",
-      "team": "MCI",
-      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_43-66.webp",
+      "id": 15,
+      "name": "Ødegaard",
+      "team": "ARS",
+      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
       "pos": "MID",
       "pos_fa": "هافبک",
-      "price": 7.6,
-      "form": 2.5,
-      "ep_next": 2.5,
-      "total_points": 55,
-      "gw_points": 0,
-      "selected_by": 24.6,
+      "price": 6.6,
+      "form": 4.8,
+      "ep_next": 4.8,
+      "total_points": 58,
+      "gw_points": 2,
+      "selected_by": 15.4,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7339,209 +7446,97 @@
       "fixtures": [
         {
           "gw": 14,
-          "opp": "BRE",
-          "home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 15,
-          "opp": "CHE",
-          "home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 16,
-          "opp": "HUL",
-          "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opp": "NEW",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opp": "EVE",
-          "home": false,
-          "fdr": 3
-        }
-      ],
-      "recent": [
-        {
-          "gw": 9,
-          "opp": "BHA",
-          "home": true,
-          "points": 1,
-          "minutes": 35,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 10,
-          "opp": "NFO",
-          "home": false,
-          "points": 9,
-          "minutes": 90,
-          "goals": 1,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 2
-        },
-        {
-          "gw": 11,
-          "opp": "FUL",
-          "home": true,
-          "points": 1,
-          "minutes": 20,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 12,
-          "opp": "ARS",
-          "home": false,
-          "points": 0,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 13,
-          "opp": "LEE",
-          "home": true,
-          "points": 0,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        }
-      ],
-      "fdr3": 3.3,
-      "starter": true,
-      "captain": false,
-      "vice": true,
-      "slot": 6
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "team": "LIV",
-      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_14-66.webp",
-      "pos": "MID",
-      "pos_fa": "هافبک",
-      "price": 7.8,
-      "form": 11.0,
-      "ep_next": 11.0,
-      "total_points": 77,
-      "gw_points": 10,
-      "selected_by": 28.0,
-      "status": "a",
-      "chance": 100,
-      "news": "",
-      "news_fa": "",
-      "fixtures": [
-        {
-          "gw": 14,
-          "opp": "CHE",
-          "home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 15,
-          "opp": "LEE",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
           "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 15,
+          "opp": "BOU",
           "home": true,
           "fdr": 3
         },
         {
-          "gw": 17,
-          "opp": "HUL",
-          "home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opp": "AVL",
-          "home": false,
-          "fdr": 3
-        }
-      ],
-      "recent": [
-        {
-          "gw": 9,
-          "opp": "ARS",
-          "home": true,
-          "points": 2,
-          "minutes": 80,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 10,
-          "opp": "CRY",
-          "home": false,
-          "points": 13,
-          "minutes": 90,
-          "goals": 1,
-          "assists": 1,
-          "cs": 0,
-          "bonus": 3
-        },
-        {
-          "gw": 11,
+          "gw": 16,
           "opp": "MUN",
           "home": true,
-          "points": 14,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opp": "FUL",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "LIV",
+          "home": false,
+          "points": 3,
+          "minutes": 87,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "HUL",
+          "home": true,
+          "points": 11,
           "minutes": 90,
           "goals": 1,
-          "assists": 1,
+          "assists": 0,
           "cs": 1,
           "bonus": 3
         },
         {
-          "gw": 12,
-          "opp": "EVE",
+          "gw": 11,
+          "opp": "NEW",
           "home": false,
-          "points": 7,
-          "minutes": 88,
+          "points": 5,
+          "minutes": 90,
           "goals": 0,
           "assists": 1,
           "cs": 0,
-          "bonus": 2
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "MCI",
+          "home": true,
+          "points": 1,
+          "minutes": 57,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
         },
         {
           "gw": 13,
-          "opp": "SUN",
-          "home": true,
-          "points": 10,
+          "opp": "BRE",
+          "home": false,
+          "points": 2,
           "minutes": 90,
-          "goals": 1,
+          "goals": 0,
           "assists": 0,
           "cs": 0,
-          "bonus": 3
+          "bonus": 0
         }
       ],
-      "fdr3": 3.3,
+      "fdr3": 3.0,
       "starter": true,
       "captain": false,
       "vice": false,
-      "slot": 7
+      "slot": 6
     },
     {
       "id": 124,
@@ -7555,7 +7550,7 @@
       "ep_next": 4.8,
       "total_points": 79,
       "gw_points": 3,
-      "selected_by": 48.6,
+      "selected_by": 48.2,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7653,21 +7648,21 @@
       "starter": true,
       "captain": false,
       "vice": false,
-      "slot": 8
+      "slot": 7
     },
     {
-      "id": 379,
-      "name": "Isak",
+      "id": 366,
+      "name": "Wirtz",
       "team": "LIV",
       "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_14-66.webp",
-      "pos": "FWD",
-      "pos_fa": "مهاجم",
-      "price": 9.5,
-      "form": 4.2,
-      "ep_next": 4.2,
-      "total_points": 70,
-      "gw_points": 2,
-      "selected_by": 30.2,
+      "pos": "MID",
+      "pos_fa": "هافبک",
+      "price": 7.8,
+      "form": 11.0,
+      "ep_next": 11.0,
+      "total_points": 77,
+      "gw_points": 10,
+      "selected_by": 29.4,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -7710,7 +7705,7 @@
           "opp": "ARS",
           "home": true,
           "points": 2,
-          "minutes": 90,
+          "minutes": 80,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -7720,52 +7715,52 @@
           "gw": 10,
           "opp": "CRY",
           "home": false,
-          "points": 8,
+          "points": 13,
           "minutes": 90,
           "goals": 1,
-          "assists": 0,
-          "cs": 1,
-          "bonus": 2
+          "assists": 1,
+          "cs": 0,
+          "bonus": 3
         },
         {
           "gw": 11,
           "opp": "MUN",
           "home": true,
-          "points": 5,
-          "minutes": 84,
-          "goals": 0,
+          "points": 14,
+          "minutes": 90,
+          "goals": 1,
           "assists": 1,
           "cs": 1,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "gw": 12,
           "opp": "EVE",
           "home": false,
-          "points": 2,
-          "minutes": 90,
+          "points": 7,
+          "minutes": 88,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "cs": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "gw": 13,
           "opp": "SUN",
           "home": true,
-          "points": 2,
+          "points": 10,
           "minutes": 90,
-          "goals": 0,
+          "goals": 1,
           "assists": 0,
           "cs": 0,
-          "bonus": 0
+          "bonus": 3
         }
       ],
       "fdr3": 3.3,
       "starter": true,
       "captain": false,
       "vice": false,
-      "slot": 9
+      "slot": 8
     },
     {
       "id": 79,
@@ -7779,7 +7774,7 @@
       "ep_next": 6.0,
       "total_points": 76,
       "gw_points": 2,
-      "selected_by": 31.1,
+      "selected_by": 31.6,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7877,6 +7872,118 @@
       "starter": true,
       "captain": false,
       "vice": false,
+      "slot": 9
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_14-66.webp",
+      "pos": "FWD",
+      "pos_fa": "مهاجم",
+      "price": 9.5,
+      "form": 4.2,
+      "ep_next": 4.2,
+      "total_points": 70,
+      "gw_points": 2,
+      "selected_by": 29.8,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "CHE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 16,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opp": "AVL",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "ARS",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "CRY",
+          "home": false,
+          "points": 8,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 2
+        },
+        {
+          "gw": 11,
+          "opp": "MUN",
+          "home": true,
+          "points": 5,
+          "minutes": 84,
+          "goals": 0,
+          "assists": 1,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "EVE",
+          "home": false,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "SUN",
+          "home": true,
+          "points": 2,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": true,
+      "captain": false,
+      "vice": false,
       "slot": 10
     },
     {
@@ -7891,7 +7998,7 @@
       "ep_next": 5.2,
       "total_points": 89,
       "gw_points": 8,
-      "selected_by": 76.3,
+      "selected_by": 76.4,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8003,7 +8110,7 @@
       "ep_next": 5.0,
       "total_points": 63,
       "gw_points": 3,
-      "selected_by": 14.2,
+      "selected_by": 14.1,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8115,7 +8222,7 @@
       "ep_next": 4.0,
       "total_points": 67,
       "gw_points": 0,
-      "selected_by": 11.4,
+      "selected_by": 11.7,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -8216,20 +8323,132 @@
       "slot": 13
     },
     {
-      "id": 15,
-      "name": "Ødegaard",
-      "team": "ARS",
-      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+      "id": 399,
+      "name": "Cherki",
+      "team": "MCI",
+      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_43-66.webp",
       "pos": "MID",
       "pos_fa": "هافبک",
-      "price": 6.7,
-      "form": 4.8,
-      "ep_next": 4.8,
-      "total_points": 58,
-      "gw_points": 2,
-      "selected_by": 15.7,
+      "price": 7.6,
+      "form": 2.5,
+      "ep_next": 2.5,
+      "total_points": 55,
+      "gw_points": 0,
+      "selected_by": 23.7,
       "status": "a",
       "chance": null,
+      "news": "",
+      "news_fa": "",
+      "fixtures": [
+        {
+          "gw": 14,
+          "opp": "BRE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 15,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 16,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opp": "NEW",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opp": "EVE",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "recent": [
+        {
+          "gw": 9,
+          "opp": "BHA",
+          "home": true,
+          "points": 1,
+          "minutes": 35,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 10,
+          "opp": "NFO",
+          "home": false,
+          "points": 9,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 2
+        },
+        {
+          "gw": 11,
+          "opp": "FUL",
+          "home": true,
+          "points": 1,
+          "minutes": 20,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 12,
+          "opp": "ARS",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        },
+        {
+          "gw": 13,
+          "opp": "LEE",
+          "home": true,
+          "points": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0,
+          "cs": 0,
+          "bonus": 0
+        }
+      ],
+      "fdr3": 3.3,
+      "starter": false,
+      "captain": false,
+      "vice": true,
+      "slot": 14
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+      "pos": "DEF",
+      "pos_fa": "مدافع",
+      "price": 5.7,
+      "form": 1.8,
+      "ep_next": 1.8,
+      "total_points": 58,
+      "gw_points": 0,
+      "selected_by": 43.4,
+      "status": "a",
+      "chance": 100,
       "news": "",
       "news_fa": "",
       "fixtures": [
@@ -8269,118 +8488,6 @@
           "gw": 9,
           "opp": "LIV",
           "home": false,
-          "points": 3,
-          "minutes": 87,
-          "goals": 0,
-          "assists": 0,
-          "cs": 1,
-          "bonus": 0
-        },
-        {
-          "gw": 10,
-          "opp": "HUL",
-          "home": true,
-          "points": 11,
-          "minutes": 90,
-          "goals": 1,
-          "assists": 0,
-          "cs": 1,
-          "bonus": 3
-        },
-        {
-          "gw": 11,
-          "opp": "NEW",
-          "home": false,
-          "points": 5,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 1,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 12,
-          "opp": "MCI",
-          "home": true,
-          "points": 1,
-          "minutes": 57,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        },
-        {
-          "gw": 13,
-          "opp": "BRE",
-          "home": false,
-          "points": 2,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "cs": 0,
-          "bonus": 0
-        }
-      ],
-      "fdr3": 3.0,
-      "starter": false,
-      "captain": false,
-      "vice": false,
-      "slot": 14
-    },
-    {
-      "id": 60,
-      "name": "Hill",
-      "team": "BOU",
-      "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
-      "pos": "DEF",
-      "pos_fa": "مدافع",
-      "price": 5.8,
-      "form": 7.5,
-      "ep_next": 7.5,
-      "total_points": 68,
-      "gw_points": 8,
-      "selected_by": 7.2,
-      "status": "a",
-      "chance": null,
-      "news": "",
-      "news_fa": "",
-      "fixtures": [
-        {
-          "gw": 14,
-          "opp": "HUL",
-          "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 15,
-          "opp": "ARS",
-          "home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 16,
-          "opp": "COV",
-          "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opp": "TOT",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opp": "CRY",
-          "home": false,
-          "fdr": 2
-        }
-      ],
-      "recent": [
-        {
-          "gw": 9,
-          "opp": "LEE",
-          "home": true,
           "points": 6,
           "minutes": 90,
           "goals": 0,
@@ -8390,9 +8497,20 @@
         },
         {
           "gw": 10,
-          "opp": "IPS",
+          "opp": "HUL",
+          "home": true,
+          "points": 6,
+          "minutes": 68,
+          "goals": 0,
+          "assists": 0,
+          "cs": 1,
+          "bonus": 0
+        },
+        {
+          "gw": 11,
+          "opp": "NEW",
           "home": false,
-          "points": 4,
+          "points": 1,
           "minutes": 90,
           "goals": 0,
           "assists": 0,
@@ -8400,22 +8518,11 @@
           "bonus": 0
         },
         {
-          "gw": 11,
-          "opp": "NFO",
-          "home": true,
-          "points": 14,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 1,
-          "cs": 1,
-          "bonus": 3
-        },
-        {
           "gw": 12,
-          "opp": "FUL",
-          "home": false,
-          "points": 4,
-          "minutes": 90,
+          "opp": "MCI",
+          "home": true,
+          "points": 0,
+          "minutes": 45,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -8423,13 +8530,13 @@
         },
         {
           "gw": 13,
-          "opp": "BHA",
-          "home": true,
-          "points": 8,
-          "minutes": 90,
+          "opp": "BRE",
+          "home": false,
+          "points": 0,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
-          "cs": 1,
+          "cs": 0,
           "bonus": 0
         }
       ],
@@ -8441,6 +8548,43 @@
     }
   ],
   "player_news": [
+    {
+      "id": "3f28ced5f960657c",
+      "title": "با Calafiori/Konsa، دقیقه جکسون + کاپیتانی: FPL Q&A چه کنیم",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
+      "players": [
+        "Calafiori"
+      ],
+      "published_at": "2026-12-03T21:55:00Z"
+    },
+    {
+      "id": "eb622f37fc3136cb",
+      "title": "بازیگران «ابوت ابتدایی» کریستین دیویس و دیلن مک درموت در نقش والدین جیکوب",
+      "url": "https://variety.com/2026/tv/news/abbott-elementary-kristin-davis-dylan-mcdermott-jacobs-parents-1236964700",
+      "players": [
+        "Hill"
+      ],
+      "published_at": "2026-12-03T21:00:00Z"
+    },
+    {
+      "id": "ab869610228ce815",
+      "title": "یادداشت های FPL: یکی دیگر از کشتی های Wirtz، Isak از چرخش سرپیچی می کند، اما ساق پا",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-another-wirtz-haul-isak-defies-rotation-but-leggy",
+      "players": [
+        "Wirtz",
+        "Isak"
+      ],
+      "published_at": "2026-12-03T19:00:00Z"
+    },
+    {
+      "id": "a09963f63ff1a758",
+      "title": "یادداشت های FPL: مارسکا در چرخش سیتی، چرکی + مصدومیت اندرسون - پیشاهنگ فوتبال فانتزی",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWU5GUWNNWlNPNWpkOF9wTHQyWWd6aTFiMXZOVEZiZG1HSnA3MFRmSmhsdGo5enljNW96dDAyY0R2eHFvaEdNOWZjWkdpSTFJMktJeTB5MlltNjJYSm1TY0ZBM08wbTNjUGFLWDg4dTlua2NCZVN1LThEdXp4QkN3Z2RxZ0pwVFRwdUdONG02dVQzaklPd1BjQkZ0R0Nwb0VMQzJ6ZVROS3N4X0V0?oc=5",
+      "players": [
+        "Cherki"
+      ],
+      "published_at": "2026-12-03T18:11:26Z"
+    },
     {
       "id": "9467dbfa3081fb1f",
       "title": "یادداشت های FPL: مارسکا در چرخش سیتی، مصدومیت چرکی + اندرسون",
@@ -8470,33 +8614,13 @@
       "published_at": "2026-12-03T01:55:00Z"
     },
     {
-      "id": "bdaafc7120dea8c0",
-      "title": "با درخشش مرد 125 میلیون پوندی منچسترسیتی، مارسکا راه حلی برای مشکل فرناندز پیدا کرد",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-      "players": [
-        "Cherki"
-      ],
-      "published_at": "2026-12-02T23:05:43Z"
-    },
-    {
-      "id": "5c687a1e929d8a55",
-      "title": "من سیتی با پیروزی مقابل لیدز به روند بدون برد پایان داد",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
+      "id": "f28f069ab3f91452",
+      "title": "مورفی از هالند \"فوق العاده\" پس از رسیدن به 100 گل خانگی برای سیتی، تمجید کرد",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
       "players": [
         "Haaland"
       ],
-      "published_at": "2026-12-02T22:31:27Z"
-    },
-    {
-      "id": "2040a8f3141858a6",
-      "title": "اخبار تیم Weds: شروع ایساک + ووسکوویچ، کونسا، کالافیوری + نیمکت نشینی تاورنیه",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
-      "players": [
-        "Calafiori",
-        "Tavernier",
-        "Isak"
-      ],
-      "published_at": "2026-12-02T19:20:00Z"
+      "published_at": "2026-12-03T00:26:35Z"
     }
   ],
   "link": "https://fantasy.premierleague.com/entry/10441329/event/13"
@@ -10497,8 +10621,8 @@
     var rs = doc.documentElement.style, sb = rs.scrollBehavior;
     rs.scrollBehavior = "auto"; window.scrollTo(window.pageXOffset, y); rs.scrollBehavior = sb;
   }
-  /* overlapping crossfade: a copy of the old content sits absolutely on top and fades out (160ms) while the new
-     content renders underneath and fades/slides in 8px (240ms --ios-spring; dir 1 = later: enters from the left in RTL).
+  /* sequential swap, no copy of the old content: tap = fade out 90ms, then fade/slide in 6px (200ms --ios-spring);
+     swipe commit (o.fromX) = the content keeps going from where the finger left it, then the next enters from the other side.
      The box keeps min-height = its old height until then, released with no animation; the window never moves.
      Reduced motion: fade only. */
   function xInSwap(box, run, dir, o) {
@@ -10507,58 +10631,67 @@
     if (box._xs) box._xs.finish();
     var from = reduce ? 0 : o.fromX || 0;
     if (!box.animate || !box.offsetParent) { box.style.transform = ""; run(); return; }
-    /* read everything first */
-    var y0 = window.pageYOffset, h0 = box.offsetHeight, hosts = [];
-    var olds = parts().map(function (el) {
-      var p = el.parentNode, pr = p.getBoundingClientRect(), r = el.getBoundingClientRect(), cs = getComputedStyle(el);
-      if (hosts.indexOf(p) < 0) { hosts.push(p); p._xsStatic = getComputedStyle(p).position === "static"; }
-      return { el: el, p: p, x: r.left - pr.left - p.clientLeft - (el === box ? from : 0), y: r.top - pr.top - p.clientTop, w: el.offsetWidth,
-        z: cs.zIndex, op: +cs.opacity, sl: [].map.call(el.querySelectorAll(".x-rdays"), function (s) { return s.scrollLeft; }) };
-    });
-    /* then write */
-    var st = box._xs = { phase: "in" }, done = false, ghosts = [], anims = [], nw = [];
+    /* read first */
+    var y0 = window.pageYOffset, h0 = box.offsetHeight, w = box.offsetWidth || 1, host = box.parentNode;
+    /* then write: sequential, no copy of the old content, so nothing ever overlaps */
+    var st = box._xs = { phase: "out" }, done = false, ran = false, anims = [], els = [], E = xInSpring();
     xInLive.push(st);
-    box.style.transform = "";
     box.style.minHeight = h0 + "px";
-    hosts.forEach(function (p) { if (p._xsStatic) p.style.position = "relative"; p.classList.add("x-isw"); });
-    olds.forEach(function (g) {
-      var c = g.el.cloneNode(true), s = c.style;
-      [c].concat([].slice.call(c.querySelectorAll("[id],[data-rpart]"))).forEach(function (n) { n.removeAttribute("id"); n.removeAttribute("data-rpart"); });
-      c.hidden = false; c.inert = true; c.setAttribute("aria-hidden", "true");
-      s.position = "absolute"; s.left = g.x + "px"; s.top = g.y + "px"; s.width = g.w + "px"; s.margin = "0"; s.minHeight = "";
-      s.transform = ""; s.pointerEvents = "none"; s.zIndex = g.z === "auto" ? "2" : g.z; s.willChange = "opacity";
-      g.p.insertBefore(c, g.el);
-      [].forEach.call(c.querySelectorAll(".x-rdays"), function (r, i) { if (g.sl[i]) r.scrollLeft = g.sl[i]; });
-      ghosts.push({ c: c, g: g });
-    });
-    run();
-    xKeepY(y0);
-    var E = xInSpring(), dx = reduce ? 0 : 8;
-    nw = parts();
-    nw.forEach(function (el) {
-      el.style.willChange = "opacity, transform";
-      anims.push(el.animate([{ opacity: 0, transform: "translateX(" + (-dir * dx) + "px)" }, { opacity: 1, transform: "none" }], { duration: 240, easing: reduce ? "ease-out" : E, fill: "backwards" }));
-    });
-    ghosts.forEach(function (x) {
-      var k = x.g.el === box && from ? [{ opacity: x.g.op, transform: "translateX(" + from + "px)" }, { opacity: 0, transform: "translateX(" + (o.outX || from) + "px)" }]
-        : [{ opacity: x.g.op }, { opacity: 0 }];
-      var a = x.c.animate(k, { duration: 160, easing: "ease-out", fill: "forwards" });
-      a.onfinish = function () { if (x.c.parentNode) x.c.parentNode.removeChild(x.c); };
-      anims.push(a);
-    });
+    function fin() { if (!done) st.finish(); }
+    function doRun() {
+      if (ran) return; ran = true; st.phase = "in";
+      anims.forEach(xInCancel); anims = [];
+      run();
+      xKeepY(y0);
+    }
+    if (from) {
+      /* swipe commit, one path for both directions: the content keeps going the way the finger went (sign of fromX),
+         from where the finger left it, then the next day enters from the opposite side */
+      var s = from > 0 ? 1 : -1;
+      host.classList.add("x-isw");
+      box.style.willChange = "transform, opacity";
+      anims.push(box.animate([{ transform: "translateX(" + from + "px)", opacity: 1 }, { transform: "translateX(" + (s * w) + "px)", opacity: 0 }],
+        { duration: 180, easing: "cubic-bezier(.3,.6,.6,1)", fill: "forwards" }));
+      box.style.transform = "";
+      anims[0].onfinish = function () {
+        if (done) return;
+        doRun();
+        var a = box.animate([{ transform: "translateX(" + (-s * Math.min(w * 0.5, 160)) + "px)", opacity: 0 }, { transform: "none", opacity: 1 }],
+          { duration: 350, easing: E, fill: "backwards" });
+        anims.push(a); a.onfinish = fin;
+      };
+      els = [box];
+    } else {
+      /* tap: old content fades out (90ms), then the new fades in with a 6px slide (200ms --ios-spring; dir 1 = later: enters from the left in RTL) */
+      box.style.transform = "";
+      els = parts();
+      els.forEach(function (el) { el.style.willChange = "opacity"; anims.push(el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 90, easing: "ease-out", fill: "forwards" })); });
+      var go = function () {
+        if (done) return;
+        doRun();
+        var dx = reduce ? 0 : 6;
+        els.forEach(function (el) { el.style.willChange = ""; });
+        els = parts();
+        els.forEach(function (el) {
+          el.style.willChange = "opacity, transform";
+          anims.push(el.animate([{ opacity: 0, transform: "translateX(" + (-dir * dx) + "px)" }, { opacity: 1, transform: "none" }], { duration: 200, easing: reduce ? "ease-out" : E, fill: "backwards" }));
+        });
+        if (anims.length) anims[0].onfinish = fin; else fin();
+      };
+      if (anims.length) anims[0].onfinish = go; else go();
+    }
     st.finish = function () {
       if (done) return; done = true;
-      var y1 = window.pageYOffset;
       anims.forEach(xInCancel);
-      ghosts.forEach(function (x) { if (x.c.parentNode) x.c.parentNode.removeChild(x.c); });
-      nw.forEach(function (el) { el.style.willChange = ""; });
-      hosts.forEach(function (p) { if (p._xsStatic) p.style.position = ""; p.classList.remove("x-isw"); });
+      if (!ran) { ran = true; run(); }
+      els.forEach(function (el) { el.style.willChange = ""; });
+      box.style.willChange = ""; box.style.transform = "";
+      host.classList.remove("x-isw");
       box.style.minHeight = "";
-      xKeepY(y1);
+      xKeepY(y0);
       if (box._xs === st) box._xs = null;
       var i = xInLive.indexOf(st); if (i > -1) xInLive.splice(i, 1);
     };
-    if (nw.length) anims[0].onfinish = st.finish; else st.finish();
   }
   /* one persistent highlight pill per row, the only selected fill; it glides to the pressed item
      (translateX + width from offsetLeft/offsetWidth within the row, 300ms --ios-spring) */
@@ -10732,8 +10865,10 @@
   function goDay(k, o) {
     var a = rDayIdx(rDay), b = rDayIdx(k);
     if (k === rDay || b < 0) return;
-    rDay = k; renderDays(true, true);
+    rDay = k;
+    /* the content animation starts first; the pill glides and the row centres after it */
     xInSwap($("x-r-list"), renderList, b > a ? 1 : -1, o);
+    renderDays(true, true);
   }
   $("x-rdays").addEventListener("click", function (e) { var b = e.target.closest("[data-rday]"); if (!b) return; if (b.dataset.rday === rDay) { xCenter(this, true); return; } goDay(b.dataset.rday); });
   /* swipe the list: finger right = later day, left = earlier (RTL); follows the finger, rubber-bands at the ends */
@@ -10753,6 +10888,8 @@
         lock = 1; if (L._xs) L._xs.finish();
         if (L.getAnimations) L.getAnimations().forEach(xInCancel);
         w = L.offsetWidth || 1; idx = rDayIdx(rDay); sx = t.clientX; lastX = sx; lastT = e.timeStamp; dx = 0;
+        /* clipped the same way for both directions while dragging (no sideways overflow on either side) */
+        L.parentNode.classList.add("x-isw");
       }
       if (e.cancelable) e.preventDefault();
       var dt = e.timeStamp - lastT;
@@ -10766,11 +10903,14 @@
       lock = 0; blockAt = Date.now();
       var dir = x > 0 ? 1 : -1, nx = RDAYS[idx + dir];
       var go = e.type === "touchend" && nx && x !== 0 && (Math.abs(x) > w * 0.25 || (Math.abs(vx) > 0.5 && vx > 0 === x > 0));
-      if (go) goDay(nx.key, { fromX: x, outX: x + dir * 24 });
-      else if (x && !reduce) {
-        var f = x; L.style.transform = "";
-        if (L.animate) L.animate([{ transform: "translateX(" + f + "px)" }, { transform: "none" }], { duration: 260, easing: xInSpring() });
-      } else L.style.transform = "";
+      var host = L.parentNode;
+      if (go) { goDay(nx.key, { fromX: x }); if (!L._xs) { L.style.transform = ""; host.classList.remove("x-isw"); } }
+      else if (x && !reduce && L.animate) {
+        /* no adjacent day / not far enough: spring back from the current offset */
+        var f = x, a = L.animate([{ transform: "translateX(" + f + "px)" }, { transform: "none" }], { duration: 350, easing: xInSpring() });
+        L.style.transform = "";
+        a.onfinish = a.oncancel = function () { if (!L._xs) host.classList.remove("x-isw"); };
+      } else { L.style.transform = ""; host.classList.remove("x-isw"); }
       x = 0;
     }
     L.addEventListener("touchend", end); L.addEventListener("touchcancel", end);
@@ -10945,8 +11085,9 @@
     var b = e.target.closest("[data-lg]"); if (!b) return;
     if (b.dataset.lg === stLg) { xCenter(this, true); return; }
     var a = lgIdx(stLg), n = lgIdx(b.dataset.lg);
-    stLg = b.dataset.lg; renderLgRow(true, true);
+    stLg = b.dataset.lg;
     xInSwap(xTw, renderTable, n > a ? 1 : -1);
+    renderLgRow(true, true);
   });
   $("x-tbl").addEventListener("click", function (e) {
     var b = e.target.closest(".x-tr"); if (!b) return;
