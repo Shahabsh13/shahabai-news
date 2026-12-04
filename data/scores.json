@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T16:38:03.926215Z",
+ "generated_at": "2026-12-04T17:08:04.866910Z",
  "window": {
   "from": "2026-11-29T00:00:00Z",
-  "to": "2026-12-06T16:38:03.926215Z"
+  "to": "2026-12-06T17:08:04.866910Z"
  },
  "leagues": [
   {
@@ -23696,8 +23696,8 @@
      "league": "ksa.1",
      "date": "2026-12-04T15:15Z",
      "status": "live",
-     "status_text": "61'",
-     "minute": "61'",
+     "status_text": "90'+1'",
+     "minute": "90'+1'",
      "home": {
       "name": "Al Ahli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
@@ -23706,7 +23706,7 @@
      "away": {
       "name": "Al Faisaly",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Prince Abdullah Al-Faisal Stadium",
@@ -23738,6 +23738,62 @@
        "team": "away",
        "player_in": "Jaime Seoane",
        "player_out": "Eid Al Muwallad"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Matheus Gonçalves",
+       "player_out": "Francisco Trincão"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Naif Masoud",
+       "player_out": "Ziyad Al-Johani"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Feras Al-Brikan",
+       "player_out": "Galeno"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Yousef Al Shammari",
+       "player_out": "Christian Bassogog"
+      },
+      {
+       "minute": "80'",
+       "type": "goal",
+       "team": "away",
+       "player": "Alexandre Mendy",
+       "assist": null
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Almogren",
+       "player_out": "Théo Bongonda"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Subayt",
+       "player_out": "Mohammed Al-Shanqiti"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Meshal Ibrahim Al Mutairi",
+       "player_out": "Valentin Atangana"
       }
      ],
      "images": [],
@@ -23774,7 +23830,8 @@
          "name": "Valentin Atangana",
          "num": "6",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Merih Demiral",
@@ -23792,7 +23849,8 @@
          "name": "Ziyad Al-Johani",
          "num": "30",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Eduard Spertsyan",
@@ -23810,13 +23868,15 @@
          "name": "Francisco Trincão",
          "num": "7",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Galeno",
          "num": "13",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -23830,19 +23890,22 @@
          "name": "Feras Al-Brikan",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matheus Gonçalves",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Naif Masoud",
          "num": "66",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Yousef",
@@ -23861,7 +23924,8 @@
          "name": "Meshal Ibrahim Al Mutairi",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulrahman Al-Sanbi",
@@ -23896,7 +23960,8 @@
          "name": "Mohammed Al-Shanqiti",
          "num": "50",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Eid Al Muwallad",
@@ -23921,7 +23986,8 @@
          "name": "Christian Bassogog",
          "num": "13",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Flávio",
@@ -23933,7 +23999,8 @@
          "name": "Théo Bongonda",
          "num": "10",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Alexandre Mendy",
@@ -23959,7 +24026,8 @@
          "name": "Yousef Al Shammari",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jaime Seoane",
@@ -23996,13 +24064,15 @@
          "name": "Abdullah Subayt",
          "num": "87",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdullah Almogren",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -30573,18 +30643,18 @@
      "id": "tur.1-401888231",
      "league": "tur.1",
      "date": "2026-12-04T17:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Galatasaray",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Caykur Rizespor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "RAMS Park",
@@ -30592,7 +30662,278 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888231",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Ugurcan Çakir",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Wilfried Singo",
+         "num": "90",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Ismail Jakobs",
+         "num": "4",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Gabriel Sara",
+         "num": "8",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Davinson Sánchez",
+         "num": "6",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Abdülkerim Bardakçi",
+         "num": "42",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Yunus Akgün",
+         "num": "11",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Lucas Torreira",
+         "num": "34",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Deniz Gül",
+         "num": "21",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Alexey Batrakov",
+         "num": "83",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Baris Alper Yilmaz",
+         "num": "53",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "El Chadaille Bitshiabu",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Kazimcan Karatas",
+         "num": "88",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Günay Güvenc",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Leroy Sané",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Roland Sallai",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mario Lemina",
+         "num": "99",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ilkay Gündogan",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Eren Elmali",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lesley Ugochukwu",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Renato Nhaga",
+         "num": "74",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-1-4-1",
+       "start": [
+        {
+         "name": "Zafer Görgen",
+         "num": "30",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Mithat Pala",
+         "num": "54",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Zakaria Ariss",
+         "num": "17",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Taylan Antalyali",
+         "num": "14",
+         "pos": "DM",
+         "place": 4
+        },
+        {
+         "name": "Attila Mocsi",
+         "num": "4",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Siaka Bakayoko",
+         "num": "21",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Adedire Mebude",
+         "num": "11",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Ibrahim Olawoyin",
+         "num": "10",
+         "pos": "CM-R",
+         "place": 8
+        },
+        {
+         "name": "Ali Sowe",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Qazim Laçi",
+         "num": "20",
+         "pos": "CM-L",
+         "place": 10
+        },
+        {
+         "name": "Ahmed Kutucu",
+         "num": "23",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Gennaro Borrelli",
+         "num": "29",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Modibo Sagnan",
+         "num": "93",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Iustin Doicaru",
+         "num": "79",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Moussa Diakité",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tayyib Talha Sanuc",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Khusniddin Alikulov",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Efe Dogan",
+         "num": "97",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Emrecan Bulut",
+         "num": "99",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dal Varesanovic",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Umut Erdem",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "tur.1-401888232",
