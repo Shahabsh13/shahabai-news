@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T20:08:04.881336Z",
+ "generated_at": "2026-12-05T20:27:14.206504Z",
  "window": {
   "from": "2026-11-30T00:00:00Z",
-  "to": "2026-12-07T20:08:04.881336Z"
+  "to": "2026-12-07T20:27:14.206504Z"
  },
  "leagues": [
   {
@@ -9263,8 +9263,8 @@
      "league": "eng.1",
      "date": "2026-12-05T20:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "27'",
+     "minute": "27'",
      "home": {
       "name": "Brentford",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
@@ -12866,8 +12866,8 @@
      "league": "esp.1",
      "date": "2026-12-05T20:00Z",
      "status": "live",
-     "status_text": "4'",
-     "minute": "4'",
+     "status_text": "23'",
+     "minute": "23'",
      "home": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
@@ -15624,8 +15624,8 @@
      "league": "ita.1",
      "date": "2026-12-05T19:45Z",
      "status": "live",
-     "status_text": "22'",
-     "minute": "22'",
+     "status_text": "42'",
+     "minute": "42'",
      "home": {
       "name": "Napoli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
@@ -15657,6 +15657,13 @@
        "team": "away",
        "player": "Willem Geubbels",
        "assist": "Jamil Siebert"
+      },
+      {
+       "minute": "28'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sadik Fofana",
+       "player_out": "Medon Berisha"
       }
      ],
      "images": [],
@@ -15846,10 +15853,11 @@
          "place": 7
         },
         {
-         "name": "Youssef Maleh",
-         "num": "14",
+         "name": "Medon Berisha",
+         "num": "10",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Willem Geubbels",
@@ -15864,8 +15872,8 @@
          "place": 10
         },
         {
-         "name": "Medon Berisha",
-         "num": "10",
+         "name": "Youssef Maleh",
+         "num": "14",
          "pos": "LF",
          "place": 11
         }
@@ -15935,7 +15943,8 @@
          "name": "Sadik Fofana",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -19820,12 +19829,12 @@
      "league": "fra.1",
      "date": "2026-12-05T19:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "42'",
+     "minute": "42'",
      "home": {
       "name": "AS Monaco",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Angers",
@@ -19848,6 +19857,19 @@
        "team": "away",
        "player_in": "Carlens Arcus",
        "player_out": "Maël Gernigon because of an injury"
+      },
+      {
+       "minute": "25'",
+       "type": "goal",
+       "team": "home",
+       "player": "Matthis Abline",
+       "assist": "Vanderson"
+      },
+      {
+       "minute": "26'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ousmane Camara"
       }
      ],
      "images": [],
@@ -20121,8 +20143,8 @@
      "league": "fra.1",
      "date": "2026-12-05T19:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "42'",
+     "minute": "42'",
      "home": {
       "name": "Lens",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
@@ -20425,8 +20447,8 @@
      "league": "fra.1",
      "date": "2026-12-05T19:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "43'",
+     "minute": "43'",
      "home": {
       "name": "Paris FC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
@@ -20439,7 +20461,14 @@
      },
      "round": null,
      "venue": "Stade Jean Bouin",
-     "events": [],
+     "events": [
+      {
+       "minute": "33'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Lassine Sinayoko"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401876381",
@@ -20709,8 +20738,8 @@
      "league": "fra.1",
      "date": "2026-12-05T19:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "42'",
+     "minute": "42'",
      "home": {
       "name": "Strasbourg",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
@@ -32022,8 +32051,8 @@
      "league": "ned.1",
      "date": "2026-12-05T19:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "58'",
+     "minute": "58'",
      "home": {
       "name": "AZ Alkmaar",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
@@ -32062,6 +32091,24 @@
        "type": "yellow",
        "team": "away",
        "player": "Guus Til"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Peer Koopmeiners"
+      },
+      {
+       "minute": "54'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ruben Van Bommel"
+      },
+      {
+       "minute": "54'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Filip Kostic"
       }
      ],
      "images": [],
@@ -32094,8 +32141,8 @@
          "place": 3
         },
         {
-         "name": "Jordy Clasie",
-         "num": "8",
+         "name": "Dave Kwakman",
+         "num": "21",
          "pos": "CM",
          "place": 4
         },
@@ -32112,8 +32159,8 @@
          "place": 6
         },
         {
-         "name": "Dave Kwakman",
-         "num": "21",
+         "name": "Jordy Clasie",
+         "num": "8",
          "pos": "RM",
          "place": 7
         },
@@ -32359,8 +32406,8 @@
      "league": "ned.1",
      "date": "2026-12-05T20:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "26'",
+     "minute": "26'",
      "home": {
       "name": "Fortuna Sittard",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
@@ -32410,14 +32457,14 @@
          "place": 4
         },
         {
-         "name": "Rodrigo Guth",
-         "num": "3",
+         "name": "Iván Márquez",
+         "num": "4",
          "pos": "CD",
          "place": 5
         },
         {
-         "name": "Iván Márquez",
-         "num": "4",
+         "name": "Rodrigo Guth",
+         "num": "3",
          "pos": "CD-R",
          "place": 6
         },
@@ -41155,8 +41202,8 @@
      "league": "eng.fa",
      "date": "2026-12-05T20:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "28'",
+     "minute": "28'",
      "home": {
       "name": "Barrow",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/642.png",
@@ -41175,6 +41222,12 @@
        "type": "yellow",
        "team": "away",
        "player": "Luey Giles"
+      },
+      {
+       "minute": "15'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Max Brogan"
       }
      ],
      "images": [],
@@ -41322,8 +41375,8 @@
          "place": 1
         },
         {
-         "name": "David Davis",
-         "num": "26",
+         "name": "Ben Crompton",
+         "num": "8",
          "pos": "RB",
          "place": 2
         },
@@ -41334,8 +41387,8 @@
          "place": 3
         },
         {
-         "name": "Ben Crompton",
-         "num": "8",
+         "name": "David Davis",
+         "num": "26",
          "pos": "CM-R",
          "place": 4
         },
