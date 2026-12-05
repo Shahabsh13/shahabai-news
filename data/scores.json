@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T18:43:31.285650Z",
+ "generated_at": "2026-12-05T18:47:55.587633Z",
  "window": {
   "from": "2026-11-30T00:00:00Z",
-  "to": "2026-12-07T18:43:31.285650Z"
+  "to": "2026-12-07T18:47:55.587633Z"
  },
  "leagues": [
   {
@@ -8888,8 +8888,8 @@
      "league": "eng.1",
      "date": "2026-12-05T17:30Z",
      "status": "live",
-     "status_text": "56'",
-     "minute": "56'",
+     "status_text": "60'",
+     "minute": "60'",
      "home": {
       "name": "Nottingham Forest",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
@@ -8902,7 +8902,22 @@
      },
      "round": null,
      "venue": "The City Ground",
-     "events": [],
+     "events": [
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Chris Wood",
+       "player_out": "Dan Ndoye"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ibrahim Sangaré",
+       "player_out": "Ryan Yates"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878747",
@@ -8960,7 +8975,8 @@
          "name": "Ryan Yates",
          "num": "22",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Igor Jesus",
@@ -8972,7 +8988,8 @@
          "name": "Dan Ndoye",
          "num": "14",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Morgan Gibbs-White",
@@ -9004,7 +9021,8 @@
          "name": "Ibrahim Sangaré",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ola Aina",
@@ -9028,7 +9046,8 @@
          "name": "Chris Wood",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Arnaud Kalimuendo",
@@ -12056,12 +12075,12 @@
      "league": "esp.1",
      "date": "2026-12-05T17:30Z",
      "status": "live",
-     "status_text": "57'",
-     "minute": "57'",
+     "status_text": "61'",
+     "minute": "61'",
      "home": {
       "name": "Villarreal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Real Sociedad",
@@ -12082,6 +12101,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Igor Zubeldia"
+      },
+      {
+       "minute": "57'",
+       "type": "goal",
+       "team": "home",
+       "player": "Carlos Romero",
+       "assist": null
       }
      ],
      "images": [],
@@ -14355,8 +14381,8 @@
      "league": "ita.1",
      "date": "2026-12-05T17:00Z",
      "status": "live",
-     "status_text": "83'",
-     "minute": "83'",
+     "status_text": "87'",
+     "minute": "87'",
      "home": {
       "name": "Frosinone",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
@@ -14479,6 +14505,19 @@
        "type": "yellow",
        "team": "home",
        "player": "Patrizio Masini"
+      },
+      {
+       "minute": "83'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Petar Sucic"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Luis Henrique",
+       "player_out": "Lautaro Martínez"
       }
      ],
      "images": [],
@@ -14706,7 +14745,8 @@
          "name": "Lautaro Martínez",
          "num": "10",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Marcus Thuram",
@@ -14791,7 +14831,8 @@
          "name": "Luis Henrique",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yann Bisseck",
@@ -17403,8 +17444,8 @@
      "league": "ger.1",
      "date": "2026-12-05T17:30Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "57'",
+     "minute": "57'",
      "home": {
       "name": "Eintracht Frankfurt",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
@@ -27877,8 +27918,8 @@
      "league": "por.1",
      "date": "2026-12-05T18:00Z",
      "status": "live",
-     "status_text": "42'",
-     "minute": "42'",
+     "status_text": "45'+2'",
+     "minute": "45'+2'",
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
@@ -37618,8 +37659,8 @@
      "league": "eng.fa",
      "date": "2026-12-05T17:15Z",
      "status": "live",
-     "status_text": "69'",
-     "minute": "69'",
+     "status_text": "73'",
+     "minute": "73'",
      "home": {
       "name": "Dover Athletic",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/293.png",
@@ -37713,6 +37754,12 @@
        "team": "away",
        "player_in": "Tommy Neale",
        "player_out": "John Lundstram"
+      },
+      {
+       "minute": "69'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jayden Joseph"
       }
      ],
      "images": [
