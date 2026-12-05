@@ -337,6 +337,9 @@
       .x-foot a.x-arch { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--x-rule); color: var(--x-ink); font-weight: 500; transition: background-color .25s; }
       @media (hover: hover) { .x-foot a.x-arch:hover { background: var(--x-paper-2); } }
       .x-foot .badge { margin-top: 24px; direction: ltr; }
+      .x-foot .x-maker { margin-top: 24px; direction: ltr; text-align: center; font-size: 13px; color: var(--x-ink-2); letter-spacing: .02em; }
+      .x-foot .x-maker b { color: var(--x-ink); font-weight: 600; }
+      .x-foot .x-maker + .badge { margin-top: 12px; }
       .x-note { font-size: 12.5px; margin-top: 10px; }
 
       /* reveal (only when motion JS is active) */
@@ -2145,6 +2148,7 @@
             </div>
             <a class="x-arch" href="#x-archive">آرشیو ۵ روز</a>
           </div>
+          <p class="x-maker">Made by <b>Shahab Shahroudbari</b></p>
           <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
         </div>
       </footer>
