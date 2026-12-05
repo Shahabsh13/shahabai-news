@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T22:08:04.710844Z",
+ "generated_at": "2026-12-05T22:38:06.257040Z",
  "window": {
   "from": "2026-11-30T00:00:00Z",
-  "to": "2026-12-07T22:08:04.710844Z"
+  "to": "2026-12-07T22:38:06.257040Z"
  },
  "leagues": [
   {
@@ -31505,18 +31505,18 @@
      "id": "por.1-401885382",
      "league": "por.1",
      "date": "2026-12-05T20:30Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Braga",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Arouca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Estádio Municipal de Braga",
@@ -31595,13 +31595,73 @@
        "team": "away",
        "player_in": "Gabriel Rukavina",
        "player_out": "Orest Lebedenko"
+      },
+      {
+       "minute": "79'",
+       "type": "goal",
+       "team": "home",
+       "player": "Gabriel Silva",
+       "assist": null
+      },
+      {
+       "minute": "85'",
+       "type": "penalty",
+       "team": "away",
+       "player": "Barbero",
+       "assist": null
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Adrian Bajrami",
+       "player_out": "Mario Dorgeles"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lee Hyun-Ju",
+       "player_out": "Taichi Fukui"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fally Mayulu",
+       "player_out": "Alfonso Trezza"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jovan Milosevic",
+       "player_out": "Pau Víctor"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Fally Mayulu"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Pablo Gozálbez"
+      },
+      {
+       "minute": "90'+6'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Dylan Nandín"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885382",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -31618,7 +31678,8 @@
          "name": "Mario Dorgeles",
          "num": "20",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Gabri Martínez",
@@ -31668,7 +31729,8 @@
          "name": "Pau Víctor",
          "num": "10",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Fran Navarro",
@@ -31702,7 +31764,8 @@
          "name": "Adrian Bajrami",
          "num": "44",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Demir Ege Tiknaz",
@@ -31714,7 +31777,8 @@
          "name": "Jovan Milosevic",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Denis Huseinbasic",
@@ -31782,7 +31846,8 @@
          "name": "Taichi Fukui",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Javi Sánchez",
@@ -31800,7 +31865,8 @@
          "name": "Alfonso Trezza",
          "num": "19",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Espen Van Ee",
@@ -31834,7 +31900,8 @@
          "name": "Fally Mayulu",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dylan Nandín",
@@ -31859,7 +31926,8 @@
          "name": "Lee Hyun-Ju",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gabrijel Rukavina",
@@ -42621,12 +42689,12 @@
      "league": "eng.fa",
      "date": "2026-12-05T20:00Z",
      "status": "live",
-     "status_text": "97'",
-     "minute": "97'",
+     "status_text": "120'+1'",
+     "minute": "120'+1'",
      "home": {
       "name": "Barrow",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/642.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Kidderminster Harriers",
@@ -42750,6 +42818,33 @@
        "team": "away",
        "player": "Callum Stewart",
        "assist": null
+      },
+      {
+       "minute": "100'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Angus MacDonald",
+       "player_out": "Owen Evans"
+      },
+      {
+       "minute": "100'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Kelsey Mooney",
+       "player_out": "Xavier Benjamin"
+      },
+      {
+       "minute": "110'",
+       "type": "goal",
+       "team": "home",
+       "player": "Arian Allen",
+       "assist": null
+      },
+      {
+       "minute": "112'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ben Crompton"
       }
      ],
      "images": [],
@@ -42812,7 +42907,8 @@
          "name": "Xavier Benjamin",
          "num": "33",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Innes Cameron",
@@ -42846,7 +42942,8 @@
          "name": "Kelsey Mooney",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "George Walker",
@@ -42916,7 +43013,8 @@
          "name": "Owen Jarrett Evans",
          "num": "24",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "David Davis",
@@ -43006,7 +43104,8 @@
          "name": "Angus MacDonald",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Layton Love",
