@@ -35,11 +35,12 @@ jobs:
         run: |
           pip install --quiet trafilatura fastembed
           python scripts/collect_news.py
+          python scripts/split_news.py
       - name: Commit updated news data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/news.json
+          git add data/news.json data/news-lite.json data/bodies
           if git diff --cached --quiet; then
             echo 'No changes in news data.'
           else
