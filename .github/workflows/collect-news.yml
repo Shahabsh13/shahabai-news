@@ -47,6 +47,7 @@ jobs:
             echo 'No changes in news data.'
           else
             git commit -m 'Update collected news data'
+            git reset -q --hard   # drop leftover unstaged edits; our data is in the commit
             for i in 1 2 3 4; do
               git fetch -q origin main
               if ! git rebase origin/main; then
