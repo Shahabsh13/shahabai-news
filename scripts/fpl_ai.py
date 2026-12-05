@@ -281,7 +281,7 @@ def main():
     except Exception:
         out["model"] = {"type": "LightGBM", "rows_predicted": nrows}
     out["players"] = [{"id": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"], "price": p["price"],
-                       "own": p["own"], "pred": [round(x, 1) for x in p["pred"]], "total5": round(p["total5"], 1)}
+                       "own": p["own"], "pred": p["pred"], "total5": round(p["total5"], 1)}
                       for p in sorted(allp, key=lambda p: -p["total5"])]
 
     # ---------------- my team
@@ -373,8 +373,9 @@ def my_team(fpl, by_id, allp, els, gws, w):
 
 def _moves(chosen, squad, by_id, sell):
     ids = {p["id"] for p in squad}
-    outs = sorted([by_id[i] for i in ids - chosen], key=lambda p: list(SQUAD_N).index(p["pos"]))
-    ins = sorted([by_id[i] for i in chosen - ids], key=lambda p: list(SQUAD_N).index(p["pos"]))
+    order = lambda p: (list(SQUAD_N).index(p["pos"]), p["id"])   # deterministic; the site's JS port pairs the same way
+    outs = sorted([by_id[i] for i in ids - chosen], key=order)
+    ins = sorted([by_id[i] for i in chosen - ids], key=order)
     mv = []
     for o in outs:   # pair by position
         i = next((x for x in ins if x["pos"] == o["pos"]), None)
