@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -45,6 +47,15 @@ jobs:
             echo 'No changes in news data.'
           else
             git commit -m 'Update collected news data'
-            git pull --rebase --autostash || true
-            git push
+            for i in 1 2 3 4; do
+              git fetch -q origin main
+              if ! git rebase origin/main; then
+                # generated files: keep this run's fresh copy whole
+                git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
+                git diff --name-only --diff-filter=U | xargs -r git add --
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep 5; continue; }
+              fi
+              git push origin HEAD:main && break
+              sleep 5
+            done
           fi
