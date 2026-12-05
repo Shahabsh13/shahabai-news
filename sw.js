@@ -1,5 +1,5 @@
 // Shahab News service worker: shell stale-while-revalidate, data network-first with offline copy, news images from the offline image cache.
-const CACHE = 'shahab-news-v83';
+const CACHE = 'shahab-news-v84';
 const DATA = 'shahab-data';   // persistent: data/*.json + live prices
 const IMG = 'shahab-img';     // persistent: news images saved by the download button (page manages it)
 const KEEP = [CACHE, DATA, IMG];
@@ -47,7 +47,7 @@ self.addEventListener('fetch', e => {
 self.addEventListener('push', e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data ? e.data.text() : '' }; }
-  e.waitUntil(self.registration.showNotification(d.title || 'شهاب نیوز', {
+  e.waitUntil(self.registration.showNotification(d.title || 'دستیار خبری', {
     body: d.body || '', tag: d.tag || undefined, dir: 'rtl', lang: 'fa',
     icon: './icon-192.png', badge: './icon-192.png', data: { url: d.url || './' }
   }));
