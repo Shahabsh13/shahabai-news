@@ -939,6 +939,20 @@
       .x-ai__card > h4 { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--x-accent); }
       .x-ai__card > .x-fpl__sec { border-top: 0; margin-top: 0; padding-top: 0; }
       .x-ai__soon { margin: 0; padding: 18px 0; text-align: center; font-size: 13px; color: var(--x-ink-2); }
+      /* per-device FPL team id: connect card and the ☰ sheet */
+      .x-fid { padding: 16px 0 6px; text-align: center; }
+      .x-fid__t { margin: 0 0 2px; font-weight: 700; font-size: 15px; color: var(--x-ink); }
+      .x-fid__f { display: flex; gap: 8px; max-width: 340px; margin: 12px auto 0; }
+      .x-fid__f input { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 16px; border: 1px solid var(--x-rule); border-radius: 999px; background: var(--x-card); color: var(--x-ink); font: inherit; font-size: 16px; text-align: center; direction: ltr; }
+      .x-fid__f input:focus-visible, .x-fid__f button:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-fid__f button { flex: none; min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--x-ink); color: var(--x-paper); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+      .x-fid__f button[disabled] { opacity: .6; cursor: default; }
+      .x-fid__h { max-width: 340px; margin: 10px auto 0; font-size: 12px; line-height: 1.7; color: var(--x-ink-2); }
+      .x-fid__e { margin: 8px 0 0; font-size: 13px; color: var(--x-red); }
+      .x-fid__off { margin: 10px 0 0; text-align: center; font-size: 13px; color: var(--x-ink-2); }
+      .x-fid__now { margin: 0 0 4px; font-size: 14px; color: var(--x-ink-2); }
+      .x-fid__now b { color: var(--x-ink); }
+      .x-fid__del { margin-top: 16px; text-align: center; }
       .x-ai__plans { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
       .x-ai__plan { padding: 8px 12px; border: 1px solid var(--x-rule); border-radius: 12px; }
       .x-ai__plan.is-rec { border-color: var(--x-accent); box-shadow: inset 0 0 0 1px var(--x-accent); }
@@ -987,6 +1001,15 @@
       .x-lg__k { font-size: 12px; font-weight: 600; color: var(--x-ink-2); margin-inline-end: 6px; }
       .x-lg__sub { margin: 14px 0 0; font-size: 12px; font-weight: 600; color: var(--x-ink-2); }
       .x-lg__own { font-weight: 700; color: var(--x-ink); margin-inline-start: 4px; }
+      /* friend private leagues: one row per league, standings open below (rank · team/manager · total · GW) */
+      .x-lgf { margin: 6px -8px 0; }
+      .x-lgf > .x-lg__it:first-child { border-top: 0; }
+      .x-lgf__b { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px; font-size: 13px; text-align: start; }
+      .x-lgf__b b { min-width: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .x-lgf__b .x-lg__mu { flex: none; font-size: 12px; white-space: nowrap; }
+      .x-lgf__c { padding: 0 0 10px; }
+      .x-lgf__c .x-lg { margin: 4px 0 0; }
+      .x-lgf__c .x-lg__g { grid-template-columns: 38px minmax(0, 1fr) 52px 44px; }
       .x-an__chip.is-mine { box-shadow: inset 0 0 0 1px var(--x-accent); }
       /* «بازیکنان»: filter chips, rows with 5-GW mini bars */
       .x-pf { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; margin-top: 8px; padding: 6px 0; max-width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -2156,6 +2179,11 @@
           <span><b>قیمت طلا و ارز</b><small>دلار، سکه، طلا و ارزهای دیگر</small></span>
           <svg class="x-prefsbtn__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
         </button>
+        <button class="x-prefsbtn" id="x-fid-row" type="button" aria-haspopup="dialog" aria-controls="x-info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M12 5v14"/><circle cx="12" cy="12" r="2.6"/></svg>
+          <span><b>تیم فانتزی: <bdi id="x-fid-name">وصل نشده</bdi></b><small>تغییر یا حذف آیدی تیم</small></span>
+          <svg class="x-prefsbtn__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+        </button>
         <button class="x-prefsbtn" id="x-readall" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 12 5 5L18 6M12 16l1 1 9-11"/></svg>
           <span><b>همه را خوانده‌شده کن</b><small id="x-readall-note">خبر خوانده‌نشده‌ای نیست</small></span>
@@ -2231,7 +2259,7 @@
     <script type="application/json" id="deadlines-fallback">
 {"updated":"2026-12-02","note":"موعد پایه قانونی است؛ تمدیدها با اطلاعیه سازمان امور مالیاتی و تأمین اجتماعی اعلام می‌شوند.","source":"https://www.maliano.ir/tax-calendar/1405","items":[{"title":"مالیات حقوق آبان","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آبان","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق آذر","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آذر","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده پاییز ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق دی","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه دی","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق بهمن","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه بهمن","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده زمستان ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق اسفند","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه اسفند","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"اظهارنامه عملکرد ۱۴۰۵ صاحبان مشاغل","kind":"اظهارنامه و پرداخت","who":"صاحبان مشاغل","date":"2027-06-21","date_fa":"۳۱ خرداد ۱۴۰۶","basis":"ماده ۱۰۰ ق.م.م"},{"title":"اظهارنامه عملکرد اشخاص حقوقی (سال مالی منتهی به اسفند ۱۴۰۵)","kind":"اظهارنامه و پرداخت","who":"اشخاص حقوقی","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۱۱۰ ق.م.م"},{"title":"اظهارنامه درآمد اجاره املاک ۱۴۰۵","kind":"اظهارنامه","who":"موجران","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۸۰ ق.م.م"}]}
     </script>
-    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-05T18:08:17.282481Z", "window_hours": 120, "count": 3018, "feed_errors": [], "items": [{"id": "29736c0cc5db0efa", "title": "Three foreigners among eight killed in militant attack on Pakistan mine", "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-05T18:08:07Z", "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png", "status": "needs_review", "title_fa": "پنج کشته و گروگان خارجی در حمله ستیزه جویان به معدن پاکستان دستگیر شدند", "summary_fa": "بر اساس گزارش ها، استرالیایی ها و آفریقای جنوبی در میان گروگان های پروژه معدن Reko Diq در بلوچستان هستند.", "cat_by": "src"}, {"id": "d3ad3af802858a80", "title": "پذیرش هزینه‌های کسب‌وکارهای دیجیتال در دستور کار قرار گرفت", "url": "https://www.irna.ir/news/86341606/%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B3%D8%A8-%D9%88%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-%D8%AF%D8%B1-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%DA%A9%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA", "source": "ایرنا اقتصادی", "published_at": "2026-12-05T18:07:24Z", "summary": "تهران- ایرنا- معاون تحول هوشمند نظام مالیاتی سازمان امور مالیاتی کشور از پیگیری پذیرش مجموعه‌ای از هزینه‌های مرتبط با فعالیت کسب‌وکارهای اقتصاد دیجیتال خبر داد و گفت: پیشنهاد اصلاح و توسعه مصادیق هزینه‌های قابل قبول مالیاتی در این حوزه تهیه شده و برای طی مراحل قانونی و اخذ تأییدهای لازم در اختیار مراجع ذی‌ربط قرار گرفته است.", "category": "مالیات و حسابداری", "src_cat": "مالیات و حسابداری", "cat_by": "src", "image_url": "https://img9.irna.ir/d/r2/2026/12/05/4/173286352.jpg", "status": "needs_review", "title_fa": "پذیرش هزینه‌های کسب‌وکارهای دیجیتال در دستور کار قرار گرفت", "summary_fa": "تهران- ایرنا- معاون تحول هوشمند نظام مالیاتی سازمان امور مالیاتی کشور از پیگیری پذیرش مجموعه‌ای از هزینه‌های مرتبط با فعالیت کسب‌وکارهای اقتصاد دیجیتال خبر داد و گفت: پیشنهاد اصلاح و توسعه مصادیق هزینه‌های قابل قبول مالیاتی در این حوزه تهیه شده و برای طی مراحل قانونی و اخذ تأییدهای لازم در اختیار مراجع ذی‌ربط قرار گرفته است."}, {"id": "a70ccb6554375efe", "title": "خبر جدید وزیر اقتصاد درباره افزایش حقوق سال آینده", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312800-%D8%AE%D8%A8%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D9%82%D9%88%D9%82-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87", "source": "دنیای اقتصاد", "published_at": "2026-12-05T18:07:10Z", "summary": "وزیر امور اقتصادی و دارایی از نیت دولت برای افزایش حقوق و دستمزد متناسب با تورم خبر داد.", "category": "مالیات و حسابداری", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "kw", "title_fa": "خبر جدید وزیر اقتصاد درباره افزایش حقوق سال آینده", "summary_fa": "وزیر امور اقتصادی و دارایی از نیت دولت برای افزایش حقوق و دستمزد متناسب با تورم خبر داد."}, {"id": "52a33dc5f4469523", "title": "تأکید وزیر کشور بر توسعه همکاری‌ها با عراق", "url": "https://www.isna.ir/news/1405091409964/%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D9%88%D8%B2%DB%8C%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82", "source": "ایسنا سیاسی", "published_at": "2026-12-05T18:05:19Z", "summary": "وزیر کشور در گفت‌وگوی تلفنی با همتای عراقی، بر ضرورت توسعه همکاری‌های دوجانبه در حوزه‌های مرزی، امنیتی، اقتصادی و تسهیل تردد شهروندان و زائران دو کشور تأکید کرد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/12/05/4/64082982.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "تأکید وزیر کشور بر توسعه همکاری‌ها با عراق", "summary_fa": "وزیر کشور در گفت‌وگوی تلفنی با همتای عراقی، بر ضرورت توسعه همکاری‌های دوجانبه در حوزه‌های مرزی، امنیتی، اقتصادی و تسهیل تردد شهروندان و زائران دو کشور تأکید کرد."}, {"id": "0f4fda046b487367", "title": "Dominic Fike’s ‘Babydoll’ Was a Fan Favorite Until an Australian Tour Made It a Hit Nearly a Decade After Release", "url": "https://variety.com/2026/music/news/dominic-fike-babydoll-fan-favorite-australian-tour-smash-1236958329", "source": "Variety", "published_at": "2026-12-05T18:00:00Z", "summary": "Dominic Fike was on tour in Australia last December when he realized that his 2018 song “Babydoll” was resonating with concert crowds more than anything more contemporary. “You would visibly see the waves of the crowd bouncing,” recalls the 30-year-old. The response was so overwhelming, Fike says, that he started playing it a second time. […]", "category": "موسیقی", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/11/Dominic-Fike-Hitmakers-Horizontal.jpg", "status": "needs_review", "title_fa": "«Babydoll» دومینیک فیک مورد علاقه طرفداران بود تا اینکه یک تور استرالیایی تقریباً یک دهه پس از انتشار آن را به موفقیت رساند.", "summary_fa": "دومینیک فیک در دسامبر گذشته در تور استرالیا بود که متوجه شد آهنگ 2018 او به نام Babydoll بیش از هر چیز امروزی در بین جمعیت کنسرت طنین انداز شده است. این مرد 30 ساله به یاد می آورد: \"شما به وضوح امواج جمعیت را می بینید که جهش می کنند.\" فیک می گوید که پاسخ آنقدر زیاد بود که برای بار دوم شروع به پخش آن کرد. […]", "cat_by": "url"}, {"id": "f64464c4fe7b6c4d", "title": "اسرائیل در سوریه به دنبال چیست؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312793-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%AF%D8%B1-%D8%B3%D9%88%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%DA%86%DB%8C%D8%B3%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:59:19Z", "summary": "به اعتقاد تحلیلگران، هدف اصلی اسرائیل از تجاوزات و اشغالگری در سوریه این است که سوریه را ضعیف، فرسوده و ازهم‌گسیخته نگه دارد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "اسرائیل در سوریه به دنبال چیست؟", "summary_fa": "به اعتقاد تحلیلگران، هدف اصلی اسرائیل از تجاوزات و اشغالگری در سوریه این است که سوریه را ضعیف، فرسوده و ازهم‌گسیخته نگه دارد.", "cat_by": "src"}, {"id": "a5b35840ece5fbb8", "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation", "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242", "source": "Billboard", "published_at": "2026-12-05T17:58:49Z", "summary": "The ruling allows President Trump to shutter the arts institution, but blocks its immediate demolition.", "category": "موسیقی", "src_cat": "موسیقی", "image_url": null, "status": "needs_review", "title_fa": "قاضی به مرکز کندی اجازه داد تا بازسازی دو ساله را آغاز کند", "summary_fa": "این حکم به پرزیدنت ترامپ اجازه می دهد تا موسسه هنری را تعطیل کند، اما از تخریب فوری آن جلوگیری می کند.", "cat_by": "url"}, {"id": "da49e23fb512e648", "title": "Burrowes scores twice as Wigan beat Barnsley", "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnr1dzprno?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T17:56:55Z", "summary": "Brad Burrowes scores two first-half goals as Wigan Athletic beat Barnsley 2-1 to reach the FA Cup third round.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee91/live/44392470-f0d2-11f1-99a1-253766e7ad8b.jpg", "status": "needs_review", "title_fa": "باروز دو گل زد و ویگان بارنزلی را شکست داد", "summary_fa": "برد باروز در نیمه اول دو گل به ثمر رساند و ویگان اتلتیک 2-1 بارنزلی را شکست داد و به دور سوم جام حذفی رسید.", "cat_by": "src"}, {"id": "1fb0d90c555f9611", "title": "ویدیو| افشین قطبی عذرخواهی کرد!", "url": "https://www.khabarvarzeshi.com/news/565699/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%B9%D8%B0%D8%B1%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%DA%A9%D8%B1%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-05T17:55:00Z", "summary": "افشین قطبی پس از شکست ملوان مقابل چادرملو در چارچوب بازی هفته پانزدهم لیگ برتر از هواداران ملوان عذرخواهی کرد. این اولین بازی افشین قطبی در قامت سرمربی ملوان بود.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457237.jpg", "status": "needs_review", "title_fa": "ویدیو| افشین قطبی عذرخواهی کرد!", "summary_fa": "افشین قطبی پس از شکست ملوان مقابل چادرملو در چارچوب بازی هفته پانزدهم لیگ برتر از هواداران ملوان عذرخواهی کرد. این اولین بازی افشین قطبی در قامت سرمربی ملوان بود.", "cat_by": "src"}, {"id": "2854e1645a2c8f5b", "title": "شنا و صیادی در خزر ممنوع شد/ هشدار درباره امواج نزدیک به ۳ متر", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312790-%D8%B4%D9%86%D8%A7-%D8%B5%DB%8C%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AE%D8%B2%D8%B1-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D8%B4%D8%AF-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D9%85%D9%88%D8%A7%D8%AC-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%A8%D9%87-%D9%85%D8%AA%D8%B1", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:50:49Z", "summary": "تغییر جهت جریانات جوی و افزایش سرعت وزش باد، شرایط دریای خزر را در روزهای آینده تغییر می‌دهد؛ وضعیتی که می‌تواند فعالیت‌های دریایی و گردشگری ساحلی را با محدودیت روبه‌رو کند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "شنا و صیادی در خزر ممنوع شد/ هشدار درباره امواج نزدیک به ۳ متر", "summary_fa": "تغییر جهت جریانات جوی و افزایش سرعت وزش باد، شرایط دریای خزر را در روزهای آینده تغییر می‌دهد؛ وضعیتی که می‌تواند فعالیت‌های دریایی و گردشگری ساحلی را با محدودیت روبه‌رو کند.", "cat_by": "src"}, {"id": "3a87e6f67f4adeb8", "title": "Villa second-half response 'fantastic' - Emery", "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnl170gz8o?at_medium=RSS&at_campaign=rss", "source": "BBC Football", "published_at": "2026-12-05T17:47:46Z", "summary": "Unai Emery described his side's second-half fightback as \"fantastic\" after Villa came from 3-0 down to draw 3-3 with Crystal Palace at Villa Park.", "category": "فوتبال جهان", "src_cat": "فوتبال جهان", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbb7/live/c83c7600-f0d2-11f1-99b6-a35a62fa4264.jpg", "status": "needs_review", "title_fa": "پاسخ ویلا در نیمه دوم \"فوق العاده\" - امری", "summary_fa": "اونای امری پس از اینکه ویا از 3-0 شکست خورد و 3-3 مقابل کریستال پالاس در ویلا پارک به تساوی 3-3 رسید، مبارزه تیمش در نیمه دوم را \"فوق العاده\" توصیف کرد.", "cat_by": "src"}, {"id": "36f1af4f8b40e8c8", "title": "دیدار و گفتگوی عراقچی و فواد حسین در حاشیه مجمع دوحه", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312787-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%DA%AF%D9%81%D8%AA%DA%AF%D9%88%DB%8C-%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D9%81%D9%88%D8%A7%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D9%85%D8%AC%D9%85%D8%B9-%D8%AF%D9%88%D8%AD%D9%87", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:41:30Z", "summary": "وزیران امور خارجه ایران و عراق در حاشیه مجمع جهانی دوحه با یکدیگر گفت‌وگو و رایزنی کردند.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "دیدار و گفتگوی عراقچی و فواد حسین در حاشیه مجمع دوحه", "summary_fa": "وزیران امور خارجه ایران و عراق در حاشیه مجمع جهانی دوحه با یکدیگر گفت‌وگو و رایزنی کردند.", "cat_by": "ai"}, {"id": "2688ef9e4c449eeb", "title": "کوالکام می‌خواهد قدرت هوش مصنوعی گوشی‌ها را افزایش دهد", "url": "https://www.zoomit.ir/processor/472442-qualcomm-dedicated-ai-coprocessor-phones", "source": "زومیت", "published_at": "2026-12-05T17:40:00Z", "summary": "کوالکام از توسعه‌ی پردازنده‌ی کمکی اختصاصی برای هوش مصنوعی خبر داد که اسفندماه در کنگره‌ی جهانی موبایل معرفی می‌شود.", "category": "هوش مصنوعی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/snapdragon-8-elite-smartphone-chip-6b13a51f734e7bfe21a2a2df?w=1920&q=75", "status": "needs_review", "title_fa": "کوالکام می‌خواهد قدرت هوش مصنوعی گوشی‌ها را افزایش دهد", "summary_fa": "کوالکام از توسعه‌ی پردازنده‌ی کمکی اختصاصی برای هوش مصنوعی خبر داد که اسفندماه در کنگره‌ی جهانی موبایل معرفی می‌شود.", "cat_by": "kw"}, {"id": "77e9a650501f6a7f", "title": "McLaughlin winner sends Mansfield past Colchester in FA Cup second round", "url": "https://www.bbc.co.uk/sport/football/videos/cwlym13xzx93o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T17:39:01Z", "summary": "Stephen McLaughlin's first-half header earns Mansfield a 1-0 win over Colchester in the second round of the FA Cup.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b085/live/aed7c9b0-f0cf-11f1-a094-5fdc692f3e33.jpg", "status": "needs_review", "title_fa": "برنده مک لافلین منسفیلد را در دور دوم جام حذفی از کولچستر عبور داد", "summary_fa": "ضربه سر استفن مک لافلین در نیمه اول باعث شد منسفیلد با نتیجه 1-0 مقابل کولچستر در دور دوم جام حذفی پیروز شود.", "cat_by": "src"}, {"id": "f71b6194787ca0be", "title": "تقلید هافبک جوان پرسپولیس از کاپیتان مصدوم؛ رقص جنوبی کنعانی‌زادگان سوژه شد!", "url": "https://www.khabarvarzeshi.com/news/565671/%D8%AA%D9%82%D9%84%DB%8C%D8%AF-%D9%87%D8%A7%D9%81%D8%A8%DA%A9-%D8%AC%D9%88%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%DA%A9%D8%A7%D9%BE%DB%8C%D8%AA%D8%A7%D9%86-%D9%85%D8%B5%D8%AF%D9%88%D9%85", "source": "خبرورزشی", "published_at": "2026-12-05T17:36:00Z", "summary": "شادی پس از برد مقابل سپاهان، با تقلید از شادی گل کاپیتان مصدوم پرسپولیس، سوژه جالبی در جشن سرخ‌پوشان شد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457119.jpg", "status": "needs_review", "title_fa": "تقلید هافبک جوان پرسپولیس از کاپیتان مصدوم؛ رقص جنوبی کنعانی‌زادگان سوژه شد!", "summary_fa": "شادی پس از برد مقابل سپاهان، با تقلید از شادی گل کاپیتان مصدوم پرسپولیس، سوژه جالبی در جشن سرخ‌پوشان شد.", "cat_by": "kw"}, {"id": "c76aa7f635430716", "title": "Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’", "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578", "source": "Variety", "published_at": "2026-12-05T17:34:37Z", "summary": "While audiences might be looking forward to “Dunesday” come Dec. 18, Denis Villeneuve is admitting he considered changing the release of “Dune: Part Three” after it was announced that “Avengers: Doomsday” would hit theaters on the same day. “Of course, we considered all the options,” Villeneuve told Entertainment Weekly. “At the end of the day, […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB088.jpg", "status": "needs_review", "title_fa": "دنیس ویلنوو می‌گوید که در نظر دارد تاریخ اکران «تلماسه ۳» را تغییر دهد تا از نمایش در همان روز «انتقام‌جویان: روز قیامت» خودداری کند.", "summary_fa": "در حالی که مخاطبان ممکن است منتظر «دوشنبه» در 18 دسامبر باشند، دنیس ویلنوو اعتراف می‌کند که پس از اعلام اینکه «انتقام‌جویان: روز قیامت» در همان روز اکران می‌شود، به فکر تغییر اکران «تلماسه: قسمت سوم» بوده است. ویلنوو به Entertainment Weekly گفت: «البته، ما همه گزینه ها را در نظر گرفتیم. «در پایان روز، […]", "cat_by": "url"}, {"id": "1edf6fd285b10dbd", "title": "حرکت هوشمندانه شورولت با یک خودروی جدید/ آیا Joy EV بازی را عوض می‌کند؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312786-%D8%AD%D8%B1%DA%A9%D8%AA-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%88%D8%B1%D9%88%D9%84%D8%AA-%D8%A8%D8%A7-%DB%8C%DA%A9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%DB%8C%D8%A7-joy-ev-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B1%D8%A7-%D8%B9%D9%88%D8%B6-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:32:05Z", "summary": "شورولت نسخه‌ای از هاچ‌بک برقی وولینگ بینگو S را با نام Joy EV، برای بازارهای خارجی معرفی کرد. این خودرو که در چین تولید می‌شود، قرار است از سال ۲۰۲۷ در آمریکای جنوبی عرضه شود و حتی خط تولید محلی آن در برزیل راه‌اندازی خواهد شد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "حرکت هوشمندانه شورولت با یک خودروی جدید/ آیا Joy EV بازی را عوض می‌کند؟", "summary_fa": "شورولت نسخه‌ای از هاچ‌بک برقی وولینگ بینگو S را با نام Joy EV، برای بازارهای خارجی معرفی کرد. این خودرو که در چین تولید می‌شود، قرار است از سال ۲۰۲۷ در آمریکای جنوبی عرضه شود و حتی خط تولید محلی آن در برزیل راه‌اندازی خواهد شد.", "cat_by": "src"}, {"id": "6ad4ff979b30d117", "title": "نه، برایمان فرش قرمز پهن نکرده‌اند! | تک‌تاک", "url": "https://digiato.com/tech_talk/tech-talk-episode-231", "source": "دیجیاتو", "published_at": "2026-12-05T17:30:42Z", "summary": "وزیر ارتباطات معتقد است رتبه‌های برتر کنکور نباید کشور را ترک کنند و باید بمانند و با اینترنت فیلتر و بی‌برقی بسازند! The post نه، برایمان فرش قرمز پهن نکرده‌اند! | تک‌تاک appeared first on دیجیاتو .", "category": "فوتبال ایران", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "title_fa": "نه، برایمان فرش قرمز پهن نکرده‌اند! | تک‌تاک", "summary_fa": "وزیر ارتباطات معتقد است رتبه‌های برتر کنکور نباید کشور را ترک کنند و باید بمانند و با اینترنت فیلتر و بی‌برقی بسازند! The post نه، برایمان فرش قرمز پهن نکرده‌اند! | تک‌تاک appeared first on دیجیاتو .", "cat_by": "ai"}, {"id": "e666ecad7af4a529", "title": "Former Stockport County player Stokes hits double to send Reading through", "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T17:30:38Z", "summary": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c11e/live/93a84110-f0cf-11f1-99a1-253766e7ad8b.jpg", "status": "needs_review", "title_fa": "بازیکن سابق استوکپورت کانتی، استوکس، دو ضرب می‌زند تا ردینگ را به پایان برساند", "summary_fa": "جاش استوکس دو گل به تیم سابقش زد، زیرا ردینگ با نتیجه 2-1 استوکپورت سیتی را شکست داد و به دور سوم جام حذفی رفت.", "cat_by": "src"}, {"id": "7a5e494d3ff72090", "title": "فضاپیمای اروپا کلیپر در مسیر رسیدن به مشتری از زمین کمک گرانشی گرفت", "url": "https://www.zoomit.ir/space/472486-nasa-europa-clipper-slingshots-around-earth", "source": "زومیت", "published_at": "2026-12-05T17:25:00Z", "summary": "فضاپیمای اروپا کلیپر با گذر از کنار زمین و استفاده از نیروی گرانش آن، سرعت لازم برای ادامه سفر به‌سوی اروپا، قمر یخی مشتری را به دست آورد.", "category": "علم و فضا", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/a-cube-shaped-spacecraft-with-two-wing-like-solar-panels-flies-in-front-of-a-planet-6b1445e5106c1850f503d3be?w=1920&q=75", "status": "needs_review", "title_fa": "فضاپیمای اروپا کلیپر در مسیر رسیدن به مشتری از زمین کمک گرانشی گرفت", "summary_fa": "فضاپیمای اروپا کلیپر با گذر از کنار زمین و استفاده از نیروی گرانش آن، سرعت لازم برای ادامه سفر به‌سوی اروپا، قمر یخی مشتری را به دست آورد.", "cat_by": "url"}, {"id": "448b7f1e90aaf155", "title": "مدارس یک مقطع شیراز و صدرا فردا ۱۵ آذرماه غیرحضوری شد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312781-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%8C%DA%A9-%D9%85%D9%82%D8%B7%D8%B9-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D8%B5%D8%AF%D8%B1%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:23:25Z", "summary": "روابط عمومی آموزش و پرورش فارس از غیرحضوری شدن مدارس ابتدایی و کودکستان‌های شیراز و صدرا در روز یکشنبه ۱۵ آذر خبر داد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "مدارس یک مقطع شیراز و صدرا فردا ۱۵ آذرماه غیرحضوری شد", "summary_fa": "روابط عمومی آموزش و پرورش فارس از غیرحضوری شدن مدارس ابتدایی و کودکستان‌های شیراز و صدرا در روز یکشنبه ۱۵ آذر خبر داد.", "cat_by": "src"}, {"id": "f3d24ca4f2e24a3e", "title": "غفوری: امیدوارم شمس آذر به‌تدریج کیفیت مطلوب‌تری از خود نشان دهد", "url": "https://www.isna.ir/news/1405091409955/%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%D9%85-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A8%D9%87-%D8%AA%D8%AF%D8%B1%DB%8C%D8%AC-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%AA%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%AE%D9%88%D8%AF-%D9%86%D8%B4%D8%A7%D9%86", "source": "ایسنا ورزشی", "published_at": "2026-12-05T17:22:30Z", "summary": "وریا غفوری، سرمربی شمس آذر پس از پیروزی ۲ بر یک مقابل ملوان گفت: امیدواریم به‌تدریج شرایط بهتر شود و کیفیت مطلوب‌تری از خود نشان دهیم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/27/4/64071512.jpg", "status": "needs_review", "title_fa": "غفوری: امیدوارم شمس آذر به‌تدریج کیفیت مطلوب‌تری از خود نشان دهد", "summary_fa": "وریا غفوری، سرمربی شمس آذر پس از پیروزی ۲ بر یک مقابل ملوان گفت: امیدواریم به‌تدریج شرایط بهتر شود و کیفیت مطلوب‌تری از خود نشان دهیم.", "cat_by": "ai"}, {"id": "41f8ec20638b43ef", "title": "Exeter upset League One Stevenage to reach FA Cup third round", "url": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T17:21:00Z", "summary": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c5b/live/72d70760-f0ce-11f1-a094-5fdc692f3e33.jpg", "status": "needs_review", "title_fa": "اکستر لیگ یک استیونیج را ناراحت کرد و به دور سوم جام حذفی رسید", "summary_fa": "لیگ دو اکستر با پیروزی 3-1 مقابل لیگ یک استیونیج به دور سوم جام حذفی راه یافت.", "cat_by": "src"}, {"id": "57dcd8d946c6dd7f", "title": "اثر مصرف غذای فرآوری‌شده بر مغز جوانان پس از تنها ۲ هفته", "url": "https://www.isna.ir/news/1405091409835/%D8%A7%D8%AB%D8%B1-%D9%85%D8%B5%D8%B1%D9%81-%D8%BA%D8%B0%D8%A7%DB%8C-%D9%81%D8%B1%D8%A2%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%B1-%D9%85%D8%BA%D8%B2-%D8%AC%D9%88%D8%A7%D9%86%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D9%86%D9%87%D8%A7-%DB%B2-%D9%87%D9%81%D8%AA%D9%87", "source": "ایسنا علمی", "published_at": "2026-12-05T17:16:00Z", "summary": "نتایج یک پژوهش جدید نشان می‌دهد که مصرف غذاهای فوق‌ فرآوری‌ شده به مدت تنها دو هفته می‌تواند نحوه واکنش مغز افراد در اواخر دوره نوجوانی به غذاهای لذت‌بخش را تغییر دهد.", "category": "علم و فضا", "src_cat": "علم و فضا", "image_url": "https://cdn.isna.ir/d/2026/12/05/4/64082030.jpg", "status": "needs_review", "title_fa": "اثر مصرف غذای فرآوری‌شده بر مغز جوانان پس از تنها ۲ هفته", "summary_fa": "نتایج یک پژوهش جدید نشان می‌دهد که مصرف غذاهای فوق‌ فرآوری‌ شده به مدت تنها دو هفته می‌تواند نحوه واکنش مغز افراد در اواخر دوره نوجوانی به غذاهای لذت‌بخش را تغییر دهد.", "cat_by": "src"}, {"id": "e72f66b56b6a8dc0", "title": "ظریف: ما برای همسایگان خود احترام قائلیم/ ایران قربانی تجاوز است/ کشورهای منطقه اجازه ندهند اراده دیگران بر آنها تحمیل شود", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312778-%D8%B8%D8%B1%DB%8C%D9%81-%D9%85%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%87%D9%85%D8%B3%D8%A7%DB%8C%DA%AF%D8%A7%D9%86-%D8%AE%D9%88%D8%AF-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85-%D9%82%D8%A7%D8%A6%D9%84%DB%8C%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D8%B3%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%86%D8%AF%D9%87%D9%86%D8%AF-%D8%A7%D8%B1%D8%A7%D8%AF%D9%87-%D8%AF%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1-%D8%A2%D9%86%D9%87%D8%A7-%D8%AA%D8%AD%D9%85%DB%8C%D9%84-%D8%B4%D9%88%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:15:15Z", "summary": "وزیر امور خارجه پیشین ایران با تأکید بر ضرورت توجه کشورهای منطقه به منافع مشترک و احترام متقابل گفت: ما تمدنی مشترک داریم که قدمت آن ۱۰ برابر کل تاریخ ایالات متحده است و لازم نیست اجازه دهیم اراده دیگران بر ما تحمیل شود.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "ظریف: ما برای همسایگان خود احترام قائلیم/ ایران قربانی تجاوز است/ کشورهای منطقه اجازه ندهند اراده دیگران بر آنها تحمیل شود", "summary_fa": "وزیر امور خارجه پیشین ایران با تأکید بر ضرورت توجه کشورهای منطقه به منافع مشترک و احترام متقابل گفت: ما تمدنی مشترک داریم که قدمت آن ۱۰ برابر کل تاریخ ایالات متحده است و لازم نیست اجازه دهیم اراده دیگران بر ما تحمیل شود.", "cat_by": "src"}, {"id": "ca8dce0ad021a9de", "title": "ویدیو| وریا غفوری: دیگر تحمل نداشتم!", "url": "https://www.khabarvarzeshi.com/news/565698/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AA%D8%AD%D9%85%D9%84-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85", "source": "خبرورزشی", "published_at": "2026-12-05T17:15:00Z", "summary": "سرمربی چادرملو در کنفرانس خبری پس از بازی هفته پانزدهم لیگ برتر مقابل ملوان حاضر شد. چادرملو کامبک زد و با نتیجه ۲-۱ این بازی را برد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457236.jpg", "status": "needs_review", "title_fa": "ویدیو| وریا غفوری: دیگر تحمل نداشتم!", "summary_fa": "سرمربی چادرملو در کنفرانس خبری پس از بازی هفته پانزدهم لیگ برتر مقابل ملوان حاضر شد. چادرملو کامبک زد و با نتیجه ۲-۱ این بازی را برد.", "cat_by": "ai"}, {"id": "7aba565072d728de", "title": "Nottm Forest v Brighton team news: Kostoulas benched", "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/nottm-forest-v-brighton-team-news-kostoulas-benched", "source": "Fantasy Football Scout", "published_at": "2026-12-05T17:15:00Z", "summary": "Two changes for Brighton, one for Forest The post Nottm Forest v Brighton team news: Kostoulas benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout .", "category": "فانتزی لیگ برتر", "src_cat": "فانتزی لیگ برتر", "image_url": null, "status": "needs_review", "title_fa": "اخبار تیم نوتم فارست و برایتون: کوستولاس نیمکت نشین شد", "summary_fa": "دو تغییر برای برایتون، یکی برای فارست پست اخبار تیم Nottm Forest v Brighton: Kostoulas نیمکت نشین شد اولین بار در بهترین نکات FPL، مشاوره، اخبار تیم، انتخاب ها و آمار از فانتزی فوتبال اسکاوت ظاهر شد.", "cat_by": "kw"}, {"id": "8d72e1b79f61ffff", "title": "بیانیه وزارت خارجه به‌مناسبت روز جهانی مقابله با اقدامات قهرآمیز یک‌جانبه", "url": "https://www.isna.ir/news/1405091409950/%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D8%B1%D9%88%D8%B2-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%A7%D9%82%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%82%D9%87%D8%B1%D8%A2%D9%85%DB%8C%D8%B2", "source": "ایسنا سیاسی", "published_at": "2026-12-05T17:14:28Z", "summary": "وزارت امور خارجه ایران به مناسبت روز جهانی مقابله با اقدامات قهرآمیز یک‌جانبه بیانیه‌ای صادر و در آن تاکید کرد: اقدامات قهرآمیز یک‌جانبه به شکل تحریم‌های اقتصادی و بانکی، فاقد هرگونه مشروعیت و مبنای قانونی در حقوق بین‌الملل است.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/12/05/4/64082950.jpg", "status": "needs_review", "title_fa": "بیانیه وزارت خارجه به‌مناسبت روز جهانی مقابله با اقدامات قهرآمیز یک‌جانبه", "summary_fa": "وزارت امور خارجه ایران به مناسبت روز جهانی مقابله با اقدامات قهرآمیز یک‌جانبه بیانیه‌ای صادر و در آن تاکید کرد: اقدامات قهرآمیز یک‌جانبه به شکل تحریم‌های اقتصادی و بانکی، فاقد هرگونه مشروعیت و مبنای قانونی در حقوق بین‌الملل است.", "cat_by": "ai"}, {"id": "51fd2add76cff875", "title": "Eight-try Gloucester crush lacklustre Newcastle", "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmglrg612wzko?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T17:11:42Z", "summary": "Gloucester to cruise to a 53-21 win over lacklustre Newcastle Red Bulls as they run in eight tries at Kingsholm.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d353/live/b5f81330-f0ca-11f1-9105-71ad8febac3b.jpg", "status": "needs_review", "title_fa": "نیوکاسل بی‌درخشش گلاستر را هشت امتحان کنید", "summary_fa": "گلاستر در حالی که در 8 تلاش در کینگشولم انجام می شود، به پیروزی 53-21 بر نیوکاسل ردبولز رسید.", "cat_by": "src"}, {"id": "2ac352dc220326d0", "title": "وزیر خارجه جدید سوئد انتخاب شد/ این حامی سرسخت اسرائیل کیست؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312775-%D9%88%D8%B2%DB%8C%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B3%D9%88%D8%A6%D8%AF-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%B4%D8%AF-%D8%A7%DB%8C%D9%86-%D8%AD%D8%A7%D9%85%DB%8C-%D8%B3%D8%B1%D8%B3%D8%AE%D8%AA-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%DA%A9%DB%8C%D8%B3%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-05T17:10:19Z", "summary": "«ابا بوش» رهبر حزب دموکرات‌های مسیحی به‌عنوان وزیر خارجه جدید سوئد منصوب شد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "وزیر خارجه جدید سوئد انتخاب شد/ این حامی سرسخت اسرائیل کیست؟", "summary_fa": "«ابا بوش» رهبر حزب دموکرات‌های مسیحی به‌عنوان وزیر خارجه جدید سوئد منصوب شد.", "cat_by": "src"}], "slim": true}</script>
+    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-05T19:08:18.085513Z", "window_hours": 120, "count": 3061, "feed_errors": [], "items": [{"id": "acbe29df907cbf17", "title": "پیشنهاد دقیقه‌ نودی نتانیاهو به آیزنکوت در آستانه اعلام تشکیل کابینه", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312845-%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D9%86%D9%88%D8%AF%DB%8C-%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%A8%D9%87-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%DA%A9%D8%A7%D8%A8%DB%8C%D9%86%D9%87", "source": "دنیای اقتصاد", "published_at": "2026-12-05T19:07:59Z", "summary": "نتانیاهو به آیزنکوت پیشنهاد داد که او در توافق چرخشی برای نخست‌وزیری دولت وحدت ملی نفر اول و نتانیاهو نفر دوم باشد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "پیشنهاد دقیقه‌ نودی نتانیاهو به آیزنکوت در آستانه اعلام تشکیل کابینه", "summary_fa": "نتانیاهو به آیزنکوت پیشنهاد داد که او در توافق چرخشی برای نخست‌وزیری دولت وحدت ملی نفر اول و نتانیاهو نفر دوم باشد."}, {"id": "8211750f62d31941", "title": "ویدیو| لایی انداختن نیمار به بازیکن قطع عضو!", "url": "https://www.khabarvarzeshi.com/news/565652/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D9%84%D8%A7%DB%8C%DB%8C-%D8%A7%D9%86%D8%AF%D8%A7%D8%AE%D8%AA%D9%86-%D9%86%DB%8C%D9%85%D8%A7%D8%B1-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%82%D8%B7%D8%B9-%D8%B9%D8%B6%D9%88", "source": "خبرورزشی", "published_at": "2026-12-05T19:07:00Z", "summary": "نیمار در بازی خیریه اینطور با بازیکن معلول شوخی کرد و موجب خنده او و حاضران شد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457197.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "ویدیو| لایی انداختن نیمار به بازیکن قطع عضو!", "summary_fa": "نیمار در بازی خیریه اینطور با بازیکن معلول شوخی کرد و موجب خنده او و حاضران شد."}, {"id": "31dba1ab2cf791da", "title": "Clémentine Vaughn Revives Mom Claudia Schiffer’s ’90s Off-Duty Uniform", "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05", "source": "Vogue", "published_at": "2026-12-05T19:05:37Z", "summary": "From a Cinderella-worthy Chloé gown to capri jeans and ballet flats, the 22-year-old is putting her own spin on her supermodel mother’s style.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/master/pass/clementine_1794856140_4031867091110846873_1432621959.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "کلمنتین وان یونیفرم خارج از وظیفه دهه 90 مادر کلودیا شیفر را زنده کرد", "summary_fa": "این دختر 22 ساله از لباس کلویی که ارزش سیندرلا را دارد گرفته تا شلوار جین کاپری و آپارتمان های باله، به سبک مادر سوپرمدل خود می پردازد."}, {"id": "e25c2c4e845307a7", "title": "حمید بورد: اولویت نخست ما جلوگیری از قطع گاز بخش خانگی و مراکز خدماتی در زمستان است +فیلم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312846-%D8%AD%D9%85%DB%8C%D8%AF-%D8%A8%D9%88%D8%B1%D8%AF-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA-%D9%86%D8%AE%D8%B3%D8%AA-%D9%85%D8%A7-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%82%D8%B7%D8%B9-%DA%AF%D8%A7%D8%B2-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-05T19:04:43Z", "summary": "سرپرست وزارت نفت گفت: اولویت اول ما جلوگیری از قطع گاز بخش خانگی و مراکز خدماتی در زمستان است.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "حمید بورد: اولویت نخست ما جلوگیری از قطع گاز بخش خانگی و مراکز خدماتی در زمستان است +فیلم", "summary_fa": "سرپرست وزارت نفت گفت: اولویت اول ما جلوگیری از قطع گاز بخش خانگی و مراکز خدماتی در زمستان است."}, {"id": "796a49dbbd704344", "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz", "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-05T19:04:15Z", "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg", "status": "needs_review", "title_fa": "خلبان پس از سرنگونی جنگنده آمریکایی در تنگه هرمز نجات یافت", "summary_fa": "دونالد ترامپ می‌گوید که خلبان «در شرایط خوبی است» و «هیچ‌کس دقیقاً نمی‌داند چه اتفاقی برای هواپیما افتاده است».", "cat_by": "src"}, {"id": "87f0788aaa8d5b00", "title": "پاسخ کنایه‌آمیز بقایی به اتهام‌زنی رئیس (MI۶) علیه ایران", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312806-%D9%BE%D8%A7%D8%B3%D8%AE-%DA%A9%D9%86%D8%A7%DB%8C%D9%87-%D8%A2%D9%85%DB%8C%D8%B2-%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%A7%D8%AA%D9%87%D8%A7%D9%85-%D8%B2%D9%86%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-mi-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "source": "دنیای اقتصاد", "published_at": "2026-12-05T19:02:55Z", "summary": "سخنگوی وزارت خارجه در واکنش به اتهام‌زنی مقام انگلیسی علیه ایران گفت: کشوری که با متجاوزان به ایران همراهی پنهان و آشکار دارد و در قبال نقض آشکار قوانین بین‌المللی و تعهداتش سکوت می‌کند، صلاحیت اخلاقی لازم برای اندرزگویی ندارد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "پاسخ کنایه‌آمیز بقایی به اتهام‌زنی رئیس (MI۶) علیه ایران", "summary_fa": "سخنگوی وزارت خارجه در واکنش به اتهام‌زنی مقام انگلیسی علیه ایران گفت: کشوری که با متجاوزان به ایران همراهی پنهان و آشکار دارد و در قبال نقض آشکار قوانین بین‌المللی و تعهداتش سکوت می‌کند، صلاحیت اخلاقی لازم برای اندرزگویی ندارد."}, {"id": "e1ce0a82123d733a", "title": "نیروی دریایی سپاه: پنج نفتکش متخلف در شرق تنگه هرمز منفجر شدند", "url": "https://www.mehrnews.com/news/7033545/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D9%BE%D9%86%D8%AC-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D9%85%D9%86%D9%81%D8%AC%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF", "source": "مهر سیاسی", "published_at": "2026-12-05T19:02:49Z", "summary": "نیروی دریایی سپاه پاسداران اعلام کرد: پنج نفتکش متخلف هنگام انتقال نفت خام به روش کشتی‌به‌کشتی در شرق تنگه هرمز منفجر و درگیر آتش‌سوزی شدند.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2026/09/08/4/6166463.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "نیروی دریایی سپاه: پنج نفتکش متخلف در شرق تنگه هرمز منفجر شدند", "summary_fa": "نیروی دریایی سپاه پاسداران اعلام کرد: پنج نفتکش متخلف هنگام انتقال نفت خام به روش کشتی‌به‌کشتی در شرق تنگه هرمز منفجر و درگیر آتش‌سوزی شدند."}, {"id": "6704b4d11c4106f3", "title": "نسخه مدیر اسبق استقلال برای باز شدن پنجره نقل و انتقالاتی: شیخ سلمان یک ساعته پول ساپینتو را می‌دهد و ما را خلاص می‌کند!", "url": "https://www.khabarvarzeshi.com/news/565701/%D9%86%D8%B3%D8%AE%D9%87-%D9%85%D8%AF%DB%8C%D8%B1-%D8%A7%D8%B3%D8%A8%D9%82-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2-%D8%B4%D8%AF%D9%86-%D9%BE%D9%86%D8%AC%D8%B1%D9%87-%D9%86%D9%82%D9%84-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA%DB%8C-%D8%B4%DB%8C%D8%AE", "source": "خبرورزشی", "published_at": "2026-12-05T18:58:00Z", "summary": "رئیس اسبق هیئت مدیره باشگاه استقلال مدعی است اگر فوتبال ایران از ظرفیت شیخ سلمان استفاده کند، مشکل ریکاردو ساپینتو و پنجره آبی‌ها ظرف یک ساعت حل می‌شود.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2024/03/28/4/328527.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "نسخه مدیر اسبق استقلال برای باز شدن پنجره نقل و انتقالاتی: شیخ سلمان یک ساعته پول ساپینتو را می‌دهد و ما را خلاص می‌کند!", "summary_fa": "رئیس اسبق هیئت مدیره باشگاه استقلال مدعی است اگر فوتبال ایران از ظرفیت شیخ سلمان استفاده کند، مشکل ریکاردو ساپینتو و پنجره آبی‌ها ظرف یک ساعت حل می‌شود."}, {"id": "b1741ce3fc4b0d3e", "title": "مذاکرات نفس‌گیر دقیقه‌ نودی/ آیزنکوت در آستانه اعلام تشکیل کابینه جدید اسرائیل", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312844-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%B3-%DA%AF%DB%8C%D8%B1-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D9%86%D9%88%D8%AF%DB%8C-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%DA%A9%D8%A7%D8%A8%DB%8C%D9%86%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84", "source": "دنیای اقتصاد", "published_at": "2026-12-05T18:57:26Z", "summary": "مامور تشکیل کابینه اسرائیل در واپسین ساعات مهلت مأموریت خود در حال رایزنی درباره اعلام رسمی تشکیل کابینه جدید است؛ اقدامی که ممکن است امشب یا فردا انجام شود. با این حال، مخالفت‌های داخلی و بلاتکلیفی احزاب افراطی ارتدوکس درباره طرح معافیت از سربازی، همچنان مانع نهایی شدن ائتلاف شده است.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "مذاکرات نفس‌گیر دقیقه‌ نودی/ آیزنکوت در آستانه اعلام تشکیل کابینه جدید اسرائیل", "summary_fa": "مامور تشکیل کابینه اسرائیل در واپسین ساعات مهلت مأموریت خود در حال رایزنی درباره اعلام رسمی تشکیل کابینه جدید است؛ اقدامی که ممکن است امشب یا فردا انجام شود. با این حال، مخالفت‌های داخلی و بلاتکلیفی احزاب افراطی ارتدوکس درباره طرح معافیت از سربازی، همچنان مانع نهایی شدن ائتلاف شده است."}, {"id": "fa0a25ddc1efe81f", "title": "فروزینونه ۴ - اینتر ۴/ تساوی جنون‌آمیز؛ فرار لحظه آخری افعی‌ها از شکست", "url": "https://www.khabarvarzeshi.com/news/565710/%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%AC%D9%86%D9%88%D9%86-%D8%A2%D9%85%DB%8C%D8%B2-%D9%81%D8%B1%D8%A7%D8%B1-%D9%84%D8%AD%D8%B8%D9%87-%D8%A2%D8%AE%D8%B1%DB%8C-%D8%A7%D9%81%D8%B9%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA", "source": "خبرورزشی", "published_at": "2026-12-05T18:57:18Z", "summary": "تیم اینتر در رقابت‌های سری آ در مقابل فروزینونه به تساوی رسید.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457248.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "فروزینونه ۴ - اینتر ۴/ تساوی جنون‌آمیز؛ فرار لحظه آخری افعی‌ها از شکست", "summary_fa": "تیم اینتر در رقابت‌های سری آ در مقابل فروزینونه به تساوی رسید."}, {"id": "aca18c82d4e59638", "title": "Hezbollah says it is launching political movement to defend its existence", "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-05T18:55:01Z", "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "حزب الله می گوید برای دفاع از موجودیت خود جنبش سیاسی راه اندازی می کند", "summary_fa": "این اعتراضات پس از روزها اعتراض حامیان حزب الله صورت می گیرد که نشان دهنده تشدید تنش های سیاسی در لبنان است."}, {"id": "06caccc13f75c8ff", "title": "افشاگری از علت سقوط جنگنده آمریکایی/ رسانه‌های نظامی آمریکا درباره سرنگونی اف۱۶ چه می‌گویند؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312807-%D8%A7%D9%81%D8%B4%D8%A7%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B9%D9%84%D8%AA-%D8%B3%D9%82%D9%88%D8%B7-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B3%D8%B1%D9%86%DA%AF%D9%88%D9%86%DB%8C-%D8%A7%D9%81-%DA%86%D9%87-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D9%86%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-05T18:51:45Z", "summary": "یک رسانه نظامی آمریکایی به نقل از منابع مطلع گزارش داد که سقوط جنگنده اف-۱۶ آمریکا در نزدیکی ایران، احتمالاً ناشی از شلیک اشتباهی یک جنگنده آمریکایی دیگر بوده است.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "افشاگری از علت سقوط جنگنده آمریکایی/ رسانه‌های نظامی آمریکا درباره سرنگونی اف۱۶ چه می‌گویند؟", "summary_fa": "یک رسانه نظامی آمریکایی به نقل از منابع مطلع گزارش داد که سقوط جنگنده اف-۱۶ آمریکا در نزدیکی ایران، احتمالاً ناشی از شلیک اشتباهی یک جنگنده آمریکایی دیگر بوده است."}, {"id": "75d3362e3383696a", "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now", "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632", "source": "WWD", "published_at": "2026-12-05T18:51:08Z", "summary": "Here's where to find the new Air Max 90 style.", "category": "مد و پوشاک", "src_cat": "مد و پوشاک", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "ایر مکس کلاسیک نایک دارای رنگ‌بندی جدید «مومیایی سافاری» است - و هم‌اکنون در دسترس است", "summary_fa": "در اینجا می توانید سبک جدید Air Max 90 را پیدا کنید."}, {"id": "603fb31db7bc4e24", "title": "سپاه: ۵ نفتکش متخلف حین انتقال نفت خام در شرق تنگه هرمز دچار انفجار شدند", "url": "https://www.isna.ir/news/1405091409980/%D8%B3%D9%BE%D8%A7%D9%87-%DB%B5-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AD%DB%8C%D9%86-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D9%81%D8%AA-%D8%AE%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D9%85%D9%86%D9%81%D8%AC%D8%B1", "source": "ایسنا سیاسی", "published_at": "2026-12-05T18:50:04Z", "summary": "روابط عمومی نیروی دریایی سپاه پاسداران از انفجار و آتش‌سوزی پنج نفتکش متخلف هنگام انتقال نفت خام به روش کشتی‌به‌کشتی در شرق تنگه هرمز خبر داد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/08/07/4/63927074.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "سپاه: ۵ نفتکش متخلف حین انتقال نفت خام در شرق تنگه هرمز دچار انفجار شدند", "summary_fa": "روابط عمومی نیروی دریایی سپاه پاسداران از انفجار و آتش‌سوزی پنج نفتکش متخلف هنگام انتقال نفت خام به روش کشتی‌به‌کشتی در شرق تنگه هرمز خبر داد."}, {"id": "14eca99df98d8341", "title": "ویدیو| تارتار، علیپور و حدادی بعد از پیروزی مقابل سپاهان در رختکن چه گفتند؟", "url": "https://www.khabarvarzeshi.com/news/565705/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%D9%88-%D8%AD%D8%AF%D8%A7%D8%AF%DB%8C-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D8%AE%D8%AA%DA%A9%D9%86", "source": "خبرورزشی", "published_at": "2026-12-05T18:50:00Z", "summary": "ویدیوی باشگاه پرسپولیس از وضعیت رختکن تیم پس از پیروزی سه بر یک مقابل سپاهان در هفته پانزدهم لیگ برتر را می بینید.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457244.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| تارتار، علیپور و حدادی بعد از پیروزی مقابل سپاهان در رختکن چه گفتند؟", "summary_fa": "ویدیوی باشگاه پرسپولیس از وضعیت رختکن تیم پس از پیروزی سه بر یک مقابل سپاهان در هفته پانزدهم لیگ برتر را می بینید."}, {"id": "55254340aa6ed300", "title": "Frank stunned as Palace suffer late heartbreak twice in four days", "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T18:48:04Z", "summary": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51e2/live/b015c3c0-f0d6-11f1-9e7a-2f3e6e7f1688.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "فرانک متحیر شد که کاخ دو بار در چهار روز دچار دلشکستگی دیرهنگام شد", "summary_fa": "کریستال پالاس که در رده پایین قرار دارد، در چند روز گذشته دو بار در وقت های تلف شده پیش افتاده است و هیچ بردی را ندیده است."}, {"id": "5ad987a1df4cfd9c", "title": "خطری فوری عموم مردم را تهدید نمی‌کند؛ بیانیه اوپن‌ای‌آی و آنتروپیک درباره رمزنگاری اینترنت", "url": "https://www.zoomit.ir/security/472489-openai-anthropic-cryptography-vulnerabilities", "source": "زومیت", "published_at": "2026-12-05T18:47:42Z", "summary": "اوپن‌ای‌آی و آنتروپیک تأیید کردند که مدل‌های منتشرنشده‌ی آن‌ها به‌طور مستقل ضعف‌هایی در مبانی ریاضی رمزنگاری اینترنت کشف کرده‌اند.", "category": "اقتصاد، طلا و ارز", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/anthropic-ai-hack-openai-6aad1703d60dde6226091709?w=1920&q=75", "status": "needs_review", "cat_by": "ai", "title_fa": "خطری فوری عموم مردم را تهدید نمی‌کند؛ بیانیه اوپن‌ای‌آی و آنتروپیک درباره رمزنگاری اینترنت", "summary_fa": "اوپن‌ای‌آی و آنتروپیک تأیید کردند که مدل‌های منتشرنشده‌ی آن‌ها به‌طور مستقل ضعف‌هایی در مبانی ریاضی رمزنگاری اینترنت کشف کرده‌اند."}, {"id": "148fe7053ccb5c01", "title": "اعلام جرم دادستانی تهران علیه روزنامه شرق", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312815-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%AC%D8%B1%D9%85-%D8%AF%D8%A7%D8%AF%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B9%D9%84%DB%8C%D9%87-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%B4%D8%B1%D9%82", "source": "دنیای اقتصاد", "published_at": "2026-12-05T18:46:54Z", "summary": "دادستانی تهران علیه مدیرمسئول روزنامه شرق و عوامل تهیه گزارشی درباره خشونت خانگی اعلام جرم کرد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "اعلام جرم دادستانی تهران علیه روزنامه شرق", "summary_fa": "دادستانی تهران علیه مدیرمسئول روزنامه شرق و عوامل تهیه گزارشی درباره خشونت خانگی اعلام جرم کرد.", "cat_by": "ai"}, {"id": "b11f435d0e331bcf", "title": "تأکید وزیر کشور بر توسعه همکاری‌ها با عراق", "url": "https://www.mehrnews.com/news/7033531/%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D9%88%D8%B2%DB%8C%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82", "source": "مهر سیاسی", "published_at": "2026-12-05T18:41:47Z", "summary": "وزیر کشور در گفتگوی تلفنی با همتای عراقی، بر ضرورت توسعه همکاری‌های دوجانبه در حوزه‌های مرزی، امنیتی، اقتصادی و تسهیل تردد شهروندان و زائران دو کشور تأکید کرد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2025/12/14/4/5824750.jpg", "status": "needs_review", "title_fa": "تأکید وزیر کشور بر توسعه همکاری‌ها با عراق", "summary_fa": "وزیر کشور در گفتگوی تلفنی با همتای عراقی، بر ضرورت توسعه همکاری‌های دوجانبه در حوزه‌های مرزی، امنیتی، اقتصادی و تسهیل تردد شهروندان و زائران دو کشور تأکید کرد.", "cat_by": "ai"}, {"id": "cb1d341c97cdc9fd", "title": "وزیر ارشاد: موسیقی نواحی صدای هویت اقوام ایران است/ لزوم توجه به اقتصاد این حوزه", "url": "https://www.isna.ir/news/1405091409979/%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D9%86%D9%88%D8%A7%D8%AD%DB%8C-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%87%D9%88%DB%8C%D8%AA-%D8%A7%D9%82%D9%88%D8%A7%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA-%D9%84%D8%B2%D9%88%D9%85-%D8%AA%D9%88%D8%AC%D9%87", "source": "ایسنا سیاسی", "published_at": "2026-12-05T18:41:34Z", "summary": "وزیر فرهنگ و ارشاد اسلامی گفت: موسیقی اقوام در همه ملل و ایران با توجه به چنین جایگاهی، کارکردهای مختلف دارد. کارکرد نخست این است که صدای هویت آن قوم است و از آنجایی که موسیقی اقوام ریشه در آداب، رسوم، سنت‌ها، اساطیر و تاریخ یک قوم دارد، موسیقی هر قوم صدای ماندگار آن قومیت است.", "category": "موسیقی", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/10/12/4/64011906.jpg", "status": "needs_review", "title_fa": "وزیر ارشاد: موسیقی نواحی صدای هویت اقوام ایران است/ لزوم توجه به اقتصاد این حوزه", "summary_fa": "وزیر فرهنگ و ارشاد اسلامی گفت: موسیقی اقوام در همه ملل و ایران با توجه به چنین جایگاهی، کارکردهای مختلف دارد. کارکرد نخست این است که صدای هویت آن قوم است و از آنجایی که موسیقی اقوام ریشه در آداب، رسوم، سنت‌ها، اساطیر و تاریخ یک قوم دارد، موسیقی هر قوم صدای ماندگار آن قومیت است.", "cat_by": "src"}, {"id": "d673e1441233b4be", "title": "هشدار درباره تعمیم داده‌های شبکه‌های اجتماعی به واقعیت جامعه در پژوهش‌های ارتباطی", "url": "https://www.isna.ir/news/1405091409976/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%B9%D9%85%DB%8C%D9%85-%D8%AF%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%B4%D8%A8%DA%A9%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A8%D9%87-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D9%87", "source": "ایسنا علمی", "published_at": "2026-12-05T18:39:45Z", "summary": "عضو هیئت علمی دانشگاه علامه طباطبایی با تأکید بر اینکه داده‌های ثبت‌شده در شبکه‌های اجتماعی لزوماً بازتاب‌دهنده واقعیت اجتماعی نیستند، بر ضرورت تفکیک تجربه زیسته کاربران از آنچه پلتفرم‌ها امکان ثبت، شمارش و نمایش آن را فراهم می‌کنند، در مطالعات ارتباطی تأکید کرد.", "category": "علم و فضا", "src_cat": "علم و فضا", "image_url": "https://cdn.isna.ir/d/2026/12/05/4/64082981.jpg", "status": "needs_review", "title_fa": "هشدار درباره تعمیم داده‌های شبکه‌های اجتماعی به واقعیت جامعه در پژوهش‌های ارتباطی", "summary_fa": "عضو هیئت علمی دانشگاه علامه طباطبایی با تأکید بر اینکه داده‌های ثبت‌شده در شبکه‌های اجتماعی لزوماً بازتاب‌دهنده واقعیت اجتماعی نیستند، بر ضرورت تفکیک تجربه زیسته کاربران از آنچه پلتفرم‌ها امکان ثبت، شمارش و نمایش آن را فراهم می‌کنند، در مطالعات ارتباطی تأکید کرد.", "cat_by": "src"}, {"id": "ad38416fbbaffc81", "title": "۱۰ سال گذشت| پروین: هنوز هم میگم طارمی بهترینه!", "url": "https://www.khabarvarzeshi.com/news/565529/%D8%AF%D9%87-%D8%B3%D8%A7%D9%84-%DA%AF%D8%B0%D8%B4%D8%AA-%D9%BE%D8%B1%D9%88%DB%8C%D9%86-%D9%87%D9%86%D9%88%D8%B2-%D9%87%D9%85-%D9%85%DB%8C%DA%AF%D9%85-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86%D9%87", "source": "خبرورزشی", "published_at": "2026-12-05T18:39:01Z", "summary": "عکس جلد روزنامه خبرورزشی در تاریخ ۱۴ آذر سال ۱۳۹۵ را ملاحظه می‌کنید.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457252.jpg", "status": "needs_review", "title_fa": "۱۰ سال گذشت| پروین: هنوز هم میگم طارمی بهترینه!", "summary_fa": "عکس جلد روزنامه خبرورزشی در تاریخ ۱۴ آذر سال ۱۳۹۵ را ملاحظه می‌کنید.", "cat_by": "src"}, {"id": "0a172369df5de161", "title": "گروگانگیری خونین در پاکستان؛ 8 نفر از جمله سه تبعه خارجی کشته شدند", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4312804-%DA%AF%D8%B1%D9%88%DA%AF%D8%A7%D9%86%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AE%D9%88%D9%86%DB%8C%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%81%D8%B1-%D8%A7%D8%B2-%D8%AC%D9%85%D9%84%D9%87-%D8%B3%D9%87-%D8%AA%D8%A8%D8%B9%D9%87-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-05T18:38:55Z", "summary": "تروریست‌های وابسته به گروه تجزیه طلب «ارتش آزادیبخش بلوچ» با هدف گروگان‌گیری، به‌ ویژه اتباع خارجی شاغل در اردوگاه پروژه معدنی «ریکو دیک» در منطقه «چاغی» پاکستان، تلاش کردند وارد این اردوگاه شوند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "title_fa": "گروگانگیری خونین در پاکستان؛ 8 نفر از جمله سه تبعه خارجی کشته شدند", "summary_fa": "تروریست‌های وابسته به گروه تجزیه طلب «ارتش آزادیبخش بلوچ» با هدف گروگان‌گیری، به‌ ویژه اتباع خارجی شاغل در اردوگاه پروژه معدنی «ریکو دیک» در منطقه «چاغی» پاکستان، تلاش کردند وارد این اردوگاه شوند.", "cat_by": "src"}, {"id": "73ba14b006a3f75b", "title": "Grimsby score stoppage-time winner to beat Oldham", "url": "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T18:34:42Z", "summary": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f74/live/1e1e6040-f0da-11f1-a094-5fdc692f3e33.jpg", "status": "needs_review", "title_fa": "گریمزبی با گلزنی برنده وقت توقف اولدهام را شکست داد", "summary_fa": "اندی کوک با شکست 3-2 اولدهام در دور دوم جام حذفی، یک گل را برای گریمزبی به ثمر رساند.", "cat_by": "src"}, {"id": "029f5ce76609418f", "title": "بقایی: چه کسانی در میانه مذاکرات به ایران حمله کردند؟", "url": "https://www.mehrnews.com/news/7033528/%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%DA%86%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86%D9%87-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AD%D9%85%D9%84%D9%87-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF", "source": "مهر سیاسی", "published_at": "2026-12-05T18:34:21Z", "summary": "سخنگوی وزارت امور خارجه کشورمان در واکنش به اتهام‌زنی مقام انگلیسی علیه ایران با انتشار پست و طرح یک سوال گفت: چه کسانی در میانه مذاکرات به ایران حمله کردند", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2026/11/16/4/6264892.jpg", "status": "needs_review", "title_fa": "بقایی: چه کسانی در میانه مذاکرات به ایران حمله کردند؟", "summary_fa": "سخنگوی وزارت امور خارجه کشورمان در واکنش به اتهام‌زنی مقام انگلیسی علیه ایران با انتشار پست و طرح یک سوال گفت: چه کسانی در میانه مذاکرات به ایران حمله کردند", "cat_by": "ai"}, {"id": "f115a236c04dc53b", "title": "منچستریونایتد ۳ - کاونتری ۱/ گل با پوچ در تئاتر رویاها پیدا شد؛ پیروزی برای فرار از قعرنشینی", "url": "https://www.khabarvarzeshi.com/news/565709/%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%DB%B3-%DA%A9%D8%A7%D9%88%D9%86%D8%AA%D8%B1%DB%8C-%DB%B1-%DA%AF%D9%84-%D8%A8%D8%A7-%D9%BE%D9%88%DA%86-%D8%AF%D8%B1-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D8%B1%D9%88%DB%8C%D8%A7%D9%87%D8%A7-%D9%BE%DB%8C%D8%AF%D8%A7-%D8%B4%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-05T18:32:32Z", "summary": "تیم فوتبال منچستریونایتد در رقابت‌های لیگ برتر انگلیس مقابل کاونتری به پیروزی رسید.", "category": "فوتبال جهان", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/05/4/457240.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "منچستریونایتد ۳ - کاونتری ۱/ گل با پوچ در تئاتر رویاها پیدا شد؛ پیروزی برای فرار از قعرنشینی", "summary_fa": "تیم فوتبال منچستریونایتد در رقابت‌های لیگ برتر انگلیس مقابل کاونتری به پیروزی رسید."}, {"id": "796bc9e7abefd11a", "title": "سپاهان، سه شکست با اختلاف دو گل برابر سه مدعی قهرمانی؛ محرم رکورد را با رکورد، عوض می‌کند!", "url": "https://www.khabarvarzeshi.com/news/565691/%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%B3%D9%87-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%A7-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D8%AF%D9%88-%DA%AF%D9%84-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%B3%D9%87-%D9%85%D8%AF%D8%B9%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AD%D8%B1%D9%85-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-05T18:32:00Z", "summary": "شکست سپاهان در بازی بزرگ هفته پانزدهم مقابل پرسپولیس به رکورد شکست ناپذیری این تیم خاتمه داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457011.jpg", "status": "needs_review", "title_fa": "سپاهان، سه شکست با اختلاف دو گل برابر سه مدعی قهرمانی؛ محرم رکورد را با رکورد، عوض می‌کند!", "summary_fa": "شکست سپاهان در بازی بزرگ هفته پانزدهم مقابل پرسپولیس به رکورد شکست ناپذیری این تیم خاتمه داد.", "cat_by": "kw"}, {"id": "51fd2add76cff875", "title": "Eight-try Gloucester crush lacklustre Newcastle", "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmglrg612wzko?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T18:31:30Z", "summary": "Gloucester to cruise to a 53-21 win over lacklustre Newcastle Red Bulls as they run in eight tries at Kingsholm.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d353/live/b5f81330-f0ca-11f1-9105-71ad8febac3b.jpg", "status": "needs_review", "title_fa": "نیوکاسل بی‌درخشش گلاستر را هشت امتحان کنید", "summary_fa": "گلاستر در حالی که در 8 تلاش در کینگشولم انجام می شود، به پیروزی 53-21 بر نیوکاسل ردبولز رسید.", "cat_by": "src"}, {"id": "9a146e961b1cc5f9", "title": "York put six past Carlisle to reach third round", "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss", "source": "BBC Sport", "published_at": "2026-12-05T18:31:23Z", "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.", "category": "سایر ورزش‌ها", "src_cat": "سایر ورزش‌ها", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd3d/live/92d4b8e0-f0d9-11f1-a094-5fdc692f3e33.jpg", "status": "needs_review", "title_fa": "یورک شش پس از کارلایل به دور سوم رسید", "summary_fa": "یورک در دور دوم جام حذفی با گل های شش گلزن مختلف، کارلایل را 6-2 شکست داد.", "cat_by": "src"}, {"id": "2d7f3bdea56db389", "title": "آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی", "url": "https://digiato.com/artificial-intelligence/is-the-age-of-encryption-coming-to-an-end", "source": "دیجیاتو", "published_at": "2026-12-05T18:30:00Z", "summary": "آیا واقعاً دلیلی برای نگرانی درباره امنیت دارایی‌های دیجیتال وجود دارد؟ The post آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی appeared first on دیجیاتو .", "category": "هوش مصنوعی", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "title_fa": "آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی", "summary_fa": "آیا واقعاً دلیلی برای نگرانی درباره امنیت دارایی‌های دیجیتال وجود دارد؟ The post آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی appeared first on دیجیاتو .", "cat_by": "kw"}], "slim": true}</script>
     <script type="application/json" id="fpl-fallback">{
   "overview": {
     "gw": 14,
@@ -2776,6 +2804,113 @@
         "news_fa": "تعلیق تا 19 دسامبر"
       },
       {
+        "name": "Maguire",
+        "team": "MUN",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_1-66.webp",
+        "pos": "DEF",
+        "pos_fa": "مدافع",
+        "price": 4.5,
+        "selected_by": 4.0,
+        "mine": false,
+        "id": 418,
+        "form": 0.8,
+        "ep_next": 0.6,
+        "total_points": 20,
+        "status": "d",
+        "chance": 75,
+        "fixtures": [
+          {
+            "gw": 15,
+            "opp": "CRY",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 16,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 17,
+            "opp": "NFO",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "SUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 19,
+            "opp": "BHA",
+            "home": false,
+            "fdr": 4
+          }
+        ],
+        "recent": [
+          {
+            "gw": 10,
+            "opp": "AVL",
+            "home": true,
+            "points": 0,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "LIV",
+            "home": false,
+            "points": 3,
+            "minutes": 68,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 12,
+            "opp": "BRE",
+            "home": true,
+            "points": -1,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "NEW",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 14,
+            "opp": "COV",
+            "home": true,
+            "points": 2,
+            "minutes": 76,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "news": "Unspecified injury - 75% chance of playing",
+        "news_fa": "آسیب نامشخص - 75٪ احتمال بازی"
+      },
+      {
         "name": "Lacroix",
         "team": "CHE",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_8-66.webp",
@@ -3204,6 +3339,113 @@
         "news_fa": "آسیب زانو - تاریخ بازگشت نامشخص"
       },
       {
+        "name": "Okafor",
+        "team": "LEE",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_2-66.webp",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 5.8,
+        "selected_by": 2.8,
+        "mine": false,
+        "id": 336,
+        "form": 5.2,
+        "ep_next": 3.9,
+        "total_points": 49,
+        "status": "d",
+        "chance": 75,
+        "fixtures": [
+          {
+            "gw": 15,
+            "opp": "LIV",
+            "home": false,
+            "fdr": 4
+          },
+          {
+            "gw": 16,
+            "opp": "FUL",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 17,
+            "opp": "AVL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 18,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 19,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 10,
+            "opp": "TOT",
+            "home": true,
+            "points": 5,
+            "minutes": 13,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 11,
+            "opp": "CHE",
+            "home": false,
+            "points": 15,
+            "minutes": 72,
+            "goals": 2,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 12,
+            "opp": "COV",
+            "home": true,
+            "points": 3,
+            "minutes": 69,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "MCI",
+            "home": false,
+            "points": 2,
+            "minutes": 69,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 14,
+            "opp": "IPS",
+            "home": true,
+            "points": 1,
+            "minutes": 45,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "news": "Knock - 75% chance of playing",
+        "news_fa": "ناک - 75% احتمال بازی"
+      },
+      {
         "name": "E.Le Fée",
         "team": "SUN",
         "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
@@ -3630,220 +3872,6 @@
         ],
         "news": "Suspended until 13 Dec",
         "news_fa": "تعلیق تا 13 دسامبر"
-      },
-      {
-        "name": "Mukiele",
-        "team": "SUN",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_56-66.webp",
-        "pos": "DEF",
-        "pos_fa": "مدافع",
-        "price": 5.3,
-        "selected_by": 1.4,
-        "mine": false,
-        "id": 533,
-        "form": 4.4,
-        "ep_next": 3.3,
-        "total_points": 42,
-        "status": "d",
-        "chance": 75,
-        "fixtures": [
-          {
-            "gw": 15,
-            "opp": "NFO",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "CRY",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 17,
-            "opp": "EVE",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 18,
-            "opp": "MUN",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 19,
-            "opp": "HUL",
-            "home": true,
-            "fdr": 2
-          }
-        ],
-        "recent": [
-          {
-            "gw": 10,
-            "opp": "CHE",
-            "home": true,
-            "points": 9,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 1
-          },
-          {
-            "gw": 11,
-            "opp": "AVL",
-            "home": false,
-            "points": 8,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "TOT",
-            "home": true,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "LIV",
-            "home": false,
-            "points": 4,
-            "minutes": 89,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 14,
-            "opp": "NEW",
-            "home": false,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "news": "Leg injury - 75% chance of playing",
-        "news_fa": "آسیب پا - 75٪ احتمال بازی"
-      },
-      {
-        "name": "Mac Allister",
-        "team": "LIV",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_14-66.webp",
-        "pos": "MID",
-        "pos_fa": "هافبک",
-        "price": 5.4,
-        "selected_by": 1.3,
-        "mine": false,
-        "id": 372,
-        "form": 3.8,
-        "ep_next": 0.0,
-        "total_points": 37,
-        "status": "s",
-        "chance": 0,
-        "fixtures": [
-          {
-            "gw": 15,
-            "opp": "LEE",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 16,
-            "opp": "TOT",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 17,
-            "opp": "HUL",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 18,
-            "opp": "AVL",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 19,
-            "opp": "COV",
-            "home": true,
-            "fdr": 2
-          }
-        ],
-        "recent": [
-          {
-            "gw": 10,
-            "opp": "CRY",
-            "home": false,
-            "points": 9,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 1
-          },
-          {
-            "gw": 11,
-            "opp": "MUN",
-            "home": true,
-            "points": 3,
-            "minutes": 71,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 12,
-            "opp": "EVE",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "SUN",
-            "home": true,
-            "points": 4,
-            "minutes": 27,
-            "goals": 0,
-            "assists": 1,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 14,
-            "opp": "CHE",
-            "home": false,
-            "points": 1,
-            "minutes": 63,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "news": "Suspended until 19 Dec",
-        "news_fa": "تعلیق تا 19 دسامبر"
       }
     ],
     "top_by_pos": {
@@ -3955,195 +3983,56 @@
           "points": 11
         },
         {
-          "name": "Martinez",
-          "team": "CHE",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_8_1-66.webp",
+          "name": "Verbruggen",
+          "team": "BHA",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_36_1-66.webp",
           "pos": "GK",
           "pos_fa": "دروازه‌بان",
-          "price": 4.9,
-          "selected_by": 3.1,
+          "price": 4.8,
+          "selected_by": 26.3,
           "mine": false,
-          "id": 28,
-          "form": 2.0,
-          "ep_next": 2.0,
-          "total_points": 30,
-          "status": "a",
-          "chance": 100,
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "fdr": 5
-            },
-            {
-              "gw": 16,
-              "opp": "AVL",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "COV",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "IPS",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 19,
-              "opp": "NEW",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 10,
-              "opp": "SUN",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 11,
-              "opp": "LEE",
-              "home": true,
-              "points": 1,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "NFO",
-              "home": false,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "CRY",
-              "home": true,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "LIV",
-              "home": true,
-              "points": 5,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            }
-          ],
-          "points": 5
-        },
-        {
-          "name": "Rushworth",
-          "team": "COV",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_9_1-66.webp",
-          "pos": "GK",
-          "pos_fa": "دروازه‌بان",
-          "price": 4.5,
-          "selected_by": 0.8,
-          "mine": false,
-          "id": 110,
-          "form": 3.0,
-          "ep_next": 3.0,
-          "total_points": 39,
+          "id": 109,
+          "form": 5.8,
+          "ep_next": 5.8,
+          "total_points": 80,
           "status": "a",
           "chance": null,
           "fixtures": [
             {
               "gw": 15,
-              "opp": "AVL",
+              "opp": "EVE",
               "home": true,
               "fdr": 3
             },
             {
               "gw": 16,
-              "opp": "BOU",
-              "home": false,
-              "fdr": 4
+              "opp": "IPS",
+              "home": true,
+              "fdr": 2
             },
             {
               "gw": 17,
-              "opp": "CHE",
-              "home": true,
-              "fdr": 4
+              "opp": "FUL",
+              "home": false,
+              "fdr": 3
             },
             {
               "gw": 18,
-              "opp": "BRE",
-              "home": true,
+              "opp": "TOT",
+              "home": false,
               "fdr": 3
             },
             {
               "gw": 19,
-              "opp": "LIV",
-              "home": false,
-              "fdr": 4
+              "opp": "MUN",
+              "home": true,
+              "fdr": 3
             }
           ],
           "recent": [
             {
               "gw": 10,
-              "opp": "EVE",
-              "home": false,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 11,
-              "opp": "CRY",
-              "home": true,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "LEE",
-              "home": false,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "IPS",
+              "opp": "BRE",
               "home": true,
               "points": 6,
               "minutes": 90,
@@ -4153,8 +4042,136 @@
               "bonus": 0
             },
             {
+              "gw": 11,
+              "opp": "HUL",
+              "home": false,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "NEW",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "BOU",
+              "home": false,
+              "points": 10,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 3
+            },
+            {
               "gw": 14,
+              "opp": "NFO",
+              "home": false,
+              "points": 8,
+              "minutes": 79,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 2
+            }
+          ],
+          "points": 9
+        },
+        {
+          "name": "Sels",
+          "team": "NFO",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_17_1-66.webp",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 4.9,
+          "selected_by": 1.2,
+          "mine": false,
+          "id": 467,
+          "form": 2.8,
+          "ep_next": 2.8,
+          "total_points": 35,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
               "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "recent": [
+            {
+              "gw": 10,
+              "opp": "MCI",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 11,
+              "opp": "BOU",
+              "home": false,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "CHE",
+              "home": true,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "HUL",
               "home": false,
               "points": 3,
               "minutes": 90,
@@ -4162,9 +4179,20 @@
               "assists": 0,
               "cs": 0,
               "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "BHA",
+              "home": true,
+              "points": 6,
+              "minutes": 79,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
             }
           ],
-          "points": 3
+          "points": 6
         }
       ],
       "DEF": [
@@ -4275,58 +4303,58 @@
           "points": 9
         },
         {
-          "name": "Egan",
-          "team": "HUL",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_88-66.webp",
+          "name": "Murillo",
+          "team": "NFO",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_17-66.webp",
           "pos": "DEF",
           "pos_fa": "مدافع",
-          "price": 3.9,
-          "selected_by": 5.3,
+          "price": 5.5,
+          "selected_by": 1.9,
           "mine": false,
-          "id": 277,
-          "form": 2.0,
-          "ep_next": 2.0,
-          "total_points": 46,
+          "id": 472,
+          "form": 4.0,
+          "ep_next": 4.0,
+          "total_points": 51,
           "status": "a",
-          "chance": null,
+          "chance": 100,
           "fixtures": [
             {
               "gw": 15,
-              "opp": "TOT",
-              "home": true,
+              "opp": "SUN",
+              "home": false,
               "fdr": 3
             },
             {
               "gw": 16,
-              "opp": "MCI",
-              "home": false,
-              "fdr": 5
+              "opp": "EVE",
+              "home": true,
+              "fdr": 3
             },
             {
               "gw": 17,
-              "opp": "LIV",
-              "home": true,
-              "fdr": 4
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
             },
             {
               "gw": 18,
-              "opp": "LEE",
-              "home": true,
+              "opp": "NEW",
+              "home": false,
               "fdr": 3
             },
             {
               "gw": 19,
-              "opp": "SUN",
-              "home": false,
-              "fdr": 3
+              "opp": "FUL",
+              "home": true,
+              "fdr": 2
             }
           ],
           "recent": [
             {
               "gw": 10,
-              "opp": "ARS",
-              "home": false,
-              "points": 2,
+              "opp": "MCI",
+              "home": true,
+              "points": 4,
               "minutes": 90,
               "goals": 0,
               "assists": 0,
@@ -4335,10 +4363,10 @@
             },
             {
               "gw": 11,
-              "opp": "BHA",
-              "home": true,
+              "opp": "BOU",
+              "home": false,
               "points": 0,
-              "minutes": 0,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -4346,92 +4374,8 @@
             },
             {
               "gw": 12,
-              "opp": "CRY",
-              "home": false,
-              "points": 0,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "NFO",
+              "opp": "CHE",
               "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "BOU",
-              "home": false,
-              "points": 8,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            }
-          ],
-          "points": 8
-        },
-        {
-          "name": "Mendy",
-          "team": "HUL",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_88-66.webp",
-          "pos": "DEF",
-          "pos_fa": "مدافع",
-          "price": 4.1,
-          "selected_by": 4.3,
-          "mine": false,
-          "id": 586,
-          "form": 4.4,
-          "ep_next": 4.4,
-          "total_points": 53,
-          "status": "a",
-          "chance": 100,
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "TOT",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 16,
-              "opp": "MCI",
-              "home": false,
-              "fdr": 5
-            },
-            {
-              "gw": 17,
-              "opp": "LIV",
-              "home": true,
-              "fdr": 4
-            },
-            {
-              "gw": 18,
-              "opp": "LEE",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "SUN",
-              "home": false,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 10,
-              "opp": "ARS",
-              "home": false,
               "points": 3,
               "minutes": 90,
               "goals": 0,
@@ -4440,10 +4384,83 @@
               "bonus": 0
             },
             {
-              "gw": 11,
+              "gw": 13,
+              "opp": "HUL",
+              "home": false,
+              "points": 4,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
               "opp": "BHA",
               "home": true,
-              "points": 5,
+              "points": 9,
+              "minutes": 71,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 1
+            }
+          ],
+          "points": 9
+        },
+        {
+          "name": "Costinha",
+          "team": "BHA",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_36-66.webp",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 4.5,
+          "selected_by": 0.1,
+          "mine": false,
+          "id": 119,
+          "form": 3.6,
+          "ep_next": 3.6,
+          "total_points": 31,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "fdr": 3
+            }
+          ],
+          "recent": [
+            {
+              "gw": 10,
+              "opp": "BRE",
+              "home": true,
+              "points": 6,
               "minutes": 90,
               "goals": 0,
               "assists": 0,
@@ -4451,11 +4468,22 @@
               "bonus": 0
             },
             {
-              "gw": 12,
-              "opp": "CRY",
+              "gw": 11,
+              "opp": "HUL",
               "home": false,
+              "points": -2,
+              "minutes": 88,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "NEW",
+              "home": true,
               "points": 0,
-              "minutes": 90,
+              "minutes": 0,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -4463,25 +4491,25 @@
             },
             {
               "gw": 13,
-              "opp": "NFO",
-              "home": true,
-              "points": 6,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 1,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
               "opp": "BOU",
               "home": false,
-              "points": 8,
+              "points": 6,
               "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 1,
               "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "NFO",
+              "home": false,
+              "points": 8,
+              "minutes": 71,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 2
             }
           ],
           "points": 8
@@ -4601,7 +4629,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 11.6,
-          "selected_by": 19.6,
+          "selected_by": 19.7,
           "mine": false,
           "id": 426,
           "form": 6.6,
@@ -5235,7 +5263,7 @@
             "bonus": 0
           }
         ],
-        "count": 44265
+        "count": 47463
       },
       {
         "name": "Calvert-Lewin",
@@ -5341,7 +5369,7 @@
             "bonus": 3
           }
         ],
-        "count": 42843
+        "count": 46753
       },
       {
         "name": "Wirtz",
@@ -5350,7 +5378,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 7.9,
-        "selected_by": 32.2,
+        "selected_by": 32.3,
         "mine": true,
         "id": 366,
         "form": 9.2,
@@ -5447,7 +5475,7 @@
             "bonus": 0
           }
         ],
-        "count": 37720
+        "count": 40181
       },
       {
         "name": "Gibbs-White",
@@ -5459,9 +5487,9 @@
         "selected_by": 13.5,
         "mine": false,
         "id": 480,
-        "form": 6.4,
-        "ep_next": 6.4,
-        "total_points": 66,
+        "form": 6.2,
+        "ep_next": 6.2,
+        "total_points": 65,
         "status": "a",
         "chance": 100,
         "fixtures": [
@@ -5545,15 +5573,15 @@
             "gw": 14,
             "opp": "BHA",
             "home": true,
-            "points": 4,
-            "minutes": 45,
+            "points": 3,
+            "minutes": 79,
             "goals": 0,
             "assists": 0,
-            "cs": 0,
-            "bonus": 3
+            "cs": 1,
+            "bonus": 0
           }
         ],
-        "count": 18651
+        "count": 19894
       },
       {
         "name": "B.Fernandes",
@@ -5562,7 +5590,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 11.6,
-        "selected_by": 19.6,
+        "selected_by": 19.7,
         "mine": false,
         "id": 426,
         "form": 6.6,
@@ -5659,7 +5687,7 @@
             "bonus": 3
           }
         ],
-        "count": 14507
+        "count": 16859
       }
     ],
     "transfers_out": [
@@ -5670,7 +5698,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.2,
-        "selected_by": 34.5,
+        "selected_by": 34.4,
         "mine": false,
         "id": 166,
         "form": 3.6,
@@ -5767,7 +5795,7 @@
             "bonus": 0
           }
         ],
-        "count": 44053
+        "count": 47484
       },
       {
         "name": "Rogers",
@@ -5873,7 +5901,7 @@
             "bonus": 0
           }
         ],
-        "count": 37344
+        "count": 40581
       },
       {
         "name": "Barcola",
@@ -5979,7 +6007,7 @@
             "bonus": 0
           }
         ],
-        "count": 25819
+        "count": 27168
       },
       {
         "name": "Isak",
@@ -6085,7 +6113,7 @@
             "bonus": 0
           }
         ],
-        "count": 21907
+        "count": 23450
       },
       {
         "name": "Cherki",
@@ -6191,18 +6219,18 @@
             "bonus": 0
           }
         ],
-        "count": 15711
+        "count": 17057
       }
     ]
   },
-  "generated_at": "2026-12-05T18:38:42.164555Z",
+  "generated_at": "2026-12-05T19:08:45.178634Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8665638,
-  "total_points": 605,
+  "overall_rank": 8630597,
+  "total_points": 609,
   "gw": 14,
-  "gw_points": 23,
-  "gw_rank": 4273574,
+  "gw_points": 27,
+  "gw_rank": 4487086,
   "bank": 1.4,
   "team_value": 103.0,
   "next_gw": 15,
@@ -6336,10 +6364,10 @@
       "pos": "DEF",
       "pos_fa": "مدافع",
       "price": 5.6,
-      "form": 3.0,
-      "ep_next": 3.0,
-      "total_points": 84,
-      "gw_points": 1,
+      "form": 4.0,
+      "ep_next": 4.0,
+      "total_points": 89,
+      "gw_points": 6,
       "selected_by": 52.1,
       "status": "a",
       "chance": null,
@@ -6426,11 +6454,11 @@
           "gw": 14,
           "opp": "NFO",
           "home": false,
-          "points": 1,
-          "minutes": 49,
+          "points": 6,
+          "minutes": 67,
           "goals": 0,
           "assists": 0,
-          "cs": 0,
+          "cs": 1,
           "bonus": 0
         }
       ],
@@ -6676,7 +6704,7 @@
       "ep_next": 4.8,
       "total_points": 79,
       "gw_points": 2,
-      "selected_by": 38.6,
+      "selected_by": 38.5,
       "status": "a",
       "chance": null,
       "news": "",
@@ -6900,7 +6928,7 @@
       "ep_next": 9.2,
       "total_points": 79,
       "gw_points": 2,
-      "selected_by": 32.2,
+      "selected_by": 32.3,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -7008,10 +7036,10 @@
       "pos": "MID",
       "pos_fa": "هافبک",
       "price": 6.4,
-      "form": 4.6,
-      "ep_next": 4.6,
-      "total_points": 83,
-      "gw_points": 4,
+      "form": 4.4,
+      "ep_next": 4.4,
+      "total_points": 82,
+      "gw_points": 3,
       "selected_by": 48.4,
       "status": "a",
       "chance": null,
@@ -7098,12 +7126,12 @@
           "gw": 14,
           "opp": "NFO",
           "home": false,
-          "points": 4,
-          "minutes": 49,
+          "points": 3,
+          "minutes": 78,
           "goals": 0,
           "assists": 0,
-          "cs": 0,
-          "bonus": 3
+          "cs": 1,
+          "bonus": 0
         }
       ],
       "fdr3": 2.7,
@@ -7977,7 +8005,7 @@
     "gw": 14,
     "finished": false,
     "chip": null,
-    "generated_at": "2026-12-05T18:38:42.194522Z",
+    "generated_at": "2026-12-05T19:08:45.225363Z",
     "points": 0,
     "hit": 0,
     "average": 0,
@@ -8086,14 +8114,14 @@
       "autosubs": []
     },
     "optimal": {
-      "points": 47,
+      "points": 51,
       "formation": "4-3-3",
       "captain": "Tzolakis",
       "players": [
         "Tzolakis",
         "Ajayi",
-        "Bogle",
         "De Cuyper",
+        "Bogle",
         "Hill",
         "Groß",
         "Tavernier",
@@ -8102,7 +8130,7 @@
         "Evanilson",
         "Haaland"
       ],
-      "actual": 23,
+      "actual": 27,
       "diff": 24,
       "note": ""
     },
@@ -8125,8 +8153,8 @@
     },
     "positions": {
       "GK": 0,
-      "DEF": 11,
-      "MID": 8,
+      "DEF": 16,
+      "MID": 7,
       "FWD": 4
     },
     "top_performers": [
@@ -8138,18 +8166,18 @@
         "minutes": 90
       },
       {
+        "name": "De Cuyper",
+        "team": "BHA",
+        "pos": "DEF",
+        "points": 6,
+        "minutes": 67
+      },
+      {
         "name": "Groß",
         "team": "BHA",
         "pos": "MID",
-        "points": 4,
-        "minutes": 49
-      },
-      {
-        "name": "Tavernier",
-        "team": "BOU",
-        "pos": "MID",
-        "points": 2,
-        "minutes": 75
+        "points": 3,
+        "minutes": 79
       }
     ],
     "flops": [
@@ -8245,22 +8273,22 @@
           "worth_hit": true
         },
         {
-          "out": "Ødegaard",
-          "out_team": "ARS",
-          "sell_price": 6.6,
+          "out": "Kinsky",
+          "out_team": "TOT",
+          "sell_price": 4.5,
           "sell_price_known": true,
-          "in": "Gibbs-White",
-          "in_team": "NFO",
-          "price": 7.9,
-          "ep_next": 6.4,
-          "form": 6.4,
+          "in": "Verbruggen",
+          "in_team": "BHA",
+          "price": 4.8,
+          "ep_next": 5.8,
+          "form": 5.8,
           "next3": [
-            "SUN(A)",
             "EVE(H)",
-            "MUN(A)"
+            "IPS(H)",
+            "FUL(A)"
           ],
-          "reason": "کمترین پیش‌بینی در پستش ← Gibbs-White با فرم 6.4 و پیش‌بینی 6.4",
-          "gain": 3.72,
+          "reason": "کمترین پیش‌بینی در پستش ← Verbruggen با فرم 5.8 و پیش‌بینی 5.8",
+          "gain": 3.59,
           "hit": -4,
           "worth_hit": false
         }
@@ -10374,7 +10402,7 @@
   fpMod.addEventListener("click", function (e) { if (e.target.closest("[data-fpclose]")) closeFp(); });
   function has(v) { return v != null && v !== "" && isFinite(+v); }
   function fplFind(key) {
-    var sq = (FPL && Array.isArray(FPL.squad)) ? FPL.squad : [];
+    var TMf = fplTeam(), sq = (TMf && Array.isArray(TMf.squad)) ? TMf.squad : [];
     if (key && key.charAt(0) === "w" && FPW[key]) {
       /* week-overview player: C/V only when the same player is in the squad */
       var o = FPW[key], c = {}, k;
@@ -10449,16 +10477,16 @@
   };
   var HMAP = [["تحلیل هفته", "chart"], ["ترنسفر", "swap"], ["بررسی پست", "user"], ["ترکیب هفته", "pitch"], ["چیپ", "bolt"], ["برنامه", "cal"], ["لیگ", "trophy"],
     ["پیش‌بینی بازیکنان", "user"], ["بهترین‌های هفته", "trophy"], ["مصدوم", "med"], ["تغییر قیمت", "chart"], ["پرطرفدارترین", "swap"], ["پیشنهاد کاپیتان", "star"], ["پیشنهاد تعویض", "swap"], ["خبرهای", "news"]];
-  function fplHist() {
-    var h = FPL && (FPL.history || (FPL.analysis && FPL.analysis.history));
+  function fplHist(src) {
+    var S = src || FPL, h = S && (S.history || (S.analysis && S.analysis.history));
     if (h && !Array.isArray(h) && Array.isArray(h.current)) h = h.current;
     return arr(h).filter(function (o) { return o && typeof o === "object"; }).map(function (o) {
       return { gw: +(o.gw != null ? o.gw : o.event), rank: +(o.overall_rank != null ? o.overall_rank : o.rank), pts: o.points != null ? +o.points : o.gw_points != null ? +o.gw_points : NaN };
     }).filter(function (o) { return isFinite(o.gw); }).sort(function (a, b) { return a.gw - b.gw; });
   }
   function cmpN(v) { v = +v; return v >= 1e6 ? en(v / 1e6, 1) + "M" : v >= 1e4 ? en(v / 1e3, 0) + "k" : en(v); }
-  function fplSpark() {
-    var hs = fplHist(), byR = hs.filter(function (o) { return o.rank > 0; }).length >= 2;
+  function fplSpark(src) {
+    var hs = fplHist(src), byR = hs.filter(function (o) { return o.rank > 0; }).length >= 2;
     var ps = hs.filter(function (o) { return byR ? o.rank > 0 : isFinite(o.pts); });
     if (ps.length < 2) return "";
     var v = ps.map(function (o) { return byR ? o.rank : o.pts; }), mn = Math.min.apply(null, v), mx = Math.max.apply(null, v), n = v.length, W = 240, H = 40, P = 5;
@@ -10602,6 +10630,14 @@
   function fplWeek(o) {
     var h = "", mineTag = ' <span class="x-wk__mine">در تیم تو</span>';
     FPW = {}; fpwN = 0;
+    if (fplMode() !== "owner") {
+      /* «در تیم تو» follows the active team: the friend squad's element ids, or nothing without a saved id */
+      var MS = plMine(), rm = function (l) { return arr(l).map(function (p) { if (!p || typeof p !== "object") return p; var c = {}, k; for (k in p) c[k] = p[k]; c.mine = p.id != null && !!MS[p.id]; return c; }); };
+      var o2 = {}, k2; for (k2 in o) o2[k2] = o[k2];
+      ["injuries", "risers", "fallers", "transfers_in", "transfers_out"].forEach(function (k) { if (o[k]) o2[k] = rm(o[k]); });
+      if (o.top_by_pos) { o2.top_by_pos = {}; for (k2 in o.top_by_pos) o2.top_by_pos[k2] = rm(o.top_by_pos[k2]); }
+      o = o2;
+    }
     var nm = function (p) { return wTap(p, shirtHTML(p, "xs") + '<b dir="ltr">' + esc(p.name) + '</b> <span class="x-fpl__tm" dir="ltr">' + esc(p.team || "") + "</span>", "fp-nm"); };
     var sum = [];
     if (o.average != null) sum.push("میانگین <b>" + num(o.average, 0) + "</b>");
@@ -10690,6 +10726,7 @@
       var n = +p.transfers || 0, hc = has(p.hit_cost) ? Math.abs(+p.hit_cost) : (+p.hits || 0) * 4;
       return '<li class="x-ai__plan' + (r ? " is-rec" : "") + '"><div class="x-wk__row"><b>' + (n ? aiN(n) + " انتقال" : "بدون انتقال") + "</b>" +
         (hc ? '<span class="x-an__hit" aria-label="جریمه ' + en(hc) + ' امتیاز"><bdi dir="ltr">−' + en(hc) + "</bdi></span>" : "") +
+        (p.label_fa ? '<span class="x-wk__tag">' + esc(p.label_fa) + "</span>" : "") +
         (r ? '<span class="x-ai__rec">پیشنهاد</span>' : "") +
         '<span class="x-an__sc">' + (n && has(p.gain_vs_roll) ? gainP(p.gain_vs_roll, 1) : !n ? "ذخیره‌ی انتقال" : "") + "</span></div>" +
         (arr(p.moves).length ? '<ul class="x-ai__mvs">' + arr(p.moves).map(mv).join("") + "</ul>" : "") +
@@ -10722,7 +10759,7 @@
     if (!aiBad(op) && op.next_gw_lineup && arr(op.next_gw_lineup.xi).length) { lu = op.next_gw_lineup; viaRec = !!(op.recommended && +op.recommended.transfers); }
     else if (!aiBad(mt) && mt.lineup_next && arr(mt.lineup_next.xi).length) lu = mt.lineup_next;
     if (!lu) return aiSoon();
-    var sq = arr(FPL && FPL.squad), sh = {};
+    var sq = arr((fplTeam() || FPL || {}).squad), sh = {};
     sq.forEach(function (p) { if (p && p.id != null) sh[p.id] = p.shirt; });
     var cid = lu.captain && lu.captain.id, vid = lu.vice && lu.vice.id;
     var pl = function (p, bi) {
@@ -10824,7 +10861,11 @@
   }
   /* «بازیکنان»: every player's prediction; filters re-render only the list, «بیشتر» appends */
   var plPos = "all", plMax = 0, plSort = "next", plShow = 30, plRows = [], plTop = 1, plSrc = null;
-  function plMine() { var o = {}; if (FPLAI && !aiBad(FPLAI.my_team)) arr(FPLAI.my_team.players).forEach(function (p) { if (p && p.id != null) o[p.id] = 1; }); return o; }
+  function plMine() {
+    var o = {}, md = fplMode();
+    if (md === "friend") { arr(FDATA && FDATA.squad).forEach(function (p) { if (p && p.id != null) o[p.id] = 1; }); return o; }
+    if (md === "none") return o;
+    if (FPLAI && !aiBad(FPLAI.my_team)) arr(FPLAI.my_team.players).forEach(function (p) { if (p && p.id != null) o[p.id] = 1; }); return o; }
   function plFilter() {
     var ps = arr(FPLAI && FPLAI.players);
     if (plSrc !== ps) { plSrc = ps; plTop = 1; ps.forEach(function (p) { arr(p && p.pred).forEach(function (v) { if (+v > plTop) plTop = +v; }); }); }
@@ -10872,11 +10913,12 @@
   }
   /* «برنامه»: fixture planner for the 15 (fpl.json squad[].fixtures), next 5 GWs, with tips counted per GW */
   function fxPlan(j) {
-    var sq = arr(FPL && FPL.squad).filter(function (p) { return p && p.name; });
+    var TMx = fplTeam(), own = fplMode() === "owner", sq = arr(TMx && TMx.squad).filter(function (p) { return p && p.name; });
     if (!sq.length) return aiSoon();
+    if (!own) j = j ? { gws: j.gws } : j;
     var gws = arr(j && j.gws).slice(0, 5);
     if (!gws.length) {
-      var s0 = FPL.next_gw != null ? +FPL.next_gw : null, all = {};
+      var s0 = FPL && FPL.next_gw != null ? +FPL.next_gw : null, all = {};
       sq.forEach(function (p) { arr(p.fixtures).forEach(function (f) { if (f && f.gw != null) all[+f.gw] = 1; }); });
       gws = Object.keys(all).map(Number).filter(function (g) { return s0 == null || g >= s0; }).sort(function (a, b) { return a - b; });
       if (s0 != null && gws.length) { var g0 = Math.max(s0, gws[0]); gws = []; for (var g = g0; g < g0 + 5 && g <= 38; g++) gws.push(g); } else gws = gws.slice(0, 5);
@@ -10962,12 +11004,159 @@
     h += '<p class="x-fx__key">آسان' + [1, 2, 3, 4, 5].map(function (d) { return '<i class="x-fx--' + d + '" aria-hidden="true"></i>'; }).join("") + 'سخت · <span>— = بلنک · DGW = دو بازی · H خانه، A بیرون</span></p>';
     return h;
   }
+  /* friend «هوش فانتزی»: built on the device from fpl_ai.json players[]; w = Σ pred[i]·weights[i] over 3 GWs.
+     Pools (top 60 per position by w) are made once per fpl_ai.json; the team's result is cached per team + data. */
+  var FAP = null, FAR = null, faJob = "", lgfOpen = {}, LGF = {};
+  function faPools() {
+    if (FAP && FAP.src === FPLAI) return FAP;
+    var op = FPLAI.optimizer, W = !aiBad(op) && arr(op.weights).length >= 3 && arr(op.weights).slice(0, 3).every(has) ? arr(op.weights).slice(0, 3).map(Number) : [1, 0.8, 0.6];
+    var by = {}, pos = { GK: [], DEF: [], MID: [], FWD: [] }, all = [];
+    arr(FPLAI.players).forEach(function (p) {
+      if (!p || p.id == null || !pos[p.pos]) return;
+      var pr = arr(p.pred), o = { id: p.id, name: p.name || "#" + p.id, team: p.team || "", pos: p.pos, price: +p.price || 0, p0: +pr[0] || 0, w: 0 };
+      for (var i = 0; i < 3; i++) o.w += (+pr[i] || 0) * W[i];
+      by[p.id] = o; pos[p.pos].push(o); all.push(o);
+    });
+    for (var k in pos) pos[k] = pos[k].sort(function (a, b) { return b.w - a.w; }).slice(0, 60);
+    return (FAP = { src: FPLAI, by: by, pos: pos, dream: faXI(all, "p0").sum });
+  }
+  /* best XI by key k: 1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD (greedy is exact here); sum counts the captain twice; bench = spare GK, then outfield by k */
+  function faXI(sq, k) {
+    var g = { GK: [], DEF: [], MID: [], FWD: [] }, MN = { GK: 1, DEF: 3, MID: 2, FWD: 1 }, MX = { GK: 1, DEF: 5, MID: 5, FWD: 3 }, n = {}, xi = [], rest = [], bench = [], q;
+    for (var i = 0; i < sq.length; i++) if (g[sq[i].pos]) g[sq[i].pos].push(sq[i]);
+    for (q in g) { g[q].sort(function (a, b) { return b[k] - a[k]; }); n[q] = Math.min(MN[q], g[q].length); xi = xi.concat(g[q].slice(0, n[q])); if (q !== "GK") rest = rest.concat(g[q].slice(n[q])); }
+    rest.sort(function (a, b) { return b[k] - a[k]; });
+    rest.forEach(function (p) { if (xi.length < 11 && n[p.pos] < MX[p.pos]) { xi.push(p); n[p.pos]++; } else bench.push(p); });
+    var s = 0, c = 0; xi.forEach(function (p) { s += p[k]; if (p[k] > c) c = p[k]; });
+    return { xi: xi, bench: g.GK.slice(1).concat(bench), sum: s + c, n: n };
+  }
+  function faCalc(F) {
+    var P = faPools(), bank = has(F.bank) ? +F.bank : 0, ft = has(F.ft) ? Math.max(1, +F.ft) : 1;
+    var sq = arr(F.squad).filter(function (p) { return p && p.id != null; }).map(function (p) { return P.by[p.id] || { id: p.id, name: p.name, team: p.team, pos: p.pos, price: +p.price || 0, p0: 0, w: 0 }; });
+    if (sq.length < 11) return null;
+    var inSq = {}, cnt = {}, base = faXI(sq, "w").sum, ones = [];
+    sq.forEach(function (p) { inSq[p.id] = 1; cnt[p.team] = (cnt[p.team] || 0) + 1; });
+    sq.forEach(function (o, oi) {
+      arr(P.pos[o.pos]).forEach(function (c) {
+        if (inSq[c.id] || c.w <= o.w || c.price > bank + o.price + 1e-9 || (c.team !== o.team && (cnt[c.team] || 0) >= 3)) return;
+        var s2 = sq.slice(); s2[oi] = c;
+        var g = faXI(s2, "w").sum - base;
+        if (g > 0.05) ones.push({ oi: oi, o: o, c: c, g: g });
+      });
+    });
+    ones.sort(function (a, b) { return b.g - a.g; });
+    var top = ones.slice(0, 25), d2 = null;
+    for (var a = 0; a < top.length; a++) for (var b = a + 1; b < top.length; b++) {
+      var A = top[a], B = top[b];
+      if (A.oi === B.oi || A.c.id === B.c.id || A.c.price + B.c.price > bank + A.o.price + B.o.price + 1e-9) continue;
+      var cc = {}; cc[A.c.team] = 0; cc[B.c.team] = 0;
+      for (var t in cc) if ((cnt[t] || 0) - (A.o.team === t) - (B.o.team === t) + (A.c.team === t) + (B.c.team === t) > 3) cc = null;
+      if (!cc) continue;
+      var s3 = sq.slice(); s3[A.oi] = A.c; s3[B.oi] = B.c;
+      var g2 = faXI(s3, "w").sum - base;
+      if (!d2 || g2 > d2.g) d2 = { mv: [A, B], g: g2 };
+    }
+    var s1 = ones[0], free = s1 ? { n: 1, mv: [s1], g: s1.g } : null, hit = null;
+    if (d2 && ft >= 2 && d2.g > s1.g) free = { n: 2, mv: d2.mv, g: d2.g };
+    if (d2 && ft === 1 && d2.g - s1.g - 4 > 2) hit = { n: 2, mv: d2.mv, g: d2.g - 4 };
+    var mvs = function (pl) { return pl.mv.map(function (m) { return { out: m.o.name, out_team: m.o.team, in: m.c.name, in_team: m.c.team, in_price: m.c.price, gain3: m.g }; }); };
+    var plans = [], rec;
+    if (free) plans.push({ transfers: free.n, hits: 0, moves: mvs(free), gain_vs_roll: free.g, label_fa: "بدون هزینه" });
+    if (hit) plans.push({ transfers: 2, hits: 1, hit_cost: 4, moves: mvs(hit), gain_vs_roll: hit.g, label_fa: "با هزینه −4" });
+    if (hit) rec = { transfers: 2, hits: 1, reason_fa: "انتقال دوم بعد از کسر 4 امتیاز هنوز " + en(hit.g - free.g, 1) + " امتیاز وزنی بیشتر می‌آورد" };
+    else if (free && free.g >= 1.5) rec = { transfers: free.n, hits: 0 };
+    else { plans.unshift({ transfers: 0, hits: 0, moves: [] }); rec = { transfers: 0, hits: 0, reason_fa: free ? "سود انتقال کمتر از 1.5 امتیاز وزنی است؛ انتقال را ذخیره کن" : "انتقالی در بودجه بهتر از تیم فعلی نیست" }; }
+    var X = faXI(sq, "p0"), xs = X.xi.slice().sort(function (a, b) { return b.p0 - a.p0; });
+    var pp = function (p) { return { id: p.id, name: p.name, team: p.team, pos: p.pos, pred: p.p0 }; };
+    var gws = arr(FPLAI.gws), gw = FPLAI.next_gw != null ? +FPLAI.next_gw : gws[0];
+    return {
+      gw: gw, ft: ft, exp: X.sum, dream: P.dream, cap: xs[0], vice: xs[1], best: s1,
+      lu: { formation: X.n.DEF + "-" + X.n.MID + "-" + X.n.FWD, xi: X.xi.map(pp), captain: { id: xs[0].id }, vice: xs[1] ? { id: xs[1].id } : null, bench: X.bench.map(pp), exp_points: X.sum },
+      op: { horizon: gws.slice(0, 3), free_transfers: ft, bank: bank, plans: plans, recommended: rec }
+    };
+  }
+  function faKey() { return fplMode() === "friend" && FDATA && FPLAI && arr(FPLAI.players).length ? FID + "|" + (FDATA.fetched_at || "") + "|" + (FPLAI.generated_at || "") : ""; }
+  function faGet() {
+    var k = faKey();
+    if (!k) return null;
+    if (FAR && FAR.k === k) return FAR;
+    if (faJob !== k) {
+      faJob = k;
+      var run = function () {
+        faJob = "";
+        if (faKey() !== k) return;
+        var r = null; try { r = faCalc(FDATA); } catch (e) {}
+        FAR = { k: k, r: r };
+        if (fplTab === "ai") renderFpl();
+      };
+      if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 800 }); else setTimeout(run, 30);
+    }
+    return null;
+  }
+  function faAn(R) {
+    var pc = R.dream > 0 ? Math.max(0, Math.min(1, R.exp / R.dream)) * 100 : 0, Rr = 15.9155, ex = Math.round(R.exp);
+    var h = '<div class="x-fpl__sec x-an" role="group" aria-label="تحلیل هفته"><h4>تحلیل هفته' + (R.gw != null ? " " + en(R.gw) : "") + "</h4>" +
+      '<div class="x-an__hd"><span class="x-an__pt"><span class="x-g" role="img" aria-label="پیش‌بینی ' + en(R.exp, 1) + " امتیاز از " + en(R.dream, 1) + ' امتیاز تیم رویایی">' +
+      '<svg viewBox="0 0 36 36" aria-hidden="true"><circle class="x-g__tr" cx="18" cy="18" r="' + Rr + '"/>' +
+      (pc > 0 ? '<circle class="x-g__arc" cx="18" cy="18" r="' + Rr + '" pathLength="100" stroke-dasharray="' + pc.toFixed(1) + ' 100" style="stroke-dasharray:' + pc.toFixed(1) + ' 100" transform="rotate(-90 18 18)"/>' : "") +
+      '</svg><span class="x-an__big" data-cnt="' + ex + '" data-k="f' + esc(FID) + ":" + esc(String(R.gw)) + '">' + en(ex) + "</span></span>" +
+      '<span class="x-an__lbl">پیش‌بینی امتیاز</span></span>' +
+      '<span class="x-an__vs">تیم رویایی <b>' + en(R.dream, 1) + "</b> · انتقال رایگان <b>" + en(R.ft) + "</b></span></div>" +
+      '<p class="x-an__vd">بهترین ترکیب از 15 بازیکن این تیم به ' + en(pc) + "٪ امتیاز تیم رویایی هفته می‌رسد؛ امتیاز کاپیتان دو برابر حساب شده</p>";
+    var ch = [];
+    if (R.cap) ch.push('<li class="x-an__chip">کاپیتان: ' + nmE(R.cap.name) + " <b>" + en(R.cap.p0, 1) + "</b></li>");
+    if (R.vice) ch.push('<li class="x-an__chip">کمک‌کاپیتان: ' + nmE(R.vice.name) + " <b>" + en(R.vice.p0, 1) + "</b></li>");
+    if (R.best) ch.push('<li class="x-an__chip is-up">بهترین انتقال: ' + nmE(R.best.o.name) + " ← " + nmE(R.best.c.name) + " " + enS(R.best.g, 1) + "</li>");
+    if (ch.length) h += '<ul class="x-an__chips">' + ch.join("") + "</ul>";
+    return h + fplSpark(FDATA) + "</div>";
+  }
+  function lgfBody(id) {
+    var s = LGF[id];
+    if (!s || s.busy) return '<p class="x-fpl__muted">در حال بارگذاری…</p>';
+    if (s.err) return '<p class="x-fid__off" role="status">سرور فانتزی در دسترس نیست</p>';
+    if (!s.rows.length) return '<p class="x-fpl__muted">جدولی نیست</p>';
+    return '<div class="x-lg" role="list" aria-label="جدول لیگ"><div class="x-lg__g x-lg__hd" aria-hidden="true"><span>رتبه</span><span>تیم و مدیر</span><span>کل</span><span>هفته</span></div>' + s.rows.map(function (r) {
+      var rk = +r.rank, me = String(r.entry) === FID;
+      return '<div class="x-lg__it' + (me ? " is-me" : "") + '" role="listitem"><div class="x-lg__g"><span class="x-lg__rk" dir="ltr">' + (rk >= 1 && rk <= 3 ? '<i class="x-md x-md--' + rk + '" aria-label="رتبه ' + en(rk) + '">' + en(rk) + "</i>" : en(rk)) + "</span>" +
+        '<span class="x-lg__nm"><b dir="ltr">' + esc(r.entry_name || "") + '</b><small dir="ltr">' + esc(r.player_name || "") + "</small></span>" +
+        '<span class="x-lg__tot" dir="ltr">' + en(r.total) + '</span><span dir="ltr">' + en(r.event_total) + "</span></div></div>";
+    }).join("") + "</div>" + (s.more ? '<p class="x-fpl__note">صفحه‌ی اول جدول</p>' : "");
+  }
+  function faLeagues() {
+    if (!FDATA) return aiSoon();
+    var ls = arr(FDATA.leagues);
+    if (!ls.length) return '<p class="x-fpl__muted">' + (FDATA.leagues ? "این تیم در لیگ خصوصی‌ای نیست" : "در حال آماده‌سازی…") + "</p>";
+    return '<div class="x-lgf">' + ls.map(function (l) {
+      var id = esc(String(l.id)), op = !!lgfOpen[l.id];
+      return '<div class="x-lg__it"><button type="button" class="x-lg__r x-lgf__b" data-lgf="' + id + '" aria-expanded="' + op + '" aria-controls="x-lgf-' + id + '"><b dir="ltr">' + esc(l.name) + "</b>" +
+        (has(l.rank) ? '<span class="x-lg__mu">رتبه‌ی تو <bdi dir="ltr">' + en(l.rank) + "</bdi></span>" : "") + "</button>" +
+        '<div class="x-lu' + (op ? " is-open" : "") + '" id="x-lgf-' + id + '"' + (op ? "" : " inert") + '><div><div class="x-lgf__c">' + (op ? lgfBody(l.id) : "") + "</div></div></div></div>";
+    }).join("") + '</div><p class="x-fpl__note">روی هر لیگ خصوصی بزن تا جدولش باز شود</p>';
+  }
   function fplAiTab() {
     var S = [["an", "تحلیل"], ["rec", "پیشنهاد"], ["lp", "لیگ و بازیکنان"]], j = FPLAI, h = "";
     var grp = function (t) { return '<h3 class="x-ai__grp">' + t + "</h3>"; };
     h += '<div class="x-aiseg" role="group" aria-label="بخش‌های هوش فانتزی">' + S.map(function (s) {
       return '<button type="button" data-aisec="' + s[0] + '" aria-pressed="' + (fplAiSec === s[0]) + '">' + s[1] + "</button>";
     }).join("") + "</div>";
+    var md = fplMode();
+    if (md !== "owner") {
+      /* owner-only analysis stays hidden for other ids; the players list and (with a team) the fixture planner stay */
+      var fr = md === "friend" ? faGet() : null, R = fr && fr.r;
+      var soon = '<p class="x-ai__soon">' + (md === "friend" ? (fr ? "داده‌ی کافی برای تحلیل این تیم نیست" : "در حال آماده‌سازی…") : "برای تحلیل، اول در «تیم من» تیم فانتزی‌ت رو وصل کن") + "</p>";
+      if (fplAiSec === "an") h += '<div class="x-ai__card">' + (R ? faAn(R) : soon) + "</div>";
+      else if (fplAiSec === "rec") {
+        if (R) {
+          h += grp("ترنسفر") + aiCard("ترنسفر", aiTransfers({ optimizer: R.op }));
+          h += grp("ترکیب") + aiCard("ترکیب هفته‌ی بعد", aiLineup({ optimizer: { next_gw_lineup: R.lu }, next_gw: R.gw }));
+        } else h += '<div class="x-ai__card">' + soon + "</div>";
+        if (md === "friend") { h += grp("برنامه"); h += aiCard("برنامه‌ی بازی‌ها", fxPlan(j)); }
+      } else {
+        if (md === "friend") h += aiCard("لیگ", faLeagues());
+        h += aiCard("پیش‌بینی بازیکنان", j ? aiPlayers(j) : aiSoon());
+      }
+      return h + '<p class="x-ai__foot">پیش‌بینی‌ها با مدل آموزش‌دیده روی فصل‌های قبل؛ ممکن است فرم‌های داغ را کمتر نشان دهد.</p>';
+    }
     if (fplAiSec === "an") {
       var an = fplAn(FPL && FPL.analysis);
       h += an ? '<div class="x-ai__card">' + an + "</div>" : aiCard("تحلیل هفته", aiSoon());
@@ -10993,11 +11182,15 @@
     el.hidden = !on;
     var nbody = $("x-newsbody");
     if (!on) { if (nbody) nbody.classList.remove("x-fpl-solo"); return; }
-    var j = FPL, h = "", dl = parseDate(j.deadline), squad = Array.isArray(j.squad) ? j.squad : [];
+    var j = FPL, h = "", dl = parseDate(j.deadline), md = fplMode();
+    /* T: the team shown in «تیم من»; the owner's fpl.json itself for the owner's id */
+    var T = md === "owner" ? j : md === "friend" ? (FDATA || { team_name: "Team " + FID }) : { team_name: "Fantasy Premier League" };
+    var squad = Array.isArray(T.squad) ? T.squad : [];
     var stats = [];
-    if (j.overall_rank != null) stats.push("رتبه کل " + num(j.overall_rank, 0));
-    if (j.total_points != null) stats.push(num(j.total_points, 0) + " امتیاز");
-    h += '<div class="fp-band"><div class="fp-band__top"><span class="fp-band__name" dir="ltr">' + esc(j.team_name || "My team") + "</span>" +
+    if (md === "friend" && T.gw != null && T.gw_points != null) stats.push("هفته " + fa(T.gw) + ": " + num(T.gw_points, 0));
+    if (T.overall_rank != null) stats.push("رتبه کل " + num(T.overall_rank, 0));
+    if (T.total_points != null) stats.push(num(T.total_points, 0) + " امتیاز");
+    h += '<div class="fp-band"><div class="fp-band__top"><span class="fp-band__name" dir="ltr">' + esc(T.team_name || "My team") + "</span>" +
       (stats.length ? '<span class="fp-band__sub">' + stats.join(" · ") + "</span>" : "") + fplCd() + "</div>";
     if (dl) h += '<p class="fp-band__when">ددلاین هفته ' + fa(j.next_gw || "") + ": " + esc(fmt(dl, { weekday: "long", day: "numeric", month: "long" })) + "، ساعت " + fa(TEH ? TEH.format(dl) : dl.toISOString().slice(11, 16)) + " (تهران)</p>";
     h += "</div>";
@@ -11013,6 +11206,11 @@
     if (fplTab === "ai") h += fplAiTab();
     else if (ov && fplTab === "week") h += fplWeek(ov);
     else {
+    if (md === "none") h += fConnectHTML();
+    else if (md === "friend") {
+      if (fErr) h += '<p class="x-fid__off" role="status">سرور فانتزی در دسترس نیست</p>';
+      else if (!FDATA) h += '<p class="x-ai__soon">در حال بارگذاری…</p>';
+    }
     if (squad.length) {
       var idx = squad.map(function (p, i) { return { p: p, i: i }; });
       var st = idx.filter(function (o) { return o.p.starter; }), bn = idx.filter(function (o) { return !o.p.starter; });
@@ -11025,8 +11223,9 @@
       }).join("") + (odd.length ? '<div class="fp-row">' + odd.map(chip).join("") + "</div>" : "") + "</div>";
       if (bn.length) h += '<div class="fp-bench" role="group" aria-label="نیمکت"><p class="fp-bench__h">نیمکت</p><div class="fp-row">' + bn.map(chip).join("") + "</div></div>";
     }
+    if (md === "friend" && FDATA) { var fsp = fplSpark(FDATA); if (fsp) h += '<div class="x-fpl__sec">' + fsp + "</div>"; }
 
-    var cp = j.captain_pick;
+    var cp = T.captain_pick;
     if (cp && cp.name) {
       var cur = squad.filter(function (p) { return p.captain; })[0];
       h += '<div class="x-fpl__sec"><h4>پیشنهاد کاپیتان</h4><p class="x-fpl__line">' + esc(cp.name) + (cp.team ? " <small>(" + esc(cp.team) + ")</small>" : "") + "</p>" +
@@ -11034,7 +11233,7 @@
         (cur && cur.name !== cp.name ? '<p class="x-fpl__note">کاپیتان فعلی: ' + esc(cur.name) + "</p>" : "") + "</div>";
     }
 
-    var sell = Array.isArray(j.sell) ? j.sell : [];
+    var sell = Array.isArray(T.sell) ? T.sell : [];
     if (sell.length) {
       h += '<div class="x-fpl__sec"><h4>پیشنهاد تعویض</h4>' + sell.map(function (s) {
         var reps = (s.replacements || []).slice(0, 3);
@@ -11046,7 +11245,7 @@
       }).join("") + "</div>";
     }
 
-    var pn = (Array.isArray(j.player_news) ? j.player_news : []).filter(function (n) { return n && n.title; }).slice(0, 5);
+    var pn = (Array.isArray(T.player_news) ? T.player_news : []).filter(function (n) { return n && n.title; }).slice(0, 5);
     if (pn.length) {
       h += '<div class="x-fpl__sec"><h4>خبرهای بازیکنان تو</h4><ul class="x-fpl__news">' + pn.map(function (n) {
         var who = Array.isArray(n.players) ? n.players.join("، ") : n.players || "";
@@ -11056,7 +11255,7 @@
     }
     }
 
-    if (j.link) h += '<div class="x-fpl__foot"><a href="' + esc(j.link) + '" target="_blank" rel="noopener">باز کردن در سایت فانتزی</a></div>';
+    if (T.link) h += '<div class="x-fpl__foot"><a href="' + esc(T.link) + '" target="_blank" rel="noopener">باز کردن در سایت فانتزی</a></div>';
     el.innerHTML = h;
     fplDecor(el);
   }
@@ -11071,6 +11270,21 @@
       if (o) lgOpen[en_] = 1; else delete lgOpen[en_];
       lr.setAttribute("aria-expanded", String(o));
       if (lb) { lb.classList.toggle("is-open", o); if (o) lb.removeAttribute("inert"); else lb.setAttribute("inert", ""); }
+      return;
+    }
+    var lf = e.target.closest("[data-lgf]");
+    if (lf) {
+      var lid = lf.dataset.lgf, lo = !lgfOpen[lid], lbx = $("x-lgf-" + lid);
+      var paint = function () { var c = $("x-lgf-" + lid); c = c && c.querySelector(".x-lgf__c"); if (c) c.innerHTML = lgfBody(lid); };
+      if (lo) lgfOpen[lid] = 1; else delete lgfOpen[lid];
+      lf.setAttribute("aria-expanded", String(lo));
+      if (lo && (!LGF[lid] || LGF[lid].err)) {
+        LGF[lid] = { busy: true };
+        fj("/leagues-classic/" + lid + "/standings/").then(function (r) { var s = (r && r.standings) || {}; LGF[lid] = { rows: arr(s.results), more: !!s.has_next }; },
+          function () { LGF[lid] = { err: true }; }).then(paint);
+      }
+      if (lo) paint();
+      if (lbx) { lbx.classList.toggle("is-open", lo); if (lo) lbx.removeAttribute("inert"); else lbx.setAttribute("inert", ""); }
       return;
     }
     var pf = e.target.closest("[data-pf]");
@@ -11101,7 +11315,183 @@
     var b = e.target.closest(".fp-pl"); if (!b) return;
     openFp(b.dataset.p, b);
   });
-  function fplUse(j) { if (!fplOk(j)) return; FPL = j; renderFpl(); }
+  /* ---------- per-device FPL team id: localStorage "fpl_entry"; the owner's id renders fpl.json as before,
+     any other id is built from the FPL proxy (PUSH_API/fpl/...) into the same squad shape and cached in "fpl_entry_cache" ---------- */
+  var FPL_OWNER = "10441329", FID_KEY = "fpl_entry", FIDC_KEY = "fpl_entry_cache";
+  var FID = "", FDATA = null, fBusy = false, fErr = false, fFormErr = "", fFormBusy = false, fAt = 0;
+  try { FID = (localStorage.getItem(FID_KEY) || "").replace(/\D/g, ""); } catch (e) {}
+  try { var fc0 = JSON.parse(localStorage.getItem(FIDC_KEY) || "null"); if (fc0 && String(fc0.id) === FID && Array.isArray(fc0.squad)) FDATA = fc0; } catch (e) {}
+  function fplOwnerId() { return String((FPL && FPL.entry_id) || FPL_OWNER); }
+  function fplMode() { return !FID ? "none" : FID === fplOwnerId() ? "owner" : "friend"; }
+  function fplTeam() { var m = fplMode(); return m === "owner" ? FPL : m === "friend" ? FDATA : null; }
+  window.fplFriendData = function () { return fplMode() === "friend" ? FDATA : null; };
+  function fDigits(s) { return String(s || "").replace(/[۰-۹]/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹".indexOf(d); }).replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }).replace(/\D/g, ""); }
+  function fj(path) {
+    return fetch(PUSH_API + "/fpl" + path, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) { var er = new Error(r.status); er.status = r.status; throw er; }
+      return r.json();
+    });
+  }
+  function fNeedAi() {
+    if (FPLAI || !window.fetch) return Promise.resolve();
+    return fetch("data/fpl_ai.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { if (!FPLAI && aiOk(j)) FPLAI = j; }).catch(function () {});
+  }
+  /* rich player facts already on the page (owner squad, week overview), then fpl_ai.json players[] */
+  function fLookup() {
+    var rich = {}, ai = {}, fx = {}, o = FPL || {}, ov = o.overview || {};
+    var add = function (p) { if (!p || p.id == null) return; if (!rich[p.id]) rich[p.id] = p; if (p.team && arr(p.fixtures).length && !fx[p.team]) fx[p.team] = p.fixtures; };
+    arr(o.squad).forEach(add);
+    ["injuries", "risers", "fallers", "transfers_in", "transfers_out"].forEach(function (k) { arr(ov[k]).forEach(add); });
+    if (ov.top_by_pos) ["GK", "DEF", "MID", "FWD"].forEach(function (k) { arr(ov.top_by_pos[k]).forEach(add); });
+    if (FPLAI) arr(FPLAI.players).forEach(function (p) { if (p && p.id != null) ai[p.id] = p; });
+    return { rich: rich, ai: ai, fx: fx };
+  }
+  function fShirt(team, pos) {
+    var u = (team && shMap().t[team]) || "";
+    if (u && pos === "GK" && !/_1-\d+\.\w+$/.test(u)) u = u.replace(/-(\d+\.\w+)$/, "_1-$1");
+    return u;
+  }
+  function fShape(id, e, hs, g, pk, lv) {
+    var L = fLookup(), pts = {}, POS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
+    arr(lv && lv.elements).forEach(function (x) { if (x && x.id != null) pts[x.id] = x.stats ? +x.stats.total_points || 0 : 0; });
+    var squad = arr(pk && pk.picks).slice().sort(function (a, b) { return (+a.position || 0) - (+b.position || 0); }).map(function (k) {
+      var el = k.element, r = L.rich[el] || {}, a = L.ai[el] || {}, q = {}, key;
+      for (key in r) if (key !== "captain" && key !== "vice" && key !== "starter" && key !== "slot" && key !== "mine" && key !== "gw_points") q[key] = r[key];
+      q.id = el;
+      q.name = r.name || a.name || "#" + el;
+      q.team = r.team || a.team || "";
+      q.pos = r.pos || a.pos || (k.element_type ? ["", "GK", "DEF", "MID", "FWD"][+k.element_type] : "");
+      q.pos_fa = r.pos_fa || POS[q.pos] || "";
+      if (has(a.price)) q.price = +a.price; else if (has(r.price)) q.price = +r.price;
+      if (!has(q.selected_by) && has(a.own)) q.selected_by = +a.own;
+      q.shirt = r.shirt || a.shirt || fShirt(q.team, q.pos);
+      if (!arr(q.fixtures).length && L.fx[q.team]) q.fixtures = L.fx[q.team];
+      q.points = pts[el] != null ? pts[el] : null;
+      q.gw_points = q.points;
+      q.multiplier = +k.multiplier || 0;
+      q.captain = !!k.is_captain; q.vice = !!k.is_vice_captain;
+      q.slot = +k.position || 0; q.starter = q.slot > 0 && q.slot <= 11; q.bench = !q.starter;
+      return q;
+    });
+    var eh = (pk && pk.entry_history) || {};
+    return {
+      id: String(id), entry_id: +id, team_name: e.name || "Team " + id,
+      manager: [e.player_first_name, e.player_last_name].filter(Boolean).join(" "),
+      gw: g, gw_points: has(eh.points) ? +eh.points : has(e.summary_event_points) ? +e.summary_event_points : null,
+      transfers_cost: has(eh.event_transfers_cost) ? +eh.event_transfers_cost : 0,
+      total_points: has(e.summary_overall_points) ? +e.summary_overall_points : has(eh.total_points) ? +eh.total_points : null,
+      overall_rank: has(e.summary_overall_rank) ? +e.summary_overall_rank : has(eh.overall_rank) ? +eh.overall_rank : null,
+      bank: has(e.last_deadline_bank) ? +e.last_deadline_bank / 10 : has(eh.bank) ? +eh.bank / 10 : null, team_value: has(eh.value) ? +eh.value / 10 : null,
+      ft: fFT(hs),
+      leagues: arr(e.leagues && e.leagues.classic).filter(function (l) { return l && l.league_type === "x" && l.id != null; }).map(function (l) { return { id: +l.id, name: l.name || "League " + l.id, rank: has(l.entry_rank) ? +l.entry_rank : null }; }),
+      active_chip: (pk && pk.active_chip) || null,
+      history: arr(hs && hs.current).map(function (c) { return { gw: +c.event, overall_rank: +c.overall_rank, points: +c.points, total_points: +c.total_points }; }),
+      squad: squad, link: "https://fantasy.premierleague.com/entry/" + id + "/event/" + g, fetched_at: new Date().toISOString()
+    };
+  }
+  /* free transfers for the next GW: 1 after the first GW, then (left − made) + 1 each GW, cap 5; a wildcard/free-hit GW keeps the previous; unsure → 1 */
+  function fFT(hs) {
+    var cur = arr(hs && hs.current).filter(function (c) { return c && has(c.event); }).sort(function (a, b) { return a.event - b.event; }), wf = {}, ft = 1;
+    if (!cur.length) return 1;
+    arr(hs.chips).forEach(function (c) { if (c && (c.name === "wildcard" || c.name === "freehit")) wf[+c.event] = 1; });
+    for (var i = 1; i < cur.length; i++) {
+      if (wf[+cur[i].event]) continue;
+      if (!has(cur[i].event_transfers)) return 1;
+      ft = Math.min(5, Math.max(0, ft - +cur[i].event_transfers) + 1);
+    }
+    return ft;
+  }
+  function fBuild(id) {
+    return fNeedAi().then(function () {
+      return Promise.all([fj("/entry/" + id + "/"), fj("/entry/" + id + "/history/").catch(function () { return null; })]);
+    }).then(function (r) {
+      var e = r[0], hs = r[1];
+      var gw = FPLAI && has(FPLAI.current_gw) ? +FPLAI.current_gw : FPL && has(FPL.gw) ? +FPL.gw : +e.current_event;
+      var picks = function (g) {
+        return fj("/entry/" + id + "/event/" + g + "/picks/").then(function (p) { return { g: g, p: p }; }, function (er) {
+          if (er.status === 404 && g > 1) return fj("/entry/" + id + "/event/" + (g - 1) + "/picks/").then(function (p) { return { g: g - 1, p: p }; });
+          throw er;
+        });
+      };
+      return picks(gw).then(function (k) {
+        return fj("/event/" + k.g + "/live/").catch(function () { return null; }).then(function (lv) { return fShape(id, e, hs, k.g, k.p, lv); });
+      });
+    });
+  }
+  function fRefresh() {
+    if (fplMode() !== "friend" || fBusy || !window.fetch) return;
+    var id = FID; fBusy = true; fAt = Date.now();
+    if (!FDATA) renderFpl();
+    fBuild(id).then(function (d) {
+      fBusy = false; if (id !== FID) return;
+      FDATA = d; fErr = false;
+      try { localStorage.setItem(FIDC_KEY, JSON.stringify(d)); } catch (e) {}
+      renderFpl(); fRow();
+    }).catch(function () {
+      fBusy = false; if (id !== FID) return;
+      fErr = true; renderFpl();
+    });
+  }
+  function fSet(id) {
+    FID = id; FDATA = null; fErr = false; fFormErr = "";
+    try { if (id) localStorage.setItem(FID_KEY, id); else { localStorage.removeItem(FID_KEY); } localStorage.removeItem(FIDC_KEY); } catch (e) {}
+    fplSel = null; lgOpen = {}; lgfOpen = {}; LGF = {};
+    renderFpl(); fRow(); fRefresh();
+  }
+  function fRow() {
+    var n = $("x-fid-name"); if (!n) return;
+    var m = fplMode();
+    n.textContent = m === "none" ? "وصل نشده" : m === "owner" ? ((FPL && FPL.team_name) || FID) : ((FDATA && FDATA.team_name) || FID);
+    n.setAttribute("dir", m === "none" ? "rtl" : "ltr");
+  }
+  function fFormHTML(btn, ctx) {
+    return '<form class="x-fid__f" data-fid="' + ctx + '" novalidate><label class="x-sr" for="x-fid-in-' + ctx + '" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">آیدی تیم</label>' +
+      '<input id="x-fid-in-' + ctx + '" name="fid" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" maxlength="12" placeholder="آیدی تیم" value="' + (ctx === "sheet" && FID ? esc(FID) : "") + '" />' +
+      '<button type="submit"' + (fFormBusy ? " disabled" : "") + ">" + (fFormBusy ? "…" : btn) + "</button></form>" +
+      (fFormErr ? '<p class="x-fid__e" role="alert">' + esc(fFormErr) + "</p>" : "") +
+      '<p class="x-fid__h">از <bdi dir="ltr">fantasy.premierleague.com</bdi> وارد Points شو؛ عدد بعد از <bdi dir="ltr">/entry/</bdi> آیدی توئه</p>';
+  }
+  function fConnectHTML() {
+    return '<div class="x-fid"><p class="x-fid__t">تیم فانتزی‌ت رو وصل کن</p>' + fFormHTML("نمایش", "card") + "</div>";
+  }
+  function fSheetHTML() {
+    var m = fplMode(), nm = m === "owner" ? (FPL && FPL.team_name) : m === "friend" ? (FDATA && FDATA.team_name) : "";
+    return '<div class="x-fid">' + (m !== "none" ? '<p class="x-fid__now">تیم فعلی: <b dir="ltr">' + esc(nm || FID) + '</b> <bdi dir="ltr">(' + esc(FID) + ")</bdi></p>" : "") +
+      '<p class="x-fid__t">' + (m === "none" ? "تیم فانتزی‌ت رو وصل کن" : "تغییر تیم") + "</p>" + fFormHTML(m === "none" ? "نمایش" : "تغییر تیم", "sheet") +
+      (m !== "none" ? '<div class="x-fid__del"><button type="button" class="x-prefs__reset" data-fid-del>حذف</button></div>' : "") + "</div>";
+  }
+  function fPaintForms() {
+    if (iOpen && iKind === "fpl") iBody.innerHTML = fSheetHTML();
+    var c = $("x-fpl") && $("x-fpl").querySelector('[data-fid="card"]');
+    if (c) { var v = c.querySelector("input").value; renderFpl(); var c2 = $("x-fpl").querySelector('[data-fid="card"] input'); if (c2) { c2.value = v; } }
+  }
+  doc.addEventListener("submit", function (e) {
+    var f = e.target.closest && e.target.closest("form[data-fid]"); if (!f) return;
+    e.preventDefault();
+    if (fFormBusy) return;
+    var ctx = f.getAttribute("data-fid"), id = fDigits(f.querySelector("input").value);
+    if (!id) { fFormErr = "یک عدد وارد کن"; fPaintForms(); return; }
+    fFormBusy = true; fFormErr = ""; fPaintForms();
+    var ok = function () {
+      fFormBusy = false;
+      if (ctx === "sheet" && iOpen) closeInfo();
+      if (id !== FID) fSet(id); else { renderFpl(); fRow(); }
+      var t = ctx === "card" && $("x-fpl").querySelector('[data-tab="team"]'); if (t) t.focus({ preventScroll: true });
+    };
+    if (id === fplOwnerId()) { ok(); return; }
+    fj("/entry/" + id + "/").then(function (j) { if (!j || typeof j !== "object" || j.detail) { var er = new Error("x"); er.status = 404; throw er; } ok(); })
+      .catch(function (er) {
+        fFormBusy = false;
+        fFormErr = er && er.status === 404 ? "تیمی با این آیدی پیدا نشد" : "سرور فانتزی در دسترس نیست";
+        fPaintForms();
+        var inp = ctx === "sheet" ? iBody.querySelector("form[data-fid] input") : $("x-fpl").querySelector('[data-fid="card"] input');
+        if (inp) { inp.value = id; inp.focus(); }
+      });
+  });
+  $("x-fid-row").addEventListener("click", function () { fFormErr = ""; openInfo("fpl", this); });
+  fRow();
+  function fplUse(j) { if (!fplOk(j)) return; FPL = j; renderFpl(); fRow(); }
   /* FPL AI (data/fpl_ai.json): fetched alongside fpl.json on the same 5-minute cycle; the tab shows a calm placeholder until it arrives */
   function aiOk(j) { return j && typeof j === "object" && !!(j.optimizer || j.my_team || j.chips || j.league || j.players); }
   function loadFplAi() {
@@ -11113,6 +11503,7 @@
   }
   function loadFpl(force) {
     loadFplAi();
+    fRefresh();
     if (!LIVE_OK) { if (!FPL) fplUse(fplInline()); return Promise.resolve(); }
     if (fplBusy && !force) return Promise.resolve(); fplBusy = true; fplAt = Date.now();
     var t = setTimeout(function () { if (!FPL) fplUse(fplInline()); }, 6000);
@@ -11133,8 +11524,8 @@
     if (iOpen) return;
     if (mOpen) closeModal();
     iLast = from || doc.activeElement; iKind = kind;
-    $("x-info-title").textContent = kind === "prices" ? "قیمت طلا و ارز" : "مهلت‌های مالیاتی";
-    iBody.innerHTML = kind === "prices" ? pricesHTML() : taxSheetHTML();
+    $("x-info-title").textContent = kind === "prices" ? "قیمت طلا و ارز" : kind === "fpl" ? "تیم فانتزی" : "مهلت‌های مالیاتی";
+    iBody.innerHTML = kind === "prices" ? pricesHTML() : kind === "fpl" ? fSheetHTML() : taxSheetHTML();
     iScrollY = window.scrollY;
     if (!aOpen) lockScroll();
     [iPanel, iBg].forEach(function (el) { el.getAnimations && el.getAnimations().forEach(function (a) { a.cancel(); }); });
@@ -11172,7 +11563,10 @@
       : iPanel.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(24px) scale(.92)" }], { duration: d, easing: EASE, fill: "forwards" });
     anim.onfinish = function () { if (iOpen) return; [iPanel, iBg].forEach(function (el) { el.getAnimations && el.getAnimations().forEach(function (a) { a.cancel(); }); }); done(); };
   }
-  info.addEventListener("click", function (e) { if (e.target.closest("[data-iclose]")) closeInfo(); });
+  info.addEventListener("click", function (e) {
+    if (e.target.closest("[data-iclose]")) { closeInfo(); return; }
+    if (e.target.closest("[data-fid-del]")) { closeInfo(); fSet(""); }
+  });
   xIosDrag(iPanel, iBg, function () { closeInfo(); }, function () { return iOpen && xIosMQ.matches; });
 
   /* prices, fpl and deadlines load in boot() below, right after the cached copies are shown; none waits for the news */
