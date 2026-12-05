@@ -16,7 +16,7 @@ concurrency:
 jobs:
   scores:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,24 @@ jobs:
       - name: Install FPL AI dependencies
         continue-on-error: true
         run: pip install --quiet --disable-pip-version-check "lightgbm>=4.3,<5" "pulp==2.9.0"
+      - name: Check whether the FPL model needs retraining
+        id: fplcheck
+        continue-on-error: true
+        run: python scripts/retrain_fpl_model.py --check
+      - name: Restore FPL training data cache
+        if: steps.fplcheck.outputs.retrain == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .fpl_cache
+          key: fpl-train-gw${{ steps.fplcheck.outputs.last_gw }}
+          restore-keys: fpl-train-
+      - name: Retrain FPL points model (new finished gameweek)
+        if: steps.fplcheck.outputs.retrain == 'true'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          pip install --quiet --disable-pip-version-check "pandas>=2.1"
+          python scripts/retrain_fpl_model.py
       - name: FPL AI predictions, optimizer and mini-league
         continue-on-error: true
         run: python scripts/fpl_ai.py
@@ -43,7 +61,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/scores.json data/prices.json data/fpl.json data/fpl_ai.json data/standings.json
+          git add data/scores.json data/prices.json data/fpl.json data/fpl_ai.json data/standings.json models/fpl_points.txt models/fpl_points_meta.json
           if git diff --cached --quiet; then
             echo 'No changes in results.'
           else

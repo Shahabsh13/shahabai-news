@@ -273,6 +273,11 @@ def main():
                         "holdout": v.get("holdout"), "holdout_mae": v.get("all_players", {}).get("mae_model"),
                         "holdout_mae_fpl_xP": v.get("all_players", {}).get("mae_fpl_xP"),
                         "holdout_mae_form": v.get("all_players", {}).get("mae_form"), "rows_predicted": nrows}
+        rt = meta.get("retrain")
+        if rt:
+            out["model"].update({k: rt.get(k) for k in ("trained_at", "last_trained_gw", "seasons", "rows",
+                                                         "recent_gws", "recent_mae", "prev_mae", "swapped")})
+            out["model"]["model_trained_at"] = meta.get("trained_at")
     except Exception:
         out["model"] = {"type": "LightGBM", "rows_predicted": nrows}
     out["players"] = [{"id": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"], "price": p["price"],

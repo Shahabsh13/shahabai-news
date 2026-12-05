@@ -47,6 +47,12 @@ def season_rows(cache: Path, season: str):
     teams = pd.read_csv(fetch(cache, season, "teams.csv"))
     fx = pd.read_csv(fetch(cache, season, "fixtures.csv"))
     gw = pd.read_csv(fetch(cache, season, "gws/merged_gw.csv"), low_memory=False)
+    return rows_from_frames(season, teams, fx, gw)
+
+
+def rows_from_frames(season: str, teams, fx, gw):
+    """Feature rows from merged_gw-shaped frames (vaastav CSVs, or the live-API rebuild in
+    scripts/fpl_current_season.py). Only information from GWs < t enters a row for GW t."""
     gw = gw[gw["position"].isin(["GK", "DEF", "MID", "FWD"])].copy()
     name2id = dict(zip(teams["name"], teams["id"]))
     gw["team_id"] = gw["team"].map(name2id)
@@ -110,6 +116,7 @@ def evaluate(pred, y, meta):
         e[0] += p; e[1] += t; e[2] = max(e[2], m[3]); e[3] += m[4]; e[4] = m[5]
     arr = np.array(list(d.values()))
     res = {}
+    np.seterr(invalid="ignore", divide="ignore")  # corr of an all-zero xP column (live-API rows)
     for name, mask in (("all_players", np.ones(len(arr), bool)), ("regulars_min6>=45", arr[:, 4] >= 45)):
         a = arr[mask]
         res[name] = {"n": int(mask.sum()),

@@ -45,9 +45,10 @@
   "2022-23",
   "2023-24",
   "2024-25",
-  "2025-26"
+  "2025-26",
+  "2026-27"
  ],
- "rows": 110731,
+ "rows": 118709,
  "rounds": 700,
  "params": {
   "objective": "regression",
@@ -89,55 +90,85 @@
    "corr_fpl_xP": 0.179
   }
  },
- "trained_at": "2026-12-04T19:44:32Z",
+ "trained_at": "2026-12-05T22:19:43+03:30",
  "top_features": [
   [
    "minutes_r3",
-   1397486
+   1741750
   ],
   [
    "ict_r3",
-   563772
+   689419
   ],
   [
    "pts_season",
-   239043
-  ],
-  [
-   "total_points_r3",
-   223607
+   298328
   ],
   [
    "sel_rank",
-   146759
+   182180
+  ],
+  [
+   "total_points_r3",
+   172170
   ],
   [
    "price",
-   113110
-  ],
-  [
-   "fdr",
-   83280
-  ],
-  [
-   "opp_xga6",
-   69610
+   126500
   ],
   [
    "min_season",
-   67792
+   99637
+  ],
+  [
+   "opp_xga6",
+   98957
+  ],
+  [
+   "fdr",
+   95291
   ],
   [
    "opp_xg6",
-   63986
+   78161
   ],
   [
    "team_xg6",
-   61014
+   77581
   ],
   [
    "ict_r6",
-   60686
+   65385
   ]
- ]
+ ],
+ "current_season": "2026-27",
+ "current_season_through_gw": 13,
+ "current_season_rows": 7978,
+ "current_season_weight": 2.5,
+ "last_trained_gw": 13,
+ "retrain": {
+  "trained_at": "2026-12-05T22:19:43+03:30",
+  "last_trained_gw": 13,
+  "seasons": [
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26",
+   "2026-27"
+  ],
+  "rows": 118709,
+  "current_season_rows": 7978,
+  "recent_gws": [
+   11,
+   12,
+   13
+  ],
+  "recent_n": 2026,
+  "recent_mae": 1.1442,
+  "prev_mae": 1.1408,
+  "tolerance": 0.01,
+  "swapped": true,
+  "source_current_season": "FPL API element-summary",
+  "runtime_s": 37
+ }
 }
