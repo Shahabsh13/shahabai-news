@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T19:08:04.509726Z",
+ "generated_at": "2026-12-06T19:38:04.839205Z",
  "window": {
   "from": "2026-12-01T00:00:00Z",
-  "to": "2026-12-08T19:08:04.509726Z"
+  "to": "2026-12-08T19:38:04.839205Z"
  },
  "leagues": [
   {
@@ -15115,9 +15115,9 @@
      "id": "esp.1-401882782",
      "league": "esp.1",
      "date": "2026-12-06T17:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Getafe",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
@@ -15182,18 +15182,82 @@
        "team": "away",
        "player": "Arnaut Danjuma",
        "assist": "Javi Guerra"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Luis Rioja",
+       "player_out": "Pepelu"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Davinchi",
+       "player_out": "Johan Mojica"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Iván Azón",
+       "player_out": "Martín Satriano"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Francho Serrano",
+       "player_out": "Ramón Terrats"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dimitri Foulquier",
+       "player_out": "Pablo Maffeo"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hugo Duro",
+       "player_out": "Arnaut Danjuma"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "red",
+       "team": "home",
+       "player": "Sebastián Boselli"
       }
      ],
      "images": [
       {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/802cdfd4-f00f-43a0-bec9-f7f81864de35/802cdfd4-f00f-43a0-bec9-f7f81864de35.jpg",
+       "caption": "Getafe vs. Valencia - Game Highlights"
+      },
+      {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/1e83375f-b066-4a06-9a3a-5df018dbfa75/1e83375f-b066-4a06-9a3a-5df018dbfa75.jpg",
        "caption": "Pepelu scores from the spot"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/a235a395-88ff-4d79-8124-841b4a3ca190/a235a395-88ff-4d79-8124-841b4a3ca190.jpg",
+       "caption": "Arnaut Danjuma scores goal for Valencia"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/cfeeb1fa-98d6-467b-ae90-82bd94d12a08/cfeeb1fa-98d6-467b-ae90-82bd94d12a08.jpg",
+       "caption": "Arnaut Danjuma scores in the 78'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/25711f8f-9031-4b84-a24f-040160cc8ff4/25711f8f-9031-4b84-a24f-040160cc8ff4.jpg",
+       "caption": "Sebastián Boselli gets sent off vs. Valencia"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882782",
      "lang": "en",
-     "attendance": null,
+     "attendance": 6830,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -15216,7 +15280,8 @@
          "name": "Johan Mojica",
          "num": "22",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Zaid Romero",
@@ -15240,7 +15305,8 @@
          "name": "Ramón Terrats",
          "num": "11",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Mario Martín",
@@ -15252,7 +15318,8 @@
          "name": "Martín Satriano",
          "num": "10",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Enes Ünal",
@@ -15290,7 +15357,8 @@
          "name": "Francho Serrano",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Borja Mayoral",
@@ -15308,13 +15376,15 @@
          "name": "Davinchi",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ivan Azón",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -15362,19 +15432,22 @@
          "name": "Pablo Maffeo",
          "num": "24",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Pepelu",
          "num": "18",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Arnaut Danjuma",
          "num": "7",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Umar Sadiq",
@@ -15407,7 +15480,8 @@
          "name": "Hugo Duro",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "David Otorbi",
@@ -15425,13 +15499,15 @@
          "name": "Luis Rioja",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dimitri Foulquier",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aimar Blázquez",
@@ -36147,8 +36223,8 @@
      "league": "por.1",
      "date": "2026-12-06T18:00Z",
      "status": "live",
-     "status_text": "48'",
-     "minute": "48'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "Estoril",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
@@ -36186,6 +36262,47 @@
        "team": "home",
        "player_in": "Sam Amissah",
        "player_out": "Milan Robin"
+      },
+      {
+       "minute": "59'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Arnel Jakupović",
+       "player_out": "Telmo Arcanjo"
+      },
+      {
+       "minute": "59'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alan",
+       "player_out": "Lohann Doucet"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fernando Medrano",
+       "player_out": "Axel Camblan"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Maga",
+       "player_out": "Tony Strata"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Matija Mitrović",
+       "player_out": "Gonçalo Nogueira"
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Toni Borevkovic"
       }
      ],
      "images": [],
@@ -36215,7 +36332,8 @@
          "name": "Axel Camblan",
          "num": "9",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Antef Tsoungui",
@@ -36278,7 +36396,8 @@
          "name": "Fernando Medrano",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nail Omerovic",
@@ -36356,7 +36475,8 @@
          "name": "Tony Strata",
          "num": "23",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Tomás Ferreira Rodrigues",
@@ -36368,7 +36488,8 @@
          "name": "Gonçalo Nogueira",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Toni Borevkovic",
@@ -36386,13 +36507,15 @@
          "name": "Telmo Arcanjo",
          "num": "18",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Lohann Doucet",
          "num": "44",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Alioune Ndoye",
@@ -36418,7 +36541,8 @@
          "name": "Arnel Jakupovic",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Santi Verdi",
@@ -36460,7 +36584,8 @@
          "name": "Alan",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Óscar Rivas",
@@ -36478,13 +36603,15 @@
          "name": "Matija Mitrovic",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Miguel Maga",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -50947,8 +51074,8 @@
      "league": "eng.fa",
      "date": "2026-12-06T17:30Z",
      "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status_text": "102'",
+     "minute": "102'",
      "home": {
       "name": "Plymouth Parkway",
       "logo": "",
@@ -51008,6 +51135,33 @@
        "team": "home",
        "player_in": "Joel Sullivan",
        "player_out": "Will Sullivan"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Henry Donovan",
+       "player_out": "Reece Thomson"
+      },
+      {
+       "minute": "87'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ed Palmer"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Idris Kanu",
+       "player_out": "Brandon Comley"
+      },
+      {
+       "minute": "99'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Bright Siaw",
+       "player_out": "Damola Ajayi"
       }
      ],
      "images": [],
@@ -51081,7 +51235,8 @@
          "name": "Reece Thomson",
          "num": "12",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Rio Garside",
@@ -51116,7 +51271,8 @@
          "name": "Henry Donovan",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Edward Harrison",
@@ -51158,7 +51314,8 @@
          "name": "Brandon Comley",
          "num": "14",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Danny Collinge",
@@ -51217,13 +51374,15 @@
          "num": "17",
          "pos": "SUB",
          "place": 0,
-         "in": true
+         "in": true,
+         "out": true
         },
         {
          "name": "Idris Kanu",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jake Reeves",
@@ -51236,7 +51395,8 @@
          "name": "Bright Siaw",
          "num": "33",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Taye Ashby-Hammond",
