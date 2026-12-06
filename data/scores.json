@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T21:38:04.953931Z",
+ "generated_at": "2026-12-06T22:08:09.683786Z",
  "window": {
   "from": "2026-12-01T00:00:00Z",
-  "to": "2026-12-08T21:38:04.953931Z"
+  "to": "2026-12-08T22:08:09.683786Z"
  },
  "leagues": [
   {
@@ -15547,18 +15547,18 @@
      "id": "esp.1-401882784",
      "league": "esp.1",
      "date": "2026-12-06T20:00Z",
-     "status": "live",
-     "status_text": "76'",
-     "minute": "76'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Atlético Madrid",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "score": 4
+      "score": 5
      },
      "away": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "score": 4
+      "score": 6
      },
      "round": null,
      "venue": "Riyadh Air Metropolitano",
@@ -15667,6 +15667,53 @@
        "team": "home",
        "player_in": "Alejandro Grimaldo",
        "player_out": "Dani Martinez"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ángel Ortiz",
+       "player_out": "Héctor Bellerín"
+      },
+      {
+       "minute": "78'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Marc Bartra"
+      },
+      {
+       "minute": "81'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Alejandro Grimaldo",
+       "assist": null
+      },
+      {
+       "minute": "86'",
+       "type": "goal",
+       "team": "away",
+       "player": "Troy Parrott",
+       "assist": "Dani Ceballos"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Arnau Ortiz",
+       "player_out": "Giuliano Simeone because of an injury"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Dani Ceballos"
+      },
+      {
+       "minute": "90'+9'",
+       "type": "goal",
+       "team": "away",
+       "player": "Abde Ezzalzouli",
+       "assist": "Antony"
       }
      ],
      "images": [
@@ -15706,7 +15753,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882784",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -15755,7 +15802,8 @@
          "name": "Giuliano Simeone",
          "num": "20",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Johnny Cardoso",
@@ -15839,7 +15887,8 @@
          "name": "Arnau Ortiz",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Julián Álvarez",
@@ -15876,7 +15925,8 @@
          "name": "Héctor Bellerín",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Fran García",
@@ -15980,7 +16030,8 @@
          "name": "Ángel Ortiz",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Facundo Bernal",
@@ -19487,9 +19538,9 @@
      "id": "ita.1-401874995",
      "league": "ita.1",
      "date": "2026-12-06T19:45Z",
-     "status": "live",
-     "status_text": "90'+6'",
-     "minute": "90'+6'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "AC Milan",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -19591,14 +19642,25 @@
        "team": "away",
        "player_in": "Pontus Almqvist",
        "player_out": "Diego Carlos"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "red",
+       "team": "away",
+       "player": "Giovanni Fabbian"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
+       "caption": "Milan celeb vs Parma_261206"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874995",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 0,
+     "headline": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -26941,9 +27003,9 @@
      "id": "fra.1-401876383",
      "league": "fra.1",
      "date": "2026-12-06T19:45Z",
-     "status": "live",
-     "status_text": "90'+6'",
-     "minute": "90'+6'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Marseille",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
@@ -27024,13 +27086,31 @@
        "team": "home",
        "player": "Pierre-Emile Højbjerg",
        "assist": null
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Youssouf Ndayishimiye"
+      },
+      {
+       "minute": "90'+8'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Pierre-Emile Højbjerg"
+      },
+      {
+       "minute": "90'+8'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alidu Seidu"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401876383",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -37853,12 +37933,12 @@
      "league": "por.1",
      "date": "2026-12-06T20:30Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "FC Famalicao",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Académico de Viseu",
@@ -37900,6 +37980,55 @@
        "team": "away",
        "player_in": "Tomás Domingos",
        "player_out": "Robinho"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tamás Szűcs",
+       "player_out": "Pedro Santos"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Sorriso",
+       "player_out": "Óscar Aranda"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Roméo Beney",
+       "player_out": "Gil Dias"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lorougnon Gohi",
+       "player_out": "Nils Mortimer"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alejandro Mestanza",
+       "player_out": "Cihan Kahraman"
+      },
+      {
+       "minute": "75'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Georgios Koutsias",
+       "assist": null
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Pedro Barcelos",
+       "player_out": "Gu Costa"
       }
      ],
      "images": [],
@@ -37954,7 +38083,8 @@
          "name": "Gil Dias",
          "num": "23",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Tom van de Looi",
@@ -37972,13 +38102,15 @@
          "name": "Pedro Santos",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Óscar Aranda",
          "num": "11",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -37992,7 +38124,8 @@
          "name": "Tamás Szücs",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matheus Mattara",
@@ -38017,7 +38150,8 @@
          "name": "Roméo Beney",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mathis Jangeal",
@@ -38035,7 +38169,8 @@
          "name": "Sorriso",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ivan Zlobin",
@@ -38101,7 +38236,8 @@
          "name": "Nils Mortimer",
          "num": "22",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Soufiane Messeguem",
@@ -38119,7 +38255,8 @@
          "name": "Cihan Kahraman",
          "num": "8",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "João Guilherme",
@@ -38170,7 +38307,8 @@
          "name": "Alejandro Mestanza",
          "num": "45",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pedro Barcelos",
@@ -38194,7 +38332,8 @@
          "name": "Lorougnon Gohi",
          "num": "47",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Álvaro Zamora",
