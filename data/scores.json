@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T20:38:10.983779Z",
+ "generated_at": "2026-12-06T21:08:05.332027Z",
  "window": {
   "from": "2026-12-01T00:00:00Z",
-  "to": "2026-12-08T20:38:10.983779Z"
+  "to": "2026-12-08T21:08:05.332027Z"
  },
  "leagues": [
   {
@@ -15548,8 +15548,8 @@
      "league": "esp.1",
      "date": "2026-12-06T20:00Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "HT",
+     "minute": "45'+4'",
      "home": {
       "name": "Atlético Madrid",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
@@ -15558,7 +15558,7 @@
      "away": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Riyadh Air Metropolitano",
@@ -15576,12 +15576,27 @@
        "team": "home",
        "player": "Giuliano Simeone",
        "assist": "Jonathan David"
+      },
+      {
+       "minute": "39'",
+       "type": "goal",
+       "team": "away",
+       "player": "Isco",
+       "assist": "Héctor Bellerín"
       }
      ],
      "images": [
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/78641ac2-e596-4238-aebf-15042e382eef/78641ac2-e596-4238-aebf-15042e382eef.jpg",
        "caption": "Marc Pubill scores goal for Atletico Madrid"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/28110164-3341-4b7d-8b33-5c7f1cfb7584/28110164-3341-4b7d-8b33-5c7f1cfb7584.jpg",
+       "caption": "Giuliano Simeone scores in the 31'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/433d2646-1a3c-4e43-a1ae-e4ecec267b33/433d2646-1a3c-4e43-a1ae-e4ecec267b33.jpg",
+       "caption": "Isco finds the back of the net for Real Betis"
       }
      ],
      "videos": [],
@@ -19355,8 +19370,8 @@
      "league": "ita.1",
      "date": "2026-12-06T19:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "66'",
+     "minute": "66'",
      "home": {
       "name": "AC Milan",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -19369,7 +19384,35 @@
      },
      "round": null,
      "venue": "San Siro",
-     "events": [],
+     "events": [
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Abdoulaye Ndiaye"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alphadjo Cisse",
+       "player_out": "Yunus Musah"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Omari Hutchinson",
+       "player_out": "Davide Bartesaghi"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Giovanni Fabbian",
+       "player_out": "Simone Lontani"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874995",
@@ -19397,7 +19440,8 @@
          "name": "Davide Bartesaghi",
          "num": "33",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Sankhoun Diawara",
@@ -19427,7 +19471,8 @@
          "name": "Yunus Musah",
          "num": "80",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Gonçalo Ramos",
@@ -19495,13 +19540,15 @@
          "name": "Alphadjo Cissè",
          "num": "70",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Omari Hutchinson",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Filippo Terracciano",
@@ -19572,7 +19619,8 @@
          "name": "Simone Lontani",
          "num": "76",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nesta Elphege",
@@ -19616,7 +19664,8 @@
          "name": "Giovanni Fabbian",
          "num": "80",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Franco Carboni",
@@ -26699,8 +26748,8 @@
      "league": "fra.1",
      "date": "2026-12-06T19:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "65'",
+     "minute": "65'",
      "home": {
       "name": "Marseille",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
@@ -37527,8 +37576,8 @@
      "league": "por.1",
      "date": "2026-12-06T20:30Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "39'",
+     "minute": "39'",
      "home": {
       "name": "FC Famalicao",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
