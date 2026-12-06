@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T22:08:09.683786Z",
+ "generated_at": "2026-12-06T22:38:04.932795Z",
  "window": {
   "from": "2026-12-01T00:00:00Z",
-  "to": "2026-12-08T22:08:09.683786Z"
+  "to": "2026-12-08T22:38:04.932795Z"
  },
  "leagues": [
   {
@@ -37932,18 +37932,18 @@
      "id": "por.1-401885380",
      "league": "por.1",
      "date": "2026-12-06T20:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "FC Famalicao",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Académico de Viseu",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estádio Municipal 22 de Junho",
@@ -38028,14 +38028,54 @@
        "type": "sub",
        "team": "away",
        "player_in": "Pedro Barcelos",
-       "player_out": "Gu Costa"
+       "player_out": "Gustavo Costa"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Paulinho",
+       "player_out": "Luís Silva"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Umar Abubakar",
+       "player_out": "Georgios Koutsias"
+      },
+      {
+       "minute": "79'",
+       "type": "goal",
+       "team": "away",
+       "player": "Paulinho",
+       "assist": "Lorougnon Gohi"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Lorougnon Gohi"
+      },
+      {
+       "minute": "87'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alejandro Mestanza"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "goal",
+       "team": "home",
+       "player": "Tamás Szücs",
+       "assist": "Umar Abubakar"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885380",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -38096,7 +38136,8 @@
          "name": "Georgios Koutsias",
          "num": "70",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Pedro Santos",
@@ -38163,7 +38204,8 @@
          "name": "Umar Abubakar",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sorriso",
@@ -38212,13 +38254,15 @@
          "name": "Gu Costa",
          "num": "57",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Luís Silva",
          "num": "7",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Hugo Gambor",
@@ -38282,7 +38326,8 @@
          "name": "Paulinho",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tomás Domingos",
@@ -38314,7 +38359,8 @@
          "name": "Pedro Barcelos",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marcos Lavín",
