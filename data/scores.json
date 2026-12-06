@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T13:08:03.783905Z",
+ "generated_at": "2026-12-06T13:38:04.591725Z",
  "window": {
   "from": "2026-12-01T00:00:00Z",
-  "to": "2026-12-08T13:08:03.783905Z"
+  "to": "2026-12-08T13:38:04.591725Z"
  },
  "leagues": [
   {
@@ -2388,11 +2388,11 @@
      "date": "2026-12-06T13:00:00Z",
      "status": "live",
      "status_text": "نیمه اول",
-     "minute": 0,
+     "minute": 20,
      "home": {
       "name": "فجر سپاسی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/10/27/300px-Fajr_Sr_U1QxqBs.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "استقلال خوزستان",
@@ -2401,9 +2401,34 @@
      },
      "round": "15",
      "venue": null,
-     "events": [],
-     "images": [],
-     "videos": [],
+     "events": [
+      {
+       "minute": "19'",
+       "type": "yellow",
+       "team": "away",
+       "player": "عرفان سازگاری"
+      },
+      {
+       "minute": "20'",
+       "type": "goal",
+       "team": "home",
+       "player": "حسین شهابی",
+       "assist": null
+      }
+     ],
+     "images": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADPyEAAkHdqVA.jpg",
+       "caption": "🏟 فجرسپاسی [۱]-۰ استقلال خوزستان ⚽️ حسین شهابی 🔴 دقیقه ۲۰"
+      }
+     ],
+     "videos": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADPyEAAkHdqVA.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADPyEAAkHdqVA.jpg",
+       "title": "🏟 فجرسپاسی [۱]-۰ استقلال خوزستان ⚽️ حسین شهابی 🔴 دقیقه ۲۰"
+      }
+     ],
      "link": "https://football360.ir/match/2c188667-fbb5-468e-98df-c01c69e4104a/لیگ-برتر-ایران-فجر-سپاسی-استقلال-خوزستان",
      "lang": "fa",
      "lineups": {
@@ -2479,7 +2504,7 @@
         {
          "name": "مهدی موسوی",
          "num": 13,
-         "pos": "LB"
+         "pos": "RAM"
         },
         {
          "name": "محمد اهل‌شاخه",
@@ -2509,12 +2534,12 @@
         {
          "name": "محمدمهدی احمدی",
          "num": 77,
-         "pos": "LAM"
+         "pos": "LB"
         },
         {
          "name": "عارف رستمی",
          "num": 7,
-         "pos": "RAM"
+         "pos": "LAM"
         },
         {
          "name": "امید محمدی فرحانی",
@@ -12914,8 +12939,8 @@
      "league": "esp.1",
      "date": "2026-12-06T13:00Z",
      "status": "live",
-     "status_text": "7'",
-     "minute": "7'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "Osasuna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
@@ -12935,9 +12960,26 @@
        "team": "home",
        "player": "Aimar Oroz",
        "assist": "Raúl Moro"
+      },
+      {
+       "minute": "20'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Javier Morcillo"
+      },
+      {
+       "minute": "33'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Lucas Torró"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/0dcd3c85-8066-4e53-9f41-4d58fd4ccb06/0dcd3c85-8066-4e53-9f41-4d58fd4ccb06.jpg",
+       "caption": "Aimar Oroz gets on the scoresheet for Osasuna"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882781",
      "lang": "en",
@@ -12973,14 +13015,14 @@
          "place": 4
         },
         {
-         "name": "Alejandro Catena",
-         "num": "24",
+         "name": "Enzo Boyomo",
+         "num": "22",
          "pos": "CD-R",
          "place": 5
         },
         {
-         "name": "Enzo Boyomo",
-         "num": "22",
+         "name": "Alejandro Catena",
+         "num": "24",
          "pos": "CD-L",
          "place": 6
         },
@@ -15392,9 +15434,9 @@
      "id": "ita.1-401875017",
      "league": "ita.1",
      "date": "2026-12-06T11:30Z",
-     "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Genoa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
@@ -15403,7 +15445,7 @@
      "away": {
       "name": "Torino",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Stadio Luigi Ferraris",
@@ -15494,14 +15536,34 @@
        "type": "sub",
        "team": "away",
        "player_in": "Pietro Pellegri",
-       "player_out": "Rafik Belghali"
+       "player_out": "Rafik Belghali because of an injury"
+      },
+      {
+       "minute": "85'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Lorenzo Venturino",
+       "player_out": "Hamed Traoré"
+      },
+      {
+       "minute": "89'",
+       "type": "goal",
+       "team": "away",
+       "player": "Pietro Pellegri",
+       "assist": null
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Lorenzo Venturino"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875017",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -15574,7 +15636,8 @@
          "name": "Hamed Traoré",
          "num": "25",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -15601,7 +15664,8 @@
          "name": "Lorenzo Venturino",
          "num": "76",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Franz Stolz",
@@ -32760,7 +32824,7 @@
      "league": "ned.1",
      "date": "2026-12-06T11:15Z",
      "status": "finished",
-     "status_text": "ABN",
+     "status_text": "FT",
      "minute": null,
      "home": {
       "name": "Heerenveen",
@@ -33182,18 +33246,18 @@
      "id": "ned.1-401875528",
      "league": "ned.1",
      "date": "2026-12-06T13:30Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "7'",
+     "minute": "7'",
      "home": {
       "name": "Ajax Amsterdam",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "FC Utrecht",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Johan Cruijff Arena",
@@ -33201,32 +33265,602 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875528",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Maarten Paes",
+         "num": "26",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Lucas Rosa",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Youri Baas",
+         "num": "15",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Sofyan Amrabat",
+         "num": "4",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Aaron Bouwman",
+         "num": "30",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Dies Janse",
+         "num": "36",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Davy Klaassen",
+         "num": "18",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Julian Brandt",
+         "num": "8",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Tolu Arokodare",
+         "num": "99",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Steven Berghuis",
+         "num": "23",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Oscar Gloukh",
+         "num": "10",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Joeri Heerkens",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jofre Torrents",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Thilo Kehrer",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Viktor Tsygankov",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Diego Pugno",
+         "num": "49",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Anton Gaaei",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yves Bissouma",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohamed Abdalla",
+         "num": "67",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdellah Ouazane",
+         "num": "68",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Simon Adingra",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Oliver Edvardsen",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rayane Bounida",
+         "num": "43",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Vasilios Barkas",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Niklas Vesterlund",
+         "num": "23",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Per Kloosterboer",
+         "num": "32",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Davy van den Berg",
+         "num": "34",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Matisse Didden",
+         "num": "3",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Nikolas Panagiotou",
+         "num": "5",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Nordin Amrabat",
+         "num": "39",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Joris van Overeem",
+         "num": "8",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Artem Stepanov",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Sem van Duijn",
+         "num": "17",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Yoann Cathline",
+         "num": "10",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Kevin Paredes",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ángel Alarcón",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marius Broholm",
+         "num": "80",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sergio Padt",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Adrian Blake",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jakov Medic",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Siebe Horemans",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mees Eppink",
+         "num": "31",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Neville Nwankwo",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Arthur Zagre",
+         "num": "92",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Guus Offerhaus",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Oualid Agougil",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ned.1-401875525",
      "league": "ned.1",
      "date": "2026-12-06T13:30Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "7'",
+     "minute": "7'",
      "home": {
       "name": "Go Ahead Eagles",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "FC Twente",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "De Adelaarshorst",
-     "events": [],
+     "events": [
+      {
+       "minute": "4'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Evert Linthorst",
+       "player_out": "Melle Meulensteen because of an injury"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875525",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Jasper Cillessen",
+         "num": "24",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Alfons Sampsted",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Thibo Baeten",
+         "num": "23",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Yassir Rahmouni",
+         "num": "34",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Julius Dirksen",
+         "num": "26",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Joris Kramer",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Sören Tengstedt",
+         "num": "10",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Melle Meulensteen",
+         "num": "21",
+         "pos": "RM",
+         "place": 8,
+         "out": true
+        },
+        {
+         "name": "Erik Flataker",
+         "num": "29",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Victor Edvardsen",
+         "num": "16",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Mathis Suray",
+         "num": "17",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Evert Linthorst",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0,
+         "in": true
+        },
+        {
+         "name": "Tino Jukić",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Eus Waayers",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Stefan Ingi Sigurdarson",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Kjetil Haug",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tomas Galvez",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Giovanni van Zwam",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Gerrit Nauber",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nando Verdoni",
+         "num": "33",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Robbin Weijenberg",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Oskar Siira Sivertsen",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Joel Drommel",
+         "num": "16",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Bart van Rooij",
+         "num": "28",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Aske Adelgaard",
+         "num": "29",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Daouda Weidmann",
+         "num": "8",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Stav Lemkin",
+         "num": "23",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Robin Pröpper",
+         "num": "3",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Daan Rots",
+         "num": "11",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Ramiz Zerrouki",
+         "num": "6",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Wout Weghorst",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Younes Taha",
+         "num": "10",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Marko Pjaca",
+         "num": "7",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Sondre Ørjasaeter",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Kristian Hlynsson",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Vennegoor Of Hesselink",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Remko Pasveer",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jip Meilink",
+         "num": "39",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jordy Bawuah",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yannick Gerritsen",
+         "num": "31",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Michal Rosiak",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ned.1-401875529",
@@ -35429,12 +36063,12 @@
      "league": "tur.1",
      "date": "2026-12-06T13:00Z",
      "status": "live",
-     "status_text": "9'",
-     "minute": "9'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Besiktas",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Samsunspor",
@@ -35443,7 +36077,22 @@
      },
      "round": null,
      "venue": "Vodafone Park",
-     "events": [],
+     "events": [
+      {
+       "minute": "19'",
+       "type": "goal",
+       "team": "home",
+       "player": "Dusan Vlahovic",
+       "assist": null
+      },
+      {
+       "minute": "36'",
+       "type": "goal",
+       "team": "home",
+       "player": "Kassoum Ouattara",
+       "assist": null
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888230",
@@ -35725,8 +36374,8 @@
      "league": "tur.1",
      "date": "2026-12-06T13:00Z",
      "status": "live",
-     "status_text": "9'",
-     "minute": "9'",
+     "status_text": "39'",
+     "minute": "39'",
      "home": {
       "name": "Genclerbirligi",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
@@ -42254,8 +42903,8 @@
      "league": "eng.fa",
      "date": "2026-12-06T12:15Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+4'",
+     "status_text": "63'",
+     "minute": "63'",
      "home": {
       "name": "Salisbury FC",
       "logo": "",
@@ -42264,7 +42913,7 @@
      "away": {
       "name": "Blackpool",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "The Raymond McEnhill Stadium",
@@ -42282,6 +42931,27 @@
        "team": "away",
        "player": "Christopher Hamilton",
        "assist": "Jordan Williams"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ilmari Niskanen",
+       "player_out": "Christopher Hamilton"
+      },
+      {
+       "minute": "48'",
+       "type": "goal",
+       "team": "away",
+       "player": "Jerry Yates",
+       "assist": "Andrew Lyons"
+      },
+      {
+       "minute": "52'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Richard McIntyre",
+       "player_out": "Josh Sommerton"
       }
      ],
      "images": [
@@ -42296,6 +42966,14 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/a7e4e037-42e7-4e72-ad98-353becd8b9ca/a7e4e037-42e7-4e72-ad98-353becd8b9ca.jpg",
        "caption": "Bailey Peacock-Farrell makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/815c72e3-37f4-4672-be27-a09e154d9229/815c72e3-37f4-4672-be27-a09e154d9229.jpg",
+       "caption": "Bailey Peacock-Farrell makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/e5f3a72f-5c69-4ebd-85d2-143965363517/e5f3a72f-5c69-4ebd-85d2-143965363517.jpg",
+       "caption": "Jerry Yates slots in the goal for Blackpool"
       }
      ],
      "videos": [],
@@ -42342,7 +43020,8 @@
          "name": "Joshua Marcus Sommerton",
          "num": "3",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Jaiden Bartolo",
@@ -42428,7 +43107,8 @@
          "name": "Richard Mcintyre",
          "num": "32",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -42500,7 +43180,8 @@
          "name": "Christopher Hamilton",
          "num": "22",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -42520,7 +43201,8 @@
          "name": "Ilmari Niskanen",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luke Southwood",
