@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T18:38:08.649668Z",
+ "generated_at": "2026-12-07T19:08:08.858322Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T18:38:08.649668Z"
+  "to": "2026-12-09T19:08:08.858322Z"
  },
  "leagues": [
   {
@@ -19839,12 +19839,12 @@
      "league": "ita.1",
      "date": "2026-12-07T17:30Z",
      "status": "live",
-     "status_text": "46'",
-     "minute": "46'",
+     "status_text": "76'",
+     "minute": "76'",
      "home": {
       "name": "Venezia",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Sassuolo",
@@ -19885,6 +19885,73 @@
        "team": "home",
        "player_in": "Andrea Adorante",
        "player_out": "Matías Moreno"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Matteo Dagasso",
+       "player_out": "Simon Sohm"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ignace Van der Brempt",
+       "player_out": "Darryl Bakola"
+      },
+      {
+       "minute": "48'",
+       "type": "goal",
+       "team": "home",
+       "player": "Andrea Adorante",
+       "assist": "Antoine Hainaut"
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Enrique Perez"
+      },
+      {
+       "minute": "53'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Toma Basic",
+       "player_out": "Kike Pérez"
+      },
+      {
+       "minute": "64'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Armand Laurienté"
+      },
+      {
+       "minute": "66'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Gianluca Busio"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Toni Fernández",
+       "player_out": "Gianluca Busio"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ibrahim Sulemana",
+       "player_out": "Armand Laurienté"
+      },
+      {
+       "minute": "73'",
+       "type": "goal",
+       "team": "home",
+       "player": "Andrea Adorante",
+       "assist": null
       }
      ],
      "images": [],
@@ -19939,13 +20006,15 @@
          "name": "Enrique Perez",
          "num": "71",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Gianluca Busio",
          "num": "6",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Akor Adams",
@@ -19963,7 +20032,8 @@
          "name": "Simon Sohm",
          "num": "19",
          "pos": "AM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -19983,7 +20053,8 @@
          "name": "Toni Fernández",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lamine Dabo",
@@ -20001,7 +20072,8 @@
          "name": "Matteo Dagasso",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Thierry Correia",
@@ -20050,7 +20122,8 @@
          "name": "Toma Basic",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lorenzo Montipò",
@@ -20103,7 +20176,8 @@
          "name": "Darryl Bakola",
          "num": "50",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Kristian Thorstvedt",
@@ -20127,7 +20201,8 @@
          "name": "Armand Laurienté",
          "num": "45",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -20171,7 +20246,8 @@
          "name": "Sulemana",
          "num": "55",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Laurs Skjellerup",
@@ -20183,7 +20259,8 @@
          "name": "Ignace van der Brempt",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Giacomo Satalino",
@@ -29748,8 +29825,8 @@
      "league": "afc.champions",
      "date": "2026-12-07T18:15Z",
      "status": "live",
-     "status_text": "21'",
-     "minute": "21'",
+     "status_text": "HT",
+     "minute": "45'+2'",
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
@@ -29917,7 +29994,7 @@
        ]
       },
       "away": {
-       "formation": "5-3-2",
+       "formation": "5-4-1",
        "start": [
         {
          "name": "Khalid Eisa",
@@ -29956,33 +30033,33 @@
          "place": 6
         },
         {
-         "name": "Mohamed Abbas",
-         "num": "8",
-         "pos": "CM-R",
+         "name": "Matías Palacios",
+         "num": "20",
+         "pos": "CM-L",
          "place": 7
         },
         {
          "name": "Abdoul Traoré",
          "num": "70",
-         "pos": "CM",
+         "pos": "RM",
          "place": 8
-        },
-        {
-         "name": "Teun Gijselhart",
-         "num": "5",
-         "pos": "CF-L",
-         "place": 9
         },
         {
          "name": "Baba Ilou",
          "num": "18",
-         "pos": "CF-R",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Teun Gijselhart",
+         "num": "5",
+         "pos": "CM-R",
          "place": 10
         },
         {
-         "name": "Matías Palacios",
-         "num": "20",
-         "pos": "CM-L",
+         "name": "Mohamed Abbas",
+         "num": "8",
+         "pos": "LM",
          "place": 11
         }
        ],
@@ -30062,17 +30139,17 @@
      "league": "afc.champions",
      "date": "2026-12-07T18:15Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "HT",
+     "minute": "45'+2'",
      "home": {
       "name": "Al Sadd",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7135.png",
-      "score": 2
+      "score": 5
      },
      "away": {
       "name": "Al-Quwa Al-Jawiya",
       "logo": "",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Jassim Bin Hamad Stadium",
@@ -30090,6 +30167,40 @@
        "team": "home",
        "player": "Mohamed Camara",
        "assist": "Hashim Ali"
+      },
+      {
+       "minute": "25'",
+       "type": "goal",
+       "team": "away",
+       "player": "Abbas Fawzi Hasan",
+       "assist": "Mohammad Jawad"
+      },
+      {
+       "minute": "29'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Moses Orkuma"
+      },
+      {
+       "minute": "37'",
+       "type": "goal",
+       "team": "home",
+       "player": "Akram Afif",
+       "assist": "Roberto Firmino"
+      },
+      {
+       "minute": "41'",
+       "type": "goal",
+       "team": "home",
+       "player": "Roberto Firmino",
+       "assist": "Mostafa Meshaal"
+      },
+      {
+       "minute": "43'",
+       "type": "goal",
+       "team": "home",
+       "player": "Yusuf Abdurisag",
+       "assist": "Paulo Otávio"
       }
      ],
      "images": [],
@@ -30385,8 +30496,8 @@
      "league": "afc.champions",
      "date": "2026-12-07T18:15Z",
      "status": "live",
-     "status_text": "21'",
-     "minute": "21'",
+     "status_text": "HT",
+     "minute": "45'+1'",
      "home": {
       "name": "Esteghlal FC",
       "logo": "",
@@ -30409,7 +30520,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "5-4-1",
+       "formation": "3-3-3-1",
        "start": [
         {
          "name": "Habib Far Abbasi",
@@ -30418,15 +30529,15 @@
          "place": 1
         },
         {
-         "name": "Esmaeil Gholizadeh",
-         "num": "87",
-         "pos": "RB",
+         "name": "Mohammadhossein Eslami",
+         "num": "80",
+         "pos": "CM-R",
          "place": 2
         },
         {
          "name": "Abolfazl Zamani",
          "num": "15",
-         "pos": "LB",
+         "pos": "CM-L",
          "place": 3
         },
         {
@@ -30448,15 +30559,15 @@
          "place": 6
         },
         {
-         "name": "Jasir Asani",
-         "num": "7",
-         "pos": "RM",
+         "name": "Jaloliddin Masharipov",
+         "num": "10",
+         "pos": "AM",
          "place": 7
         },
         {
          "name": "Amirmohammad Razzaghinia",
          "num": "8",
-         "pos": "CM-R",
+         "pos": "RCM",
          "place": 8
         },
         {
@@ -30466,14 +30577,14 @@
          "place": 9
         },
         {
-         "name": "Mohammadhossein Eslami",
-         "num": "80",
-         "pos": "CM-L",
+         "name": "Jasir Asani",
+         "num": "7",
+         "pos": "RM",
          "place": 10
         },
         {
-         "name": "Jaloliddin Masharipov",
-         "num": "10",
+         "name": "Esmaeil Gholizadeh",
+         "num": "87",
          "pos": "LM",
          "place": 11
         }
@@ -30482,67 +30593,67 @@
         {
          "name": "Mohammadreza Azadi",
          "num": "9",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Roozbeh Cheshmi",
          "num": "4",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Alireza Mohebali",
          "num": "36",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Mohammadali Nabizadeh Chamaz Koti",
          "num": "40",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Hossein Gharloghi",
          "num": "45",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Mehran Ahmadi",
          "num": "88",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Saman Touranian",
          "num": "22",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Seyed Aria Hosseinifar",
          "num": "60",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Abolfazl Zoleikhaei",
          "num": "18",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Iliya Ebrahimi",
          "num": "44",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Mehdi Ghayedi Heydari",
          "num": "26",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         }
        ]
@@ -45453,9 +45564,9 @@
      "id": "tur.1-401888235",
      "league": "tur.1",
      "date": "2026-12-07T17:00Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Kasimpasa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
@@ -45464,7 +45575,7 @@
      "away": {
       "name": "Goztepe",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Recep Tayyip Erdogan Stadium",
@@ -45501,13 +45612,60 @@
        "team": "away",
        "player_in": "Sinclair Armstrong",
        "player_out": "Faustino Anjorin"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Guven Yalcin",
+       "player_out": "Jesurun Rak-Sakyi"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Marcus Rafferty",
+       "player_out": "Thiemoko Diarra"
+      },
+      {
+       "minute": "85'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Santos",
+       "player_out": "Arda Okan Kurtulan"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ege Yildirim",
+       "player_out": "Richard Akonnor"
+      },
+      {
+       "minute": "88'",
+       "type": "goal",
+       "team": "away",
+       "player": "André Henrique",
+       "assist": null
+      },
+      {
+       "minute": "88'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Sinclair Armstrong"
+      },
+      {
+       "minute": "88'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Andreas Gianniotis"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888235",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -45554,7 +45712,8 @@
          "name": "Jesurun Rak-Sakyi",
          "num": "17",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Andri Fannar Baldursson",
@@ -45578,7 +45737,8 @@
          "name": "Thiemoko Diarra",
          "num": "11",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -45622,7 +45782,8 @@
          "name": "Guven Yalcin",
          "num": "50",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Muhammed Emin Bektaş",
@@ -45640,7 +45801,8 @@
          "name": "Marcus Rafferty",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -45657,13 +45819,15 @@
          "name": "Arda Okan Kurtulan",
          "num": "2",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Richard Akonnor",
          "num": "12",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Malcom Bokele",
@@ -45733,7 +45897,8 @@
          "name": "Ege Yildirim",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Boran Eligüzel",
@@ -45771,7 +45936,8 @@
          "name": "Santos",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
