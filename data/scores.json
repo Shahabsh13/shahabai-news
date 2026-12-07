@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T16:08:15.736185Z",
+ "generated_at": "2026-12-07T16:38:06.274891Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T16:08:15.736185Z"
+  "to": "2026-12-09T16:38:06.274891Z"
  },
  "leagues": [
   {
@@ -28552,12 +28552,12 @@
      "league": "afc.champions",
      "date": "2026-12-07T16:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Al Qadsiah",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al-Shamal",
@@ -28566,7 +28566,15 @@
      },
      "round": null,
      "venue": "Prince Mohammed Bin Fahd Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "16'",
+       "type": "goal",
+       "team": "home",
+       "player": "Julián Quiñones",
+       "assist": "Mateo Retegui"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912589",
@@ -28576,7 +28584,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "3-5-2",
+       "formation": "3-4-1-2",
        "start": [
         {
          "name": "Koen Casteels",
@@ -28621,15 +28629,15 @@
          "place": 7
         },
         {
-         "name": "Musab Al-Juwayr",
-         "num": "10",
+         "name": "Julian Weigl",
+         "num": "5",
          "pos": "CM-L",
          "place": 8
         },
         {
-         "name": "Mateo Retegui",
-         "num": "32",
-         "pos": "CF-L",
+         "name": "Musab Al-Juwayr",
+         "num": "10",
+         "pos": "AM",
          "place": 9
         },
         {
@@ -28639,9 +28647,9 @@
          "place": 10
         },
         {
-         "name": "Julian Weigl",
-         "num": "5",
-         "pos": "AM",
+         "name": "Mateo Retegui",
+         "num": "32",
+         "pos": "CF-L",
          "place": 11
         }
        ],
@@ -28836,12 +28844,12 @@
      "league": "afc.champions",
      "date": "2026-12-07T16:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Al Wasl",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Ittihad",
@@ -28850,7 +28858,27 @@
      },
      "round": null,
      "venue": "Zabeel Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "29'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Houssem Aouar"
+      },
+      {
+       "minute": "30'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Abdi Faris"
+      },
+      {
+       "minute": "31'",
+       "type": "goal",
+       "team": "home",
+       "player": "Adryelson",
+       "assist": "Nicolás Giménez"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912579",
