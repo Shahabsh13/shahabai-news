@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T21:38:07.104817Z",
+ "generated_at": "2026-12-07T22:08:06.606841Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T21:38:07.104817Z"
+  "to": "2026-12-09T22:08:06.606841Z"
  },
  "leagues": [
   {
@@ -15674,13 +15674,13 @@
      "id": "esp.1-401882778",
      "league": "esp.1",
      "date": "2026-12-07T20:00Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "score": 4
+      "score": 6
      },
      "away": {
       "name": "Málaga",
@@ -15803,9 +15803,47 @@
        "team": "home",
        "player_in": "Peque Fernández",
        "player_out": "Lucien Agoumé"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Juan Berrocal",
+       "player_out": "Carlos Puga"
+      },
+      {
+       "minute": "81'",
+       "type": "goal",
+       "team": "home",
+       "player": "Peque",
+       "assist": "Chidera Ejuke"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Arouna Sangante",
+       "player_out": "Juan Iglesias"
+      },
+      {
+       "minute": "85'",
+       "type": "goal",
+       "team": "home",
+       "player": "Isaac Romero",
+       "assist": "Kike Salas"
+      },
+      {
+       "minute": "90'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Giorgi Kochorashvili"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/949f100e-f8b6-41f0-8c0b-d39b45934153/949f100e-f8b6-41f0-8c0b-d39b45934153.jpg",
+       "caption": "Sevilla vs. Málaga - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/b726bbfd-be7c-4bc4-a7c6-7fd62e910a89/b726bbfd-be7c-4bc4-a7c6-7fd62e910a89.jpg",
        "caption": "Enrique Salas scores own goal"
@@ -15813,12 +15851,20 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/8e962f28-d7e2-4ad7-8c0e-053e9dc767de/8e962f28-d7e2-4ad7-8c0e-053e9dc767de.jpg",
        "caption": "Ruben Vargas scores in the 68'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/f3132da6-1320-43e5-abb3-6fd7b28cd251/f3132da6-1320-43e5-abb3-6fd7b28cd251.jpg",
+       "caption": "Peque slots in the goal for Sevilla"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/cee80696-4d3d-47cb-ad0e-496f8e133803/cee80696-4d3d-47cb-ad0e-496f8e133803.jpg",
+       "caption": "Isaac Romero slots in the goal for Sevilla"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882778",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -15835,7 +15881,8 @@
          "name": "Juan Iglesias",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Gabriel Suazo",
@@ -15965,7 +16012,8 @@
          "name": "Arouna Sangante",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Adrián Francisco Pérez Monreal",
@@ -16014,7 +16062,8 @@
          "name": "Carlos Puga",
          "num": "3",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Jens Cajuste",
@@ -16087,7 +16136,8 @@
          "name": "Juan Berrocal",
          "num": "25",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Óscar González",
@@ -20789,13 +20839,13 @@
      "id": "ita.1-401875107",
      "league": "ita.1",
      "date": "2026-12-07T19:45Z",
-     "status": "live",
-     "status_text": "89'",
-     "minute": "89'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Fiorentina",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Cagliari",
@@ -20894,17 +20944,38 @@
        "player_out": "Harry Winks"
       },
       {
-       "minute": "86'",
+       "minute": "87'",
        "type": "red",
        "team": "away",
        "player": "Paul Mendy"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Beto",
+       "player_out": "Mateo Pellegrino"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kevin Carlos",
+       "player_out": "Alessandro Deiola"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "goal",
+       "team": "home",
+       "player": "Christ Inao Oulaï",
+       "assist": "Beto"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875107",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -20964,7 +21035,8 @@
          "name": "Mateo Pellegrino",
          "num": "32",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Franco Mastantuono",
@@ -20992,7 +21064,8 @@
          "name": "Beto",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Brando Mazzeo",
@@ -21085,7 +21158,8 @@
          "name": "Alessandro Deiola",
          "num": "14",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Juan Rodríguez",
@@ -21152,7 +21226,8 @@
          "name": "Kevin Carlos",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ivan Sulev",
@@ -39896,17 +39971,17 @@
      "league": "por.1",
      "date": "2026-12-07T20:15Z",
      "status": "live",
-     "status_text": "61'",
-     "minute": "61'",
+     "status_text": "90'+1'",
+     "minute": "90'+1'",
      "home": {
       "name": "Alverca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Moreirense",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Complexo Desportivo FC Alverca",
@@ -39976,6 +40051,88 @@
        "team": "away",
        "player": "Tiago Andrade",
        "assist": "Alexandre Duville-Parsemain"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Chipyoka Songa",
+       "player_out": "Landerson"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Matheus França",
+       "player_out": "André Vidigal"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Vivaldo Semedo",
+       "player_out": "Dawda Camara"
+      },
+      {
+       "minute": "74'",
+       "type": "goal",
+       "team": "away",
+       "player": "Leonardo Vonic",
+       "assist": "Tiago Andrade"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Leandro Santos",
+       "player_out": "Álvaro Martínez"
+      },
+      {
+       "minute": "79'",
+       "type": "goal",
+       "team": "home",
+       "player": "Matheus França",
+       "assist": "Sergi Gómez"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Vivaldo Semedo"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rayan Lucas",
+       "player_out": "Isaac James"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Vasco Moreira",
+       "player_out": "Figueiredo"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Francisco Chissumba",
+       "player_out": "Ian Luccas"
+      },
+      {
+       "minute": "83'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Rayan Lucas"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Maranhão",
+       "player_out": "Leonardo Vonic"
       }
      ],
      "images": [],
@@ -40005,7 +40162,8 @@
          "name": "Isaac James",
          "num": "12",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Julián Martinez",
@@ -40029,7 +40187,8 @@
          "name": "Ian Luccas",
          "num": "25",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Davy Gui",
@@ -40041,19 +40200,22 @@
          "name": "Dawda Camara",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Lucas Figueiredo",
          "num": "22",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "André Vidigal",
          "num": "7",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -40067,13 +40229,15 @@
          "name": "Vivaldo Semedo",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Vasco Moreira",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Cédric Nuozzi",
@@ -40085,13 +40249,15 @@
          "name": "Rayan Lucas",
          "num": "35",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Chissumba",
          "num": "55",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jhonatan",
@@ -40127,7 +40293,8 @@
          "name": "Matheus França",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -40150,7 +40317,8 @@
          "name": "Álvaro Martínez",
          "num": "17",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Guilherme Liberato",
@@ -40174,7 +40342,8 @@
          "name": "Landerson",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Nile John",
@@ -40187,7 +40356,8 @@
          "name": "Leonardo Vonic",
          "num": "79",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Manuel Mendonça",
@@ -40233,7 +40403,8 @@
          "name": "Songa Chipyoka",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mateja Stjepanovic",
@@ -40252,7 +40423,8 @@
          "name": "Leandro Santos",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Francisco Barbosa Sampaio",
@@ -40270,7 +40442,8 @@
          "name": "Yan Maranhão",
          "num": "99",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
