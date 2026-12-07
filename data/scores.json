@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T20:39:23.181918Z",
+ "generated_at": "2026-12-07T21:08:06.907430Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T20:39:23.181918Z"
+  "to": "2026-12-09T21:08:06.907430Z"
  },
  "leagues": [
   {
@@ -15675,8 +15675,8 @@
      "league": "esp.1",
      "date": "2026-12-07T20:00Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "47'",
+     "minute": "47'",
      "home": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
@@ -15715,6 +15715,12 @@
        "team": "home",
        "player": "Gabriel Suazo",
        "assist": "Juan Iglesias"
+      },
+      {
+       "minute": "38'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ángel Recio"
       }
      ],
      "images": [
@@ -20682,8 +20688,8 @@
      "league": "ita.1",
      "date": "2026-12-07T19:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "59'",
+     "minute": "59'",
      "home": {
       "name": "Fiorentina",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
@@ -20724,6 +20730,19 @@
        "team": "home",
        "player": "Mateo Pellegrino",
        "assist": null
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Nicola Grandu",
+       "player_out": "Juan Rodríguez"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alessandro Deiola"
       }
      ],
      "images": [],
@@ -20912,7 +20931,8 @@
          "name": "Juan Rodríguez",
          "num": "15",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Alessandro Romano",
@@ -20921,8 +20941,8 @@
          "place": 7
         },
         {
-         "name": "Jacopo Fazzini",
-         "num": "10",
+         "name": "Michel Adopo",
+         "num": "8",
          "pos": "CM-R",
          "place": 8
         },
@@ -20933,8 +20953,8 @@
          "place": 9
         },
         {
-         "name": "Michel Adopo",
-         "num": "8",
+         "name": "Jacopo Fazzini",
+         "num": "10",
          "pos": "CF-R",
          "place": 10
         },
@@ -20950,7 +20970,8 @@
          "name": "Nicola Grandu",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Giuseppe Aurelio",
@@ -39710,12 +39731,12 @@
      "league": "por.1",
      "date": "2026-12-07T20:15Z",
      "status": "live",
-     "status_text": "22'",
-     "minute": "22'",
+     "status_text": "HT",
+     "minute": "45'+3'",
      "home": {
       "name": "Alverca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Moreirense",
@@ -39736,6 +39757,20 @@
        "type": "yellow",
        "team": "away",
        "player": "Jóbson Maracás"
+      },
+      {
+       "minute": "28'",
+       "type": "goal",
+       "team": "home",
+       "player": "André Vidigal",
+       "assist": null
+      },
+      {
+       "minute": "36'",
+       "type": "goal",
+       "team": "home",
+       "player": "Dawda Camara",
+       "assist": "Isaac James"
       }
      ],
      "images": [],
@@ -55194,17 +55229,17 @@
      "league": "eng.fa",
      "date": "2026-12-07T19:30Z",
      "status": "live",
-     "status_text": "53'",
-     "minute": "53'",
+     "status_text": "82'",
+     "minute": "82'",
      "home": {
       "name": "Guiseley",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2588.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Notts County",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
-      "score": 3
+      "score": 4
      },
      "round": null,
      "venue": "Nethermoor Park",
@@ -55236,6 +55271,62 @@
        "team": "home",
        "player": "Cameron Harry Wilson",
        "assist": null
+      },
+      {
+       "minute": "58'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Cameron Harry Wilson",
+       "assist": null
+      },
+      {
+       "minute": "62'",
+       "type": "goal",
+       "team": "away",
+       "player": "Lucas Ness",
+       "assist": "Luka Smyth"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jordan Thewlis",
+       "player_out": "Jack Emmett"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Aaron Martin",
+       "player_out": "Kallan Murphy"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jay Rollins",
+       "player_out": "Amir Berchil"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Conor Grant",
+       "player_out": "Lee Ndlovu"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jack Evans",
+       "player_out": "Ishé Samuels-Smith"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Harrison Hopper",
+       "player_out": "Adam Lund"
       }
      ],
      "images": [
@@ -55258,6 +55349,18 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/dc304a17-476e-45f8-a3ca-5536852ab8d0/dc304a17-476e-45f8-a3ca-5536852ab8d0.jpg",
        "caption": "Hindolo Mustapha scores goal for Notts County"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/2e576419-1a2a-435f-9c7e-36bedf21b6e8/2e576419-1a2a-435f-9c7e-36bedf21b6e8.jpg",
+       "caption": "James Belshaw makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/a52cda50-494a-4dd6-8d44-28ecc9d6ab9f/a52cda50-494a-4dd6-8d44-28ecc9d6ab9f.jpg",
+       "caption": "Cameron Harry Wilson slots home penalty for Guiseley"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/e1621302-4df9-4b88-ab29-094a8a2e9a6f/e1621302-4df9-4b88-ab29-094a8a2e9a6f.jpg",
+       "caption": "Lucas Ness finds the back of the net for Notts County"
       }
      ],
      "videos": [],
@@ -55292,7 +55395,8 @@
          "name": "Adam Lund",
          "num": "15",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Lebrun Mbeka",
@@ -55310,7 +55414,8 @@
          "name": "Amir Berchil",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Charlie Staniland",
@@ -55322,13 +55427,15 @@
          "name": "Kallan Murphy",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Jack Emmett",
          "num": "7",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Cameron Harry Wilson",
@@ -55342,7 +55449,8 @@
          "name": "Harrison Hopper",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Noah Wadsworth",
@@ -55360,7 +55468,8 @@
          "name": "Jordan Thewlis",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Michael Roxburgh",
@@ -55372,7 +55481,8 @@
          "name": "Aaron Martin",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Francis Matthew Wilfred Sinfield",
@@ -55390,7 +55500,8 @@
          "name": "Jay Rollins",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -55413,7 +55524,8 @@
          "name": "Ishé Samuels-Smith",
          "num": "26",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Jacob Bedeau",
@@ -55455,7 +55567,8 @@
          "name": "Lee Ndlovu",
          "num": "39",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Luka Smyth",
@@ -55481,7 +55594,8 @@
          "name": "Jack Evans",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Scott Robertson",
@@ -55499,7 +55613,8 @@
          "name": "Conor Grant",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Harry Griffiths",
