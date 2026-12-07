@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T17:38:07.221659Z",
+ "generated_at": "2026-12-07T18:08:06.842358Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T17:38:07.221659Z"
+  "to": "2026-12-09T18:08:06.842358Z"
  },
  "leagues": [
   {
@@ -19839,8 +19839,8 @@
      "league": "ita.1",
      "date": "2026-12-07T17:30Z",
      "status": "live",
-     "status_text": "7'",
-     "minute": "7'",
+     "status_text": "37'",
+     "minute": "37'",
      "home": {
       "name": "Venezia",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -19849,11 +19849,31 @@
      "away": {
       "name": "Sassuolo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Stadio Pier Luigi Penzo",
-     "events": [],
+     "events": [
+      {
+       "minute": "11'",
+       "type": "goal",
+       "team": "away",
+       "player": "Kieron Bowie",
+       "assist": null
+      },
+      {
+       "minute": "18'",
+       "type": "red",
+       "team": "away",
+       "player": "Kieron Bowie"
+      },
+      {
+       "minute": "22'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Simon Sohm"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875011",
@@ -28882,9 +28902,9 @@
      "id": "afc.champions-401912589",
      "league": "afc.champions",
      "date": "2026-12-07T16:00Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Qadsiah",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
@@ -28971,13 +28991,34 @@
        "type": "yellow",
        "team": "home",
        "player": "Mohammed Abu Al-Shamat"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulmalik Al Jaber",
+       "player_out": "Ahmed Al Siyahi because of an injury"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Omar Ali",
+       "player_out": "Ali Assadalla"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Al Ahrak",
+       "player_out": "Nassim Benaïssa"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912589",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -29019,7 +29060,8 @@
          "name": "Ahmed Al Siyahi",
          "num": "35",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Tijjani Reijnders",
@@ -29072,7 +29114,8 @@
          "name": "Abdulmalik Al Jaber",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mahamadou Sangaré",
@@ -29161,7 +29204,8 @@
          "name": "Nassim Benaïssa",
          "num": "28",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Baghdad Bounedjah",
@@ -29194,7 +29238,8 @@
          "name": "Omar Ali",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Musaab Khidir",
@@ -29213,7 +29258,8 @@
          "num": "8",
          "pos": "SUB",
          "place": 0,
-         "in": true
+         "in": true,
+         "out": true
         },
         {
          "name": "Mohamed Ali Ben Romdhane",
@@ -29225,7 +29271,8 @@
          "name": "Abdullah Al Ahrak",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdullah El Rady Mohamed",
@@ -29247,9 +29294,9 @@
      "id": "afc.champions-401912579",
      "league": "afc.champions",
      "date": "2026-12-07T16:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Wasl",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
@@ -29345,13 +29392,47 @@
        "team": "home",
        "player_in": "Fábio Lima",
        "player_out": "Ali Saleh"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Youssef En-Nesyri",
+       "player_out": "Ahmed Al Ghamdi"
+      },
+      {
+       "minute": "87'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ahmed Al-Julaydan"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Brahian Palacios",
+       "player_out": "Serginho"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Saleh Al Shehri",
+       "player_out": "George Ilenikhena"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Renato Júnior",
+       "player_out": "Mehdi Taremi"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912579",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -29412,7 +29493,8 @@
          "name": "Mehdi Taremi",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nicolás Gimenez",
@@ -29425,7 +29507,8 @@
          "name": "Serginho",
          "num": "19",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -29477,7 +29560,8 @@
          "name": "Renato Júnior",
          "num": "96",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sasa Ivkovic",
@@ -29489,7 +29573,8 @@
          "name": "Brahian Palacios",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Saldanha",
@@ -29532,7 +29617,8 @@
          "name": "Ahmed Al Ghamdi",
          "num": "27",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jan-Carlo Simic",
@@ -29563,7 +29649,8 @@
          "name": "George Ilenikhena",
          "num": "99",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Houssem Aouar",
@@ -29602,7 +29689,8 @@
          "name": "Saleh Al-Shehri",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Muath",
@@ -29633,7 +29721,8 @@
          "name": "Youssef En-Nesyri",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -44480,8 +44569,8 @@
      "league": "tur.1",
      "date": "2026-12-07T17:00Z",
      "status": "live",
-     "status_text": "39'",
-     "minute": "39'",
+     "status_text": "51'",
+     "minute": "51'",
      "home": {
       "name": "Kasimpasa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
