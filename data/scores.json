@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T20:08:05.524627Z",
+ "generated_at": "2026-12-07T20:38:07.204819Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T20:08:05.524627Z"
+  "to": "2026-12-09T20:38:07.204819Z"
  },
  "leagues": [
   {
@@ -15675,22 +15675,54 @@
      "league": "esp.1",
      "date": "2026-12-07T20:00Z",
      "status": "live",
-     "status_text": "5'",
-     "minute": "5'",
+     "status_text": "35'",
+     "minute": "35'",
      "home": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Málaga",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Ramón Sánchez Pizjuán Stadium",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "8'",
+       "type": "goal",
+       "team": "home",
+       "player": "Rubén Vargas",
+       "assist": "Lucas Stassin"
+      },
+      {
+       "minute": "13'",
+       "type": "own_goal",
+       "team": "away",
+       "player": "Enrique Salas"
+      },
+      {
+       "minute": "27'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Rubén Vargas"
+      },
+      {
+       "minute": "30'",
+       "type": "goal",
+       "team": "home",
+       "player": "Gabriel Suazo",
+       "assist": "Juan Iglesias"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/b726bbfd-be7c-4bc4-a7c6-7fd62e910a89/b726bbfd-be7c-4bc4-a7c6-7fd62e910a89.jpg",
+       "caption": "Enrique Salas scores own goal"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882778",
      "lang": "en",
@@ -20650,12 +20682,12 @@
      "league": "ita.1",
      "date": "2026-12-07T19:45Z",
      "status": "live",
-     "status_text": "19'",
-     "minute": "19'",
+     "status_text": "HT",
+     "minute": "45'+3'",
      "home": {
       "name": "Fiorentina",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Cagliari",
@@ -20671,6 +20703,27 @@
        "team": "away",
        "player": "Michel Adopo",
        "assist": "Daniel Maldini"
+      },
+      {
+       "minute": "30'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "João Mário",
+       "player_out": "Valde because of an injury"
+      },
+      {
+       "minute": "39'",
+       "type": "goal",
+       "team": "home",
+       "player": "Mateo Pellegrino",
+       "assist": "Álex Jiménez"
+      },
+      {
+       "minute": "44'",
+       "type": "goal",
+       "team": "home",
+       "player": "Mateo Pellegrino",
+       "assist": null
       }
      ],
      "images": [],
@@ -20700,7 +20753,8 @@
          "name": "Víctor Valdepeñas",
          "num": "21",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Christ Inao Oulaï",
@@ -20786,7 +20840,8 @@
          "name": "João Mário",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Oliver Christensen",
@@ -30482,9 +30537,9 @@
      "id": "afc.champions-401912578",
      "league": "afc.champions",
      "date": "2026-12-07T18:15Z",
-     "status": "live",
-     "status_text": "90'+2'",
-     "minute": "90'+2'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
@@ -30570,13 +30625,33 @@
        "team": "home",
        "player": "Ollie Watkins",
        "assist": null
+      },
+      {
+       "minute": "90'+1'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Marcos André",
+       "player_out": "Abdoul Traoré"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Rúben Neves"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ali Lajami",
+       "player_out": "Gabriel Martinelli"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912578",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -30649,7 +30724,8 @@
          "name": "Gabriel Martinelli",
          "num": "7",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -30718,7 +30794,8 @@
          "name": "Ali Lajami",
          "num": "78",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Salem Al-Dawsari",
@@ -30779,7 +30856,8 @@
          "name": "Abdoul Traoré",
          "num": "70",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Baba Ilou",
@@ -30866,7 +30944,8 @@
          "name": "Marcos André Paulino Maia",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Adis Jasic",
@@ -31342,9 +31421,9 @@
      "id": "afc.champions-401912590",
      "league": "afc.champions",
      "date": "2026-12-07T18:15Z",
-     "status": "live",
-     "status_text": "90'+5'",
-     "minute": "90'+5'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Esteghlal FC",
       "logo": "",
@@ -31445,13 +31524,20 @@
        "team": "away",
        "player": "Khurshid Giyosov",
        "assist": "Koffi Kouao"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mehran Ahmadi",
+       "player_out": "Amir Mohammad Razzaghinia"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912590",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -31505,7 +31591,8 @@
          "name": "Amirmohammad Razzaghinia",
          "num": "8",
          "pos": "RCM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Saeid Saharkhizan",
@@ -31565,7 +31652,8 @@
          "name": "Mehran Ahmadi",
          "num": "88",
          "pos": null,
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Saman Touranian",
@@ -39621,26 +39709,322 @@
      "id": "por.1-401885384",
      "league": "por.1",
      "date": "2026-12-07T20:15Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "21'",
+     "minute": "21'",
      "home": {
       "name": "Alverca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Moreirense",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Complexo Desportivo FC Alverca",
-     "events": [],
+     "events": [
+      {
+       "minute": "13'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Kevyn"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885384",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "3-4-3",
+       "start": [
+        {
+         "name": "Matheus Mendes",
+         "num": "31",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Diogo Spencer",
+         "num": "20",
+         "pos": "RM",
+         "place": 2
+        },
+        {
+         "name": "Isaac James",
+         "num": "12",
+         "pos": "LM",
+         "place": 3
+        },
+        {
+         "name": "Julián Martinez",
+         "num": "3",
+         "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Sergi Gómez",
+         "num": "21",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Steven Baseya",
+         "num": "14",
+         "pos": "CD-R",
+         "place": 6
+        },
+        {
+         "name": "Ian Luccas",
+         "num": "25",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Davy Gui",
+         "num": "6",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Dawda Camara",
+         "num": "19",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "André Vidigal",
+         "num": "7",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Lucas Figueiredo",
+         "num": "22",
+         "pos": "CF-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Samy Jr. Merheg",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Vivaldo Semedo",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Vasco Moreira",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Cédric Nuozzi",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rayan Lucas",
+         "num": "35",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Chissumba",
+         "num": "55",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jhonatan",
+         "num": "91",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Zakaria Kessary",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Toni Tamarit",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mofe Jemide",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Noah Raveyre",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Matheus França",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "André Ferreira",
+         "num": "13",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Dinis Pinto",
+         "num": "76",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Álvaro Martínez",
+         "num": "17",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Guilherme Liberato",
+         "num": "65",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Kevyn",
+         "num": "4",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Jóbson Maracás",
+         "num": "26",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Landerson",
+         "num": "11",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Nile John",
+         "num": "23",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Leonardo Vonic",
+         "num": "79",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Manuel Mendonça",
+         "num": "7",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Tiago Andrade",
+         "num": "19",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "João Veloso",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rodri Alonso",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Aranha",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Afonso Vieira",
+         "num": "89",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Songa Chipyoka",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mateja Stjepanovic",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Alexandre Parsemain",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Leandro Santos",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Francisco Barbosa Sampaio",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Janderson",
+         "num": "32",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yan Maranhão",
+         "num": "99",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     }
    ],
    "order": 11
@@ -54804,8 +55188,8 @@
      "league": "eng.fa",
      "date": "2026-12-07T19:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Guiseley",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2588.png",
@@ -54839,6 +55223,13 @@
        "team": "away",
        "player": "Hindolo Mustapha",
        "assist": null
+      },
+      {
+       "minute": "51'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Cameron Harry Wilson",
+       "assist": null
       }
      ],
      "images": [
@@ -54853,6 +55244,14 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/9216790d-796f-4154-a387-68ba66b6c6e0/9216790d-796f-4154-a387-68ba66b6c6e0.jpg",
        "caption": "Jake Oram makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/e6bc98da-2b91-4822-8c5e-21653611b577/e6bc98da-2b91-4822-8c5e-21653611b577.jpg",
+       "caption": "Maziar Kouhyar hits the woodwork"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/dc304a17-476e-45f8-a3ca-5536852ab8d0/dc304a17-476e-45f8-a3ca-5536852ab8d0.jpg",
+       "caption": "Hindolo Mustapha scores goal for Notts County"
       }
      ],
      "videos": [],
