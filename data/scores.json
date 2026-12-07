@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T21:08:06.907430Z",
+ "generated_at": "2026-12-07T21:38:07.104817Z",
  "window": {
   "from": "2026-12-02T00:00:00Z",
-  "to": "2026-12-09T21:08:06.907430Z"
+  "to": "2026-12-09T21:38:07.104817Z"
  },
  "leagues": [
   {
@@ -15675,12 +15675,12 @@
      "league": "esp.1",
      "date": "2026-12-07T20:00Z",
      "status": "live",
-     "status_text": "47'",
-     "minute": "47'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Málaga",
@@ -15721,12 +15721,98 @@
        "type": "yellow",
        "team": "away",
        "player": "Ángel Recio"
+      },
+      {
+       "minute": "50'",
+       "type": "goal",
+       "team": "home",
+       "player": "Youssouf Fofana",
+       "assist": "Félix Correia"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Diego Murillo"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ramón Enríquez",
+       "player_out": "Joaquín Muñoz"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "José Salinas",
+       "player_out": "Ángel Recio"
+      },
+      {
+       "minute": "59'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Carlos Puga"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Chidera Ejuke",
+       "player_out": "Félix Correia"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Isaac Romero",
+       "player_out": "Lucas Stassin"
+      },
+      {
+       "minute": "68'",
+       "type": "goal",
+       "team": "home",
+       "player": "Rubén Vargas",
+       "assist": "Chidera Ejuke"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dani Lorenzo",
+       "player_out": "Izan Merino"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Juan Cruz",
+       "player_out": "Jens Cajuste"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Robbie Ure",
+       "player_out": "Rubén Vargas"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Peque Fernández",
+       "player_out": "Lucien Agoumé"
       }
      ],
      "images": [
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/b726bbfd-be7c-4bc4-a7c6-7fd62e910a89/b726bbfd-be7c-4bc4-a7c6-7fd62e910a89.jpg",
        "caption": "Enrique Salas scores own goal"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/8e962f28-d7e2-4ad7-8c0e-053e9dc767de/8e962f28-d7e2-4ad7-8c0e-053e9dc767de.jpg",
+       "caption": "Ruben Vargas scores in the 68'"
       }
      ],
      "videos": [],
@@ -15761,7 +15847,8 @@
          "name": "Lucien Agoumé",
          "num": "6",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Andrés Castrín",
@@ -15779,7 +15866,8 @@
          "name": "Rubén Vargas",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Giorgi Kochorashvili",
@@ -15791,7 +15879,8 @@
          "name": "Lucas Stassin",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Youssouf Fofana",
@@ -15803,7 +15892,8 @@
          "name": "Felix Correia",
          "num": "20",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -15835,7 +15925,8 @@
          "name": "Peque",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fábio Cardoso",
@@ -15847,13 +15938,15 @@
          "name": "Robbie Ure",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Chidera Ejuke",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marc Scuri Martí",
@@ -15865,7 +15958,8 @@
          "name": "Isaac Romero",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Arouna Sangante",
@@ -15900,13 +15994,15 @@
          "name": "Joaquín Muñoz",
          "num": "11",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Ángel Recio",
          "num": "15",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Diego Murillo",
@@ -15924,7 +16020,8 @@
          "name": "Jens Cajuste",
          "num": "2",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Pablo Martínez",
@@ -15948,7 +16045,8 @@
          "name": "Izan Merino",
          "num": "23",
          "pos": "AM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -15956,13 +16054,15 @@
          "name": "José Salinas",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ramón Enríquez",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rafa Rodríguez",
@@ -15980,7 +16080,8 @@
          "name": "Juan Cruz",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juan Berrocal",
@@ -15998,7 +16099,8 @@
          "name": "Daniel Lorenzo",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fernando Calero",
@@ -20688,8 +20790,8 @@
      "league": "ita.1",
      "date": "2026-12-07T19:45Z",
      "status": "live",
-     "status_text": "59'",
-     "minute": "59'",
+     "status_text": "89'",
+     "minute": "89'",
      "home": {
       "name": "Fiorentina",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
@@ -20743,6 +20845,59 @@
        "type": "yellow",
        "team": "away",
        "player": "Alessandro Deiola"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Riyad Idrissi",
+       "player_out": "Jacopo Fazzini"
+      },
+      {
+       "minute": "65'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Pedro Gonçalves"
+      },
+      {
+       "minute": "70'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alessandro Romano"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Arthur Atta",
+       "player_out": "Franco Mastantuono"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alieu Njie",
+       "player_out": "Pote"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alieu Fadera",
+       "player_out": "Alessandro Romano"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Roberto Gagliardini",
+       "player_out": "Harry Winks"
+      },
+      {
+       "minute": "86'",
+       "type": "red",
+       "team": "away",
+       "player": "Paul Mendy"
       }
      ],
      "images": [],
@@ -20815,13 +20970,15 @@
          "name": "Franco Mastantuono",
          "num": "30",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Pedro Gonçalves",
          "num": "28",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -20847,7 +21004,8 @@
          "name": "Alieu Njie",
          "num": "25",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dodô",
@@ -20878,7 +21036,8 @@
          "name": "Arthur Atta",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nicolò Fagioli",
@@ -20919,7 +21078,8 @@
          "name": "Harry Winks",
          "num": "6",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Alessandro Deiola",
@@ -20938,7 +21098,8 @@
          "name": "Alessandro Romano",
          "num": "4",
          "pos": "CM-L",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Michel Adopo",
@@ -20956,7 +21117,8 @@
          "name": "Jacopo Fazzini",
          "num": "10",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Daniel Maldini",
@@ -20983,7 +21145,8 @@
          "name": "Roberto Gagliardini",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kevin Carlos",
@@ -21001,7 +21164,8 @@
          "name": "Riyad Idrissi",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Riccardo Ciervo",
@@ -21055,7 +21219,8 @@
          "name": "Alieu Fadera",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -39731,17 +39896,17 @@
      "league": "por.1",
      "date": "2026-12-07T20:15Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "61'",
+     "minute": "61'",
      "home": {
       "name": "Alverca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Moreirense",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Complexo Desportivo FC Alverca",
@@ -39771,6 +39936,46 @@
        "team": "home",
        "player": "Dawda Camara",
        "assist": "Isaac James"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rodri Alonso",
+       "player_out": "Nile John"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alexandre Duville-Parsemain",
+       "player_out": "Manuel Mendonça"
+      },
+      {
+       "minute": "46'",
+       "type": "goal",
+       "team": "home",
+       "player": "Lucas Figueiredo",
+       "assist": null
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Guilherme Liberato"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Julián Martinez"
+      },
+      {
+       "minute": "54'",
+       "type": "goal",
+       "team": "away",
+       "player": "Tiago Andrade",
+       "assist": "Alexandre Duville-Parsemain"
       }
      ],
      "images": [],
@@ -39839,14 +40044,14 @@
          "place": 9
         },
         {
-         "name": "André Vidigal",
-         "num": "7",
+         "name": "Lucas Figueiredo",
+         "num": "22",
          "pos": "CF-R",
          "place": 10
         },
         {
-         "name": "Lucas Figueiredo",
-         "num": "22",
+         "name": "André Vidigal",
+         "num": "7",
          "pos": "CF-L",
          "place": 11
         }
@@ -39975,7 +40180,8 @@
          "name": "Nile John",
          "num": "23",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Leonardo Vonic",
@@ -39987,7 +40193,8 @@
          "name": "Manuel Mendonça",
          "num": "7",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Tiago Andrade",
@@ -40007,7 +40214,8 @@
          "name": "Rodri Alonso",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aranha",
@@ -40037,7 +40245,8 @@
          "name": "Alexandre Parsemain",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Leandro Santos",
@@ -55228,9 +55437,9 @@
      "id": "eng.fa-401933801",
      "league": "eng.fa",
      "date": "2026-12-07T19:30Z",
-     "status": "live",
-     "status_text": "82'",
-     "minute": "82'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Guiseley",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2588.png",
@@ -55327,9 +55536,47 @@
        "team": "home",
        "player_in": "Harrison Hopper",
        "player_out": "Adam Lund"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rory Finneran",
+       "player_out": "Max Sanders"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Callum Roberts",
+       "player_out": "Hindolo Mustapha"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jack Tinker",
+       "player_out": "Kyle White"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lewis Macari",
+       "player_out": "Matt Baker"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Elliot Owen"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/40cc11ee-e48e-4118-8c20-2b14030e3d49/40cc11ee-e48e-4118-8c20-2b14030e3d49.jpg",
+       "caption": "Guiseley vs. Notts County - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/c6fab0a7-ce72-4f57-88e8-5542208af0b7/c6fab0a7-ce72-4f57-88e8-5542208af0b7.jpg",
        "caption": "Luka Smyth scores goal for Notts County"
@@ -55357,16 +55604,12 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/a52cda50-494a-4dd6-8d44-28ecc9d6ab9f/a52cda50-494a-4dd6-8d44-28ecc9d6ab9f.jpg",
        "caption": "Cameron Harry Wilson slots home penalty for Guiseley"
-      },
-      {
-       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/e1621302-4df9-4b88-ab29-094a8a2e9a6f/e1621302-4df9-4b88-ab29-094a8a2e9a6f.jpg",
-       "caption": "Lucas Ness finds the back of the net for Notts County"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401933801",
      "lang": "en",
-     "attendance": null,
+     "attendance": 3000,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -55389,7 +55632,8 @@
          "name": "Kyle White",
          "num": "17",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Adam Lund",
@@ -55462,7 +55706,8 @@
          "name": "Jack Tinker",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jordan Thewlis",
@@ -55543,13 +55788,15 @@
          "name": "Matthew Baker",
          "num": "44",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Max Sanders",
          "num": "6",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Dean Campbell",
@@ -55561,7 +55808,8 @@
          "name": "Hindolo Mustapha",
          "num": "42",
          "pos": "AM",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Lee Ndlovu",
@@ -55582,13 +55830,15 @@
          "name": "Callum Roberts",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rory Finneran",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jack Evans",
@@ -55626,7 +55876,8 @@
          "name": "Lewis Macari",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "James Gibbons",
