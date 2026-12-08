@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T20:46:23.169149Z",
+ "generated_at": "2026-12-08T21:08:10.149055Z",
  "window": {
   "from": "2026-12-03T00:00:00Z",
-  "to": "2026-12-10T20:46:23.169149Z"
+  "to": "2026-12-10T21:08:10.149055Z"
  },
  "leagues": [
   {
@@ -12693,8 +12693,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "45'",
-     "minute": "45'",
+     "status_text": "46'",
+     "minute": "46'",
      "home": {
       "name": "AEK Athens",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
@@ -12739,6 +12739,13 @@
        "team": "away",
        "player": "Lucas Torreira",
        "assist": "Aleksey Batrakov"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Zine",
+       "player_out": "Lovro Majer"
       }
      ],
      "images": [],
@@ -12792,7 +12799,8 @@
          "name": "Lovro Majer",
          "num": "14",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Razvan Marin",
@@ -12854,7 +12862,8 @@
          "name": "Zini",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Charalampos Lykogiannis",
@@ -13022,8 +13031,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "45'",
-     "minute": "45'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "AS Roma",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
@@ -13054,6 +13063,19 @@
        "type": "yellow",
        "team": "away",
        "player": "Maxi Araújo"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Paulo Dybala",
+       "player_out": "Rodrigo Mora"
+      },
+      {
+       "minute": "46'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Leonardo Balerdi"
       }
      ],
      "images": [],
@@ -13131,7 +13153,8 @@
          "name": "Rodrigo Mora",
          "num": "86",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -13175,7 +13198,8 @@
          "name": "Paulo Dybala",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Giorgio De Marzi",
@@ -13343,8 +13367,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Aston Villa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -13364,6 +13388,13 @@
        "team": "home",
        "player": "Leon Goretzka",
        "assist": "Johan Manzambi"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ferran Torres",
+       "player_out": "Maghnes Akliouche"
       }
      ],
      "images": [],
@@ -13562,7 +13593,8 @@
          "name": "Maghnes Akliouche",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "João Neves",
@@ -13618,7 +13650,8 @@
          "name": "Ferran Torres",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Hernández",
@@ -13665,8 +13698,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'",
+     "status_text": "51'",
+     "minute": "51'",
      "home": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
@@ -13709,7 +13742,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-2-3-1",
+       "formation": "4-3-3",
        "start": [
         {
          "name": "Joan García",
@@ -13730,9 +13763,9 @@
          "place": 3
         },
         {
-         "name": "Dani Olmo",
-         "num": "20",
-         "pos": "LM",
+         "name": "Rodri",
+         "num": "16",
+         "pos": "CM",
          "place": 4
         },
         {
@@ -13748,15 +13781,15 @@
          "place": 6
         },
         {
-         "name": "Karim Adeyemi",
-         "num": "14",
-         "pos": "AM-R",
+         "name": "Fermín López",
+         "num": "7",
+         "pos": "RM",
          "place": 7
         },
         {
-         "name": "Rodri",
-         "num": "16",
-         "pos": "RM",
+         "name": "Dani Olmo",
+         "num": "20",
+         "pos": "LM",
          "place": 8
         },
         {
@@ -13766,15 +13799,15 @@
          "place": 9
         },
         {
-         "name": "Fermín López",
-         "num": "7",
-         "pos": "AM",
+         "name": "Karim Adeyemi",
+         "num": "14",
+         "pos": "RF",
          "place": 10
         },
         {
          "name": "Anthony Gordon",
          "num": "17",
-         "pos": "AM-L",
+         "pos": "LF",
          "place": 11
         }
        ],
@@ -14005,8 +14038,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "45'+1'",
-     "minute": "45'+1'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Bayern Munich",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
@@ -14015,7 +14048,7 @@
      "away": {
       "name": "Slavia Prague",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "Allianz Arena",
@@ -14040,6 +14073,27 @@
        "team": "away",
        "player": "Oskar Kubiak",
        "assist": "David Jurásek"
+      },
+      {
+       "minute": "45'+1'",
+       "type": "goal",
+       "team": "away",
+       "player": "David Jurásek",
+       "assist": "Michal Sadílek"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nathaniel Brown",
+       "player_out": "Hiroki Ito"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Noah Codjo-Evora",
+       "player_out": "Tom Bischof"
       }
      ],
      "images": [],
@@ -14069,13 +14123,15 @@
          "name": "Hiroki Ito",
          "num": "21",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Tom Bischof",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Dayot Upamecano",
@@ -14125,13 +14181,15 @@
          "name": "Noah Codjo-Evora",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nathaniel Brown",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "David Podar-Stiube",
@@ -14323,8 +14381,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "44'",
-     "minute": "44'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Manchester United",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -14406,20 +14464,20 @@
          "place": 8
         },
         {
-         "name": "Joshua Zirkzee",
-         "num": "11",
+         "name": "Matheus Cunha",
+         "num": "10",
          "pos": "F",
          "place": 9
         },
         {
-         "name": "Bruno Fernandes",
-         "num": "8",
+         "name": "Joshua Zirkzee",
+         "num": "11",
          "pos": "AM",
          "place": 10
         },
         {
-         "name": "Matheus Cunha",
-         "num": "10",
+         "name": "Bruno Fernandes",
+         "num": "8",
          "pos": "AM-L",
          "place": 11
         }
@@ -14639,8 +14697,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T20:00Z",
      "status": "live",
-     "status_text": "45'+1'",
-     "minute": "45'+1'",
+     "status_text": "51'",
+     "minute": "51'",
      "home": {
       "name": "Napoli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
