@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T19:08:08.321217Z",
+ "generated_at": "2026-12-08T19:38:07.045951Z",
  "window": {
   "from": "2026-12-03T00:00:00Z",
-  "to": "2026-12-10T19:08:08.321217Z"
+  "to": "2026-12-10T19:38:07.045951Z"
  },
  "leagues": [
   {
@@ -11758,17 +11758,17 @@
      "league": "uefa.champions",
      "date": "2026-12-08T17:45Z",
      "status": "live",
-     "status_text": "65'",
-     "minute": "65'",
+     "status_text": "90'+5'",
+     "minute": "90'+5'",
      "home": {
       "name": "Viking FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Feyenoord Rotterdam",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Viking Stadion",
@@ -11806,6 +11806,101 @@
        "type": "yellow",
        "team": "away",
        "player": "Charles Vanhoutte"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Gonçalo Borges",
+       "player_out": "Reiss Nelson"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Simen Kvia-Egeskog",
+       "player_out": "Henrik Bjørdal"
+      },
+      {
+       "minute": "75'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Gianni Stensness"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Vetle Auklend",
+       "player_out": "Kristoffer Haugen"
+      },
+      {
+       "minute": "77'",
+       "type": "goal",
+       "team": "home",
+       "player": "Gianni Stensness",
+       "assist": "Zlatko Tripic"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Gjivai Zechiël",
+       "player_out": "Charles Vanhoutte"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Gaoussou Diarra",
+       "player_out": "Jerayno Schaken"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Shaqueel van Persie",
+       "player_out": "Nacho Ferri"
+      },
+      {
+       "minute": "80'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Oussama Targhaline"
+      },
+      {
+       "minute": "87'",
+       "type": "goal",
+       "team": "away",
+       "player": "Luciano Valente",
+       "assist": null
+      },
+      {
+       "minute": "89'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Luciano Valente"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Herman Haugen",
+       "player_out": "Peter Christiansen"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Viljar Vevatne",
+       "player_out": "Zlatko Tripic"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gaoussou Diarra",
+       "assist": null
       }
      ],
      "images": [],
@@ -11835,7 +11930,8 @@
          "name": "Kristoffer Haugen",
          "num": "28",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Tobias Moi",
@@ -11859,7 +11955,8 @@
          "name": "Henrik Bjørdal",
          "num": "16",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Kristoffer Askildsen",
@@ -11877,13 +11974,15 @@
          "name": "Peter Christiansen",
          "num": "20",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Zlatko Tripic",
          "num": "10",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -11891,7 +11990,8 @@
          "name": "Vetle Auklend",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Essien Bassey",
@@ -11915,13 +12015,15 @@
          "name": "Viljar Vevatne",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Herman Haugen",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Veton Berisha",
@@ -11939,7 +12041,8 @@
          "name": "Simen Kvia-Egeskog",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joe Bell",
@@ -11986,7 +12089,8 @@
          "name": "Charles Vanhoutte",
          "num": "34",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Thijs Kraaijeveld",
@@ -12017,19 +12121,22 @@
          "name": "Nacho Ferri",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Jerayno Schaken",
          "num": "57",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Reiss Nelson",
          "num": "17",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -12037,7 +12144,8 @@
          "name": "Gonçalo Borges",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gijs Smal",
@@ -12055,7 +12163,8 @@
          "name": "Shaqueel Van Persie",
          "num": "49",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tsuyoshi Watanabe",
@@ -12086,7 +12195,8 @@
          "name": "Gaoussou Diarra",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tjark Ernst",
@@ -12104,7 +12214,8 @@
          "name": "Gjivai Zechiël",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -12115,17 +12226,17 @@
      "league": "uefa.champions",
      "date": "2026-12-08T17:45Z",
      "status": "live",
-     "status_text": "64'",
-     "minute": "64'",
+     "status_text": "90'+4'",
+     "minute": "90'+4'",
      "home": {
       "name": "Villarreal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Sabah FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Estadio de la Cerámica",
@@ -12195,7 +12306,7 @@
        "minute": "63'",
        "type": "sub",
        "team": "home",
-       "player_in": "Carlos Macià",
+       "player_in": "Carlos Maciá",
        "player_out": "Gerard Moreno"
       },
       {
@@ -12204,6 +12315,65 @@
        "team": "home",
        "player_in": "Georges Mikautadze",
        "player_out": "Ayoze Pérez"
+      },
+      {
+       "minute": "65'",
+       "type": "goal",
+       "team": "away",
+       "player": "Steve Solvet",
+       "assist": null
+      },
+      {
+       "minute": "69'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Tani Oluwaseyi"
+      },
+      {
+       "minute": "71'",
+       "type": "goal",
+       "team": "home",
+       "player": "Pape Gueye",
+       "assist": "Georges Mikautadze"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Xayal Aliyev",
+       "player_out": "Christian Nwachukwu"
+      },
+      {
+       "minute": "87'",
+       "type": "red",
+       "team": "home",
+       "player": "Carlos Romero"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Orphé Mbina",
+       "player_out": "Umarali Rakhmonaliev"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Santiago Mouriño",
+       "player_out": "Nicolas Pepe"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Júnior Almeida"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "red",
+       "team": "away",
+       "player": "Júnior Almeida"
       }
      ],
      "images": [],
@@ -12258,7 +12428,8 @@
          "name": "Nicolas Pépé",
          "num": "19",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Santi Comesaña",
@@ -12350,7 +12521,8 @@
          "name": "Santiago Mouriño",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Péter Gulácsi",
@@ -12417,7 +12589,8 @@
          "name": "Umarali Rakhmonaliev",
          "num": "7",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Joy-Lance Mickels",
@@ -12436,7 +12609,8 @@
          "name": "Christian Nwachukwu",
          "num": "8",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -12480,7 +12654,8 @@
          "name": "Khayal Aliyev",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulakh Khaybulaev",
@@ -12506,7 +12681,8 @@
          "name": "Orphé Mbina",
          "num": "99",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aleksey Isayev",
@@ -28398,12 +28574,12 @@
      "league": "afc.champions",
      "date": "2026-12-08T18:15Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "62'",
+     "minute": "62'",
      "home": {
       "name": "Al Ahli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Shabab Al Ahli",
@@ -28431,6 +28607,33 @@
        "type": "yellow",
        "team": "away",
        "player": "Kauan Santos"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jahnoah Markelo",
+       "player_out": "Thiago"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rikelme",
+       "player_out": "Kauan Santos"
+      },
+      {
+       "minute": "50'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Eduard Spertsyan"
+      },
+      {
+       "minute": "61'",
+       "type": "goal",
+       "team": "home",
+       "player": "Galeno",
+       "assist": "Mohammed Abdulrahman"
       }
      ],
      "images": [],
@@ -28605,7 +28808,8 @@
          "name": "Kauan Santos",
          "num": "31",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Breno Cascardo",
@@ -28629,7 +28833,8 @@
          "name": "Thiago Scarpino",
          "num": "70",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Nemanja Maksimovic",
@@ -28685,7 +28890,8 @@
          "name": "Jahnoah Markelo",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Igor Gomes",
@@ -28697,7 +28903,8 @@
          "name": "Rikelme",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matheus Donelli",
