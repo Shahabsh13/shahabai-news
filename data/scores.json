@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T17:08:06.230973Z",
+ "generated_at": "2026-12-08T17:38:05.941094Z",
  "window": {
   "from": "2026-12-03T00:00:00Z",
-  "to": "2026-12-10T17:08:06.230973Z"
+  "to": "2026-12-10T17:38:05.941094Z"
  },
  "leagues": [
   {
@@ -27260,17 +27260,17 @@
      "league": "afc.champions",
      "date": "2026-12-08T16:00Z",
      "status": "live",
-     "status_text": "48'",
-     "minute": "48'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "Al-Gharafa",
       "logo": "https://a.espncdn.com/guid/a0ee48aa-0d67-c802-ac49-7492db10d894/logos/default.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Nassr",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Thani bin Jassim Stadium",
@@ -27287,6 +27287,40 @@
        "team": "away",
        "player_in": "Ângelo",
        "player_out": "Aiman Yahya"
+      },
+      {
+       "minute": "50'",
+       "type": "own_goal",
+       "team": "away",
+       "player": "Amro Abdelfatah"
+      },
+      {
+       "minute": "72'",
+       "type": "goal",
+       "team": "home",
+       "player": "Ayoub Al-Oui",
+       "assist": null
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alaa Eddin Hasan",
+       "player_out": "Frank Magri"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Al Hamddan",
+       "player_out": "Abdullah Al Khaibari"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Awad Aman",
+       "player_out": "Salem Al Najdi"
       }
      ],
      "images": [],
@@ -27358,7 +27392,8 @@
          "name": "Frank Magri",
          "num": "9",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Fabricio Diaz",
@@ -27432,7 +27467,8 @@
          "name": "Alaaeddin Hassan",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Khalifa Abu Baker",
@@ -27447,7 +27483,7 @@
        "start": [
         {
          "name": "Bento",
-         "num": "1",
+         "num": "24",
          "pos": "G",
          "place": 1
         },
@@ -27461,13 +27497,15 @@
          "name": "Salem Al Najdi",
          "num": "83",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Abdullah Al-Khaibari",
          "num": "17",
          "pos": "DM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Mohamed Simakan",
@@ -27567,7 +27605,8 @@
          "name": "Awad Aman",
          "num": "70",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nader Al Sharari",
@@ -27585,7 +27624,8 @@
          "name": "Abdullah Al-Hamdan",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
