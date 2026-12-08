@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T18:38:13.971701Z",
+ "generated_at": "2026-12-08T19:08:08.321217Z",
  "window": {
   "from": "2026-12-03T00:00:00Z",
-  "to": "2026-12-10T18:38:13.971701Z"
+  "to": "2026-12-10T19:08:08.321217Z"
  },
  "leagues": [
   {
@@ -11758,8 +11758,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T17:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "65'",
+     "minute": "65'",
      "home": {
       "name": "Viking FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
@@ -11800,6 +11800,12 @@
        "team": "away",
        "player_in": "Tsuyoshi Watanabe",
        "player_out": "Thijs Kraaijeveld"
+      },
+      {
+       "minute": "61'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Charles Vanhoutte"
       }
      ],
      "images": [],
@@ -12109,8 +12115,8 @@
      "league": "uefa.champions",
      "date": "2026-12-08T17:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "64'",
+     "minute": "64'",
      "home": {
       "name": "Villarreal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
@@ -12157,6 +12163,47 @@
        "team": "away",
        "player": "Veljko Simic",
        "assist": "Ivan Lepinjica"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Carlos Romero",
+       "player_out": "Sergi Cardona"
+      },
+      {
+       "minute": "60'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Carlos Romero"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kaheem Parris",
+       "player_out": "Xander Severina"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Du Queiroz",
+       "player_out": "Veljko Simic"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Carlos Macià",
+       "player_out": "Gerard Moreno"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Georges Mikautadze",
+       "player_out": "Ayoze Pérez"
       }
      ],
      "images": [],
@@ -12186,7 +12233,8 @@
          "name": "Sergi Cardona",
          "num": "23",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Pape Gueye",
@@ -12222,13 +12270,15 @@
          "name": "Ayoze Pérez",
          "num": "22",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Gerard Moreno",
          "num": "7",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Tajon Buchanan",
@@ -12255,7 +12305,8 @@
          "name": "Carlos Romero",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nizar El Jmili Ben Hamou",
@@ -12267,7 +12318,8 @@
          "name": "Georges Mikautadze",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Cheikh Ahmad Tidiane Thiam",
@@ -12310,7 +12362,8 @@
          "name": "Carlos Macià",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -12357,7 +12410,8 @@
          "name": "Xander Severina",
          "num": "34",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Umarali Rakhmonaliev",
@@ -12375,7 +12429,8 @@
          "name": "Veljko Simic",
          "num": "21",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Christian Nwachukwu",
@@ -12437,13 +12492,15 @@
          "name": "Du Queiroz",
          "num": "37",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kaheem Parris",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Orphé Mbina",
@@ -28341,8 +28398,8 @@
      "league": "afc.champions",
      "date": "2026-12-08T18:15Z",
      "status": "live",
-     "status_text": "22'",
-     "minute": "22'",
+     "status_text": "HT",
+     "minute": "45'+3'",
      "home": {
       "name": "Al Ahli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
@@ -28362,6 +28419,18 @@
        "team": "home",
        "player": "Eduard Spertsyan",
        "assist": "Ivan Toney"
+      },
+      {
+       "minute": "26'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Mohammed Yousef"
+      },
+      {
+       "minute": "42'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Kauan Santos"
       }
      ],
      "images": [],
