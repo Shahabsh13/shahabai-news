@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T18:38:06.109741Z",
+ "generated_at": "2026-12-09T19:08:07.810541Z",
  "window": {
   "from": "2026-12-04T00:00:00Z",
-  "to": "2026-12-11T18:38:06.109741Z"
+  "to": "2026-12-11T19:08:07.810541Z"
  },
  "leagues": [
   {
@@ -11028,9 +11028,9 @@
      "id": "esp.1-401882849",
      "league": "esp.1",
      "date": "2026-12-09T19:00Z",
-     "status": "finished",
-     "status_text": "ABN",
-     "minute": null,
+     "status": "live",
+     "status_text": "33'",
+     "minute": "33'",
      "home": {
       "name": "Rayo Vallecano",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -11043,12 +11043,55 @@
      },
      "round": null,
      "venue": "Estadio de Vallecas",
-     "events": [],
+     "events": [
+      {
+       "minute": "25'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Andrei Ratiu",
+       "player_out": "Iván Balliu"
+      },
+      {
+       "minute": "25'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Isi Palazón",
+       "player_out": "Pedro Díaz"
+      },
+      {
+       "minute": "25'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gnangoro",
+       "player_out": "Mujaid Sadick"
+      },
+      {
+       "minute": "25'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Aymeric Laporte",
+       "player_out": "Yeray Álvarez"
+      },
+      {
+       "minute": "25'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Johaneko Louis-Jean",
+       "player_out": "Yuri Berchiche"
+      },
+      {
+       "minute": "25'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Oihan Sancet",
+       "player_out": "Peio Canales"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882849",
      "lang": "en",
-     "attendance": 0,
+     "attendance": null,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -11065,7 +11108,8 @@
          "name": "Iván Balliu",
          "num": "20",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Adrià Pedrosa",
@@ -11089,13 +11133,15 @@
          "name": "Mujaid Sadick",
          "num": "15",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Pedro Díaz",
          "num": "4",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Unai López",
@@ -11157,13 +11203,15 @@
          "name": "Gnangoro Bouare Samake",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Isi Palazón",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jozhua Vertrouwd",
@@ -11194,6 +11242,19 @@
          "num": "23",
          "pos": "SUB",
          "place": 0
+        },
+        {
+         "name": "Pelayo Fernández",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Andrei Ratiu",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -11216,7 +11277,8 @@
          "name": "Yuri Berchiche",
          "num": "17",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Iñigo Ruiz de Galarreta",
@@ -11228,7 +11290,8 @@
          "name": "Yeray",
          "num": "5",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Aitor Paredes",
@@ -11258,7 +11321,8 @@
          "name": "Peio Canales",
          "num": "28",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Álex Berenguer",
@@ -11337,6 +11401,39 @@
         {
          "name": "Johaneko Louis Jean",
          "num": "31",
+         "pos": "SUB",
+         "place": 0,
+         "in": true
+        },
+        {
+         "name": "Oihan Sancet",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0,
+         "in": true
+        },
+        {
+         "name": "Beñat Larrea Martín",
+         "num": "36",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jesús Vizcay Hurtado",
+         "num": "34",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Aymeric Laporte",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0,
+         "in": true
+        },
+        {
+         "name": "Nico Williams",
+         "num": "10",
          "pos": "SUB",
          "place": 0
         }
@@ -15386,8 +15483,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "66'",
+     "minute": "66'",
      "home": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
@@ -15412,6 +15509,47 @@
        "type": "yellow",
        "team": "away",
        "player": "Nico Paz"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ángel Ortiz",
+       "player_out": "Aitor Ruibal"
+      },
+      {
+       "minute": "49'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rodrigo Riquelme",
+       "player_out": "Antony because of an injury"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Assane Diao"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tasos Douvikas",
+       "player_out": "Yan Couto"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Cucho Hernández",
+       "player_out": "Troy Parrott"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Pablo Fornals",
+       "player_out": "Dani Ceballos"
       }
      ],
      "images": [],
@@ -15435,7 +15573,8 @@
          "name": "Aitor Ruibal",
          "num": "24",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Fran García",
@@ -15447,7 +15586,8 @@
          "name": "Dani Ceballos",
          "num": "25",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Diego Llorente",
@@ -15465,7 +15605,8 @@
          "name": "Antony",
          "num": "7",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Facundo Bernal",
@@ -15477,7 +15618,8 @@
          "name": "Troy Parrott",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Isco",
@@ -15503,13 +15645,15 @@
          "name": "Ángel Ortiz",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pablo Fornals",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "José Morante",
@@ -15527,7 +15671,8 @@
          "name": "Rodrigo Riquelme",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Álvaro Fidalgo",
@@ -15539,7 +15684,8 @@
          "name": "Cucho Hernández",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marc Bartra",
@@ -15610,7 +15756,8 @@
          "name": "Yan Couto",
          "num": "27",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Máximo Perrone",
@@ -15666,7 +15813,8 @@
          "name": "Tasos Douvikas",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matteo Papaccioli",
@@ -15707,8 +15855,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "66'",
+     "minute": "66'",
      "home": {
       "name": "Slovan Bratislava",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
@@ -15717,7 +15865,7 @@
      "away": {
       "name": "Shakhtar Donetsk",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Národny Futbalovy Stadión",
@@ -15734,6 +15882,41 @@
        "type": "yellow",
        "team": "away",
        "player": "Alisson Santana"
+      },
+      {
+       "minute": "55'",
+       "type": "goal",
+       "team": "away",
+       "player": "Marlon Gomes",
+       "assist": "Yehor Nazaryna"
+      },
+      {
+       "minute": "59'",
+       "type": "goal",
+       "team": "away",
+       "player": "Luca Meirelles",
+       "assist": "Marlon Gomes"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tigran Barseghyan",
+       "player_out": "Suleiman Camara"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "César Blackman",
+       "player_out": "Rahim Ibrahim"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Roman Cerepkai",
+       "player_out": "Adam Griger"
       }
      ],
      "images": [],
@@ -15787,7 +15970,8 @@
          "name": "Suleiman Camara",
          "num": "21",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Peter Pokorny",
@@ -15799,13 +15983,15 @@
          "name": "Adam Griger",
          "num": "30",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Rahim Ibrahim",
          "num": "5",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Nino Marcelli",
@@ -15855,13 +16041,15 @@
          "name": "Roman Cerepkai",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "César Blackman",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sahmkou Camara",
@@ -15885,7 +16073,8 @@
          "name": "Tigran Barseghyan",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -55591,13 +55780,13 @@
      "id": "fifa.intercontinental_cup-401931552",
      "league": "fifa.intercontinental_cup",
      "date": "2026-12-09T17:00Z",
-     "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Palmeiras",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Toluca",
@@ -55666,13 +55855,47 @@
        "type": "yellow",
        "team": "away",
        "player": "Federico Viñas"
+      },
+      {
+       "minute": "79'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Antonio Briseño"
+      },
+      {
+       "minute": "81'",
+       "type": "goal",
+       "team": "home",
+       "player": "Ramón Sosa",
+       "assist": null
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jorge Díaz",
+       "player_out": "Everardo López"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Vitor Roque",
+       "player_out": "Jhon Arias"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Felipe Anderson",
+       "player_out": "Ramón Sosa"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401931552",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -55732,7 +55955,8 @@
          "name": "Ramón Sosa",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "José Manuel López",
@@ -55745,7 +55969,8 @@
          "name": "Jhon Arias",
          "num": "11",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -55796,13 +56021,15 @@
          "name": "Felipe Anderson",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Vitor Roque",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Emiliano Martínez",
@@ -55868,7 +56095,8 @@
          "name": "Everardo López",
          "num": "25",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Federico Pereira",
@@ -55926,7 +56154,8 @@
          "name": "Jorge Díaz",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Diego Zaragoza",
