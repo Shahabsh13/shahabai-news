@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T19:08:07.810541Z",
+ "generated_at": "2026-12-09T19:21:48.892617Z",
  "window": {
   "from": "2026-12-04T00:00:00Z",
-  "to": "2026-12-11T19:08:07.810541Z"
+  "to": "2026-12-11T19:21:48.892617Z"
  },
  "leagues": [
   {
@@ -11029,8 +11029,8 @@
      "league": "esp.1",
      "date": "2026-12-09T19:00Z",
      "status": "live",
-     "status_text": "33'",
-     "minute": "33'",
+     "status_text": "45'+3'",
+     "minute": "45'+3'",
      "home": {
       "name": "Rayo Vallecano",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -11039,7 +11039,7 @@
      "away": {
       "name": "Athletic Club",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "score": 0
+      "score": 2
      },
      "round": null,
      "venue": "Estadio de Vallecas",
@@ -11085,6 +11085,25 @@
        "team": "away",
        "player_in": "Oihan Sancet",
        "player_out": "Peio Canales"
+      },
+      {
+       "minute": "37'",
+       "type": "goal",
+       "team": "away",
+       "player": "Beñat Gerenabarrena",
+       "assist": "Oihan Sancet"
+      },
+      {
+       "minute": "44'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Unai López"
+      },
+      {
+       "minute": "44'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Beñat Gerenabarrena"
       }
      ],
      "images": [],
@@ -15483,8 +15502,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "66'",
-     "minute": "66'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
@@ -15550,6 +15569,39 @@
        "team": "home",
        "player_in": "Pablo Fornals",
        "player_out": "Dani Ceballos"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ivan Smolcic",
+       "player_out": "Assane Diao"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Martin Baturina",
+       "player_out": "Maxence Caqueret"
+      },
+      {
+       "minute": "74'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ivan Smolcic"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Valentín Gómez",
+       "player_out": "Natan"
+      },
+      {
+       "minute": "79'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Abde Ezzalzouli"
       }
      ],
      "images": [],
@@ -15599,7 +15651,8 @@
          "name": "Natan",
          "num": "4",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Antony",
@@ -15697,7 +15750,8 @@
          "name": "Valentín Gómez",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Diego Conde",
@@ -15769,7 +15823,8 @@
          "name": "Assane Diao",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nico Paz",
@@ -15781,7 +15836,8 @@
          "name": "Maxence Caqueret",
          "num": "8",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -15801,7 +15857,8 @@
          "name": "Ivan Smolcic",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Samuele Ricci",
@@ -15832,7 +15889,8 @@
          "name": "Martin Baturina",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alberto Dossena",
@@ -15855,8 +15913,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "66'",
-     "minute": "66'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "Slovan Bratislava",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
@@ -15917,6 +15975,27 @@
        "team": "home",
        "player_in": "Roman Cerepkai",
        "player_out": "Adam Griger"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Newerton",
+       "player_out": "Gleiker Mendoza"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Cristian Martínez",
+       "player_out": "Artur Gajdos"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Isaque",
+       "player_out": "Alisson Santana"
       }
      ],
      "images": [],
@@ -15952,7 +16031,8 @@
          "name": "Artur Gajdos",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Kenan Bajric",
@@ -16035,7 +16115,8 @@
          "name": "Cristian Martínez",
          "num": "70",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Roman Cerepkai",
@@ -16121,7 +16202,8 @@
          "name": "Alisson Santana",
          "num": "30",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Oleh Ocheretko",
@@ -16145,7 +16227,8 @@
          "name": "Gleiker Mendoza",
          "num": "77",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -16177,7 +16260,8 @@
          "name": "Newertton",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dmytro Kryskiv",
@@ -16213,7 +16297,8 @@
          "name": "Isaque",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Irakli Azarovi",
