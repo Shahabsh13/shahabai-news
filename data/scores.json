@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T23:08:07.258118Z",
+ "generated_at": "2026-12-09T23:38:08.128667Z",
  "window": {
   "from": "2026-12-04T00:00:00Z",
-  "to": "2026-12-11T23:08:07.258118Z"
+  "to": "2026-12-11T23:38:08.128667Z"
  },
  "leagues": [
   {
@@ -31632,8 +31632,8 @@
      "league": "fifa.friendly",
      "date": "2026-12-09T23:00Z",
      "status": "live",
-     "status_text": "4'",
-     "minute": "4'",
+     "status_text": "34'",
+     "minute": "34'",
      "home": {
       "name": "Peru",
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
@@ -31646,7 +31646,15 @@
      },
      "round": null,
      "venue": "Estadio Inca Garcilaso de la Vega",
-     "events": [],
+     "events": [
+      {
+       "minute": "30'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ariel Arroyo",
+       "player_out": "Érick Díaz because of an injury"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936213",
@@ -31671,38 +31679,38 @@
          "place": 2
         },
         {
-         "name": "Erinson Ramirez",
-         "num": "22",
+         "name": "Matías Zegarra",
+         "num": "25",
          "pos": "LB",
          "place": 3
         },
         {
-         "name": "Diego Soto",
-         "num": "17",
+         "name": "Oslimg Mora",
+         "num": "5",
          "pos": "LM",
          "place": 4
         },
         {
-         "name": "Héctor Salazar",
-         "num": "2",
+         "name": "Flavio Alcedo",
+         "num": "18",
          "pos": "CD-R",
          "place": 5
         },
         {
-         "name": "Flavio Alcedo",
-         "num": "18",
+         "name": "Héctor Salazar",
+         "num": "2",
          "pos": "CD-L",
          "place": 6
         },
         {
-         "name": "Luiz Da Silva",
-         "num": "7",
+         "name": "Jhonny Vidales",
+         "num": "27",
          "pos": "AM-R",
          "place": 7
         },
         {
-         "name": "Oslimg Mora",
-         "num": "3",
+         "name": "Erinson Ramirez",
+         "num": "22",
          "pos": "RM",
          "place": 8
         },
@@ -31713,14 +31721,14 @@
          "place": 9
         },
         {
-         "name": "Jhonny Vidales",
-         "num": "27",
+         "name": "Diego Soto",
+         "num": "17",
          "pos": "AM",
          "place": 10
         },
         {
-         "name": "Matías Zegarra",
-         "num": "25",
+         "name": "Luiz Da Silva",
+         "num": "7",
          "pos": "AM-L",
          "place": 11
         }
@@ -31728,85 +31736,73 @@
        "subs": [
         {
          "name": "Christopher Olivares",
-         "num": "82",
+         "num": "9",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Hernan Lupu",
-         "num": "78",
+         "num": "16",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "José Sánchez",
-         "num": "84",
+         "num": "3",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Mauricio Arrasco",
-         "num": "76",
+         "num": "11",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Mathias Llontop",
-         "num": "95",
+         "num": "13",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Erick Canales",
-         "num": "81",
-         "pos": "SUB",
-         "place": 0
-        },
-        {
-         "name": "Jonathan Bilbao",
-         "num": "77",
+         "num": "23",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "César Bautista",
-         "num": "88",
+         "num": "21",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Bassco Soyer",
-         "num": "86",
-         "pos": "SUB",
-         "place": 0
-        },
-        {
-         "name": "Matías Cordova",
-         "num": "87",
-         "pos": "SUB",
-         "place": 0
-        },
-        {
-         "name": "Carlos Cabello",
-         "num": "83",
+         "num": "24",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Gerson Barreto",
-         "num": "79",
+         "num": "19",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Samuel Alexander Pereda Letts",
-         "num": "75",
+         "num": "4",
          "pos": "SUB",
          "place": 0
         },
         {
          "name": "Maxloren Castro",
-         "num": "92",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Daniel Prieto",
+         "num": "12",
          "pos": "SUB",
          "place": 0
         }
@@ -31837,17 +31833,18 @@
          "name": "Érick Díaz",
          "num": "6",
          "pos": "CD-L",
-         "place": 4
-        },
-        {
-         "name": "Carlos Harvey",
-         "num": "14",
-         "pos": "CD",
-         "place": 5
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jimar Sánchez",
          "num": "3",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Carlos Harvey",
+         "num": "14",
          "pos": "CD-R",
          "place": 6
         },
@@ -31858,8 +31855,8 @@
          "place": 7
         },
         {
-         "name": "Irving Gudiño",
-         "num": "20",
+         "name": "Victor Griffith",
+         "num": "5",
          "pos": "CM-R",
          "place": 8
         },
@@ -31870,8 +31867,8 @@
          "place": 9
         },
         {
-         "name": "Victor Griffith",
-         "num": "5",
+         "name": "Irving Gudiño",
+         "num": "20",
          "pos": "CM-L",
          "place": 10
         },
@@ -31893,7 +31890,8 @@
          "name": "Ariel Arroyo",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Julio Rodríguez",
