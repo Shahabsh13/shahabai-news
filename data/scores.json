@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T18:08:07.814447Z",
+ "generated_at": "2026-12-09T18:38:06.109741Z",
  "window": {
   "from": "2026-12-04T00:00:00Z",
-  "to": "2026-12-11T18:08:07.814447Z"
+  "to": "2026-12-11T18:38:06.109741Z"
  },
  "leagues": [
   {
@@ -15386,8 +15386,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "HT",
+     "minute": "45'+1'",
      "home": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
@@ -15400,7 +15400,20 @@
      },
      "round": null,
      "venue": "Estadio La Cartuja",
-     "events": [],
+     "events": [
+      {
+       "minute": "24'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Aitor Ruibal"
+      },
+      {
+       "minute": "43'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Nico Paz"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401915283",
@@ -15694,8 +15707,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "HT",
+     "minute": "45'+2'",
      "home": {
       "name": "Slovan Bratislava",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
@@ -15715,6 +15728,12 @@
        "team": "away",
        "player": "Alisson Santana",
        "assist": null
+      },
+      {
+       "minute": "44'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alisson Santana"
       }
      ],
      "images": [],
@@ -55573,8 +55592,8 @@
      "league": "fifa.intercontinental_cup",
      "date": "2026-12-09T17:00Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "79'",
+     "minute": "79'",
      "home": {
       "name": "Palmeiras",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
@@ -55607,6 +55626,46 @@
        "type": "yellow",
        "team": "away",
        "player": "Jesús Gallardo"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Érick Gutiérrez",
+       "player_out": "Alexis Vega"
+      },
+      {
+       "minute": "66'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Lucas Evangelista"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Andreas Pereira",
+       "player_out": "Lucas Evangelista"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Maurício",
+       "player_out": "José Manuel López"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Federico Viñas",
+       "player_out": "Paulinho"
+      },
+      {
+       "minute": "79'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Federico Viñas"
       }
      ],
      "images": [],
@@ -55666,7 +55725,8 @@
          "name": "Lucas Evangelista",
          "num": "30",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Ramón Sosa",
@@ -55678,7 +55738,8 @@
          "name": "José Manuel López",
          "num": "42",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Jhon Arias",
@@ -55698,7 +55759,8 @@
          "name": "Andreas Pereira",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Larson",
@@ -55770,7 +55832,8 @@
          "name": "Maurício",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Khellven",
@@ -55835,7 +55898,8 @@
          "name": "Paulinho",
          "num": "26",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nicolás Castro",
@@ -55847,7 +55911,8 @@
          "name": "Alexis Vega",
          "num": "9",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -55873,7 +55938,8 @@
          "name": "Érick Gutiérrez",
          "num": "35",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pável Pérez",
@@ -55903,7 +55969,8 @@
          "name": "Federico Viñas",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Brian García",
