@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T19:21:48.892617Z",
+ "generated_at": "2026-12-09T19:38:07.591551Z",
  "window": {
   "from": "2026-12-04T00:00:00Z",
-  "to": "2026-12-11T19:21:48.892617Z"
+  "to": "2026-12-11T19:38:07.591551Z"
  },
  "leagues": [
   {
@@ -11029,8 +11029,8 @@
      "league": "esp.1",
      "date": "2026-12-09T19:00Z",
      "status": "live",
-     "status_text": "45'+3'",
-     "minute": "45'+3'",
+     "status_text": "HT",
+     "minute": "45'+13'",
      "home": {
       "name": "Rayo Vallecano",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -11104,6 +11104,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Beñat Gerenabarrena"
+      },
+      {
+       "minute": "45'+2'",
+       "type": "goal",
+       "team": "away",
+       "player": "Oihan Sancet",
+       "assist": "Iñaki Williams"
       }
      ],
      "images": [],
@@ -15502,8 +15509,8 @@
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
      "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status_text": "90'+5'",
+     "minute": "90'+5'",
      "home": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
@@ -15602,6 +15609,19 @@
        "type": "yellow",
        "team": "home",
        "player": "Abde Ezzalzouli"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Samuele Ricci",
+       "player_out": "Máximo Perrone"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Cucho Hernández"
       }
      ],
      "images": [],
@@ -15817,7 +15837,8 @@
          "name": "Máximo Perrone",
          "num": "5",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Assane Diao",
@@ -15864,7 +15885,8 @@
          "name": "Samuele Ricci",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tasos Douvikas",
@@ -15912,9 +15934,9 @@
      "id": "uefa.champions-401915282",
      "league": "uefa.champions",
      "date": "2026-12-09T17:45Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Slovan Bratislava",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
@@ -15996,13 +16018,41 @@
        "team": "away",
        "player_in": "Isaque",
        "player_out": "Alisson Santana"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Prosper Obah",
+       "player_out": "Yehor Nazaryna"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alexej Maros",
+       "player_out": "Nino Marcelli"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dmytro Kryskiv",
+       "player_out": "Marlon Gomes"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lassina Traoré",
+       "player_out": "Luca Meirelles"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401915282",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -16077,7 +16127,8 @@
          "name": "Nino Marcelli",
          "num": "10",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -16109,7 +16160,8 @@
          "name": "Alexej Maros",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Cristian Martínez",
@@ -16184,7 +16236,8 @@
          "name": "Yehor Nazaryna",
          "num": "29",
          "pos": "DM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Alaa Ghram",
@@ -16215,13 +16268,15 @@
          "name": "Luca Meirelles",
          "num": "49",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Marlon Gomes",
          "num": "6",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Gleiker Mendoza",
@@ -16248,7 +16303,8 @@
          "name": "Lassina Traoré",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Oleksandr Karavaev",
@@ -16267,7 +16323,8 @@
          "name": "Dmytro Kryskiv",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Valeriy Bondar",
@@ -16285,7 +16342,8 @@
          "name": "Prosper Obah",
          "num": "68",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gabriel Teixeira",
