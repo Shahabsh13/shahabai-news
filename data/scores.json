@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T16:08:12.611880Z",
+ "generated_at": "2026-12-10T16:38:08.551384Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T16:08:12.611880Z"
+  "to": "2026-12-12T16:38:08.551384Z"
  },
  "leagues": [
   {
@@ -35381,17 +35381,17 @@
      "league": "ksa.1",
      "date": "2026-12-10T14:45Z",
      "status": "live",
-     "status_text": "66'",
-     "minute": "66'",
+     "status_text": "90'+6'",
+     "minute": "90'+6'",
      "home": {
       "name": "Al Faisaly",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Al Khaleej",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Al Majma'a Sport City Stadium",
@@ -35429,6 +35429,75 @@
        "team": "away",
        "player_in": "Thamer Al Khaibri",
        "player_out": "Abdullah Al Hafith"
+      },
+      {
+       "minute": "69'",
+       "type": "goal",
+       "team": "away",
+       "player": "Angelo Fulgini",
+       "assist": null
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Omar Mascarell"
+      },
+      {
+       "minute": "74'",
+       "type": "goal",
+       "team": "home",
+       "player": "Andrei Girotto",
+       "assist": null
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdullah Almogren",
+       "player_out": "Abdulaziz Al-Bishi"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Eid Al Muwallad",
+       "player_out": "Jaime Seoane"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Majed Kanabah",
+       "player_out": "Miguel Silva"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdullah Subayt",
+       "player_out": "Christian Bassogog"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hussain Ahmed Al Issa",
+       "player_out": "Musa Barrow"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Saleh Al-Jamaan",
+       "player_out": "Mohammed Khubrani"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulrahman Al Safari",
+       "player_out": "Eid Al Muwallad"
       }
      ],
      "images": [],
@@ -35464,7 +35533,8 @@
          "name": "Jaime Seoane",
          "num": "20",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Abdoulaye Seck",
@@ -35482,7 +35552,8 @@
          "name": "Christian Bassogog",
          "num": "13",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Flávio",
@@ -35506,7 +35577,8 @@
          "name": "Abdulaziz Al-Bishi",
          "num": "24",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -35514,13 +35586,16 @@
          "name": "Eid Al Muwallad",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true,
+         "out": true
         },
         {
          "name": "Abdullah Almogren",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hussain Al Zarie",
@@ -35532,7 +35607,8 @@
          "name": "Abdullah Subayt",
          "num": "87",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Jahfali",
@@ -35556,7 +35632,8 @@
          "name": "Abdulrahman Al Safari",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yousef Al Shammari",
@@ -35591,7 +35668,8 @@
          "name": "Miguel Silva",
          "num": "19",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Abdullah Al Hafith",
@@ -35604,7 +35682,8 @@
          "name": "Mohammed Khubrani",
          "num": "3",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Mansour Hamzi",
@@ -35635,7 +35714,8 @@
          "name": "Musa Barrow",
          "num": "99",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -35649,7 +35729,8 @@
          "name": "Saleh Al-Jamaan",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Thamer Al Khaibri",
@@ -35675,7 +35756,8 @@
          "name": "Majed Kanabah",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Boubakar Kiki Kouyate",
@@ -35687,7 +35769,8 @@
          "name": "Hussain Ahmed Al Issa",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ali Al Shaafi",
@@ -46330,8 +46413,8 @@
      "league": "uefa.europa.conf",
      "date": "2026-12-10T15:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "51'",
+     "minute": "51'",
      "home": {
       "name": "Kairat Almaty",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
@@ -46358,6 +46441,13 @@
        "team": "away",
        "player": "Nikola Stevanovic",
        "assist": "Alexandru Cicâldau"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "João Lameira",
+       "player_out": "Alexandru Cicâldau"
       }
      ],
      "images": [],
@@ -46544,7 +46634,8 @@
          "name": "Alexandru Cicaldau",
          "num": "20",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Assad Al-Hamlawi",
@@ -46576,7 +46667,8 @@
          "name": "João Lameira",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Heriberto Tavares",
