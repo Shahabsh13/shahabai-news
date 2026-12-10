@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T12:38:07.873342Z",
+ "generated_at": "2026-12-10T13:08:07.943340Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T12:38:07.873342Z"
+  "to": "2026-12-12T13:08:07.943340Z"
  },
  "leagues": [
   {
@@ -1009,6 +1009,56 @@
        ]
       }
      }
+    },
+    {
+     "id": "irn-0668151d-2ac6-4a9c-8d75-6e6b507a4be8",
+     "league": "irn",
+     "date": "2026-12-12T12:45:00Z",
+     "status": "scheduled",
+     "status_text": "آغاز نشده",
+     "minute": null,
+     "home": {
+      "name": "استقلال",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28723.png?width=72&q=100",
+      "score": null
+     },
+     "away": {
+      "name": "شمس آذر قزوین",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/07/16/x.png?width=72&q=100",
+      "score": null
+     },
+     "round": "11",
+     "venue": null,
+     "events": [],
+     "images": [],
+     "videos": [],
+     "link": "https://football360.ir/match/0668151d-2ac6-4a9c-8d75-6e6b507a4be8/لیگ-برتر-ایران-استقلال-شمس-آذر-قزوین",
+     "lang": "fa"
+    },
+    {
+     "id": "irn-b8d34fe8-d060-42f3-b94b-58600fd24534",
+     "league": "irn",
+     "date": "2026-12-12T13:00:00Z",
+     "status": "scheduled",
+     "status_text": "آغاز نشده",
+     "minute": null,
+     "home": {
+      "name": "فجر سپاسی",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/10/27/300px-Fajr_Sr_U1QxqBs.png?width=72&q=100",
+      "score": null
+     },
+     "away": {
+      "name": "تراکتور",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2024/07/30/Untitled-1.png?width=72&q=100",
+      "score": null
+     },
+     "round": "11",
+     "venue": null,
+     "events": [],
+     "images": [],
+     "videos": [],
+     "link": "https://football360.ir/match/b8d34fe8-d060-42f3-b94b-58600fd24534/لیگ-برتر-ایران-فجر-سپاسی-تراکتور",
+     "lang": "fa"
     }
    ],
    "order": 1
@@ -34941,8 +34991,8 @@
      "league": "ksa.1",
      "date": "2026-12-10T12:30Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Abha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
@@ -34955,7 +35005,14 @@
      },
      "round": null,
      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "28'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Victor Lekhal"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900862",
@@ -34965,7 +35022,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-5-1",
+       "formation": "4-1-4-1",
        "start": [
         {
          "name": "Donovan Léon",
@@ -34986,9 +35043,9 @@
          "place": 3
         },
         {
-         "name": "Mateo Borrell",
-         "num": "55",
-         "pos": "CM-R",
+         "name": "Loreintz Rosier",
+         "num": "32",
+         "pos": "DM",
          "place": 4
         },
         {
@@ -35010,9 +35067,9 @@
          "place": 7
         },
         {
-         "name": "Loreintz Rosier",
-         "num": "32",
-         "pos": "CM-L",
+         "name": "Mateo Borrell",
+         "num": "55",
+         "pos": "CM-R",
          "place": 8
         },
         {
@@ -35024,7 +35081,7 @@
         {
          "name": "Nabil Fekir",
          "num": "10",
-         "pos": "AM",
+         "pos": "CM-L",
          "place": 10
         },
         {
