@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T13:38:15.396326Z",
+ "generated_at": "2026-12-10T14:08:08.099646Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T13:38:15.396326Z"
+  "to": "2026-12-12T14:08:08.099646Z"
  },
  "leagues": [
   {
@@ -34991,8 +34991,8 @@
      "league": "ksa.1",
      "date": "2026-12-10T12:30Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+10'",
+     "status_text": "74'",
+     "minute": "74'",
      "home": {
       "name": "Abha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
@@ -35024,6 +35024,33 @@
        "type": "red",
        "team": "away",
        "player": "Victor Lekhal"
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Feras Al Ghamdi"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sultan Alessa",
+       "player_out": "Awad Dahal"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulkarim Darisi",
+       "player_out": "Mohammad Al-Dawsari"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Koshaim Al Karani",
+       "player_out": "Feras Al Ghamdi"
       }
      ],
      "images": [],
@@ -35047,7 +35074,8 @@
          "name": "Mohammad Al-Dawsari",
          "num": "23",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Safwan Saud S",
@@ -35129,13 +35157,15 @@
          "num": "7",
          "pos": "SUB",
          "place": 0,
-         "in": true
+         "in": true,
+         "out": true
         },
         {
          "name": "Abdulkarim Darisi",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulbasit Hindi",
@@ -35153,7 +35183,8 @@
          "name": "Koshaim Al Karani",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulrahman Al Bouq",
@@ -35176,7 +35207,8 @@
          "name": "Awad Dahal",
          "num": "32",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Hussain Salem",
@@ -35274,7 +35306,8 @@
          "name": "Sultan Alessa",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Battal Al Harthi",
