@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T00:08:21.275619Z",
+ "generated_at": "2026-12-10T00:38:07.757211Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T00:08:21.275619Z"
+  "to": "2026-12-12T00:38:07.757211Z"
  },
  "leagues": [
   {
@@ -29266,12 +29266,12 @@
      "league": "fifa.friendly",
      "date": "2026-12-09T23:00Z",
      "status": "live",
-     "status_text": "46'",
-     "minute": "46'",
+     "status_text": "76'",
+     "minute": "76'",
      "home": {
       "name": "Peru",
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Panama",
@@ -29301,6 +29301,83 @@
        "team": "home",
        "player": "Luiz Da Silva",
        "assist": "Matías Zegarra"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Julio Rodríguez",
+       "player_out": "Kevin Bernal"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Estevis López",
+       "player_out": "Rafael Mosquera"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kairo Walters",
+       "player_out": "Iván Anderson"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Everardo Rose",
+       "player_out": "Ovidio Lopez"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jossimar Insturain",
+       "player_out": "Irving Gudiño"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Héctor Ríos",
+       "player_out": "Carlos Hernández"
+      },
+      {
+       "minute": "60'",
+       "type": "goal",
+       "team": "home",
+       "player": "Luiz Da Silva",
+       "assist": "Matías Zegarra"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Maxloren Castro",
+       "player_out": "Jhonny Vidales"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Bassco Soyer",
+       "player_out": "Diego Soto"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Christopher Olivares",
+       "player_out": "Matías Succar"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Erick Canales",
+       "player_out": "Luiz da Silva"
       }
      ],
      "images": [],
@@ -29354,7 +29431,8 @@
          "name": "Jhonny Vidales",
          "num": "27",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Erinson Ramirez",
@@ -29366,19 +29444,22 @@
          "name": "Matías Succar",
          "num": "20",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Diego Soto",
          "num": "17",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Luiz Da Silva",
          "num": "7",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -29386,7 +29467,8 @@
          "name": "Christopher Olivares",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hernan Lupu",
@@ -29416,7 +29498,8 @@
          "name": "Erick Canales",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "César Bautista",
@@ -29428,7 +29511,8 @@
          "name": "Bassco Soyer",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gerson Barreto",
@@ -29446,7 +29530,8 @@
          "name": "Maxloren Castro",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Daniel Prieto",
@@ -29469,13 +29554,15 @@
          "name": "Iván Anderson",
          "num": "16",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Kevin Elyel Bernal Mosley",
          "num": "26",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Érick Díaz",
@@ -29500,7 +29587,8 @@
          "name": "Rafael Mosquera",
          "num": "10",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Victor Griffith",
@@ -29512,19 +29600,22 @@
          "name": "Carlos Alberto Hernández Castrellón",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Irving Gudiño",
          "num": "20",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Ovidio Lopez",
          "num": "18",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -29532,7 +29623,8 @@
          "name": "Jossimar Insturain",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ariel Arroyo",
@@ -29545,7 +29637,8 @@
          "name": "Julio Rodríguez",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aimar Sánchez",
@@ -29557,7 +29650,8 @@
          "name": "Everardo Rose",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marcos De León",
@@ -29569,13 +29663,15 @@
          "name": "Estevis López",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Héctor Ríos",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rubén Darío Collymore Reid",
@@ -29587,7 +29683,8 @@
          "name": "Kayro Walters",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ian Dwaneth Sahil Flores García",
