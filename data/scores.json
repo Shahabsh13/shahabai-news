@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T14:08:08.099646Z",
+ "generated_at": "2026-12-10T14:38:08.196833Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T14:08:08.099646Z"
+  "to": "2026-12-12T14:38:08.196833Z"
  },
  "leagues": [
   {
@@ -34990,9 +34990,9 @@
      "id": "ksa.1-401900862",
      "league": "ksa.1",
      "date": "2026-12-10T12:30Z",
-     "status": "live",
-     "status_text": "74'",
-     "minute": "74'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Abha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
@@ -35051,13 +35051,58 @@
        "team": "home",
        "player_in": "Koshaim Al Karani",
        "player_out": "Feras Al Ghamdi"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fahad Al Jayzani",
+       "player_out": "Hussain Al Shurafaa"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Safwan Saud S"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nasser Al-Daajani",
+       "player_out": "Nabil Fekir"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Amar Al Yuhaybi",
+       "player_out": "Michy Batshuayi"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Leandro Antunes"
+      },
+      {
+       "minute": "90'+6'",
+       "type": "penalty_missed",
+       "team": "away",
+       "player": "Milan Borjan"
+      },
+      {
+       "minute": "90'+6'",
+       "type": "penalty_missed",
+       "team": "home",
+       "player": "Koshaim Al Karani"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900862",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -35118,13 +35163,15 @@
          "name": "Michy Batshuayi",
          "num": "44",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nabil Fekir",
          "num": "10",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Georges-Kévin N'Koudou",
@@ -35150,7 +35197,8 @@
          "name": "Nasser Al-Daajani",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Feras Al Ghamdi",
@@ -35177,7 +35225,8 @@
          "name": "Amar Al Yuhaybi",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Koshaim Al Karani",
@@ -35256,7 +35305,8 @@
          "name": "Hussain Al Shurafaa",
          "num": "19",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Trézéguet",
@@ -35288,7 +35338,8 @@
          "name": "Fahad Al Jayzani",
          "num": "79",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Essam Bahri",
