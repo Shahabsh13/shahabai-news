@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T00:38:07.757211Z",
+ "generated_at": "2026-12-10T01:08:06.304474Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T00:38:07.757211Z"
+  "to": "2026-12-12T01:08:06.304474Z"
  },
  "leagues": [
   {
@@ -29265,13 +29265,13 @@
      "id": "fifa.friendly-401936213",
      "league": "fifa.friendly",
      "date": "2026-12-09T23:00Z",
-     "status": "live",
-     "status_text": "76'",
-     "minute": "76'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Peru",
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Panama",
@@ -29373,18 +29373,60 @@
        "player_out": "Matías Succar"
       },
       {
-       "minute": "75'",
+       "minute": "73'",
        "type": "sub",
        "team": "home",
        "player_in": "Erick Canales",
        "player_out": "Luiz da Silva"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gerson Barreto",
+       "player_out": "Oslimg Mora"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rubén Collymore",
+       "player_out": "Jimar Sánchez"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mauricio Arrasco",
+       "player_out": "Erinson Ramírez"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Hernan Lupu",
+       "player_out": "Flavio Alcedo"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mathías Llontop",
+       "player_out": "Matías Zegarra"
+      },
+      {
+       "minute": "84'",
+       "type": "goal",
+       "team": "home",
+       "player": "Hernan Lupu",
+       "assist": "Bassco Soyer"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401936213",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -29407,19 +29449,22 @@
          "name": "Matías Zegarra",
          "num": "25",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Oslimg Mora",
          "num": "5",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Flavio Alcedo",
          "num": "18",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Héctor Salazar",
@@ -29438,7 +29483,8 @@
          "name": "Erinson Ramirez",
          "num": "22",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Matías Succar",
@@ -29474,7 +29520,8 @@
          "name": "Hernan Lupu",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "José Sánchez",
@@ -29486,13 +29533,15 @@
          "name": "Mauricio Arrasco",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mathias Llontop",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Erick Canales",
@@ -29518,7 +29567,8 @@
          "name": "Gerson Barreto",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Samuel Alexander Pereda Letts",
@@ -29575,7 +29625,8 @@
          "name": "Jimar Sánchez",
          "num": "3",
          "pos": "CD",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Carlos Harvey",
@@ -29677,7 +29728,8 @@
          "name": "Rubén Darío Collymore Reid",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kayro Walters",
