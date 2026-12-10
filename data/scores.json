@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T15:38:07.953728Z",
+ "generated_at": "2026-12-10T16:08:12.611880Z",
  "window": {
   "from": "2026-12-05T00:00:00Z",
-  "to": "2026-12-12T15:38:07.953728Z"
+  "to": "2026-12-12T16:08:12.611880Z"
  },
  "leagues": [
   {
@@ -35381,8 +35381,8 @@
      "league": "ksa.1",
      "date": "2026-12-10T14:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "66'",
+     "minute": "66'",
      "home": {
       "name": "Al Faisaly",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
@@ -35409,6 +35409,26 @@
        "team": "home",
        "player": "Alexandre Mendy",
        "assist": null
+      },
+      {
+       "minute": "59'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Miguel Silva"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fawaz Al Saqour",
+       "player_out": "Mansour Hamzi"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Thamer Al Khaibri",
+       "player_out": "Abdullah Al Hafith"
       }
      ],
      "images": [],
@@ -35420,7 +35440,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-3-3",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Mohammed Al-Hasawi",
@@ -35441,9 +35461,9 @@
          "place": 3
         },
         {
-         "name": "Flávio",
-         "num": "8",
-         "pos": "CM",
+         "name": "Jaime Seoane",
+         "num": "20",
+         "pos": "LM",
          "place": 4
         },
         {
@@ -35459,15 +35479,15 @@
          "place": 6
         },
         {
-         "name": "Jaime Seoane",
-         "num": "20",
-         "pos": "RM",
+         "name": "Christian Bassogog",
+         "num": "13",
+         "pos": "AM-R",
          "place": 7
         },
         {
-         "name": "Théo Bongonda",
-         "num": "10",
-         "pos": "LM",
+         "name": "Flávio",
+         "num": "8",
+         "pos": "RM",
          "place": 8
         },
         {
@@ -35477,15 +35497,15 @@
          "place": 9
         },
         {
-         "name": "Christian Bassogog",
-         "num": "13",
-         "pos": "RF",
+         "name": "Théo Bongonda",
+         "num": "10",
+         "pos": "AM",
          "place": 10
         },
         {
          "name": "Abdulaziz Al-Bishi",
          "num": "24",
-         "pos": "LF",
+         "pos": "AM-L",
          "place": 11
         }
        ],
@@ -35577,7 +35597,8 @@
          "name": "Abdullah Al Hafith",
          "num": "17",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Mohammed Khubrani",
@@ -35589,7 +35610,8 @@
          "name": "Mansour Hamzi",
          "num": "15",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Omar Mascarell",
@@ -35633,13 +35655,15 @@
          "name": "Thamer Al Khaibri",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fawaz Al Saqour",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nawaf Al Saadi",
@@ -46306,8 +46330,8 @@
      "league": "uefa.europa.conf",
      "date": "2026-12-10T15:30Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Kairat Almaty",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
@@ -46316,7 +46340,7 @@
      "away": {
       "name": "Universitatea Craiova",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Almaty Ortalyk Stadium",
@@ -46327,6 +46351,13 @@
        "team": "away",
        "player": "Stefan Baiaram",
        "assist": "Carlos Mora"
+      },
+      {
+       "minute": "12'",
+       "type": "goal",
+       "team": "away",
+       "player": "Nikola Stevanovic",
+       "assist": "Alexandru Cicâldau"
       }
      ],
      "images": [],
@@ -46338,7 +46369,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-3-2-1",
+       "formation": "3-4-2-1",
        "start": [
         {
          "name": "Temirlan Anarbekov",
@@ -46349,48 +46380,48 @@
         {
          "name": "Aleksandr Mrynskiy",
          "num": "24",
-         "pos": "RB",
+         "pos": "RM",
          "place": 2
         },
         {
          "name": "Luis Mata",
          "num": "3",
-         "pos": "LB",
+         "pos": "LM",
          "place": 3
         },
         {
-         "name": "Jaakko Oksanen",
-         "num": "13",
-         "pos": "CM",
+         "name": "Damir Kasabulat",
+         "num": "4",
+         "pos": "CD-L",
          "place": 4
         },
         {
          "name": "Alyaksandr Martynovich",
          "num": "14",
-         "pos": "CD-R",
+         "pos": "CD",
          "place": 5
         },
         {
          "name": "Aleksandr Shirobokov",
          "num": "25",
-         "pos": "CD-L",
+         "pos": "CD-R",
          "place": 6
-        },
-        {
-         "name": "Damir Kasabulat",
-         "num": "4",
-         "pos": "CM-L",
-         "place": 7
         },
         {
          "name": "Gustavo Mendonça",
          "num": "22",
          "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Jaakko Oksanen",
+         "num": "13",
+         "pos": "CM-L",
          "place": 8
         },
         {
-         "name": "Marc Gual",
-         "num": "28",
+         "name": "Edmilson",
+         "num": "9",
          "pos": "F",
          "place": 9
         },
@@ -46401,8 +46432,8 @@
          "place": 10
         },
         {
-         "name": "Edmilson",
-         "num": "9",
+         "name": "Marc Gual",
+         "num": "28",
          "pos": "CF-L",
          "place": 11
         }
@@ -46486,8 +46517,8 @@
          "place": 3
         },
         {
-         "name": "Adrian Rus",
-         "num": "28",
+         "name": "Oleksandr Romanchuk",
+         "num": "3",
          "pos": "CD-L",
          "place": 4
         },
@@ -46498,8 +46529,8 @@
          "place": 5
         },
         {
-         "name": "Oleksandr Romanchuk",
-         "num": "3",
+         "name": "Adrian Rus",
+         "num": "28",
          "pos": "CD-R",
          "place": 6
         },
