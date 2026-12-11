@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T18:08:07.653876Z",
+ "generated_at": "2026-12-11T18:38:18.334960Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T18:08:07.653876Z"
+  "to": "2026-12-13T18:38:18.334960Z"
  },
  "leagues": [
   {
@@ -32899,8 +32899,8 @@
      "league": "ksa.1",
      "date": "2026-12-11T17:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "HT",
+     "minute": "45'+6'",
      "home": {
       "name": "Al Ittihad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
@@ -32926,6 +32926,18 @@
        "type": "yellow",
        "team": "away",
        "player": "Mohammed Sulaiman"
+      },
+      {
+       "minute": "42'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ziyad Al-Johani"
+      },
+      {
+       "minute": "45'+4'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ivan Toney"
       }
      ],
      "images": [],
@@ -39438,8 +39450,8 @@
      "league": "tur.1",
      "date": "2026-12-11T17:00Z",
      "status": "live",
-     "status_text": "46'",
-     "minute": "46'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Çorum FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
@@ -39448,7 +39460,7 @@
      "away": {
       "name": "Amed SFK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-      "score": 2
+      "score": 4
      },
      "round": null,
      "venue": "Çorum Sehir Stadyumu",
@@ -39484,6 +39496,66 @@
        "team": "home",
        "player_in": "Goktan Gurpuz",
        "player_out": "Fredy"
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Yira Sor"
+      },
+      {
+       "minute": "51'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gift Orban",
+       "assist": null
+      },
+      {
+       "minute": "54'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ahmed Ildiz",
+       "player_out": "Mohammed Diomande"
+      },
+      {
+       "minute": "54'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Hrvoje Smolcic",
+       "player_out": "Serdar Saatci"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ahmed Ildiz"
+      },
+      {
+       "minute": "56'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Samuel Ballet"
+      },
+      {
+       "minute": "63'",
+       "type": "goal",
+       "team": "away",
+       "player": "Samuel Ballet",
+       "assist": null
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Markus Karlsbakk",
+       "player_out": "Youssoufa Moukoko"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mohamed Khalil",
+       "player_out": "Yira Sor"
       }
      ],
      "images": [],
@@ -39525,7 +39597,8 @@
          "name": "Serdar Saatci",
          "num": "4",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Çaglar Söyüncü",
@@ -39537,7 +39610,8 @@
          "name": "Mohammed Diomande",
          "num": "10",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Fredy",
@@ -39550,7 +39624,8 @@
          "name": "Youssoufa Moukoko",
          "num": "14",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Jesús Ramírez",
@@ -39588,13 +39663,15 @@
          "name": "Markus Karlsbakk",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ahmed Ildiz",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ermin Mahmic",
@@ -39606,7 +39683,8 @@
          "name": "Hrvoje Smolcic",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Goktan Gurpuz",
@@ -39696,7 +39774,8 @@
          "name": "Yira Sor",
          "num": "11",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -39704,7 +39783,8 @@
          "name": "Mohamed Khalil",
          "num": "74",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gökhan Gül",
