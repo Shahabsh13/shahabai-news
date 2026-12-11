@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T17:38:06.678165Z",
+ "generated_at": "2026-12-11T18:08:07.653876Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T17:38:06.678165Z"
+  "to": "2026-12-13T18:08:07.653876Z"
  },
  "leagues": [
   {
@@ -32899,8 +32899,8 @@
      "league": "ksa.1",
      "date": "2026-12-11T17:30Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Al Ittihad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
@@ -32909,11 +32909,25 @@
      "away": {
       "name": "Al Ahli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "King Abdullah Sports City",
-     "events": [],
+     "events": [
+      {
+       "minute": "10'",
+       "type": "penalty",
+       "team": "away",
+       "player": "Ivan Toney",
+       "assist": null
+      },
+      {
+       "minute": "34'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mohammed Sulaiman"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900860",
@@ -32923,7 +32937,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-3-3",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Predrag Rajkovic",
@@ -32944,9 +32958,9 @@
          "place": 3
         },
         {
-         "name": "Houssem Aouar",
-         "num": "10",
-         "pos": "CM",
+         "name": "Mukhtar Ali",
+         "num": "8",
+         "pos": "LM",
          "place": 4
         },
         {
@@ -32962,15 +32976,15 @@
          "place": 6
         },
         {
-         "name": "Mukhtar Ali",
-         "num": "8",
-         "pos": "RM",
+         "name": "Marwan Al-Sahafi",
+         "num": "22",
+         "pos": "AM-R",
          "place": 7
         },
         {
          "name": "Dion Lopy",
          "num": "30",
-         "pos": "LM",
+         "pos": "RM",
          "place": 8
         },
         {
@@ -32980,15 +32994,15 @@
          "place": 9
         },
         {
-         "name": "Marwan Al-Sahafi",
-         "num": "22",
-         "pos": "RF",
+         "name": "Houssem Aouar",
+         "num": "10",
+         "pos": "AM",
          "place": 10
         },
         {
          "name": "Steven Bergwijn",
          "num": "34",
-         "pos": "LF",
+         "pos": "AM-L",
          "place": 11
         }
        ],
@@ -39424,8 +39438,8 @@
      "league": "tur.1",
      "date": "2026-12-11T17:00Z",
      "status": "live",
-     "status_text": "39'",
-     "minute": "39'",
+     "status_text": "46'",
+     "minute": "46'",
      "home": {
       "name": "Çorum FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
@@ -39434,7 +39448,7 @@
      "away": {
       "name": "Amed SFK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Çorum Sehir Stadyumu",
@@ -39450,6 +39464,26 @@
        "type": "yellow",
        "team": "home",
        "player": "Ylber Ramadani"
+      },
+      {
+       "minute": "39'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gift Orban",
+       "assist": null
+      },
+      {
+       "minute": "45'+3'",
+       "type": "red",
+       "team": "home",
+       "player": "Jesús Ramírez"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Goktan Gurpuz",
+       "player_out": "Fredy"
       }
      ],
      "images": [],
@@ -39509,7 +39543,8 @@
          "name": "Fredy",
          "num": "16",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Youssoufa Moukoko",
@@ -39577,7 +39612,8 @@
          "name": "Goktan Gurpuz",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andrei Borza",
