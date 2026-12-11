@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T15:08:10.153547Z",
+ "generated_at": "2026-12-11T15:38:16.244076Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T15:08:10.153547Z"
+  "to": "2026-12-13T15:38:16.244076Z"
  },
  "leagues": [
   {
@@ -32481,12 +32481,12 @@
      "league": "ksa.1",
      "date": "2026-12-11T14:50Z",
      "status": "live",
-     "status_text": "16'",
-     "minute": "16'",
+     "status_text": "45'+1'",
+     "minute": "45'+1'",
      "home": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Hilal",
@@ -32507,6 +32507,20 @@
        "type": "penalty_missed",
        "team": "home",
        "player": "Hamed Al-Shanqiti"
+      },
+      {
+       "minute": "24'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Sultan Al-Shehri",
+       "player_out": "Edgaras Utkus"
+      },
+      {
+       "minute": "33'",
+       "type": "goal",
+       "team": "home",
+       "player": "Iker Kortajarena",
+       "assist": null
       }
      ],
      "images": [],
@@ -32548,7 +32562,8 @@
          "name": "Edgaras Utkus",
          "num": "5",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Mansour Camara",
@@ -32628,7 +32643,8 @@
          "name": "Sultan Al-Shehri",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yaseen Al Zubaidi",
