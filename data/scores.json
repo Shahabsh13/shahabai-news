@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T21:38:06.539850Z",
+ "generated_at": "2026-12-11T22:08:15.639578Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T21:38:06.539850Z"
+  "to": "2026-12-13T22:08:15.639578Z"
  },
  "leagues": [
   {
@@ -4764,9 +4764,9 @@
      "id": "esp.1-401882773",
      "league": "esp.1",
      "date": "2026-12-11T20:00Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Elche",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
@@ -4846,13 +4846,32 @@
        "team": "home",
        "player_in": "Josan",
        "player_out": "Buba Sangaré"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Grady Diangana",
+       "player_out": "Marc Aguado"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Peque Fernández",
+       "player_out": "Félix Correia"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/9e2fba1e-7d85-435f-9541-e11a2d45039e/9e2fba1e-7d85-435f-9541-e11a2d45039e.jpg",
+       "caption": "Elche vs. Sevilla - Game Highlights"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882773",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -4882,7 +4901,8 @@
          "name": "Marc Aguado",
          "num": "8",
          "pos": "DM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Víctor Chust",
@@ -4949,7 +4969,8 @@
          "name": "Grady Diangana",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ezequiel Ponce",
@@ -5079,7 +5100,8 @@
          "name": "Felix Correia",
          "num": "20",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -5099,7 +5121,8 @@
          "name": "Peque",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Chidera Ejuke",
@@ -16134,9 +16157,9 @@
      "id": "ita.1-401874775",
      "league": "ita.1",
      "date": "2026-12-11T19:45Z",
-     "status": "live",
-     "status_text": "90'+4'",
-     "minute": "90'+4'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Udinese",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
@@ -16145,7 +16168,7 @@
      "away": {
       "name": "Frosinone",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "Stadio Friuli",
@@ -16268,14 +16291,34 @@
        "type": "goal",
        "team": "away",
        "player": "Ilario Monterisi",
-       "assist": null
+       "assist": "Giacomo Calò"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Florian Grillitsch",
+       "player_out": "Farès Ghedjemis"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Gabriele Calvani",
+       "player_out": "Romano Schmid"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Patrizio Masini"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874775",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -16476,7 +16519,8 @@
          "name": "Farès Ghedjemis",
          "num": "7",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Patrizio Masini",
@@ -16495,7 +16539,8 @@
          "name": "Romano Schmid",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Alessio Zerbin",
@@ -16547,7 +16592,8 @@
          "name": "Gabriele Calvani",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Antonio Raimondo",
@@ -16591,7 +16637,8 @@
          "name": "Florian Grillitsch",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Giorgi Kvernadze",
@@ -37275,12 +37322,12 @@
      "league": "por.1",
      "date": "2026-12-11T20:15Z",
      "status": "live",
-     "status_text": "61'",
-     "minute": "61'",
+     "status_text": "90'+1'",
+     "minute": "90'+1'",
      "home": {
       "name": "Académico de Viseu",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Arouca",
@@ -37327,6 +37374,69 @@
        "type": "yellow",
        "team": "home",
        "player": "João Guilherme"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "André Ceitil",
+       "player_out": "Luís Silva"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Robinho",
+       "player_out": "Gustavo Costa"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dylan Nandín",
+       "player_out": "Barbero"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nils Mortimer",
+       "player_out": "Álvaro Zamora"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alejandro Mestanza",
+       "player_out": "Cihan Kahraman"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mateo Flores",
+       "player_out": "Lee Hyun-Ju"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Leo Shahar",
+       "player_out": "Tiago Esgaio"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Paulinho",
+       "player_out": "Soufiane Messeguem"
+      },
+      {
+       "minute": "81'",
+       "type": "goal",
+       "team": "home",
+       "player": "João Guilherme",
+       "assist": null
       }
      ],
      "images": [],
@@ -37356,13 +37466,15 @@
          "name": "Gu Costa",
          "num": "57",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Luís Silva",
          "num": "7",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Anthony Correia",
@@ -37380,13 +37492,15 @@
          "name": "Soufiane Messeguem",
          "num": "14",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Cihan Kahraman",
          "num": "8",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "André Clóvis",
@@ -37404,7 +37518,8 @@
          "name": "Álvaro Zamora",
          "num": "10",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -37424,7 +37539,8 @@
          "name": "André Ceitil",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hugo Gambor",
@@ -37436,7 +37552,8 @@
          "name": "Nils Mortimer",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Valery Fernández",
@@ -37454,7 +37571,8 @@
          "name": "Robinho",
          "num": "75",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juan Soriano",
@@ -37466,7 +37584,8 @@
          "name": "Paulinho",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andro Babic",
@@ -37478,7 +37597,8 @@
          "name": "Alejandro Mestanza",
          "num": "45",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -37495,7 +37615,8 @@
          "name": "Tiago Esgaio",
          "num": "28",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Orest Lebedenko",
@@ -37537,13 +37658,15 @@
          "name": "Barbero",
          "num": "17",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Lee Hyun-Ju",
          "num": "14",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Näis Djouahra",
@@ -37582,19 +37705,22 @@
          "name": "Leo Shahar",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mateo Flores",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dylan Nandín",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gabrijel Rukavina",
