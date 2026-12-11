@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T12:38:06.730318Z",
+ "generated_at": "2026-12-11T13:08:08.545346Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T12:38:06.730318Z"
+  "to": "2026-12-13T13:08:08.545346Z"
  },
  "leagues": [
   {
@@ -32064,8 +32064,8 @@
      "league": "ksa.1",
      "date": "2026-12-11T11:40Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+4'",
+     "status_text": "69'",
+     "minute": "69'",
      "home": {
       "name": "Al Qadsiah",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
@@ -32104,6 +32104,20 @@
        "team": "away",
        "player": "Mourad Batna",
        "assist": null
+      },
+      {
+       "minute": "59'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hossam Essadak",
+       "player_out": "Abdulaziz Al Fawaz"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulaziz Al-Aliwa",
+       "player_out": "Turki Al-Ammar"
       }
      ],
      "images": [],
@@ -32127,7 +32141,8 @@
          "name": "Turki Al-Ammar",
          "num": "7",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Sani Suleiman",
@@ -32219,7 +32234,8 @@
          "name": "Abdulaziz Al-Aliwa",
          "num": "46",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdullah Al-Salem",
@@ -32284,7 +32300,8 @@
          "name": "Abdulaziz Al Fawaz",
          "num": "18",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Ali Al-Hassan",
@@ -32316,7 +32333,8 @@
          "name": "Hossam Essadak",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fahad Zubaidi",
