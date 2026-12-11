@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T16:08:07.358708Z",
+ "generated_at": "2026-12-11T16:38:10.363265Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T16:08:07.358708Z"
+  "to": "2026-12-13T16:38:10.363265Z"
  },
  "leagues": [
   {
@@ -32481,8 +32481,8 @@
      "league": "ksa.1",
      "date": "2026-12-11T14:50Z",
      "status": "live",
-     "status_text": "53'",
-     "minute": "53'",
+     "status_text": "83'",
+     "minute": "83'",
      "home": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
@@ -32491,7 +32491,7 @@
      "away": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Al-Hazm Club Stadium",
@@ -32535,6 +32535,51 @@
        "team": "home",
        "player_in": "Mohammed Al Rashdi",
        "player_out": "Antoin Bikoula"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ollie Watkins"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Mansour Camara"
+      },
+      {
+       "minute": "58'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Kalidou Koulibaly"
+      },
+      {
+       "minute": "59'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Yusuf Akcicek"
+      },
+      {
+       "minute": "65'",
+       "type": "penalty",
+       "team": "away",
+       "player": "Ollie Watkins",
+       "assist": null
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hassan Al-Tambakti",
+       "player_out": "Yusuf Akcicek"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sultan Mandash",
+       "player_out": "Salem Al-Dawsari"
       }
      ],
      "images": [],
@@ -32715,7 +32760,8 @@
          "name": "Yusuf Akcicek",
          "num": "4",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Sergej Milinkovic-Savic",
@@ -32745,7 +32791,8 @@
          "name": "Salem Al-Dawsari",
          "num": "29",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -32753,7 +32800,8 @@
          "name": "Sultan Mandash",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ali Lajami",
@@ -32789,7 +32837,8 @@
          "name": "Hassan Al-Tambakti",
          "num": "87",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Moteb Al-Harbi",
