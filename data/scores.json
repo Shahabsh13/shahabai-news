@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T14:38:07.801050Z",
+ "generated_at": "2026-12-11T15:08:10.153547Z",
  "window": {
   "from": "2026-12-06T00:00:00Z",
-  "to": "2026-12-13T14:38:07.801050Z"
+  "to": "2026-12-13T15:08:10.153547Z"
  },
  "leagues": [
   {
@@ -32480,26 +32480,298 @@
      "id": "ksa.1-401900859",
      "league": "ksa.1",
      "date": "2026-12-11T14:50Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "16'",
+     "minute": "16'",
      "home": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Al-Hazm Club Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "9'",
+       "type": "penalty_missed",
+       "team": "away",
+       "player": "Rúben Neves"
+      },
+      {
+       "minute": "9'",
+       "type": "penalty_missed",
+       "team": "home",
+       "player": "Hamed Al-Shanqiti"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900859",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Hamed Al-Shanqiti",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Ramzi Solan",
+         "num": "15",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Shaquille Pinas",
+         "num": "38",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Abdulrahman Al-Dossari",
+         "num": "39",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Edgaras Utkus",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Mansour Camara",
+         "num": "25",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Antoin Bikoula",
+         "num": "77",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Seydouba Cissé",
+         "num": "8",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Julien Domingues",
+         "num": "22",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Iker Kortajarena",
+         "num": "10",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Coba da Costa",
+         "num": "11",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Samer Al-Marwani",
+         "num": "88",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Al Rashdi",
+         "num": "67",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Adi",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Muhammad Sawan",
+         "num": "70",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rakan Jaman",
+         "num": "52",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Al Obaid",
+         "num": "47",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sultan Al-Shehri",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yaseen Al Zubaidi",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Alshammari",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Yassine Bounou",
+         "num": "37",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Mohammed Mahzari",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Theo Hernández",
+         "num": "19",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Mohamed Kanno",
+         "num": "28",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Kalidou Koulibaly",
+         "num": "3",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Yusuf Akcicek",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Sergej Milinkovic-Savic",
+         "num": "22",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Rúben Neves",
+         "num": "8",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Ollie Watkins",
+         "num": "11",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Gabriel Martinelli",
+         "num": "7",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Salem Al-Dawsari",
+         "num": "29",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Sultan Mandash",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ali Lajami",
+         "num": "78",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sabri Abdu Dahal",
+         "num": "72",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Al-Yami",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Louay Labidi",
+         "num": "42",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Murad Al Hawsawi",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hassan Al-Tambakti",
+         "num": "87",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Moteb Al-Harbi",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hamad Al-Yami",
+         "num": "88",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ksa.1-401900860",
