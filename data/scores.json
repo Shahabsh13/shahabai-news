@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T13:08:08.225907Z",
+ "generated_at": "2026-12-12T13:38:06.699341Z",
  "window": {
   "from": "2026-12-07T00:00:00Z",
-  "to": "2026-12-14T13:08:08.225907Z"
+  "to": "2026-12-14T13:38:06.699341Z"
  },
  "leagues": [
   {
@@ -17,8 +17,8 @@
      "league": "irn",
      "date": "2026-12-12T12:45:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 15,
+     "status_text": "پایان نیمه اول",
+     "minute": 45,
      "home": {
       "name": "استقلال",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28723.png?width=72&q=100",
@@ -38,6 +38,19 @@
        "team": "home",
        "player": "سعید سحرخیزان",
        "assist": null
+      },
+      {
+       "minute": "19'",
+       "type": "yellow",
+       "team": "home",
+       "player": "ابوالفضل زمانی"
+      },
+      {
+       "minute": "39'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "روزبه چشمی",
+       "player_out": "عارف آقاسی"
       }
      ],
      "images": [
@@ -115,7 +128,13 @@
          "pos": "RWB"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "روزبه چشمی",
+         "num": 4,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -187,7 +206,7 @@
      "date": "2026-12-12T13:00:00Z",
      "status": "live",
      "status_text": "نیمه اول",
-     "minute": 0,
+     "minute": 29,
      "home": {
       "name": "فجر سپاسی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/10/27/300px-Fajr_Sr_U1QxqBs.png?width=72&q=100",
@@ -217,7 +236,7 @@
         {
          "name": "علی هلیچی",
          "num": 3,
-         "pos": "LB"
+         "pos": "RB"
         },
         {
          "name": "شاهین توکلی",
@@ -232,7 +251,7 @@
         {
          "name": "میثم مرادی",
          "num": 11,
-         "pos": "RB"
+         "pos": "LB"
         },
         {
          "name": "سعید مهری",
@@ -257,12 +276,12 @@
         {
          "name": "سهیل فداکار",
          "num": 77,
-         "pos": "LS"
+         "pos": "AM"
         },
         {
          "name": "مهدی شریفی",
          "num": 9,
-         "pos": "RS"
+         "pos": "ST"
         }
        ],
        "subs": []
@@ -283,17 +302,17 @@
         {
          "name": "محمد دانشگر",
          "num": 58,
-         "pos": "LCB"
+         "pos": "RCB"
         },
         {
          "name": "شجاع خلیل‌زاده",
          "num": 3,
-         "pos": "RCB"
+         "pos": "LCB"
         },
         {
          "name": "مهدی شیری",
          "num": 2,
-         "pos": "RB"
+         "pos": "LM"
         },
         {
          "name": "تیبور هلیلوویچ",
@@ -308,12 +327,12 @@
         {
          "name": "مهدی هاشم‌نژاد",
          "num": 20,
-         "pos": "LM"
+         "pos": "RM"
         },
         {
          "name": "دانیال اسماعیلی‌فر",
          "num": 11,
-         "pos": "RM"
+         "pos": "RB"
         },
         {
          "name": "امیرحسین حسین‌زاده",
@@ -2126,12 +2145,12 @@
      "league": "esp.1",
      "date": "2026-12-12T13:00Z",
      "status": "live",
-     "status_text": "7'",
-     "minute": "7'",
+     "status_text": "37'",
+     "minute": "37'",
      "home": {
       "name": "Levante",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Alavés",
@@ -2146,10 +2165,26 @@
        "type": "goal",
        "team": "home",
        "player": "Petar Ratkov",
-       "assist": "Aïssa Mandi"
+       "assist": "Adrián de la Fuente"
+      },
+      {
+       "minute": "18'",
+       "type": "goal",
+       "team": "home",
+       "player": "Petar Ratkov",
+       "assist": null
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/888164d9-1aec-413a-9cd4-cc2f8cb5bd65/888164d9-1aec-413a-9cd4-cc2f8cb5bd65.jpg",
+       "caption": "Petar Ratkov with a Spectacular Goal"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/b9aa8575-fd7d-493b-80d2-14daec06f2e4/b9aa8575-fd7d-493b-80d2-14daec06f2e4.jpg",
+       "caption": "Petar Ratkov gets on the scoresheet for Levante"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882771",
      "lang": "en",
@@ -2158,7 +2193,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-4-2",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Mathew Ryan",
@@ -2179,9 +2214,9 @@
          "place": 3
         },
         {
-         "name": "Dani Requena",
-         "num": "6",
-         "pos": "CM-R",
+         "name": "Jon Ander Olasagasti",
+         "num": "8",
+         "pos": "LM",
          "place": 4
         },
         {
@@ -2197,33 +2232,33 @@
          "place": 6
         },
         {
-         "name": "Enzo Bardeli",
-         "num": "18",
-         "pos": "RM",
+         "name": "Roger Brugué",
+         "num": "7",
+         "pos": "AM-R",
          "place": 7
         },
         {
-         "name": "Jon Ander Olasagasti",
-         "num": "8",
-         "pos": "CM-L",
+         "name": "Dani Requena",
+         "num": "6",
+         "pos": "RM",
          "place": 8
         },
         {
          "name": "Petar Ratkov",
          "num": "10",
-         "pos": "CF-L",
+         "pos": "F",
          "place": 9
+        },
+        {
+         "name": "Enzo Bardeli",
+         "num": "18",
+         "pos": "AM",
+         "place": 10
         },
         {
          "name": "Iván Romero",
          "num": "9",
-         "pos": "CF-R",
-         "place": 10
-        },
-        {
-         "name": "Roger Brugué",
-         "num": "7",
-         "pos": "LM",
+         "pos": "AM-L",
          "place": 11
         }
        ],
@@ -28357,8 +28392,8 @@
      "league": "ksa.1",
      "date": "2026-12-12T12:40Z",
      "status": "live",
-     "status_text": "29'",
-     "minute": "29'",
+     "status_text": "HT",
+     "minute": "45'+2'",
      "home": {
       "name": "Neom SC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
@@ -31229,8 +31264,8 @@
      "league": "tur.1",
      "date": "2026-12-12T13:00Z",
      "status": "live",
-     "status_text": "10'",
-     "minute": "10'",
+     "status_text": "39'",
+     "minute": "39'",
      "home": {
       "name": "Alanyaspor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
@@ -31239,11 +31274,25 @@
      "away": {
       "name": "Samsunspor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Kirbiyik Holding Stadyumu",
-     "events": [],
+     "events": [
+      {
+       "minute": "31'",
+       "type": "goal",
+       "team": "away",
+       "player": "Antoine Sekongo",
+       "assist": null
+      },
+      {
+       "minute": "35'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Haluk Tan"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888226",
