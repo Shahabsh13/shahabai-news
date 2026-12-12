@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T11:08:07.550099Z",
+ "generated_at": "2026-12-12T11:38:07.656479Z",
  "window": {
   "from": "2026-12-07T00:00:00Z",
-  "to": "2026-12-14T11:08:07.550099Z"
+  "to": "2026-12-14T11:38:07.656479Z"
  },
  "leagues": [
   {
@@ -29991,8 +29991,8 @@
      "league": "tur.1",
      "date": "2026-12-12T10:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Erzurum BB",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
@@ -30018,6 +30018,19 @@
        "type": "yellow",
        "team": "away",
        "player": "Kerem Demirbay"
+      },
+      {
+       "minute": "39'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jakob Jessen"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Marcus Rafferty",
+       "player_out": "Kerem Demirbay"
       }
      ],
      "images": [],
@@ -30029,7 +30042,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-3-3",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Matija Orbanic",
@@ -30050,9 +30063,9 @@
          "place": 3
         },
         {
-         "name": "Elisha Owusu",
-         "num": "42",
-         "pos": "CM",
+         "name": "Brandon Baiye",
+         "num": "6",
+         "pos": "LM",
          "place": 4
         },
         {
@@ -30068,33 +30081,33 @@
          "place": 6
         },
         {
-         "name": "Brandon Baiye",
-         "num": "6",
-         "pos": "RM",
+         "name": "Miguel Cardoso",
+         "num": "20",
+         "pos": "AM-R",
          "place": 7
         },
         {
-         "name": "Martín Rodríguez",
-         "num": "65",
-         "pos": "LM",
+         "name": "Elisha Owusu",
+         "num": "42",
+         "pos": "RM",
          "place": 8
-        },
-        {
-         "name": "Eren Tozlu",
-         "num": "10",
-         "pos": "F",
-         "place": 9
-        },
-        {
-         "name": "Miguel Cardoso",
-         "num": "20",
-         "pos": "RF",
-         "place": 10
         },
         {
          "name": "Ibrahim Diabate",
          "num": "19",
-         "pos": "LF",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Eren Tozlu",
+         "num": "10",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Martín Rodríguez",
+         "num": "65",
+         "pos": "AM-L",
          "place": 11
         }
        ],
@@ -30180,7 +30193,8 @@
          "name": "Kerem Demirbay",
          "num": "26",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Ayberk Karapo",
@@ -30284,7 +30298,8 @@
          "name": "Marcus Rafferty",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
