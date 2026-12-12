@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T21:38:11.258305Z",
+ "generated_at": "2026-12-12T22:08:05.843776Z",
  "window": {
   "from": "2026-12-07T00:00:00Z",
-  "to": "2026-12-14T21:38:11.258305Z"
+  "to": "2026-12-14T22:08:05.843776Z"
  },
  "leagues": [
   {
@@ -5295,9 +5295,9 @@
      "id": "esp.1-401882775",
      "league": "esp.1",
      "date": "2026-12-12T20:00Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
@@ -5344,9 +5344,62 @@
        "team": "home",
        "player": "Isco",
        "assist": "Aitor Ruibal"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Iván Martín",
+       "player_out": "Sergio Canales"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Álvaro Fidalgo",
+       "player_out": "Nelson Deossa"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Troy Parrott",
+       "player_out": "Cucho Hernández"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hugo Pérez",
+       "player_out": "Iker Luque"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jeanuël Belocian",
+       "player_out": "Facu González"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Asier Villalibre",
+       "player_out": "Yassir Zabiri"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Íñigo Sainz-Maza",
+       "player_out": "Iñigo Vicente"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/e02e73e6-d0c2-4de0-8e6f-2a661825b166/e02e73e6-d0c2-4de0-8e6f-2a661825b166.jpg",
+       "caption": "Real Betis vs. Racing Santander - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/f1d900a5-5154-463a-acdf-89dd0e3ad8fa/f1d900a5-5154-463a-acdf-89dd0e3ad8fa.jpg",
        "caption": "Yassir Zabiri finds the back of the net for Racing Santander"
@@ -5363,7 +5416,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882775",
      "lang": "en",
-     "attendance": null,
+     "attendance": 50946,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -5418,13 +5471,15 @@
          "name": "Nelson Deossa",
          "num": "18",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Cucho Hernández",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Isco",
@@ -5444,7 +5499,8 @@
          "name": "Troy Parrott",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iker Losada",
@@ -5469,7 +5525,8 @@
          "name": "Álvaro Fidalgo",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aitor Ruibal",
@@ -5541,13 +5598,15 @@
          "name": "Facundo González",
          "num": "16",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Iker Luque",
          "num": "19",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Matteo Prati",
@@ -5559,19 +5618,22 @@
          "name": "Yassir Zabiri",
          "num": "21",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Sergio Canales",
          "num": "20",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Iñigo Vicente",
          "num": "10",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -5585,7 +5647,8 @@
          "name": "Íñigo Sainz",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Simon Eriksson",
@@ -5597,19 +5660,22 @@
          "name": "Jeanuël Belocian",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Asier Villalibre",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hugo Pérez Sañudo",
          "num": "38",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juan Carlos Arana",
@@ -5633,7 +5699,8 @@
          "name": "Iván Martín",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -16114,9 +16181,9 @@
      "id": "ita.1-401874821",
      "league": "ita.1",
      "date": "2026-12-12T19:45Z",
-     "status": "live",
-     "status_text": "90'+4'",
-     "minute": "90'+4'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Como",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
@@ -16250,7 +16317,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874821",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -20168,9 +20235,9 @@
      "id": "fra.1-401876376",
      "league": "fra.1",
      "date": "2026-12-12T19:45Z",
-     "status": "live",
-     "status_text": "90'+1'",
-     "minute": "90'+1'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Angers",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
@@ -20294,7 +20361,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401876376",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -20574,9 +20641,9 @@
      "id": "fra.1-401876374",
      "league": "fra.1",
      "date": "2026-12-12T19:45Z",
-     "status": "live",
-     "status_text": "90'+6'",
-     "minute": "90'+6'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Brest",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
@@ -20585,7 +20652,7 @@
      "away": {
       "name": "Troyes",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Stade Francis-Le Blé",
@@ -20668,13 +20735,32 @@
        "type": "yellow",
        "team": "away",
        "player": "Hugo Picard"
+      },
+      {
+       "minute": "90'+8'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Bradley Locko"
+      },
+      {
+       "minute": "90'+10'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Kenny Lala"
+      },
+      {
+       "minute": "90'+10'",
+       "type": "penalty",
+       "team": "away",
+       "player": "Kandet Diawara",
+       "assist": null
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401876374",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -20952,9 +21038,9 @@
      "id": "fra.1-401876373",
      "league": "fra.1",
      "date": "2026-12-12T19:45Z",
-     "status": "live",
-     "status_text": "90'+4'",
-     "minute": "90'+4'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Le Havre AC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
@@ -21087,7 +21173,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401876373",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -39646,8 +39732,8 @@
      "league": "por.1",
      "date": "2026-12-12T20:30Z",
      "status": "live",
-     "status_text": "46'",
-     "minute": "46'",
+     "status_text": "76'",
+     "minute": "76'",
      "home": {
       "name": "Gil Vicente",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
@@ -39656,7 +39742,7 @@
      "away": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "score": 0
+      "score": 3
      },
      "round": null,
      "venue": "Estádio Cidade de Barcelos",
@@ -39672,6 +39758,81 @@
        "type": "yellow",
        "team": "away",
        "player": "João Simões"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rodrigo Zalazar",
+       "player_out": "João Simões"
+      },
+      {
+       "minute": "49'",
+       "type": "goal",
+       "team": "away",
+       "player": "Rodrigo Zalazar",
+       "assist": null
+      },
+      {
+       "minute": "57'",
+       "type": "penalty_missed",
+       "team": "home",
+       "player": "Murilo"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Walace França",
+       "player_out": "Mohamed Kaba"
+      },
+      {
+       "minute": "65'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Maxi Araújo"
+      },
+      {
+       "minute": "68'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gonçalo Inácio",
+       "assist": "Eduardo Felicíssimo"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohamed Bamba",
+       "player_out": "Zé Carlos"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Weverson",
+       "player_out": "David Moreira"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Issa Doumbia",
+       "player_out": "Flávio Gonçalves"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Luís Guilherme",
+       "player_out": "Geny Catamo"
+      },
+      {
+       "minute": "73'",
+       "type": "goal",
+       "team": "away",
+       "player": "Rodrigo Zalazar",
+       "assist": "Silas Andersen"
       }
      ],
      "images": [],
@@ -39701,13 +39862,15 @@
          "name": "David Moreira",
          "num": "45",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Zé Carlos",
          "num": "6",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Antonio Espigares",
@@ -39737,7 +39900,8 @@
          "name": "Mohamed Kaba",
          "num": "99",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Murilo",
@@ -39775,13 +39939,15 @@
          "name": "Mohamed Bamba",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Walace França",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gonçalo Maia",
@@ -39799,7 +39965,8 @@
          "name": "Weverson",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Martín Fernández",
@@ -39870,7 +40037,8 @@
          "name": "João Simões",
          "num": "8",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Silas Andersen",
@@ -39888,13 +40056,15 @@
          "name": "Geny Catamo",
          "num": "10",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Flávio Gonçalves",
          "num": "58",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -39902,13 +40072,15 @@
          "name": "Rodrigo Zalazar",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luis Guilherme",
          "num": "31",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pedro Lima",
@@ -39932,7 +40104,8 @@
          "name": "Issa Doumbia",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jesse Derry",
@@ -40990,9 +41163,9 @@
      "id": "ned.1-401875515",
      "league": "ned.1",
      "date": "2026-12-12T20:00Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "PEC Zwolle",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
@@ -41080,13 +41253,34 @@
        "team": "away",
        "player_in": "Nesto Groen",
        "player_out": "Mario Domínguez"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Thijs Oosting",
+       "player_out": "Simon Graves"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jan Bürger",
+       "player_out": "Olivier Aertssen"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Osman Turay",
+       "player_out": "Ágúst Thorsteinsson"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875515",
      "lang": "en",
-     "attendance": null,
+     "attendance": 13600,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -41103,7 +41297,8 @@
          "name": "Olivier Aertssen",
          "num": "3",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Damian Van Der Haar",
@@ -41123,7 +41318,8 @@
          "name": "Simon Graves",
          "num": "28",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Nick Viergever",
@@ -41175,7 +41371,8 @@
          "name": "Thijs Oosting",
          "num": "25",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tijs Velthuis",
@@ -41206,7 +41403,8 @@
          "name": "Jan Bürger",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Duke Verduin",
@@ -41294,7 +41492,8 @@
          "name": "Ágúst Þorsteinsson",
          "num": "30",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -41309,7 +41508,8 @@
          "name": "Osman Turay",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nesto Groen",
