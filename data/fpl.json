@@ -231,7 +231,7 @@
         "mine": false,
         "id": 87,
         "form": 4.8,
-        "ep_next": 4.8,
+        "ep_next": 3.6,
         "total_points": 66,
         "status": "d",
         "chance": 75,
@@ -1395,7 +1395,7 @@
           }
         ],
         "news": "Thigh injury - Expected back 1 Jan",
-        "news_fa": "آسیب دیدگی ران - انتظار می رود در 1 ژانویه"
+        "news_fa": "آسیب دیدگی ران - انتظار می رود 1 ژانویه"
       },
       {
         "name": "Mac Allister",
@@ -1615,48 +1615,154 @@
     "top_by_pos": {
       "GK": [
         {
-          "name": "Raya",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3_1-66.webp",
+          "name": "Kelleher",
+          "team": "BRE",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94_1-66.webp",
           "pos": "GK",
           "pos_fa": "دروازه‌بان",
-          "price": 6.2,
-          "selected_by": 42.8,
+          "price": 5.0,
+          "selected_by": 6.0,
           "mine": false,
-          "id": 1,
-          "form": 1.6,
-          "ep_next": 1.6,
-          "total_points": 68,
+          "id": 82,
+          "form": 4.4,
+          "ep_next": 4.4,
+          "total_points": 57,
           "status": "a",
-          "chance": 100,
+          "chance": null,
           "fixtures": [
             {
               "gw": 16,
-              "opp": "MUN",
+              "opp": "NEW",
               "home": true,
               "fdr": 3
             },
             {
               "gw": 17,
-              "opp": "CRY",
+              "opp": "IPS",
               "home": false,
               "fdr": 2
             },
             {
               "gw": 18,
-              "opp": "FUL",
+              "opp": "COV",
               "home": false,
-              "fdr": 3
+              "fdr": 2
             },
             {
               "gw": 19,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": true,
               "fdr": 2
             },
             {
               "gw": 20,
-              "opp": "BRE",
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
+              "opp": "EVE",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "MUN",
+              "home": false,
+              "points": 7,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "ARS",
+              "home": true,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "MCI",
+              "home": true,
+              "points": 5,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 1
+            },
+            {
+              "gw": 15,
+              "opp": "FUL",
+              "home": false,
+              "points": 1,
+              "minutes": 6,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 1
+        },
+        {
+          "name": "Leno",
+          "team": "FUL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_54_1-66.webp",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 4.5,
+          "selected_by": 4.0,
+          "mine": false,
+          "id": 250,
+          "form": 1.6,
+          "ep_next": 1.6,
+          "total_points": 47,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "LEE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "BHA",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "ARS",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 19,
+              "opp": "NFO",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 20,
+              "opp": "TOT",
               "home": true,
               "fdr": 3
             }
@@ -1664,10 +1770,10 @@
           "recent": [
             {
               "gw": 11,
-              "opp": "NEW",
+              "opp": "MCI",
               "home": false,
-              "points": 1,
-              "minutes": 69,
+              "points": 2,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -1675,7 +1781,7 @@
             },
             {
               "gw": 12,
-              "opp": "MCI",
+              "opp": "BOU",
               "home": true,
               "points": 2,
               "minutes": 90,
@@ -1686,7 +1792,18 @@
             },
             {
               "gw": 13,
-              "opp": "BRE",
+              "opp": "TOT",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "EVE",
               "home": false,
               "points": 2,
               "minutes": 90,
@@ -1696,7 +1813,69 @@
               "bonus": 0
             },
             {
-              "gw": 14,
+              "gw": 15,
+              "opp": "BRE",
+              "home": true,
+              "points": 1,
+              "minutes": 6,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 1
+        },
+        {
+          "name": "Walton",
+          "team": "IPS",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_40_1-66.webp",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 4.4,
+          "selected_by": 0.5,
+          "mine": false,
+          "id": 300,
+          "form": 2.2,
+          "ep_next": 2.2,
+          "total_points": 23,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "BHA",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "BRE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "CHE",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 19,
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
+            },
+            {
+              "gw": 20,
+              "opp": "COV",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
               "opp": "TOT",
               "home": false,
               "points": 3,
@@ -1707,106 +1886,33 @@
               "bonus": 0
             },
             {
-              "gw": 15,
-              "opp": "BOU",
+              "gw": 12,
+              "opp": "AVL",
               "home": true,
-              "points": 0,
-              "minutes": 0,
+              "points": 3,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 0,
               "bonus": 0
-            }
-          ],
-          "points": 0
-        },
-        {
-          "name": "Arrizabalaga",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3_1-66.webp",
-          "pos": "GK",
-          "pos_fa": "دروازه‌بان",
-          "price": 4.9,
-          "selected_by": 0.1,
-          "mine": false,
-          "id": 2,
-          "form": 0.2,
-          "ep_next": 0.2,
-          "total_points": 1,
-          "status": "a",
-          "chance": null,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
             },
             {
-              "gw": 17,
-              "opp": "CRY",
+              "gw": 13,
+              "opp": "COV",
               "home": false,
-              "fdr": 2
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
             },
             {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
-              "opp": "NEW",
+              "gw": 14,
+              "opp": "LEE",
               "home": false,
               "points": 1,
-              "minutes": 20,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -1814,308 +1920,96 @@
             },
             {
               "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 0
-        },
-        {
-          "name": "Meslier",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3_1-66.webp",
-          "pos": "GK",
-          "pos_fa": "دروازه‌بان",
-          "price": 4.9,
-          "selected_by": 0.0,
-          "mine": false,
-          "id": 3,
-          "form": 0.0,
-          "ep_next": 0.0,
-          "total_points": 0,
-          "status": "a",
-          "chance": null,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
               "opp": "NEW",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
               "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
+              "points": 1,
+              "minutes": 7,
               "goals": 0,
               "assists": 0,
               "cs": 0,
               "bonus": 0
             }
           ],
-          "points": 0
+          "points": 1
         }
       ],
       "DEF": [
         {
-          "name": "Gabriel",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+          "name": "Van den Berg",
+          "team": "BRE",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
           "pos": "DEF",
           "pos_fa": "مدافع",
-          "price": 8.2,
-          "selected_by": 29.1,
-          "mine": true,
-          "id": 4,
-          "form": 2.8,
-          "ep_next": 2.8,
-          "total_points": 80,
-          "status": "a",
-          "chance": null,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 1,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 1,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 10,
-              "minutes": 90,
-              "goals": 1,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 2
-            },
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 0
-        },
-        {
-          "name": "J.Timber",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "DEF",
-          "pos_fa": "مدافع",
-          "price": 6.5,
-          "selected_by": 1.6,
+          "price": 4.9,
+          "selected_by": 0.2,
           "mine": false,
-          "id": 5,
-          "form": 2.0,
-          "ep_next": 2.0,
-          "total_points": 24,
+          "id": 85,
+          "form": 3.6,
+          "ep_next": 3.6,
+          "total_points": 32,
           "status": "a",
           "chance": 100,
           "fixtures": [
             {
               "gw": 16,
-              "opp": "MUN",
+              "opp": "NEW",
               "home": true,
               "fdr": 3
             },
             {
               "gw": 17,
-              "opp": "CRY",
+              "opp": "IPS",
               "home": false,
               "fdr": 2
             },
             {
               "gw": 18,
-              "opp": "FUL",
+              "opp": "COV",
               "home": false,
-              "fdr": 3
+              "fdr": 2
             },
             {
               "gw": 19,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": true,
               "fdr": 2
             },
             {
               "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
             }
           ],
           "recent": [
             {
               "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 1,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
+              "opp": "EVE",
               "home": true,
               "points": 6,
               "minutes": 90,
-              "goals": 1,
+              "goals": 0,
               "assists": 0,
-              "cs": 0,
+              "cs": 1,
               "bonus": 0
             },
             {
-              "gw": 13,
-              "opp": "BRE",
+              "gw": 12,
+              "opp": "MUN",
               "home": false,
-              "points": 1,
-              "minutes": 29,
+              "points": 7,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 1
+            },
+            {
+              "gw": 13,
+              "opp": "ARS",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2123,8 +2017,8 @@
             },
             {
               "gw": 14,
-              "opp": "TOT",
-              "home": false,
+              "opp": "MCI",
+              "home": true,
               "points": 2,
               "minutes": 90,
               "goals": 0,
@@ -2134,8 +2028,8 @@
             },
             {
               "gw": 15,
-              "opp": "BOU",
-              "home": true,
+              "opp": "FUL",
+              "home": false,
               "points": 0,
               "minutes": 0,
               "goals": 0,
@@ -2144,84 +2038,84 @@
               "bonus": 0
             }
           ],
-          "points": 0
+          "points": 1
         },
         {
-          "name": "Saliba",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
+          "name": "Kayode",
+          "team": "BRE",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
           "pos": "DEF",
           "pos_fa": "مدافع",
-          "price": 5.9,
-          "selected_by": 1.0,
+          "price": 4.5,
+          "selected_by": 6.4,
           "mine": false,
-          "id": 6,
-          "form": 0.6,
-          "ep_next": 0.6,
-          "total_points": 3,
+          "id": 88,
+          "form": 4.0,
+          "ep_next": 4.0,
+          "total_points": 54,
           "status": "a",
-          "chance": 100,
+          "chance": null,
           "fixtures": [
             {
               "gw": 16,
-              "opp": "MUN",
+              "opp": "NEW",
               "home": true,
               "fdr": 3
             },
             {
               "gw": 17,
-              "opp": "CRY",
+              "opp": "IPS",
               "home": false,
               "fdr": 2
             },
             {
               "gw": 18,
-              "opp": "FUL",
+              "opp": "COV",
               "home": false,
-              "fdr": 3
+              "fdr": 2
             },
             {
               "gw": 19,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": true,
               "fdr": 2
             },
             {
               "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
             }
           ],
           "recent": [
             {
               "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
+              "opp": "EVE",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
-              "cs": 0,
+              "cs": 1,
               "bonus": 0
             },
             {
               "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
+              "opp": "MUN",
+              "home": false,
+              "points": 9,
+              "minutes": 90,
               "goals": 0,
-              "assists": 0,
-              "cs": 0,
+              "assists": 1,
+              "cs": 1,
               "bonus": 0
             },
             {
               "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 3,
-              "minutes": 90,
+              "opp": "ARS",
+              "home": true,
+              "points": 2,
+              "minutes": 87,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2229,10 +2123,10 @@
             },
             {
               "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
+              "opp": "MCI",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2240,63 +2134,61 @@
             },
             {
               "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
+              "opp": "FUL",
+              "home": false,
+              "points": 1,
+              "minutes": 3,
               "goals": 0,
               "assists": 0,
               "cs": 0,
               "bonus": 0
             }
           ],
-          "points": 0
-        }
-      ],
-      "MID": [
+          "points": 1
+        },
         {
-          "name": "Lewis-Skelly",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "MID",
-          "pos_fa": "هافبک",
-          "price": 5.2,
-          "selected_by": 0.4,
+          "name": "Robinson",
+          "team": "FUL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_54-66.webp",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 4.3,
+          "selected_by": 1.1,
           "mine": false,
-          "id": 7,
-          "form": 0.8,
-          "ep_next": 0.8,
-          "total_points": 17,
+          "id": 254,
+          "form": 2.2,
+          "ep_next": 2.2,
+          "total_points": 43,
           "status": "a",
-          "chance": null,
+          "chance": 100,
           "fixtures": [
             {
               "gw": 16,
-              "opp": "MUN",
-              "home": true,
+              "opp": "LEE",
+              "home": false,
               "fdr": 3
             },
             {
               "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
+              "opp": "BHA",
+              "home": true,
+              "fdr": 4
             },
             {
               "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
+              "opp": "ARS",
+              "home": true,
+              "fdr": 4
             },
             {
               "gw": 19,
-              "opp": "IPS",
-              "home": true,
+              "opp": "NFO",
+              "home": false,
               "fdr": 2
             },
             {
               "gw": 20,
-              "opp": "BRE",
+              "opp": "TOT",
               "home": true,
               "fdr": 3
             }
@@ -2304,7 +2196,7 @@
           "recent": [
             {
               "gw": 11,
-              "opp": "NEW",
+              "opp": "MCI",
               "home": false,
               "points": 1,
               "minutes": 20,
@@ -2315,240 +2207,17 @@
             },
             {
               "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 1,
-              "minutes": 32,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 1,
-              "minutes": 11,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 1,
-              "minutes": 9,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
               "opp": "BOU",
               "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 0
-        },
-        {
-          "name": "Saka",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "MID",
-          "pos_fa": "هافبک",
-          "price": 9.4,
-          "selected_by": 4.7,
-          "mine": false,
-          "id": 12,
-          "form": 0.0,
-          "ep_next": 0.0,
-          "total_points": 37,
-          "status": "i",
-          "chance": 0,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 0
-        },
-        {
-          "name": "Rice",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "MID",
-          "pos_fa": "هافبک",
-          "price": 7.4,
-          "selected_by": 11.9,
-          "mine": false,
-          "id": 13,
-          "form": 2.2,
-          "ep_next": 2.2,
-          "total_points": 61,
-          "status": "a",
-          "chance": 100,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 3,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
               "points": 1,
-              "minutes": 29,
+              "minutes": 30,
               "goals": 0,
               "assists": 0,
               "cs": 0,
               "bonus": 0
             },
             {
-              "gw": 14,
+              "gw": 13,
               "opp": "TOT",
               "home": false,
               "points": 7,
@@ -2559,75 +2228,86 @@
               "bonus": 2
             },
             {
+              "gw": 14,
+              "opp": "EVE",
+              "home": false,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
               "gw": 15,
-              "opp": "BOU",
+              "opp": "BRE",
               "home": true,
-              "points": 0,
-              "minutes": 0,
+              "points": 1,
+              "minutes": 3,
               "goals": 0,
               "assists": 0,
               "cs": 0,
               "bonus": 0
             }
           ],
-          "points": 0
+          "points": 1
         }
       ],
-      "FWD": [
+      "MID": [
         {
-          "name": "Gyökeres",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "FWD",
-          "pos_fa": "مهاجم",
-          "price": 6.9,
-          "selected_by": 2.8,
+          "name": "J.Murphy",
+          "team": "NEW",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_4-66.webp",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 5.9,
+          "selected_by": 0.1,
           "mine": false,
-          "id": 25,
-          "form": 0.8,
-          "ep_next": 0.8,
-          "total_points": 15,
+          "id": 457,
+          "form": 1.6,
+          "ep_next": 1.6,
+          "total_points": 29,
           "status": "a",
           "chance": null,
           "fixtures": [
             {
               "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
+              "opp": "BRE",
+              "home": false,
+              "fdr": 4
             },
             {
               "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
+              "opp": "MCI",
+              "home": true,
+              "fdr": 4
             },
             {
               "gw": 18,
-              "opp": "FUL",
-              "home": false,
+              "opp": "NFO",
+              "home": true,
               "fdr": 3
             },
             {
               "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
+              "opp": "CHE",
+              "home": false,
+              "fdr": 4
             },
             {
               "gw": 20,
-              "opp": "BRE",
-              "home": true,
+              "opp": "MUN",
+              "home": false,
               "fdr": 3
             }
           ],
           "recent": [
             {
               "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 0,
-              "minutes": 1,
+              "opp": "ARS",
+              "home": true,
+              "points": 1,
+              "minutes": 45,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2635,10 +2315,10 @@
             },
             {
               "gw": 12,
-              "opp": "MCI",
-              "home": true,
+              "opp": "BHA",
+              "home": false,
               "points": 1,
-              "minutes": 32,
+              "minutes": 19,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2646,21 +2326,21 @@
             },
             {
               "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 2,
-              "minutes": 84,
+              "opp": "MUN",
+              "home": true,
+              "points": 1,
+              "minutes": 24,
               "goals": 0,
               "assists": 0,
-              "cs": 1,
+              "cs": 0,
               "bonus": 0
             },
             {
               "gw": 14,
-              "opp": "TOT",
-              "home": false,
+              "opp": "SUN",
+              "home": true,
               "points": 1,
-              "minutes": 29,
+              "minutes": 10,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2668,8 +2348,8 @@
             },
             {
               "gw": 15,
-              "opp": "BOU",
-              "home": true,
+              "opp": "IPS",
+              "home": false,
               "points": 0,
               "minutes": 0,
               "goals": 0,
@@ -2678,51 +2358,477 @@
               "bonus": 0
             }
           ],
-          "points": 0
+          "points": 4
         },
         {
-          "name": "Havertz",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "FWD",
-          "pos_fa": "مهاجم",
-          "price": 7.4,
-          "selected_by": 5.7,
+          "name": "Lewis-Potter",
+          "team": "BRE",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 5.6,
+          "selected_by": 2.6,
           "mine": false,
-          "id": 26,
-          "form": 3.2,
-          "ep_next": 3.2,
-          "total_points": 51,
+          "id": 86,
+          "form": 4.8,
+          "ep_next": 4.8,
+          "total_points": 63,
           "status": "a",
-          "chance": 100,
+          "chance": null,
           "fixtures": [
             {
               "gw": 16,
-              "opp": "MUN",
+              "opp": "NEW",
               "home": true,
               "fdr": 3
             },
             {
               "gw": 17,
-              "opp": "CRY",
+              "opp": "IPS",
               "home": false,
               "fdr": 2
             },
             {
               "gw": 18,
-              "opp": "FUL",
+              "opp": "COV",
               "home": false,
-              "fdr": 3
+              "fdr": 2
             },
             {
               "gw": 19,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": true,
               "fdr": 2
             },
             {
               "gw": 20,
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
+              "opp": "EVE",
+              "home": true,
+              "points": 16,
+              "minutes": 73,
+              "goals": 2,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 3
+            },
+            {
+              "gw": 12,
+              "opp": "MUN",
+              "home": false,
+              "points": 3,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "ARS",
+              "home": true,
+              "points": 2,
+              "minutes": 78,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "MCI",
+              "home": true,
+              "points": 2,
+              "minutes": 66,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "FUL",
+              "home": false,
+              "points": 1,
+              "minutes": 6,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 1
+        },
+        {
+          "name": "O.Dango",
+          "team": "BRE",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 6.2,
+          "selected_by": 1.9,
+          "mine": false,
+          "id": 95,
+          "form": 6.0,
+          "ep_next": 6.0,
+          "total_points": 56,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "IPS",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 18,
+              "opp": "COV",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 19,
+              "opp": "CRY",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 20,
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
+              "opp": "EVE",
+              "home": true,
+              "points": 3,
+              "minutes": 65,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "MUN",
+              "home": false,
+              "points": 14,
+              "minutes": 86,
+              "goals": 0,
+              "assists": 3,
+              "cs": 1,
+              "bonus": 2
+            },
+            {
+              "gw": 13,
+              "opp": "ARS",
+              "home": true,
+              "points": 10,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 3
+            },
+            {
+              "gw": 14,
+              "opp": "MCI",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "FUL",
+              "home": false,
+              "points": 1,
+              "minutes": 6,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 1
+        }
+      ],
+      "FWD": [
+        {
+          "name": "Fernandez-Pardo",
+          "team": "NEW",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_4-66.webp",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 5.8,
+          "selected_by": 0.1,
+          "mine": false,
+          "id": 634,
+          "form": 1.2,
+          "ep_next": 1.2,
+          "total_points": 14,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 16,
               "opp": "BRE",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 17,
+              "opp": "MCI",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "NFO",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 19,
+              "opp": "CHE",
+              "home": false,
+              "fdr": 4
+            },
+            {
+              "gw": 20,
+              "opp": "MUN",
+              "home": false,
+              "fdr": 3
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
+              "opp": "ARS",
+              "home": true,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "BHA",
+              "home": false,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "MUN",
+              "home": true,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "SUN",
+              "home": true,
+              "points": 1,
+              "minutes": 10,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "IPS",
+              "home": false,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 5
+        },
+        {
+          "name": "Thiago",
+          "team": "BRE",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 7.7,
+          "selected_by": 7.2,
+          "mine": false,
+          "id": 106,
+          "form": 2.0,
+          "ep_next": 2.0,
+          "total_points": 40,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "IPS",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 18,
+              "opp": "COV",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 19,
+              "opp": "CRY",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 20,
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
+              "opp": "EVE",
+              "home": true,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 12,
+              "opp": "MUN",
+              "home": false,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "ARS",
+              "home": true,
+              "points": 0,
+              "minutes": 0,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "MCI",
+              "home": true,
+              "points": 9,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 3
+            },
+            {
+              "gw": 15,
+              "opp": "FUL",
+              "home": false,
+              "points": 1,
+              "minutes": 6,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 1
+        },
+        {
+          "name": "Muniz",
+          "team": "FUL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_54-66.webp",
+          "pos": "FWD",
+          "pos_fa": "مهاجم",
+          "price": 5.3,
+          "selected_by": 1.1,
+          "mine": false,
+          "id": 271,
+          "form": 5.6,
+          "ep_next": 5.6,
+          "total_points": 41,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "LEE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "BHA",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 18,
+              "opp": "ARS",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 19,
+              "opp": "NFO",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 20,
+              "opp": "TOT",
               "home": true,
               "fdr": 3
             }
@@ -2730,9 +2836,42 @@
           "recent": [
             {
               "gw": 11,
-              "opp": "NEW",
+              "opp": "MCI",
               "home": false,
-              "points": 5,
+              "points": 8,
+              "minutes": 82,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 2
+            },
+            {
+              "gw": 12,
+              "opp": "BOU",
+              "home": true,
+              "points": 6,
+              "minutes": 90,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "TOT",
+              "home": false,
+              "points": 9,
+              "minutes": 71,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 3
+            },
+            {
+              "gw": 14,
+              "opp": "EVE",
+              "home": false,
+              "points": 4,
               "minutes": 90,
               "goals": 0,
               "assists": 1,
@@ -2740,157 +2879,18 @@
               "bonus": 0
             },
             {
-              "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 8,
-              "minutes": 90,
-              "goals": 1,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 2
-            },
-            {
-              "gw": 13,
+              "gw": 15,
               "opp": "BRE",
-              "home": false,
+              "home": true,
               "points": 1,
-              "minutes": 5,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 2,
-              "minutes": 60,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
+              "minutes": 6,
               "goals": 0,
               "assists": 0,
               "cs": 0,
               "bonus": 0
             }
           ],
-          "points": 0
-        },
-        {
-          "name": "G.Jesus",
-          "team": "ARS",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_3-66.webp",
-          "pos": "FWD",
-          "pos_fa": "مهاجم",
-          "price": 5.9,
-          "selected_by": 0.1,
-          "mine": false,
-          "id": 27,
-          "form": 0.0,
-          "ep_next": 0.0,
-          "total_points": 0,
-          "status": "u",
-          "chance": 0,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "BRE",
-              "home": true,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
-              "opp": "NEW",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 12,
-              "opp": "MCI",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BRE",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "TOT",
-              "home": false,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "points": 0,
-              "minutes": 0,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 0
+          "points": 1
         }
       ]
     },
@@ -2907,9 +2907,9 @@
         "selected_by": 25.4,
         "mine": false,
         "id": 346,
-        "form": 6.2,
-        "ep_next": 6.2,
-        "total_points": 70,
+        "form": 6.4,
+        "ep_next": 6.4,
+        "total_points": 71,
         "status": "a",
         "chance": 100,
         "fixtures": [
@@ -2993,15 +2993,15 @@
             "gw": 15,
             "opp": "LIV",
             "home": false,
-            "points": 0,
-            "minutes": 0,
+            "points": 1,
+            "minutes": 6,
             "goals": 0,
             "assists": 0,
             "cs": 0,
             "bonus": 0
           }
         ],
-        "count": 1146
+        "count": 2221
       },
       {
         "name": "Wirtz",
@@ -3013,9 +3013,9 @@
         "selected_by": 36.0,
         "mine": false,
         "id": 366,
-        "form": 6.6,
-        "ep_next": 6.6,
-        "total_points": 79,
+        "form": 6.8,
+        "ep_next": 6.8,
+        "total_points": 80,
         "status": "a",
         "chance": 100,
         "fixtures": [
@@ -3099,15 +3099,15 @@
             "gw": 15,
             "opp": "LEE",
             "home": true,
-            "points": 0,
-            "minutes": 0,
+            "points": 1,
+            "minutes": 6,
             "goals": 0,
             "assists": 0,
             "cs": 0,
             "bonus": 0
           }
         ],
-        "count": 759
+        "count": 1489
       },
       {
         "name": "Evanilson",
@@ -3213,7 +3213,7 @@
             "bonus": 0
           }
         ],
-        "count": 716
+        "count": 1340
       },
       {
         "name": "Barnes",
@@ -3225,9 +3225,9 @@
         "selected_by": 24.5,
         "mine": true,
         "id": 453,
-        "form": 6.6,
-        "ep_next": 6.6,
-        "total_points": 77,
+        "form": 6.8,
+        "ep_next": 6.8,
+        "total_points": 78,
         "status": "a",
         "chance": null,
         "fixtures": [
@@ -3311,15 +3311,15 @@
             "gw": 15,
             "opp": "IPS",
             "home": false,
-            "points": 0,
-            "minutes": 0,
+            "points": 1,
+            "minutes": 7,
             "goals": 0,
             "assists": 0,
             "cs": 0,
             "bonus": 0
           }
         ],
-        "count": 574
+        "count": 1136
       },
       {
         "name": "Tavernier",
@@ -3425,7 +3425,7 @@
             "bonus": 0
           }
         ],
-        "count": 448
+        "count": 871
       }
     ],
     "transfers_out": [
@@ -3533,7 +3533,7 @@
             "bonus": 0
           }
         ],
-        "count": 1781
+        "count": 3265
       },
       {
         "name": "Virgil",
@@ -3639,7 +3639,7 @@
             "bonus": 0
           }
         ],
-        "count": 697
+        "count": 1467
       },
       {
         "name": "Konsa",
@@ -3745,7 +3745,7 @@
             "bonus": 0
           }
         ],
-        "count": 435
+        "count": 826
       },
       {
         "name": "Calafiori",
@@ -3754,7 +3754,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.6,
-        "selected_by": 40.8,
+        "selected_by": 40.7,
         "mine": false,
         "id": 8,
         "form": 0.6,
@@ -3851,7 +3851,7 @@
             "bonus": 0
           }
         ],
-        "count": 429
+        "count": 810
       },
       {
         "name": "Rogers",
@@ -3957,18 +3957,18 @@
             "bonus": 0
           }
         ],
-        "count": 383
+        "count": 767
       }
     ]
   },
-  "generated_at": "2026-12-12T14:39:00.091434Z",
+  "generated_at": "2026-12-12T15:08:47.933517Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8849746,
-  "total_points": 625,
+  "overall_rank": 8849382,
+  "total_points": 627,
   "gw": 15,
-  "gw_points": 0,
-  "gw_rank": 9822977,
+  "gw_points": 2,
+  "gw_rank": 7366553,
   "bank": 1.4,
   "team_value": 102.9,
   "next_gw": 16,
@@ -3977,7 +3977,7 @@
   "captain_pick": {
     "name": "Barnes",
     "team": "NEW",
-    "reason": "بیشترین امتیاز پیش‌بینی‌شده (6.6) و فرم 6.6؛ بازی بعد با BRE بیرون",
+    "reason": "بیشترین امتیاز پیش‌بینی‌شده (6.8) و فرم 6.8؛ بازی بعد با BRE بیرون",
     "alt": "Hill"
   },
   "sell": [
@@ -3990,6 +3990,46 @@
       "reason": "پیش‌بینی امتیاز پایین و بازی‌های سخت",
       "news_fa": "",
       "replacements": [
+        {
+          "name": "O.Dango",
+          "team": "BRE",
+          "price": 6.2,
+          "form": 6.0,
+          "ep_next": 6.0,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "NEW",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 17,
+              "opp": "IPS",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 18,
+              "opp": "COV",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 19,
+              "opp": "CRY",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 20,
+              "opp": "ARS",
+              "home": false,
+              "fdr": 5
+            }
+          ],
+          "selected_by": 1.9
+        },
         {
           "name": "Rudoni",
           "team": "COV",
@@ -4029,46 +4069,6 @@
             }
           ],
           "selected_by": 4.7
-        },
-        {
-          "name": "O.Dango",
-          "team": "BRE",
-          "price": 6.2,
-          "form": 5.8,
-          "ep_next": 5.8,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "NEW",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 17,
-              "opp": "IPS",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 18,
-              "opp": "COV",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 19,
-              "opp": "CRY",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 20,
-              "opp": "ARS",
-              "home": false,
-              "fdr": 5
-            }
-          ],
-          "selected_by": 1.9
         },
         {
           "name": "Yeremy",
@@ -4682,10 +4682,10 @@
       "pos": "DEF",
       "pos_fa": "مدافع",
       "price": 4.9,
-      "form": 2.2,
-      "ep_next": 2.2,
-      "total_points": 69,
-      "gw_points": 0,
+      "form": 2.4,
+      "ep_next": 2.4,
+      "total_points": 70,
+      "gw_points": 1,
       "selected_by": 11.6,
       "status": "a",
       "chance": 100,
@@ -4772,8 +4772,8 @@
           "gw": 15,
           "opp": "LIV",
           "home": false,
-          "points": 0,
-          "minutes": 0,
+          "points": 1,
+          "minutes": 6,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -4794,10 +4794,10 @@
       "pos": "MID",
       "pos_fa": "هافبک",
       "price": 6.4,
-      "form": 6.6,
-      "ep_next": 6.6,
-      "total_points": 77,
-      "gw_points": 0,
+      "form": 6.8,
+      "ep_next": 6.8,
+      "total_points": 78,
+      "gw_points": 1,
       "selected_by": 24.5,
       "status": "a",
       "chance": null,
@@ -4884,8 +4884,8 @@
           "gw": 15,
           "opp": "IPS",
           "home": false,
-          "points": 0,
-          "minutes": 0,
+          "points": 1,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -5466,10 +5466,10 @@
       "pos": "FWD",
       "pos_fa": "مهاجم",
       "price": 9.4,
-      "form": 2.2,
-      "ep_next": 2.2,
-      "total_points": 72,
-      "gw_points": 0,
+      "form": 2.4,
+      "ep_next": 2.4,
+      "total_points": 73,
+      "gw_points": 1,
       "selected_by": 28.6,
       "status": "a",
       "chance": 100,
@@ -5556,8 +5556,8 @@
           "gw": 15,
           "opp": "LEE",
           "home": true,
-          "points": 0,
-          "minutes": 0,
+          "points": 1,
+          "minutes": 6,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -5874,7 +5874,7 @@
     "gw": 15,
     "finished": false,
     "chip": null,
-    "generated_at": "2026-12-12T14:39:00.302827Z",
+    "generated_at": "2026-12-12T15:08:48.119979Z",
     "points": 0,
     "hit": 0,
     "average": 0,
@@ -5952,16 +5952,16 @@
       "points": 0,
       "played": false,
       "best_possible_captain": {
-        "name": "Kinsky",
-        "points": 0
+        "name": "Bogle",
+        "points": 2
       },
-      "lost_vs_best": 0
+      "lost_vs_best": 1
     },
     "bench": {
       "points_on_bench": 0,
       "best_bench_player": {
-        "name": "Tzolakis",
-        "points": 0
+        "name": "Isak",
+        "points": 1
       },
       "players": [
         {
@@ -5971,8 +5971,8 @@
         },
         {
           "name": "Isak",
-          "points": 0,
-          "minutes": 0
+          "points": 1,
+          "minutes": 6
         },
         {
           "name": "Ødegaard",
@@ -5988,24 +5988,24 @@
       "autosubs": []
     },
     "optimal": {
-      "points": 0,
+      "points": 4,
       "formation": "3-4-3",
-      "captain": "Kinsky",
+      "captain": "Bogle",
       "players": [
         "Kinsky",
+        "Bogle",
         "De Cuyper",
         "Hill",
-        "Ajayi",
         "Barnes",
         "Tonali",
         "Groß",
         "Ødegaard",
+        "Isak",
         "Evanilson",
-        "Haaland",
-        "Isak"
+        "Haaland"
       ],
-      "actual": 0,
-      "diff": 0,
+      "actual": 2,
+      "diff": 2,
       "note": ""
     },
     "transfers": {
@@ -6025,40 +6025,40 @@
           "in": "Tonali",
           "out": "Wirtz",
           "in_points": 0,
-          "out_points": 0,
-          "net": 0,
+          "out_points": 1,
+          "net": -1,
           "in_cost": 5.2,
           "out_cost": 7.8
         }
       ],
-      "net_total": 0,
-      "verdict": "انتقال‌ها سود و ضرری نداشت"
+      "net_total": -1,
+      "verdict": "انتقال‌ها ضرر داد: -1 امتیاز"
     },
     "positions": {
       "GK": 0,
-      "DEF": 0,
-      "MID": 0,
+      "DEF": 1,
+      "MID": 1,
       "FWD": 0
     },
     "top_performers": [
       {
+        "name": "Bogle",
+        "team": "LEE",
+        "pos": "DEF",
+        "points": 1,
+        "minutes": 6
+      },
+      {
+        "name": "Barnes",
+        "team": "NEW",
+        "pos": "MID",
+        "points": 1,
+        "minutes": 7
+      },
+      {
         "name": "Kinsky",
         "team": "TOT",
         "pos": "GK",
-        "points": 0,
-        "minutes": 0
-      },
-      {
-        "name": "De Cuyper",
-        "team": "BHA",
-        "pos": "DEF",
-        "points": 0,
-        "minutes": 0
-      },
-      {
-        "name": "Hill",
-        "team": "BOU",
-        "pos": "DEF",
         "points": 0,
         "minutes": 0
       }
@@ -6090,16 +6090,16 @@
       "gw": 16,
       "captain": [
         {
+          "name": "Barnes",
+          "team": "NEW",
+          "score": 8.04,
+          "reason": "پیش‌بینی 6.8، فرم 6.8، بازی با BRE (بیرون)"
+        },
+        {
           "name": "Hill",
           "team": "BOU",
           "score": 7.82,
           "reason": "پیش‌بینی 5.4، فرم 5.4، بازی با COV (خانه)"
-        },
-        {
-          "name": "Barnes",
-          "team": "NEW",
-          "score": 7.78,
-          "reason": "پیش‌بینی 6.6، فرم 6.6، بازی با BRE (بیرون)"
         },
         {
           "name": "Haaland",
@@ -6123,15 +6123,15 @@
           "in": "O.Dango",
           "in_team": "BRE",
           "price": 6.2,
-          "ep_next": 5.8,
-          "form": 5.8,
+          "ep_next": 6.0,
+          "form": 6.0,
           "next3": [
             "NEW(H)",
             "IPS(A)",
             "COV(A)"
           ],
-          "reason": "کمترین پیش‌بینی در پستش ← O.Dango با فرم 5.8 و پیش‌بینی 5.8",
-          "gain": 6.95,
+          "reason": "کمترین پیش‌بینی در پستش ← O.Dango با فرم 6.0 و پیش‌بینی 6.0",
+          "gain": 7.26,
           "hit": 0,
           "worth_hit": true
         },
@@ -6143,14 +6143,14 @@
           "in": "Calvert-Lewin",
           "in_team": "LEE",
           "price": 6.3,
-          "ep_next": 6.2,
-          "form": 6.2,
+          "ep_next": 6.4,
+          "form": 6.4,
           "next3": [
             "FUL(H)",
             "AVL(A)",
             "HUL(A)"
           ],
-          "reason": "کمترین پیش‌بینی در پستش ← Calvert-Lewin با فرم 6.2 و پیش‌بینی 6.2",
+          "reason": "کمترین پیش‌بینی در پستش ← Calvert-Lewin با فرم 6.4 و پیش‌بینی 6.4",
           "gain": 6.33,
           "hit": -4,
           "worth_hit": true
@@ -6171,7 +6171,7 @@
             "MUN(A)"
           ],
           "reason": "کمترین پیش‌بینی در پستش ← Hume با فرم 4.6 و پیش‌بینی 4.6",
-          "gain": 3.31,
+          "gain": 3.01,
           "hit": -4,
           "worth_hit": false
         }
