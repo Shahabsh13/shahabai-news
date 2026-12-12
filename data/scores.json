@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T22:08:05.843776Z",
+ "generated_at": "2026-12-12T22:38:07.158589Z",
  "window": {
   "from": "2026-12-07T00:00:00Z",
-  "to": "2026-12-14T22:08:05.843776Z"
+  "to": "2026-12-14T22:38:07.158589Z"
  },
  "leagues": [
   {
@@ -39731,9 +39731,9 @@
      "id": "por.1-401885372",
      "league": "por.1",
      "date": "2026-12-12T20:30Z",
-     "status": "live",
-     "status_text": "76'",
-     "minute": "76'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Gil Vicente",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
@@ -39742,7 +39742,7 @@
      "away": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "score": 3
+      "score": 4
      },
      "round": null,
      "venue": "Estádio Cidade de Barcelos",
@@ -39833,13 +39833,54 @@
        "team": "away",
        "player": "Rodrigo Zalazar",
        "assist": "Silas Andersen"
+      },
+      {
+       "minute": "77'",
+       "type": "goal",
+       "team": "away",
+       "player": "Rodrigo Zalazar",
+       "assist": "Maxi Araújo"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Georgios Vagiannidis",
+       "player_out": "Maxi Araújo"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Héctor Hernández",
+       "player_out": "Diogo Prioste"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Joelson Fernandes",
+       "player_out": "Murilo"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fotis Ioannidis",
+       "player_out": "Luis Suárez"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Georgios Vagiannidis"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885372",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -39894,7 +39935,8 @@
          "name": "Diogo Prioste",
          "num": "86",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Mohamed Kaba",
@@ -39907,7 +39949,8 @@
          "name": "Murilo",
          "num": "77",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Gil Martins",
@@ -39959,7 +40002,8 @@
          "name": "Hector Hernández",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Weverson",
@@ -39990,7 +40034,8 @@
          "name": "Joelson Mendes",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -40013,7 +40058,8 @@
          "name": "Maxi Araújo",
          "num": "20",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Sergi Altimira",
@@ -40050,7 +40096,8 @@
          "name": "Luis Suárez",
          "num": "97",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Geny Catamo",
@@ -40123,13 +40170,15 @@
          "name": "Georgios Vagiannidis",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fotis Ioannidis",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Diego Callai",
