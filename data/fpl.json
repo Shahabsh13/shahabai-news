@@ -120,7 +120,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.5,
-        "selected_by": 14.6,
+        "selected_by": 14.5,
         "mine": false,
         "id": 356,
         "form": 2.6,
@@ -753,7 +753,7 @@
           }
         ],
         "news": "Illness - 75% chance of playing",
-        "news_fa": "بیماری - 75٪ احتمال بازی کردن"
+        "news_fa": "بیماری - 75٪ احتمال بازی"
       },
       {
         "name": "E.Le Fée",
@@ -1074,7 +1074,7 @@
           }
         ],
         "news": "Knee injury - Unknown return date",
-        "news_fa": ""
+        "news_fa": "آسیب زانو - تاریخ بازگشت نامشخص"
       },
       {
         "name": "King",
@@ -1181,7 +1181,7 @@
           }
         ],
         "news": "Ankle injury - Expected back 16 Jan",
-        "news_fa": "آسیب دیدگی مچ پا - انتظار می رود 16 ژانویه برگردد"
+        "news_fa": "آسیب مچ پا - انتظار می رود 16 ژانویه برگردد"
       },
       {
         "name": "Okafor",
@@ -1395,7 +1395,7 @@
           }
         ],
         "news": "Back injury - 75% chance of playing",
-        "news_fa": "آسیب دیدگی کمر - 75 درصد احتمال بازی"
+        "news_fa": "آسیب دیدگی کمر - 75% احتمال بازی"
       },
       {
         "name": "Emegha",
@@ -1609,7 +1609,7 @@
           }
         ],
         "news": "Illness - 75% chance of playing",
-        "news_fa": "بیماری - 75٪ احتمال بازی کردن"
+        "news_fa": "بیماری - 75٪ احتمال بازی"
       }
     ],
     "top_by_pos": {
@@ -1935,6 +1935,112 @@
       ],
       "DEF": [
         {
+          "name": "Hill",
+          "team": "BOU",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 5.8,
+          "selected_by": 9.5,
+          "mine": true,
+          "id": 60,
+          "form": 7.2,
+          "ep_next": 7.2,
+          "total_points": 78,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 16,
+              "opp": "COV",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 17,
+              "opp": "TOT",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "CRY",
+              "home": false,
+              "fdr": 2
+            },
+            {
+              "gw": 19,
+              "opp": "AVL",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 20,
+              "opp": "BHA",
+              "home": false,
+              "fdr": 4
+            }
+          ],
+          "recent": [
+            {
+              "gw": 11,
+              "opp": "NFO",
+              "home": true,
+              "points": 14,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 1,
+              "cs": 1,
+              "bonus": 3
+            },
+            {
+              "gw": 12,
+              "opp": "FUL",
+              "home": false,
+              "points": 4,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "BHA",
+              "home": true,
+              "points": 8,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "HUL",
+              "home": true,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "ARS",
+              "home": false,
+              "points": 9,
+              "minutes": 49,
+              "goals": 1,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 2
+            }
+          ],
+          "points": 9
+        },
+        {
           "name": "Hall",
           "team": "NEW",
           "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_4-66.webp",
@@ -2039,112 +2145,6 @@
             }
           ],
           "points": 9
-        },
-        {
-          "name": "Hill",
-          "team": "BOU",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_91-66.webp",
-          "pos": "DEF",
-          "pos_fa": "مدافع",
-          "price": 5.8,
-          "selected_by": 9.5,
-          "mine": true,
-          "id": 60,
-          "form": 7.0,
-          "ep_next": 7.0,
-          "total_points": 77,
-          "status": "a",
-          "chance": null,
-          "fixtures": [
-            {
-              "gw": 16,
-              "opp": "COV",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 17,
-              "opp": "TOT",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 18,
-              "opp": "CRY",
-              "home": false,
-              "fdr": 2
-            },
-            {
-              "gw": 19,
-              "opp": "AVL",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 20,
-              "opp": "BHA",
-              "home": false,
-              "fdr": 4
-            }
-          ],
-          "recent": [
-            {
-              "gw": 11,
-              "opp": "NFO",
-              "home": true,
-              "points": 14,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 1,
-              "cs": 1,
-              "bonus": 3
-            },
-            {
-              "gw": 12,
-              "opp": "FUL",
-              "home": false,
-              "points": 4,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "BHA",
-              "home": true,
-              "points": 8,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "HUL",
-              "home": true,
-              "points": 1,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "ARS",
-              "home": false,
-              "points": 8,
-              "minutes": 37,
-              "goals": 1,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 1
-            }
-          ],
-          "points": 8
         },
         {
           "name": "Van den Berg",
@@ -2777,7 +2777,7 @@
               "opp": "NFO",
               "home": true,
               "points": 8,
-              "minutes": 28,
+              "minutes": 45,
               "goals": 1,
               "assists": 0,
               "cs": 0,
@@ -2796,9 +2796,9 @@
           "selected_by": 5.7,
           "mine": false,
           "id": 26,
-          "form": 4.6,
-          "ep_next": 4.6,
-          "total_points": 58,
+          "form": 4.4,
+          "ep_next": 4.4,
+          "total_points": 57,
           "status": "a",
           "chance": 100,
           "fixtures": [
@@ -2882,15 +2882,15 @@
               "gw": 15,
               "opp": "BOU",
               "home": true,
-              "points": 7,
-              "minutes": 37,
+              "points": 6,
+              "minutes": 49,
               "goals": 1,
               "assists": 0,
               "cs": 0,
-              "bonus": 2
+              "bonus": 1
             }
           ],
-          "points": 7
+          "points": 6
         }
       ]
     },
@@ -2992,7 +2992,7 @@
             "opp": "BOU",
             "home": true,
             "points": 1,
-            "minutes": 37,
+            "minutes": 49,
             "goals": 0,
             "assists": 0,
             "cs": 0,
@@ -3630,7 +3630,7 @@
             "opp": "ARS",
             "home": false,
             "points": 1,
-            "minutes": 37,
+            "minutes": 49,
             "goals": 0,
             "assists": 0,
             "cs": 0,
@@ -3736,7 +3736,7 @@
             "opp": "ARS",
             "home": false,
             "points": 1,
-            "minutes": 37,
+            "minutes": 49,
             "goals": 0,
             "assists": 0,
             "cs": 0,
@@ -4054,7 +4054,7 @@
             "opp": "EVE",
             "home": true,
             "points": 6,
-            "minutes": 28,
+            "minutes": 47,
             "goals": 0,
             "assists": 1,
             "cs": 0,
@@ -4487,7 +4487,7 @@
             "bonus": 0
           }
         ],
-        "count": 58060
+        "count": 61600
       },
       {
         "name": "Evanilson",
@@ -4586,14 +4586,14 @@
             "opp": "ARS",
             "home": false,
             "points": 1,
-            "minutes": 37,
+            "minutes": 49,
             "goals": 0,
             "assists": 0,
             "cs": 0,
             "bonus": 0
           }
         ],
-        "count": 31625
+        "count": 33503
       },
       {
         "name": "Muharemović",
@@ -4699,7 +4699,7 @@
             "bonus": 0
           }
         ],
-        "count": 28645
+        "count": 31101
       },
       {
         "name": "Lewis-Potter",
@@ -4805,7 +4805,7 @@
             "bonus": 1
           }
         ],
-        "count": 28112
+        "count": 29345
       },
       {
         "name": "Rogers",
@@ -4911,7 +4911,7 @@
             "bonus": 3
           }
         ],
-        "count": 23647
+        "count": 25396
       }
     ],
     "transfers_out": [
@@ -5019,7 +5019,7 @@
             "bonus": 0
           }
         ],
-        "count": 58525
+        "count": 62398
       },
       {
         "name": "Isak",
@@ -5125,7 +5125,7 @@
             "bonus": 0
           }
         ],
-        "count": 45442
+        "count": 47554
       },
       {
         "name": "Cherki",
@@ -5231,7 +5231,7 @@
             "bonus": 0
           }
         ],
-        "count": 25680
+        "count": 27097
       },
       {
         "name": "Virgil",
@@ -5240,7 +5240,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.5,
-        "selected_by": 14.6,
+        "selected_by": 14.5,
         "mine": false,
         "id": 356,
         "form": 2.6,
@@ -5337,7 +5337,7 @@
             "bonus": 0
           }
         ],
-        "count": 24927
+        "count": 26393
       },
       {
         "name": "Konsa",
@@ -5443,28 +5443,28 @@
             "bonus": 0
           }
         ],
-        "count": 20815
+        "count": 25008
       }
     ]
   },
-  "generated_at": "2026-12-13T14:39:08.599030Z",
+  "generated_at": "2026-12-13T15:09:02.591152Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8529689,
+  "overall_rank": 8524711,
   "total_points": 667,
   "gw": 15,
   "gw_points": 42,
-  "gw_rank": 2373549,
+  "gw_rank": 2159907,
   "bank": 1.4,
   "team_value": 102.9,
   "next_gw": 16,
   "deadline": "2026-12-19T11:00:00Z",
   "pending_transfers": 0,
   "captain_pick": {
-    "name": "Barnes",
-    "team": "NEW",
-    "reason": "بیشترین امتیاز پیش‌بینی‌شده (7.2) و فرم 7.2؛ بازی بعد با BRE بیرون",
-    "alt": "Hill"
+    "name": "Hill",
+    "team": "BOU",
+    "reason": "بیشترین امتیاز پیش‌بینی‌شده (7.2) و فرم 7.2؛ بازی بعد با COV در خانه",
+    "alt": "Barnes"
   },
   "sell": [
     {
@@ -5810,12 +5810,12 @@
           "gw": 15,
           "opp": "EVE",
           "home": true,
-          "points": 2,
-          "minutes": 37,
+          "points": 1,
+          "minutes": 47,
           "goals": 0,
           "assists": 0,
           "cs": 0,
-          "bonus": 1
+          "bonus": 0
         }
       ],
       "fdr3": 2.7,
@@ -5832,10 +5832,10 @@
       "pos": "DEF",
       "pos_fa": "مدافع",
       "price": 5.8,
-      "form": 7.0,
-      "ep_next": 7.0,
-      "total_points": 77,
-      "gw_points": 8,
+      "form": 7.2,
+      "ep_next": 7.2,
+      "total_points": 78,
+      "gw_points": 9,
       "selected_by": 9.5,
       "status": "a",
       "chance": null,
@@ -5922,12 +5922,12 @@
           "gw": 15,
           "opp": "ARS",
           "home": false,
-          "points": 1,
-          "minutes": 30,
-          "goals": 0,
+          "points": 8,
+          "minutes": 45,
+          "goals": 1,
           "assists": 0,
           "cs": 0,
-          "bonus": 0
+          "bonus": 1
         }
       ],
       "fdr3": 2.3,
@@ -6147,7 +6147,7 @@
           "opp": "BOU",
           "home": true,
           "points": 1,
-          "minutes": 37,
+          "minutes": 49,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -6595,7 +6595,7 @@
           "opp": "EVE",
           "home": true,
           "points": 9,
-          "minutes": 37,
+          "minutes": 45,
           "goals": 1,
           "assists": 0,
           "cs": 0,
@@ -6707,7 +6707,7 @@
           "opp": "ARS",
           "home": false,
           "points": 1,
-          "minutes": 37,
+          "minutes": 47,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -7155,7 +7155,7 @@
           "opp": "BOU",
           "home": true,
           "points": 1,
-          "minutes": 37,
+          "minutes": 45,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -7267,7 +7267,7 @@
           "opp": "ARS",
           "home": false,
           "points": 1,
-          "minutes": 30,
+          "minutes": 45,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -7360,7 +7360,7 @@
     "gw": 15,
     "finished": false,
     "chip": null,
-    "generated_at": "2026-12-13T14:39:08.637090Z",
+    "generated_at": "2026-12-13T15:09:02.834785Z",
     "points": 21,
     "hit": 0,
     "average": 23,
@@ -7438,7 +7438,7 @@
       "points": 12,
       "played": true,
       "best_possible_captain": {
-        "name": "Groß",
+        "name": "Hill",
         "points": 18
       },
       "lost_vs_best": 3
@@ -7463,12 +7463,12 @@
         {
           "name": "Ødegaard",
           "points": 1,
-          "minutes": 35
+          "minutes": 49
         },
         {
           "name": "Tavernier",
           "points": 1,
-          "minutes": 35
+          "minutes": 49
         }
       ],
       "autosubs": []
@@ -7476,7 +7476,7 @@
     "optimal": {
       "points": 48,
       "formation": "3-4-3",
-      "captain": "Groß",
+      "captain": "Hill",
       "players": [
         "Kinsky",
         "Hill",
@@ -7528,18 +7528,18 @@
     },
     "top_performers": [
       {
+        "name": "Hill",
+        "team": "BOU",
+        "pos": "DEF",
+        "points": 9,
+        "minutes": 49
+      },
+      {
         "name": "Groß",
         "team": "BHA",
         "pos": "MID",
         "points": 9,
-        "minutes": 36
-      },
-      {
-        "name": "Hill",
-        "team": "BOU",
-        "pos": "DEF",
-        "points": 8,
-        "minutes": 35
+        "minutes": 49
       },
       {
         "name": "Bogle",
@@ -7578,8 +7578,8 @@
         {
           "name": "Hill",
           "team": "BOU",
-          "score": 9.9,
-          "reason": "پیش‌بینی 7.0، فرم 7.0، بازی با COV (خانه)"
+          "score": 10.16,
+          "reason": "پیش‌بینی 7.2، فرم 7.2، بازی با COV (خانه)"
         },
         {
           "name": "Haaland",
