@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T12:08:06.660287Z",
+ "generated_at": "2026-12-13T12:38:05.829422Z",
  "window": {
   "from": "2026-12-08T00:00:00Z",
-  "to": "2026-12-15T12:08:06.660287Z"
+  "to": "2026-12-15T12:38:05.829422Z"
  },
  "leagues": [
   {
@@ -15170,8 +15170,8 @@
      "league": "ita.1",
      "date": "2026-12-13T11:30Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "HT",
+     "minute": "45'+6'",
      "home": {
       "name": "Lazio",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
@@ -15198,6 +15198,24 @@
        "team": "away",
        "player": "Donyell Malen",
        "assist": "Bryan Cristante"
+      },
+      {
+       "minute": "39'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Paulo Dybala"
+      },
+      {
+       "minute": "42'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Diogo Leite"
+      },
+      {
+       "minute": "45'+6'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Leonardo Balerdi"
       }
      ],
      "images": [],
@@ -37064,8 +37082,8 @@
      "league": "ned.1",
      "date": "2026-12-13T11:15Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "63'",
+     "minute": "63'",
      "home": {
       "name": "PSV Eindhoven",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
@@ -37109,7 +37127,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-2-3-1",
+       "formation": "4-3-3",
        "start": [
         {
          "name": "Matej Kovár",
@@ -37132,7 +37150,7 @@
         {
          "name": "Kodai Sano",
          "num": "24",
-         "pos": "LM",
+         "pos": "CM",
          "place": 4
         },
         {
@@ -37148,15 +37166,15 @@
          "place": 6
         },
         {
-         "name": "Esmir Bajraktarevic",
-         "num": "19",
-         "pos": "AM-R",
+         "name": "Guus Til",
+         "num": "20",
+         "pos": "RM",
          "place": 7
         },
         {
          "name": "Paul Wanner",
          "num": "10",
-         "pos": "RM",
+         "pos": "LM",
          "place": 8
         },
         {
@@ -37166,15 +37184,15 @@
          "place": 9
         },
         {
-         "name": "Guus Til",
-         "num": "20",
-         "pos": "AM",
+         "name": "Esmir Bajraktarevic",
+         "num": "19",
+         "pos": "RF",
          "place": 10
         },
         {
          "name": "Ruben Van Bommel",
          "num": "7",
-         "pos": "AM-L",
+         "pos": "LF",
          "place": 11
         }
        ],
@@ -39175,9 +39193,9 @@
      "id": "tur.1-401888222",
      "league": "tur.1",
      "date": "2026-12-13T10:30Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Kocaelispor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
@@ -39251,13 +39269,64 @@
        "team": "away",
        "player_in": "Pedro Mendes",
        "player_out": "Franco Tongya"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rafael Luís",
+       "player_out": "Cheikh Niasse"
+      },
+      {
+       "minute": "80'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Berkan Kutlu"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Metehan Altunbas",
+       "player_out": "Makana Baku"
+      },
+      {
+       "minute": "87'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Adama Traoré"
+      },
+      {
+       "minute": "89'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Mahamadou Susoho"
+      },
+      {
+       "minute": "89'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ogulcan Ülgün"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Bruno Petkovic",
+       "player_out": "Florian Ayé"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Pedro Pereira"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888222",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -39317,7 +39386,8 @@
          "name": "Florian Ayé",
          "num": "97",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Gonçalo Santos Sousa",
@@ -39329,7 +39399,8 @@
          "name": "Makana Baku",
          "num": "32",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -39350,7 +39421,8 @@
          "name": "Bruno Petkovic",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Onur Öztonga",
@@ -39362,7 +39434,8 @@
          "name": "Metehan Altunbas",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Emir Ortakaya",
@@ -39447,7 +39520,8 @@
          "name": "Cheikh Niasse",
          "num": "19",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Sekou Koita",
@@ -39531,7 +39605,8 @@
          "name": "Rafael Luís",
          "num": "83",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
