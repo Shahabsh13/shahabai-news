@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T22:08:05.768383Z",
+ "generated_at": "2026-12-13T22:38:07.367945Z",
  "window": {
   "from": "2026-12-08T00:00:00Z",
-  "to": "2026-12-15T22:08:05.768383Z"
+  "to": "2026-12-15T22:38:07.367945Z"
  },
  "leagues": [
   {
@@ -28687,13 +28687,13 @@
      "id": "fifa.friendly-401930977",
      "league": "fifa.friendly",
      "date": "2026-12-13T20:30Z",
-     "status": "live",
-     "status_text": "70'",
-     "minute": "70'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "United States",
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Jamaica",
@@ -28713,6 +28713,13 @@
       {
        "minute": "45'",
        "type": "sub",
+       "team": "away",
+       "player_in": "Shamar Watson",
+       "player_out": "Ramone Howell"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
        "team": "home",
        "player_in": "Brian Schwake",
        "player_out": "Matt Freese"
@@ -28723,13 +28730,6 @@
        "team": "home",
        "player_in": "Adri Mehmeti",
        "player_out": "Matthew Corcoran"
-      },
-      {
-       "minute": "45'",
-       "type": "sub",
-       "team": "away",
-       "player_in": "Shamar Watson",
-       "player_out": "Ramone Howell"
       },
       {
        "minute": "45'",
@@ -28800,13 +28800,100 @@
        "team": "away",
        "player_in": "Matt Levy",
        "player_out": "Jahmali Waite because of an injury"
+      },
+      {
+       "minute": "75'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jeovanni Laing"
+      },
+      {
+       "minute": "76'",
+       "type": "penalty_missed",
+       "team": "home",
+       "player": "Cavan Sullivan"
+      },
+      {
+       "minute": "76'",
+       "type": "goal",
+       "team": "home",
+       "player": "Cavan Sullivan",
+       "assist": null
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Milan Iloski",
+       "player_out": "Justin Ellis"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Cade Cowell",
+       "player_out": "Reed Baker-Whiting"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Javain Brown",
+       "player_out": "Jeovanni Laing"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tyrone Mullings",
+       "player_out": "Nicholas Simmonds"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Stuart Hawkins",
+       "player_out": "Neil Pierre"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Nolan Norris"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Paxten Aaronson",
+       "player_out": "Cavan Sullivan"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Stephen Young",
+       "player_out": "Dwight Merrick"
+      },
+      {
+       "minute": "89'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Philando Wing"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "goal",
+       "team": "home",
+       "player": "Cade Cowell",
+       "assist": "Nolan Norris"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401930977",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -28824,7 +28911,8 @@
          "name": "Reed Baker-Whiting",
          "num": "22",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Anthony Markanich",
@@ -28850,7 +28938,8 @@
          "name": "Neil Pierre",
          "num": "12",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Taha Habroune",
@@ -28877,13 +28966,15 @@
          "name": "Cavan Sullivan",
          "num": "11",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Justin Ellis",
          "num": "9",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -28903,13 +28994,15 @@
          "name": "Paxten Aaronson",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Milan Iloski",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mauricio Cuevas",
@@ -28935,7 +29028,8 @@
          "name": "Cade Cowell",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Beau Leroux",
@@ -28981,7 +29075,8 @@
          "name": "Stuart Hawkins",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -29013,7 +29108,8 @@
          "name": "Jeovanni Laing",
          "num": "5",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Maliek Howell",
@@ -29038,13 +29134,15 @@
          "name": "Dwight Merrick",
          "num": "8",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Nicholas Simmonds",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Khori Bennett",
@@ -29078,7 +29176,8 @@
          "name": "Stephen Young",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dwayne Atkinson",
@@ -29117,7 +29216,8 @@
          "name": "Javain Brown",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matt Levy",
@@ -29130,7 +29230,8 @@
          "name": "Tyrone Mullings",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jamone Lyle",
@@ -44921,13 +45022,13 @@
      "id": "por.1-401885369",
      "league": "por.1",
      "date": "2026-12-13T20:30Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "FC Porto",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Estrela",
@@ -45022,13 +45123,74 @@
        "team": "home",
        "player_in": "Borja Sainz",
        "player_out": "Pepê"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Beni Souza",
+       "player_out": "Lucas Mincarelli"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rafa Soares",
+       "player_out": "Ianis Stoica"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Zaidu Sanusi",
+       "player_out": "Martim Fernandes"
+      },
+      {
+       "minute": "84'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Joan Jordán"
+      },
+      {
+       "minute": "85'",
+       "type": "goal",
+       "team": "home",
+       "player": "Samu Aghehowa",
+       "assist": "Borja Sainz"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tom Moustier",
+       "player_out": "Lovro Zvonarek"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Eddy Doué",
+       "player_out": "Alisson Souza"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Henrique Poniewas",
+       "player_out": "Luan Patrick"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "yellow",
+       "team": "home",
+       "player": "William Gomes"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885369",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -45051,7 +45213,8 @@
          "name": "Martim Fernandes",
          "num": "52",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Alan Varela",
@@ -45136,7 +45299,8 @@
          "name": "Zaidu Sanusi",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Chris Smalling",
@@ -45198,13 +45362,15 @@
          "name": "Luan Patrick",
          "num": "30",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Lucas Mincarelli",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Joan Jordán",
@@ -45228,7 +45394,8 @@
          "name": "Alisson Souza",
          "num": "80",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Kevin Höög Jansson",
@@ -45246,13 +45413,15 @@
          "name": "Lovro Zvonarek",
          "num": "14",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Ianis Stoica",
          "num": "10",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -45260,7 +45429,8 @@
          "name": "Henrique Poniewas",
          "num": "72",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "René Mitongo",
@@ -45272,19 +45442,22 @@
          "name": "Eddy Doué",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tom Moustier",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Bénito",
          "num": "93",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Emerson Vanga",
@@ -45308,7 +45481,8 @@
          "name": "Rafa Soares",
          "num": "55",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Atanas Chernev",
