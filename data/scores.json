@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T21:08:06.420568Z",
+ "generated_at": "2026-12-13T21:38:05.101718Z",
  "window": {
   "from": "2026-12-08T00:00:00Z",
-  "to": "2026-12-15T21:08:06.420568Z"
+  "to": "2026-12-15T21:38:05.101718Z"
  },
  "leagues": [
   {
@@ -8541,12 +8541,12 @@
      "league": "esp.1",
      "date": "2026-12-13T20:00Z",
      "status": "live",
-     "status_text": "47'",
-     "minute": "47'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Real Madrid",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Osasuna",
@@ -8581,12 +8581,57 @@
        "team": "away",
        "player_in": "Iñigo Arguibide",
        "player_out": "Valentin Rosier"
+      },
+      {
+       "minute": "51'",
+       "type": "goal",
+       "team": "home",
+       "player": "Bernardo Silva",
+       "assist": "Arda Güler"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Romain Del Castillo",
+       "player_out": "Jon Moncayola"
+      },
+      {
+       "minute": "69'",
+       "type": "goal",
+       "team": "home",
+       "player": "Arda Güler",
+       "assist": "Jude Bellingham"
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Álvaro Carreras"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Raúl García",
+       "player_out": "Ante Budimir"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rockson Yeboah",
+       "player_out": "Enzo Boyomo"
       }
      ],
      "images": [
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/858d6eaa-25ce-44e3-a902-26973ffac901/858d6eaa-25ce-44e3-a902-26973ffac901.jpg",
        "caption": "Kylian Mbappé scores penalty goal vs. Osasuna"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/7d763a84-cd01-44c4-bf87-74a067daba89/7d763a84-cd01-44c4-bf87-74a067daba89.jpg",
+       "caption": "Bernardo Silva gets on the scoresheet for Real Madrid"
       }
      ],
      "videos": [],
@@ -8779,13 +8824,15 @@
          "name": "Enzo Boyomo",
          "num": "22",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Jon Moncayola",
          "num": "7",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Lucas Torró",
@@ -8803,7 +8850,8 @@
          "name": "Ante Budimir",
          "num": "17",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Aimar Oroz",
@@ -8835,7 +8883,8 @@
          "name": "Romain Del Castillo",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rubén García",
@@ -8860,13 +8909,15 @@
          "name": "Rockson Yeboah",
          "num": "48",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Raúl García",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iker Muñoz",
@@ -20151,8 +20202,8 @@
      "league": "ita.1",
      "date": "2026-12-13T19:45Z",
      "status": "live",
-     "status_text": "65'",
-     "minute": "65'",
+     "status_text": "90'+5'",
+     "minute": "90'+5'",
      "home": {
       "name": "Napoli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
@@ -20200,6 +20251,60 @@
        "team": "home",
        "player_in": "Frank Anguissa",
        "player_out": "Kevin De Bruyne"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alphadjo Cisse",
+       "player_out": "Omari Hutchinson"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Davide Bartesaghi",
+       "player_out": "Fikayo Tomori"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alisson Santos",
+       "player_out": "Noa Lang"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Stanislav Lobotka",
+       "player_out": "Billy Gilmour"
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Mathías Olivera"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sankhoun Diawara",
+       "player_out": "Mario Gila"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ardon Jashari",
+       "player_out": "Yunus Musah"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Luka Modric"
       }
      ],
      "images": [],
@@ -20229,7 +20334,8 @@
          "name": "Noa Lang",
          "num": "70",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Mathías Olivera",
@@ -20260,7 +20366,8 @@
          "name": "Billy Gilmour",
          "num": "6",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Rasmus Højlund",
@@ -20327,7 +20434,8 @@
          "name": "Stanislav Lobotka",
          "num": "68",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luca Marianucci",
@@ -20351,7 +20459,8 @@
          "name": "Alisson Santos",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nikita Contini",
@@ -20374,7 +20483,8 @@
          "name": "Fikayo Tomori",
          "num": "23",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Diego Moreira",
@@ -20398,7 +20508,8 @@
          "name": "Mario Gila",
          "num": "34",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Luka Modric",
@@ -20410,7 +20521,8 @@
          "name": "Yunus Musah",
          "num": "80",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Gonçalo Ramos",
@@ -20422,7 +20534,8 @@
          "name": "Omari Hutchinson",
          "num": "20",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Christian Pulisic",
@@ -20454,7 +20567,8 @@
          "name": "Sankhoun Diawara",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matteo Pittarella",
@@ -20466,7 +20580,8 @@
          "name": "Davide Bartesaghi",
          "num": "33",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Valeri Vladimirov",
@@ -20478,7 +20593,8 @@
          "name": "Alphadjo Cissè",
          "num": "70",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Francesco Camarda",
@@ -20490,7 +20606,8 @@
          "name": "Ardon Jashari",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Filippo Terracciano",
@@ -27626,8 +27743,8 @@
      "league": "fra.1",
      "date": "2026-12-13T19:45Z",
      "status": "live",
-     "status_text": "63'",
-     "minute": "63'",
+     "status_text": "90'+3'",
+     "minute": "90'+3'",
      "home": {
       "name": "Lyon",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
@@ -27674,6 +27791,41 @@
        "team": "home",
        "player_in": "Noah Nartey",
        "player_out": "Nicolás Tagliafico"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alexi Koum",
+       "player_out": "Ulisses Garcia because of an injury"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Kaïl Boudache",
+       "player_out": "Ernest Nuamah"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ruben Kluivert",
+       "player_out": "Felix Bacher"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rémi Himbert",
+       "player_out": "Khalis Merah"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kelyann Bezahaf",
+       "player_out": "Amine Harit"
       }
      ],
      "images": [],
@@ -27722,7 +27874,8 @@
          "name": "Felix Bacher",
          "num": "20",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Tanner Tessmann",
@@ -27740,13 +27893,15 @@
          "name": "Khalis Merah",
          "num": "18",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Ernest Nuamah",
          "num": "7",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Keito Nakamura",
@@ -27760,7 +27915,8 @@
          "name": "Ruben Kluivert",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Steeve Kango",
@@ -27784,7 +27940,8 @@
          "name": "Rémi Himbert",
          "num": "45",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Noham Kamara",
@@ -27796,7 +27953,8 @@
          "name": "Kail Boudache",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Noah Nartey",
@@ -27832,7 +27990,8 @@
          "name": "Ulisses Garcia",
          "num": "25",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Tochukwu Nnadi",
@@ -27856,7 +28015,8 @@
          "name": "Amine Harit",
          "num": "77",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Pierre-Emile Højbjerg",
@@ -27924,7 +28084,8 @@
          "name": "Kelyann Bezahaf",
          "num": "74",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Geoffrey Kondogbia",
@@ -27936,7 +28097,8 @@
          "name": "Alexi Koum",
          "num": "46",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -28444,8 +28606,8 @@
      "league": "fifa.friendly",
      "date": "2026-12-13T20:30Z",
      "status": "live",
-     "status_text": "29'",
-     "minute": "29'",
+     "status_text": "HT",
+     "minute": "45'+4'",
      "home": {
       "name": "United States",
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
@@ -28457,14 +28619,14 @@
       "score": 0
      },
      "round": null,
-     "venue": "Chase Stadium",
+     "venue": "Inter Miami CF Stadium",
      "events": [
       {
        "minute": "28'",
        "type": "goal",
        "team": "home",
        "player": "Cavan Sullivan",
-       "assist": null
+       "assist": "Julian Hall"
       }
      ],
      "images": [],
@@ -44563,12 +44725,12 @@
      "league": "por.1",
      "date": "2026-12-13T20:30Z",
      "status": "live",
-     "status_text": "37'",
-     "minute": "37'",
+     "status_text": "47'",
+     "minute": "47'",
      "home": {
       "name": "FC Porto",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Estrela",
@@ -44596,6 +44758,19 @@
        "team": "away",
        "player": "Kevin Höög Jansson",
        "assist": "Alisson Souza"
+      },
+      {
+       "minute": "39'",
+       "type": "goal",
+       "team": "home",
+       "player": "Victor Froholdt",
+       "assist": null
+      },
+      {
+       "minute": "45'+2'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Jan Bednarek"
       }
      ],
      "images": [],
@@ -44761,9 +44936,9 @@
          "place": 1
         },
         {
-         "name": "Stefan Lekovic",
-         "num": "5",
-         "pos": "RB",
+         "name": "Luan Patrick",
+         "num": "30",
+         "pos": "CD-R",
          "place": 2
         },
         {
@@ -44773,15 +44948,15 @@
          "place": 3
         },
         {
-         "name": "Kevin Höög Jansson",
-         "num": "6",
-         "pos": "LM",
+         "name": "Joan Jordán",
+         "num": "19",
+         "pos": "RM",
          "place": 4
         },
         {
-         "name": "Luan Patrick",
-         "num": "30",
-         "pos": "CD-R",
+         "name": "Stefan Lekovic",
+         "num": "5",
+         "pos": "RB",
          "place": 5
         },
         {
@@ -44797,9 +44972,9 @@
          "place": 7
         },
         {
-         "name": "Joan Jordán",
-         "num": "19",
-         "pos": "RM",
+         "name": "Kevin Höög Jansson",
+         "num": "6",
+         "pos": "LM",
          "place": 8
         },
         {
