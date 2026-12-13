@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T19:08:06.422471Z",
+ "generated_at": "2026-12-13T19:38:15.840195Z",
  "window": {
   "from": "2026-12-08T00:00:00Z",
-  "to": "2026-12-15T19:08:06.422471Z"
+  "to": "2026-12-15T19:38:15.840195Z"
  },
  "leagues": [
   {
@@ -3817,12 +3817,12 @@
      "league": "eng.1",
      "date": "2026-12-13T19:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Crystal Palace",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Manchester United",
@@ -3831,7 +3831,21 @@
      },
      "round": null,
      "venue": "Selhurst Park",
-     "events": [],
+     "events": [
+      {
+       "minute": "14'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Yéremy Pino"
+      },
+      {
+       "minute": "35'",
+       "type": "goal",
+       "team": "home",
+       "player": "Jean-Philippe Mateta",
+       "assist": "Darío Osorio"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401879207",
@@ -7964,9 +7978,9 @@
      "id": "esp.1-401882768",
      "league": "esp.1",
      "date": "2026-12-13T17:30Z",
-     "status": "live",
-     "status_text": "74'",
-     "minute": "74'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Real Sociedad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
@@ -8057,6 +8071,59 @@
        "team": "home",
        "player_in": "Pablo Marín",
        "player_out": "Jon Gorrotxategi"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alberto Risco",
+       "player_out": "Martín Satriano"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdel Abqar",
+       "player_out": "Mario Martín"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Borja Mayoral",
+       "player_out": "Iván Azón"
+      },
+      {
+       "minute": "88'",
+       "type": "red",
+       "team": "away",
+       "player": "Davinchi"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Beñat Turrientes",
+       "player_out": "Carlos Soler"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Luka Sucic",
+       "player_out": "Mikel Oyarzabal"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Luka Sucic"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Nemanja Gudelj"
       }
      ],
      "images": [
@@ -8067,12 +8134,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/6e9f568e-4464-4620-b873-bf5e17aacdf2/6e9f568e-4464-4620-b873-bf5e17aacdf2.jpg",
        "caption": "Mikel Oyarzabal scores from the spot"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/f9da4851-c110-49ee-b2e6-33d53ca66c74/f9da4851-c110-49ee-b2e6-33d53ca66c74.jpg",
+       "caption": "David Cordón Mancha sees red against Real Sociedad"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882768",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -8101,7 +8172,8 @@
          "name": "Carlos Soler",
          "num": "18",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jon Martín",
@@ -8139,7 +8211,8 @@
          "name": "Mikel Oyarzabal",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Job Ochieng",
@@ -8161,7 +8234,8 @@
          "name": "Beñat Turrientes",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Héctor Fort",
@@ -8198,7 +8272,8 @@
          "name": "Luka Sucic",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jon Pacheco",
@@ -8271,7 +8346,8 @@
          "name": "Ivan Azón",
          "num": "20",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Francho Serrano",
@@ -8289,13 +8365,15 @@
          "name": "Mario Martín",
          "num": "6",
          "pos": "RCF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Martín Satriano",
          "num": "10",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -8316,13 +8394,15 @@
          "name": "Alberto Risco",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdel Abqar",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jirí Letácek",
@@ -8334,7 +8414,8 @@
          "name": "Borja Mayoral",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Diego Ferrer",
@@ -23121,8 +23202,8 @@
      "league": "ger.1",
      "date": "2026-12-13T18:30Z",
      "status": "live",
-     "status_text": "37'",
-     "minute": "37'",
+     "status_text": "47'",
+     "minute": "47'",
      "home": {
       "name": "Werder Bremen",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
@@ -23155,6 +23236,12 @@
        "team": "home",
        "player_in": "Senne Lynen",
        "player_out": "Youri Regeer because of an injury"
+      },
+      {
+       "minute": "44'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Marco Friedl"
       }
      ],
      "images": [],
@@ -42533,8 +42620,8 @@
      "league": "por.1",
      "date": "2026-12-13T18:00Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Vitória de Guimaraes",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
@@ -42543,7 +42630,7 @@
      "away": {
       "name": "Alverca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estádio D. Afonso Henriques",
@@ -42581,6 +42668,60 @@
        "type": "yellow",
        "team": "home",
        "player": "Alioune Ndoye"
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Toni Borevkovic"
+      },
+      {
+       "minute": "52'",
+       "type": "goal",
+       "team": "away",
+       "player": "Dawda Camara",
+       "assist": "Chiquinho"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rayan Lucas",
+       "player_out": "Ian Luccas"
+      },
+      {
+       "minute": "65'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Samu"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Miguel Nogueira",
+       "player_out": "Oumar Camara"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Toni Tamarit",
+       "player_out": "Diogo Spencer"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alan",
+       "player_out": "Samu"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Arnel Jakupović",
+       "player_out": "Alioune Ndoye"
       }
      ],
      "images": [],
@@ -42613,8 +42754,8 @@
          "place": 3
         },
         {
-         "name": "Gonçalo Nogueira",
-         "num": "8",
+         "name": "Lohann Doucet",
+         "num": "44",
          "pos": "LM",
          "place": 4
         },
@@ -42637,8 +42778,8 @@
          "place": 7
         },
         {
-         "name": "Lohann Doucet",
-         "num": "44",
+         "name": "Gonçalo Nogueira",
+         "num": "8",
          "pos": "RM",
          "place": 8
         },
@@ -42646,19 +42787,22 @@
          "name": "Alioune Ndoye",
          "num": "24",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Samu",
          "num": "20",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Oumar Camara",
          "num": "7",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -42666,7 +42810,8 @@
          "name": "Miguel Nogueira",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Thiago Balieiro",
@@ -42684,7 +42829,8 @@
          "name": "Alan",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juan Castillo",
@@ -42696,7 +42842,8 @@
          "name": "Arnel Jakupovic",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matija Mitrovic",
@@ -42749,7 +42896,8 @@
          "name": "Diogo Spencer",
          "num": "20",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Isaac James",
@@ -42780,7 +42928,8 @@
          "name": "Ian Luccas",
          "num": "25",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Davy Gui",
@@ -42819,7 +42968,8 @@
          "name": "Rayan Lucas",
          "num": "35",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matheus França",
@@ -42869,7 +43019,8 @@
          "name": "Toni Tamarit",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mofe Jemide",
@@ -45990,12 +46141,12 @@
      "league": "ned.1",
      "date": "2026-12-13T19:00Z",
      "status": "live",
-     "status_text": "7'",
-     "minute": "7'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Ajax Amsterdam",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "SC Cambuur",
@@ -46004,7 +46155,15 @@
      },
      "round": null,
      "venue": "Johan Cruijff Arena",
-     "events": [],
+     "events": [
+      {
+       "minute": "14'",
+       "type": "goal",
+       "team": "home",
+       "player": "Julian Brandt",
+       "assist": "Oscar Gloukh"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875520",
