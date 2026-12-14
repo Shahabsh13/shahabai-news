@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T21:38:06.434146Z",
+ "generated_at": "2026-12-14T22:08:11.459785Z",
  "window": {
   "from": "2026-12-09T00:00:00Z",
-  "to": "2026-12-16T21:38:06.434146Z"
+  "to": "2026-12-16T22:08:11.459785Z"
  },
  "leagues": [
   {
@@ -4528,9 +4528,9 @@
      "id": "eng.1-401879205",
      "league": "eng.1",
      "date": "2026-12-14T20:00Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Hull City",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
@@ -4628,14 +4628,59 @@
        "team": "away",
        "player_in": "Mathys Tel",
        "player_out": "Luca Williams-Barnett"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Lucas Herrington",
+       "player_out": "Lewie Coyle"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jens Hjertø-Dahl",
+       "player_out": "Matt Crooks"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dejan Kulusevski",
+       "player_out": "Archie Gray"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Omar Marmoush",
+       "player_out": "James Maddison"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Rodrigo Bentancur"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Pedro Porro"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1214/r1760066_1296x729_16-9.jpg",
+       "caption": "Hull City's Oliver McBurnie (bottom) celebrates with team-mate Matt Crooks after scoring their side's second goal"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401879205",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 24466,
+     "headline": "Hull stun Tottenham to go sixth in Premier League",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -4651,7 +4696,8 @@
          "name": "Lewie Coyle",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Ryan Giles",
@@ -4682,7 +4728,8 @@
          "name": "Matt Crooks",
          "num": "25",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Lucas Gourna-Douath",
@@ -4723,7 +4770,8 @@
          "name": "Jens Hjerto Dahl",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joe Gelhardt",
@@ -4748,7 +4796,8 @@
          "name": "Lucas Herrington",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Charlie Hughes",
@@ -4822,7 +4871,8 @@
          "name": "Archie Gray",
          "num": "14",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Dominic Solanke",
@@ -4834,7 +4884,8 @@
          "name": "James Maddison",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Luca Williams-Barnett",
@@ -4875,7 +4926,8 @@
          "name": "Dejan Kulusevski",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mateus Fernandes",
@@ -4887,7 +4939,8 @@
          "name": "Omar Marmoush",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Conor Gallagher",
@@ -9689,9 +9742,9 @@
      "id": "esp.1-401882772",
      "league": "esp.1",
      "date": "2026-12-14T20:00Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Espanyol",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
@@ -9700,7 +9753,7 @@
      "away": {
       "name": "Celta Vigo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "RCDE Stadium",
@@ -9751,6 +9804,79 @@
        "team": "home",
        "player_in": "Pol Lozano",
        "player_out": "Alejandro Santiago"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ilaix Moriba",
+       "player_out": "Marcos Alonso"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tyrhys Dolan",
+       "player_out": "Bryan Zaragoza"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Leandro Cabrera",
+       "player_out": "Javi Hernández"
+      },
+      {
+       "minute": "84'",
+       "type": "goal",
+       "team": "away",
+       "player": "Ilaix Moriba",
+       "assist": "Williot Swedberg"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Couhaib Driouech",
+       "player_out": "Hugo Álvarez"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hugo González",
+       "player_out": "Pablo Durán"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Javi Puado",
+       "player_out": "Roger Hinojo"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ferran Jutglà"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Aleix Febas"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "red",
+       "team": "away",
+       "player": "Aleix Febas"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "penalty_missed",
+       "team": "home",
+       "player": "Javier Puado"
       }
      ],
      "images": [
@@ -9761,12 +9887,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/ad071299-49b2-4d54-9a3f-ae33a4b3612e/ad071299-49b2-4d54-9a3f-ae33a4b3612e.jpg",
        "caption": "Andrei Radu makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/dba6baa0-8711-4b1e-ba99-49730295e809/dba6baa0-8711-4b1e-ba99-49730295e809.jpg",
+       "caption": "Ilaix Moriba with a Spectacular Goal"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882772",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -9790,7 +9920,8 @@
          "name": "Roger Hinojo",
          "num": "21",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Quilindschy Hartman",
@@ -9814,7 +9945,8 @@
          "name": "Javi Hernandez",
          "num": "28",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Edu Expósito",
@@ -9839,7 +9971,8 @@
          "name": "Bryan Zaragoza",
          "num": "15",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -9847,7 +9980,8 @@
          "name": "Leandro Cabrera",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Makar Kotovshchikov",
@@ -9878,7 +10012,8 @@
          "name": "Tyrhys Dolan",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Unai Núñez",
@@ -9890,7 +10025,8 @@
          "name": "Javier Puado",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pol Lozano",
@@ -9945,7 +10081,8 @@
          "name": "Marcos Alonso",
          "num": "3",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Yoel Lago",
@@ -9976,7 +10113,8 @@
          "name": "Pablo Durán",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Ferran Jutglà",
@@ -9988,7 +10126,8 @@
          "name": "Hugo Álvarez",
          "num": "23",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10008,7 +10147,8 @@
          "name": "Couhaib Driouech",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdoulaye Faye",
@@ -10033,13 +10173,15 @@
          "name": "Ilaix Moriba",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hugo González",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sergio Carreira",
@@ -18187,9 +18329,9 @@
      "id": "ita.1-401874783",
      "league": "ita.1",
      "date": "2026-12-14T19:45Z",
-     "status": "live",
-     "status_text": "90'+5'",
-     "minute": "90'+5'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Juventus",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
@@ -18316,7 +18458,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874783",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -42565,8 +42707,8 @@
      "league": "por.1",
      "date": "2026-12-14T20:15Z",
      "status": "live",
-     "status_text": "63'",
-     "minute": "63'",
+     "status_text": "90'+3'",
+     "minute": "90'+3'",
      "home": {
       "name": "Benfica",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
@@ -42638,6 +42780,61 @@
        "team": "away",
        "player": "Ricardo Horta",
        "assist": "Jean-Baptiste Gorby"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Flinto Costa",
+       "player_out": "Gabriel Silva"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Vítor Carvalho",
+       "player_out": "João Moutinho"
+      },
+      {
+       "minute": "68'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Pau Víctor"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rafa",
+       "player_out": "Claudio Echeverri"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Dodi Lukébakio",
+       "player_out": "Andreas Schjelderup"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Heorhiy Sudakov",
+       "player_out": "Fredrik Aursnes"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fran Navarro",
+       "player_out": "Pau Víctor"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Diego Rodrigues",
+       "player_out": "Jovan Milosevic"
       }
      ],
      "images": [],
@@ -42691,13 +42888,15 @@
          "name": "Andreas Schjelderup",
          "num": "21",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Fredrik Aursnes",
          "num": "8",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Vangelis Pavlidis",
@@ -42709,7 +42908,8 @@
          "name": "Claudio Echeverri",
          "num": "30",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Gianluca Prestianni",
@@ -42723,7 +42923,8 @@
          "name": "Dodi Lukébakio",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tiago Dias Freitas",
@@ -42747,7 +42948,8 @@
          "name": "Georgiy Sudakov",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Souffian El Karouani",
@@ -42771,7 +42973,8 @@
          "name": "Rafa Silva",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "João Fonseca",
@@ -42837,25 +43040,29 @@
          "name": "Gabriel Silva",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "João Moutinho",
          "num": "8",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Jovan Milosevic",
          "num": "17",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Pau Víctor",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Ricardo Horta",
@@ -42875,7 +43082,8 @@
          "name": "Flinto Augusto Patrão Da Costa",
          "num": "98",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "João Aragão",
@@ -42893,7 +43101,8 @@
          "name": "Vítor Carvalho",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tiago Sá",
@@ -42905,7 +43114,8 @@
          "name": "Diego Rodrigues",
          "num": "50",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Bright Arrey-Mbi",
@@ -42918,7 +43128,8 @@
          "name": "Fran Navarro",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "João Carvalho",
