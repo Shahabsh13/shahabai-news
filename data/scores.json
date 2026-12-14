@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T18:08:07.994259Z",
+ "generated_at": "2026-12-14T18:38:12.824053Z",
  "window": {
   "from": "2026-12-09T00:00:00Z",
-  "to": "2026-12-16T18:08:07.994259Z"
+  "to": "2026-12-16T18:38:12.824053Z"
  },
  "leagues": [
   {
@@ -17015,8 +17015,8 @@
      "league": "ita.1",
      "date": "2026-12-14T17:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Atalanta",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
@@ -17042,6 +17042,12 @@
        "type": "yellow",
        "team": "away",
        "player": "Mario Mitaj"
+      },
+      {
+       "minute": "45'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Giorgio Scalvini"
       }
      ],
      "images": [],
@@ -48186,8 +48192,8 @@
      "league": "tur.1",
      "date": "2026-12-14T17:00Z",
      "status": "live",
-     "status_text": "47'",
-     "minute": "47'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Gaziantep FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
@@ -48196,7 +48202,7 @@
      "away": {
       "name": "Besiktas",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Gaziantep Stadium",
@@ -48206,6 +48212,48 @@
        "type": "yellow",
        "team": "home",
        "player": "Myenty Abena"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fabio Miretti",
+       "player_out": "Junior Olaitan"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Milot Rashica",
+       "player_out": "Václav Cerný"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Oh Hyeon-Gyu",
+       "player_out": "Ilhan Fakili"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Drissa Camara",
+       "player_out": "Halil Dervisoglu"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Kacper Kozlowski",
+       "player_out": "Alexandru Maxim"
+      },
+      {
+       "minute": "74'",
+       "type": "goal",
+       "team": "away",
+       "player": "Oh Hyeon-Gyu",
+       "assist": null
       }
      ],
      "images": [],
@@ -48277,13 +48325,15 @@
          "name": "Alexandru Maxim",
          "num": "44",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Halil Dervisoglu",
          "num": "28",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -48303,7 +48353,8 @@
          "name": "Kacper Kozlowski",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kerim Çalhanoglu",
@@ -48315,7 +48366,8 @@
          "name": "Drissa Camara",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juninho Bacuna",
@@ -48392,13 +48444,15 @@
          "name": "Václav Cerný",
          "num": "18",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Junior Olaitan",
          "num": "15",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Dusan Vlahovic",
@@ -48416,7 +48470,8 @@
          "name": "Ilhan Fakili",
          "num": "29",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -48424,7 +48479,8 @@
          "name": "Milot Rashica",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Umit Akdag",
@@ -48436,7 +48492,8 @@
          "name": "Oh Hyeon-Gyu",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kartal Kayra Yilmaz",
@@ -48472,7 +48529,8 @@
          "name": "Fabio Miretti",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dogan Alemdar",
