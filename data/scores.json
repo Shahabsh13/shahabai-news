@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T13:08:07.843315Z",
+ "generated_at": "2026-12-14T13:38:05.983676Z",
  "window": {
   "from": "2026-12-09T00:00:00Z",
-  "to": "2026-12-16T13:08:07.843315Z"
+  "to": "2026-12-16T13:38:05.983676Z"
  },
  "leagues": [
   {
@@ -495,11 +495,11 @@
      "date": "2026-12-14T13:00:00Z",
      "status": "live",
      "status_text": "نیمه اول",
-     "minute": 0,
+     "minute": 35,
      "home": {
       "name": "صنعت نفت",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2020/11/03/%D8%B5%D9%86%D8%B9%D8%AA_%D9%86%D9%81%D8%AA_%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "گل گهر",
@@ -508,9 +508,40 @@
      },
      "round": "11",
      "venue": null,
-     "events": [],
-     "images": [],
-     "videos": [],
+     "events": [
+      {
+       "minute": "12'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "لوی بن حسین",
+       "player_out": "مهدی گودرزی"
+      },
+      {
+       "minute": "20'",
+       "type": "yellow",
+       "team": "away",
+       "player": "مجید علیاری"
+      },
+      {
+       "minute": "22'",
+       "type": "penalty",
+       "team": "home",
+       "player": "طالب ریکانی"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD9hwAAkU5AAFR.jpg",
+       "caption": "🏟 صنعت‌نفت [۱]-۰ گل‌گهر ⚽️ طالب ریکانی 🔴 دقیقه ۲۲"
+      }
+     ],
+     "videos": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgAD9hwAAkU5AAFR.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD9hwAAkU5AAFR.jpg",
+       "title": "🏟 صنعت‌نفت [۱]-۰ گل‌گهر ⚽️ طالب ریکانی 🔴 دقیقه ۲۲"
+      }
+     ],
      "link": "https://football360.ir/match/33cecb60-c81a-4d24-a4b3-6cf52ec21b43/لیگ-برتر-ایران-صنعت-نفت-گل-گهر",
      "lang": "fa",
      "lineups": {
@@ -525,17 +556,12 @@
         {
          "name": "محمدحسین فلاح",
          "num": 77,
-         "pos": "LB"
-        },
-        {
-         "name": "متین کریم‌زاده",
-         "num": 78,
-         "pos": "LCB"
+         "pos": "LAM"
         },
         {
          "name": "میثم تیموری",
          "num": 12,
-         "pos": "CB"
+         "pos": "LCB"
         },
         {
          "name": "میثم تهیدست",
@@ -550,27 +576,32 @@
         {
          "name": "رضا یزدان‌دوست",
          "num": 4,
-         "pos": "DM"
+         "pos": "LDM"
         },
         {
          "name": "طالب ریکانی",
          "num": 10,
-         "pos": "LCM"
+         "pos": "RDM"
         },
         {
          "name": "اریک باگناما بوکوم",
          "num": 13,
-         "pos": "RCM"
+         "pos": "AM"
         },
         {
          "name": "محسن سیفی",
          "num": 7,
-         "pos": "LS"
+         "pos": "RAM"
         },
         {
          "name": "رضا رضایی",
          "num": 9,
-         "pos": "RS"
+         "pos": "ST"
+        },
+        {
+         "name": "متین کریم‌زاده",
+         "num": 78,
+         "pos": "LB"
         }
        ],
        "subs": []
@@ -591,12 +622,12 @@
         {
          "name": "عرفان معصومی",
          "num": 6,
-         "pos": "LCB"
+         "pos": "RCB"
         },
         {
          "name": "میلاد کر",
          "num": 5,
-         "pos": "RCB"
+         "pos": "LCB"
         },
         {
          "name": "سهیل صحرایی",
@@ -616,12 +647,12 @@
         {
          "name": "مهدی گودرزی",
          "num": 11,
-         "pos": "LM"
+         "pos": "RM"
         },
         {
          "name": "بنیامین علیپور",
          "num": 22,
-         "pos": "RM"
+         "pos": "LM"
         },
         {
          "name": "مجید علیاری",
@@ -634,7 +665,13 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "لوی بن حسین",
+         "num": 99,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
