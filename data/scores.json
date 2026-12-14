@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T22:08:11.459785Z",
+ "generated_at": "2026-12-14T22:38:06.659642Z",
  "window": {
   "from": "2026-12-09T00:00:00Z",
-  "to": "2026-12-16T22:08:11.459785Z"
+  "to": "2026-12-16T22:38:06.659642Z"
  },
  "leagues": [
   {
@@ -42706,13 +42706,13 @@
      "id": "por.1-401885368",
      "league": "por.1",
      "date": "2026-12-14T20:15Z",
-     "status": "live",
-     "status_text": "90'+3'",
-     "minute": "90'+3'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Benfica",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Braga",
@@ -42835,13 +42835,33 @@
        "team": "away",
        "player_in": "Diego Rodrigues",
        "player_out": "Jovan Milosevic"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Bernardo"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "goal",
+       "team": "home",
+       "player": "João Palhinha",
+       "assist": null
+      },
+      {
+       "minute": "90'+7'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jakub Kaminski",
+       "player_out": "Gianluca Prestianni"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885368",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -42915,7 +42935,8 @@
          "name": "Gianluca Prestianni",
          "num": "25",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -42992,7 +43013,8 @@
          "name": "Jakub Kaminski",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
