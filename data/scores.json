@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T19:08:06.589564Z",
+ "generated_at": "2026-12-14T19:38:07.997071Z",
  "window": {
   "from": "2026-12-09T00:00:00Z",
-  "to": "2026-12-16T19:08:06.589564Z"
+  "to": "2026-12-16T19:38:07.997071Z"
  },
  "leagues": [
   {
@@ -17014,13 +17014,13 @@
      "id": "ita.1-401875032",
      "league": "ita.1",
      "date": "2026-12-14T17:30Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Atalanta",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Genoa",
@@ -17104,13 +17104,41 @@
        "team": "home",
        "player_in": "Lazar Samardzic",
        "player_out": "Franck Kessie because of an injury"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Vítinha",
+       "player_out": "Junior Messias"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ethan Meichtry",
+       "player_out": "Morten Frendrup"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gianluca Scamacca",
+       "player_out": "Nikola Krstovic"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "goal",
+       "team": "home",
+       "player": "Gianluca Scamacca",
+       "assist": "Jonathan Rowe"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875032",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -17172,7 +17200,8 @@
          "name": "Nikola Krstovic",
          "num": "90",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Charles De Ketelaere",
@@ -17250,7 +17279,8 @@
          "name": "Gianluca Scamacca",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Éderson",
@@ -17287,7 +17317,8 @@
          "name": "Morten Frendrup",
          "num": "32",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Alessandro Marcandalli",
@@ -17305,7 +17336,8 @@
          "name": "Junior Messias",
          "num": "10",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Djibril Sow",
@@ -17351,7 +17383,8 @@
          "name": "Ethan Meichtry",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alexsandro Amorim",
@@ -17363,7 +17396,8 @@
          "name": "Vitinha",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tommaso Baldanzi",
