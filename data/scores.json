@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T14:08:13.771452Z",
+ "generated_at": "2026-12-14T14:38:07.030650Z",
  "window": {
   "from": "2026-12-09T00:00:00Z",
-  "to": "2026-12-16T14:08:13.771452Z"
+  "to": "2026-12-16T14:38:07.030650Z"
  },
  "leagues": [
   {
@@ -494,8 +494,8 @@
      "league": "irn",
      "date": "2026-12-14T13:00:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 46,
      "home": {
       "name": "صنعت نفت",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2020/11/03/%D8%B5%D9%86%D8%B9%D8%AA_%D9%86%D9%81%D8%AA_%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86.png?width=72&q=100",
@@ -545,6 +545,33 @@
        "type": "yellow",
        "team": "home",
        "player": "رضا رضایی"
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "خشایار زبرجد",
+       "player_out": "رضا رضایی"
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "نوید عاشوری",
+       "player_out": "بنیامین علیپور"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "home",
+       "player": "محسن سیفی"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "احمدرضا زنده‌روح",
+       "player_out": "محمدرضا بردبار"
       }
      ],
      "images": [
@@ -622,7 +649,13 @@
          "pos": "LB"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "خشایار زبرجد",
+         "num": 8,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -687,6 +720,21 @@
         {
          "name": "لوی بن حسین",
          "num": 99,
+         "pos": "AM"
+        },
+        {
+         "name": "نوید عاشوری",
+         "num": 8,
+         "pos": "AM"
+        },
+        {
+         "name": "احمدرضا زنده‌روح",
+         "num": 60,
+         "pos": "AM"
+        },
+        {
+         "name": "مجتبی فخریان",
+         "num": 7,
          "pos": "AM"
         }
        ]
