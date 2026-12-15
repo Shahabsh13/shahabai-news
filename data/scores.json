@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T20:08:06.927870Z",
+ "generated_at": "2026-12-15T20:38:07.540672Z",
  "window": {
   "from": "2026-12-10T00:00:00Z",
-  "to": "2026-12-17T20:08:06.927870Z"
+  "to": "2026-12-17T20:38:07.540672Z"
  },
  "leagues": [
   {
@@ -55548,8 +55548,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Antequera CF",
       "logo": "",
@@ -55558,12 +55558,31 @@
      "away": {
       "name": "Villarreal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estadio El Maulí",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "10'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Rafael Diz"
+      },
+      {
+       "minute": "20'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gerard Moreno",
+       "assist": null
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/f142af77-562b-4123-a70e-9d013048e7b7/f142af77-562b-4123-a70e-9d013048e7b7.jpg",
+       "caption": "Gerard Moreno scores goal for Villarreal"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938087",
      "lang": "en",
@@ -55572,7 +55591,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-3-3",
+       "formation": "4-1-4-1",
        "start": [
         {
          "name": "Fernando Pérez",
@@ -55595,7 +55614,7 @@
         {
          "name": "Juan Aspra",
          "num": "20",
-         "pos": "CM",
+         "pos": "DM",
          "place": 4
         },
         {
@@ -55617,9 +55636,9 @@
          "place": 7
         },
         {
-         "name": "Luismi Gutiérrez",
-         "num": "10",
-         "pos": "LM",
+         "name": "Rafael Diz",
+         "num": "8",
+         "pos": "CM-R",
          "place": 8
         },
         {
@@ -55629,15 +55648,15 @@
          "place": 9
         },
         {
-         "name": "Rafael Diz",
-         "num": "8",
-         "pos": "RF",
+         "name": "Luismi Gutiérrez",
+         "num": "10",
+         "pos": "CM-L",
          "place": 10
         },
         {
          "name": "Adrià Gené",
          "num": "16",
-         "pos": "LF",
+         "pos": "LM",
          "place": 11
         }
        ],
@@ -55868,8 +55887,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "FC Cartagena",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
@@ -55882,8 +55901,28 @@
      },
      "round": null,
      "venue": "Estadio Cartagonova",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "23'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Nico Guillén"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/40def135-479d-4d3b-ab28-558668142a40/40def135-479d-4d3b-ab28-558668142a40.jpg",
+       "caption": "Chidera Ejuke hits the woodwork"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/1914ac1f-bc0a-4d4c-9f28-e81fdbd2bbc1/1914ac1f-bc0a-4d4c-9f28-e81fdbd2bbc1.jpg",
+       "caption": "Fran González denies FC Cartagena with save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/449f307f-c808-4787-bd38-12a76517a3ff/449f307f-c808-4787-bd38-12a76517a3ff.jpg",
+       "caption": "Fran González with a nice save vs. FC Cartagena"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938072",
      "lang": "en",
@@ -55892,7 +55931,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-2-3-1",
+       "formation": "4-4-2",
        "start": [
         {
          "name": "Jhafets",
@@ -55915,7 +55954,7 @@
         {
          "name": "Jean Jules Sepp Mvondo",
          "num": "15",
-         "pos": "LM",
+         "pos": "CM-R",
          "place": 4
         },
         {
@@ -55933,31 +55972,31 @@
         {
          "name": "Rubén Richarte Lacida",
          "num": "20",
-         "pos": "AM-R",
+         "pos": "RM",
          "place": 7
         },
         {
          "name": "Clavería",
          "num": "6",
-         "pos": "RM",
+         "pos": "CM-L",
          "place": 8
-        },
-        {
-         "name": "Marcelo dos Santos",
-         "num": "9",
-         "pos": "F",
-         "place": 9
         },
         {
          "name": "Javier Ajenjo Hyjek",
          "num": "21",
-         "pos": "AM",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Marcelo dos Santos",
+         "num": "9",
+         "pos": "CF-R",
          "place": 10
         },
         {
          "name": "Raúl Dacosta",
          "num": "17",
-         "pos": "AM-L",
+         "pos": "LM",
          "place": 11
         }
        ],
@@ -56076,8 +56115,8 @@
          "place": 6
         },
         {
-         "name": "Jon Guridi",
-         "num": "18",
+         "name": "Peque",
+         "num": "10",
          "pos": "AM-R",
          "place": 7
         },
@@ -56094,8 +56133,8 @@
          "place": 9
         },
         {
-         "name": "Peque",
-         "num": "10",
+         "name": "Jon Guridi",
+         "num": "18",
          "pos": "AM",
          "place": 10
         },
@@ -56188,8 +56227,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Real Zaragoza",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
@@ -56198,7 +56237,7 @@
      "away": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Ibercaja Estadio",
@@ -56209,9 +56248,31 @@
        "team": "away",
        "player": "Gabriel Jesus",
        "assist": "João Cancelo"
+      },
+      {
+       "minute": "10'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Yussif Saidu"
+      },
+      {
+       "minute": "12'",
+       "type": "goal",
+       "team": "away",
+       "player": "Karim Adeyemi",
+       "assist": "João Cancelo"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/cb19ffc0-8942-424d-800a-a2f7dbff4d58/cb19ffc0-8942-424d-800a-a2f7dbff4d58.jpg",
+       "caption": "Gabriel Jesus slots in the goal for Barcelona"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/5584791c-3e4e-40ab-8e75-9228d5f12a23/5584791c-3e4e-40ab-8e75-9228d5f12a23.jpg",
+       "caption": "Karim Adeyemi slots in the goal for Barcelona"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938080",
      "lang": "en",
@@ -56220,7 +56281,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-2-3-1",
+       "formation": "4-4-2",
        "start": [
         {
          "name": "Anartz Peña",
@@ -56241,9 +56302,9 @@
          "place": 3
         },
         {
-         "name": "Peter Ademo",
-         "num": "6",
-         "pos": "LM",
+         "name": "Yussif Saidu",
+         "num": "15",
+         "pos": "CM-R",
          "place": 4
         },
         {
@@ -56261,31 +56322,31 @@
         {
          "name": "Marcos Cuenca",
          "num": "7",
-         "pos": "AM-R",
+         "pos": "RM",
          "place": 7
         },
         {
-         "name": "Yussif Saidu",
-         "num": "15",
-         "pos": "RM",
+         "name": "Peter Ademo",
+         "num": "6",
+         "pos": "CM-L",
          "place": 8
-        },
-        {
-         "name": "Hugo Pinilla",
-         "num": "10",
-         "pos": "F",
-         "place": 9
-        },
-        {
-         "name": "Jaime Tobajas",
-         "num": "31",
-         "pos": "AM",
-         "place": 10
         },
         {
          "name": "Pau Sans",
          "num": "9",
-         "pos": "AM-L",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Hugo Pinilla",
+         "num": "10",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Jaime Tobajas",
+         "num": "31",
+         "pos": "LM",
          "place": 11
         }
        ],
@@ -56795,12 +56856,12 @@
      "league": "ita.coppa_italia",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Bologna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Palermo",
@@ -56809,7 +56870,15 @@
      },
      "round": null,
      "venue": "Renato Dall'Ara",
-     "events": [],
+     "events": [
+      {
+       "minute": "35'",
+       "type": "goal",
+       "team": "home",
+       "player": "Samuel Mbangula",
+       "assist": "Federico Bernardeschi"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912258",
