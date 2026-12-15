@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T19:38:06.763671Z",
+ "generated_at": "2026-12-15T20:08:06.927870Z",
  "window": {
   "from": "2026-12-10T00:00:00Z",
-  "to": "2026-12-17T19:38:06.763671Z"
+  "to": "2026-12-17T20:08:06.927870Z"
  },
  "leagues": [
   {
@@ -54645,13 +54645,13 @@
      "id": "esp.copa_del_rey-401938086",
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T18:00Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "CE Europa",
       "logo": "",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Málaga",
@@ -54713,6 +54713,60 @@
        "team": "away",
        "player_in": "Rafa Rodríguez",
        "player_out": "Jens Cajuste"
+      },
+      {
+       "minute": "81'",
+       "type": "goal",
+       "team": "home",
+       "player": "Khalid Noureddine",
+       "assist": "Joan Mascaró"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Joel Cadenas",
+       "player_out": "Youssef Zayzoun"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Adri Expósito",
+       "player_out": "Joan Mascaró"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Chupe",
+       "player_out": "Eneko Jauregi"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Adrián Niño",
+       "player_out": "José Salinas"
+      },
+      {
+       "minute": "85'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Fernando Calero"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Pablo García",
+       "player_out": "Adrià Padillo"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Arnau Campeny"
       }
      ],
      "images": [
@@ -54723,12 +54777,24 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/8601f5a3-def0-431d-8bc4-419f617e8912/8601f5a3-def0-431d-8bc4-419f617e8912.jpg",
        "caption": "Carlos López makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/fd79bda7-6cd0-439a-9261-7ac735cbccf2/fd79bda7-6cd0-439a-9261-7ac735cbccf2.jpg",
+       "caption": "Adrià López Padillo hits the frame"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/818f2929-d74f-422b-8c2b-4441de5ff4ea/818f2929-d74f-422b-8c2b-4441de5ff4ea.jpg",
+       "caption": "Khalid Noureddine finds the back of the net for CE Europa"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/d128de62-07ba-4dab-999f-a8a931da7589/d128de62-07ba-4dab-999f-a8a931da7589.jpg",
+       "caption": "Carlos López makes a nice stop"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938086",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -54745,13 +54811,15 @@
          "name": "Adrià López Padillo",
          "num": "22",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Joan Mascaró Amer",
          "num": "19",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Arnau Campeny",
@@ -54801,7 +54869,8 @@
          "name": "Youssef Zayzoun",
          "num": "17",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -54809,13 +54878,15 @@
          "name": "Adrián Expósito López",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joel Cadenas Fernández",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Víctor Edo",
@@ -54833,7 +54904,8 @@
          "name": "Pablo García Villalba",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Santi Pallares Palau Ribes",
@@ -54901,7 +54973,8 @@
          "name": "José Salinas",
          "num": "12",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Einar Galilea",
@@ -54938,7 +55011,8 @@
          "name": "Eneko Jauregui",
          "num": "17",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Jens Cajuste",
@@ -54984,7 +55058,8 @@
          "name": "Chupete",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Óscar González",
@@ -55003,7 +55078,8 @@
          "name": "Adrián Niño",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ángel Recio",
@@ -55032,9 +55108,9 @@
      "id": "esp.copa_del_rey-401938071",
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T18:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Zamora CF",
       "logo": "",
@@ -55043,7 +55119,7 @@
      "away": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "Estadio Ruta de la Plata",
@@ -55128,6 +55204,34 @@
        "team": "home",
        "player_in": "Isaiah Navarro",
        "player_out": "Carlos Ramos"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Eric Gómez",
+       "player_out": "Eudald Vergés"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Marc Roca",
+       "player_out": "Aitor Ruibal"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Iker Losada",
+       "player_out": "Álvaro Fidalgo"
+      },
+      {
+       "minute": "86'",
+       "type": "goal",
+       "team": "away",
+       "player": "Iker Losada",
+       "assist": "Cucho Hernández"
       }
      ],
      "images": [
@@ -55138,12 +55242,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/634b9e72-ff06-46f5-aa03-67bbf7a37272/634b9e72-ff06-46f5-aa03-67bbf7a37272.jpg",
        "caption": "Álvaro Fidalgo scores goal for Real Betis"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/8cc52f49-69be-4f03-b803-27a72079b6fc/8cc52f49-69be-4f03-b803-27a72079b6fc.jpg",
+       "caption": "Iker Losada scores in the 86'"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938071",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -55167,7 +55275,8 @@
          "name": "Eudald Vergés",
          "num": "23",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Luis Luengo",
@@ -55271,7 +55380,8 @@
          "name": "Eric Gómez",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Javier Carbonell",
@@ -55313,7 +55423,8 @@
          "name": "Álvaro Fidalgo",
          "num": "15",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Marc Bartra",
@@ -55358,7 +55469,8 @@
          "name": "Aitor Ruibal",
          "num": "24",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -55372,13 +55484,15 @@
          "name": "Iker Losada",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marc Roca",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abde Ezzalzouli",
@@ -55433,18 +55547,18 @@
      "id": "esp.copa_del_rey-401938087",
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Antequera CF",
       "logo": "",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Villarreal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Estadio El Maulí",
@@ -55452,24 +55566,319 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938087",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Fernando Pérez",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Javi Anton",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "David Cuenca Barreno",
+         "num": "22",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Juan Aspra",
+         "num": "20",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Alberto Quintana",
+         "num": "6",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Iván Pérez",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Cristian Fernández",
+         "num": "14",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Luismi Gutiérrez",
+         "num": "10",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Destiny Ilahude",
+         "num": "7",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Rafael Diz",
+         "num": "8",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Adrià Gené",
+         "num": "16",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Manuel García",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Samu Almagro",
+         "num": "29",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Alejandro Joya Borrego",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dani Alcover",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Miguel Ángel González Gómez",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Andrés Luque Ropero",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pablo Aceijas Álvarez",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Raúl Alarcón",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Israel Domínguez",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Carlos Mangada",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pablo Rodríguez",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Moi Parra",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Luiz Júnior",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Alex Freeman",
+         "num": "3",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Sergi Cardona",
+         "num": "23",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Pape Gueye",
+         "num": "18",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Juan Foyth",
+         "num": "8",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Pau Navarro",
+         "num": "6",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Ilias Akhomach",
+         "num": "11",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Carlos Macià",
+         "num": "16",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Ayoze Pérez",
+         "num": "22",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Gerard Moreno",
+         "num": "7",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Nizar El Jmili Ben Hamou",
+         "num": "27",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Cheikh Ahmad Tidiane Thiam",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Santiago Mouriño",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sergio Barrera Martín",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Logan Costa",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rubén Gómez",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Georges Mikautadze",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nicolas Pépé",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Carlos Romero",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Santi Comesaña",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Péter Gulácsi",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Alberto Moleiro",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tani Oluwaseyi",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "esp.copa_del_rey-401938072",
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "FC Cartagena",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Estadio Cartagonova",
@@ -55477,32 +55886,624 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938072",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Jhafets",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Daniel Perejón",
+         "num": "18",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Adrian Corral",
+         "num": "19",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Jean Jules Sepp Mvondo",
+         "num": "15",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Luca Löhr",
+         "num": "24",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Imanol Baz",
+         "num": "5",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Rubén Richarte Lacida",
+         "num": "20",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Clavería",
+         "num": "6",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Marcelo dos Santos",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Javier Ajenjo Hyjek",
+         "num": "21",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Raúl Dacosta",
+         "num": "17",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Nacho Martínez",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Grégory Kelo",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Iker Abellán",
+         "num": "31",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marcos Moreno",
+         "num": "16",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pablo de Blasis",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ibán",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Luis García",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Toni Villa",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Benjamin Billups",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Álex Gutiérrez",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marc Jurado",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Benito Ramírez",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Fran González",
+         "num": "13",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Adrián Francisco Pérez Monreal",
+         "num": "48",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Julio Díaz",
+         "num": "3",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Manu Bueno",
+         "num": "14",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Arouna Sangante",
+         "num": "12",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Iker Ortín",
+         "num": "34",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Jon Guridi",
+         "num": "18",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Nico Guillén",
+         "num": "27",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Robbie Ure",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Peque",
+         "num": "10",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Chidera Ejuke",
+         "num": "21",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Felix Correia",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Fábio Cardoso",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Odisseas Vlachodimos",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Andrés Castrín",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Giorgi Kochorashvili",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Gabriel Suazo",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Juan Iglesias",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Stassin",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rubén Vargas",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Youssouf Fofana",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tamiou Miguel Kpebane",
+         "num": "45",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marc Scuri Martí",
+         "num": "46",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "esp.copa_del_rey-401938080",
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Real Zaragoza",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "score": null
+      "score": 1
      },
      "round": null,
      "venue": "Ibercaja Estadio",
-     "events": [],
+     "events": [
+      {
+       "minute": "7'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gabriel Jesus",
+       "assist": "João Cancelo"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938080",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Anartz Peña",
+         "num": "13",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Jokin Gabilondo",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Raúl Pereira",
+         "num": "3",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Peter Ademo",
+         "num": "6",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Rubén Iranzo",
+         "num": "14",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Diego González",
+         "num": "21",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Marcos Cuenca",
+         "num": "7",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Yussif Saidu",
+         "num": "15",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Hugo Pinilla",
+         "num": "10",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Jaime Tobajas",
+         "num": "31",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Pau Sans",
+         "num": "9",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Marco Sangalli",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Oscar Ureña",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jaume Jardi",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Joaquin Delgado",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Diego Monzón",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marcos Marian Manolache",
+         "num": "40",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Iker Vadillo",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Terrer",
+         "num": "16",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sergio Escudero",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Edu Espiau",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rubén Díez Adán",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ignacio Vazquez Indiano",
+         "num": "32",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Joan García",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Brian Fariñas",
+         "num": "4",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Alejandro Balde",
+         "num": "3",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Marc Bernal",
+         "num": "22",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Jules Koundé",
+         "num": "23",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Eric García",
+         "num": "24",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Dani Olmo",
+         "num": "20",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Gavi",
+         "num": "6",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Gabriel Jesus",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Karim Adeyemi",
+         "num": "14",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "João Cancelo",
+         "num": "2",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Wojciech Szczesny",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Anthony Gordon",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Álex Campos",
+         "num": "41",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Gerard Martín",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rodri",
+         "num": "16",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Fermín López",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dominik Livakovic",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Orian Goren",
+         "num": "32",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Raphinha",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jesse Bisiwu",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pau Cubarsí",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "esp.copa_del_rey-401938088",
@@ -55793,18 +56794,18 @@
      "id": "ita.coppa_italia-401912258",
      "league": "ita.coppa_italia",
      "date": "2026-12-15T20:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Bologna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Palermo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Renato Dall'Ara",
@@ -55812,7 +56813,296 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912258",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "3-4-2-1",
+       "start": [
+        {
+         "name": "Lukasz Skorupski",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Nadir Zortea",
+         "num": "20",
+         "pos": "RM",
+         "place": 2
+        },
+        {
+         "name": "Matteo Darmian",
+         "num": "36",
+         "pos": "LM",
+         "place": 3
+        },
+        {
+         "name": "Arthur Theate",
+         "num": "3",
+         "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Nicoló Casale",
+         "num": "16",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Torbjørn Heggem",
+         "num": "14",
+         "pos": "CD-R",
+         "place": 6
+        },
+        {
+         "name": "Nikola Moro",
+         "num": "6",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Tommaso Pobega",
+         "num": "4",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Roberto Piccoli",
+         "num": "91",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Federico Bernardeschi",
+         "num": "10",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Samuel Mbangula",
+         "num": "11",
+         "pos": "CF-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Marco Libra",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mikel Amondarain",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Riccardo Orsolini",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lorenzo De Silvestri",
+         "num": "29",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Martin Vitík",
+         "num": "41",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Eivind Helland",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ukko Happonen",
+         "num": "72",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nicolò Cambiaghi",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jens Odgaard",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Massimo Pessina",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Artem Dovbyk",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Oussama El Azzouzi",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Mattia Fortin",
+         "num": "14",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Tommaso Cassandro",
+         "num": "84",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Federico Barba",
+         "num": "93",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Claudio Gomes",
+         "num": "6",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Patryk Peda",
+         "num": "29",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Pietro Ceccaroni",
+         "num": "32",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Emmanuel Gyasi",
+         "num": "11",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Jacopo Segre",
+         "num": "8",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Alessandro Gabrielloni",
+         "num": "99",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Hernani",
+         "num": "23",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Andrea Bozzolan",
+         "num": "33",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Giangiacomo Magnani",
+         "num": "96",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mattia Perin",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Riccardo Sciortino",
+         "num": "35",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dominic Vavassori",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Joel Pohjanpalo",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pietro Salvatore Bertolino",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Francesco Balsamo",
+         "num": "78",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Samuele Lentini",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Filippo Ranocchia",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Manfredi Nespola",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tommaso Augello",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ita.coppa_italia-401912251",
