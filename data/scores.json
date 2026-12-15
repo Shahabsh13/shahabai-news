@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T21:38:07.065699Z",
+ "generated_at": "2026-12-15T22:08:05.660490Z",
  "window": {
   "from": "2026-12-10T00:00:00Z",
-  "to": "2026-12-17T21:38:07.065699Z"
+  "to": "2026-12-17T22:08:05.660490Z"
  },
  "leagues": [
   {
@@ -55548,8 +55548,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "83'",
-     "minute": "83'",
+     "status_text": "105'",
+     "minute": "105'",
      "home": {
       "name": "Antequera CF",
       "logo": "",
@@ -55649,6 +55649,32 @@
        "team": "away",
        "player_in": "Georges Mikautadze",
        "player_out": "Ayoze Pérez"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Israel Domínguez"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Pau Navarro"
+      },
+      {
+       "minute": "98'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Santi Comesaña",
+       "player_out": "Carlos Maciá"
+      },
+      {
+       "minute": "98'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Carlos Mangada",
+       "player_out": "Rafa Diz"
       }
      ],
      "images": [
@@ -55715,7 +55741,8 @@
          "name": "Rafael Diz",
          "num": "8",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Destiny Ilahude",
@@ -55798,7 +55825,8 @@
          "name": "Carlos Mangada",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pablo Rodríguez",
@@ -55866,7 +55894,8 @@
          "name": "Carlos Macià",
          "num": "16",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Ayoze Pérez",
@@ -55945,7 +55974,8 @@
          "name": "Santi Comesaña",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Péter Gulácsi",
@@ -55975,12 +56005,12 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status_text": "98'",
+     "minute": "98'",
      "home": {
       "name": "FC Cartagena",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Sevilla",
@@ -56070,21 +56100,36 @@
        "team": "away",
        "player_in": "Youssouf Fofana",
        "player_out": "Robbie Ure"
+      },
+      {
+       "minute": "79'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Arouna Sangante"
+      },
+      {
+       "minute": "85'",
+       "type": "goal",
+       "team": "home",
+       "player": "Ibán",
+       "assist": "Marcos Moreno"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Juan Iglesias",
+       "player_out": "Adrián Pérez"
+      },
+      {
+       "minute": "96'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Andrés Castrín",
+       "player_out": "Arouna Sangante because of an injury"
       }
      ],
      "images": [
-      {
-       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/40def135-479d-4d3b-ab28-558668142a40/40def135-479d-4d3b-ab28-558668142a40.jpg",
-       "caption": "Chidera Ejuke hits the woodwork"
-      },
-      {
-       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/1914ac1f-bc0a-4d4c-9f28-e81fdbd2bbc1/1914ac1f-bc0a-4d4c-9f28-e81fdbd2bbc1.jpg",
-       "caption": "Fran González denies FC Cartagena with save"
-      },
-      {
-       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/449f307f-c808-4787-bd38-12a76517a3ff/449f307f-c808-4787-bd38-12a76517a3ff.jpg",
-       "caption": "Fran González with a nice save vs. FC Cartagena"
-      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/6bfe83b8-4540-462a-9bd5-e6286d92bb21/6bfe83b8-4540-462a-9bd5-e6286d92bb21.jpg",
        "caption": "Jhafets denies Sevilla with save"
@@ -56104,6 +56149,18 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a4c83a41-eb71-4c20-9730-461e4c7ba1f8/a4c83a41-eb71-4c20-9730-461e4c7ba1f8.jpg",
        "caption": "Fran González with a nice save vs. FC Cartagena"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/094f4f39-b605-481c-8db9-9a63624bc5a9/094f4f39-b605-481c-8db9-9a63624bc5a9.jpg",
+       "caption": "Marcos Moreno hits the woodwork"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/9cf95044-7fa7-450c-ac64-978679b49e2d/9cf95044-7fa7-450c-ac64-978679b49e2d.jpg",
+       "caption": "Fran González makes a nice stop"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/acfa6a64-49c9-4826-af9b-90fc0500921e/acfa6a64-49c9-4826-af9b-90fc0500921e.jpg",
+       "caption": "Jhafets makes a nice stop"
       }
      ],
      "videos": [],
@@ -56279,7 +56336,8 @@
          "name": "Adrián Francisco Pérez Monreal",
          "num": "48",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Julio Díaz",
@@ -56297,7 +56355,8 @@
          "name": "Arouna Sangante",
          "num": "12",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Iker Ortín",
@@ -56364,7 +56423,8 @@
          "name": "Andrés Castrín",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Giorgi Kochorashvili",
@@ -56383,7 +56443,8 @@
          "name": "Juan Iglesias",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Stassin",
@@ -56425,9 +56486,9 @@
      "id": "esp.copa_del_rey-401938080",
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Real Zaragoza",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
@@ -56553,9 +56614,27 @@
        "team": "home",
        "player_in": "Jaume Jardí",
        "player_out": "Marcos Cuenca"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Álex Campos",
+       "player_out": "Brian Fariñas"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fermín López",
+       "player_out": "Alejandro Balde"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a23226a8-8537-4d38-834d-c07c9cac89c0/a23226a8-8537-4d38-834d-c07c9cac89c0.jpg",
+       "caption": "Real Zaragoza vs. Barcelona - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/cb19ffc0-8942-424d-800a-a2f7dbff4d58/cb19ffc0-8942-424d-800a-a2f7dbff4d58.jpg",
        "caption": "Gabriel Jesus slots in the goal for Barcelona"
@@ -56588,7 +56667,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938080",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -56760,13 +56839,15 @@
          "name": "Brian Fariñas",
          "num": "4",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Alejandro Balde",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Marc Bernal",
@@ -56838,7 +56919,8 @@
          "name": "Álex Campos",
          "num": "41",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gerard Martín",
@@ -56857,7 +56939,8 @@
          "name": "Fermín López",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dominik Livakovic",
@@ -57183,9 +57266,9 @@
      "id": "ita.coppa_italia-401912258",
      "league": "ita.coppa_italia",
      "date": "2026-12-15T20:00Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT-Pens",
+     "minute": null,
      "home": {
       "name": "Bologna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
@@ -57273,13 +57356,46 @@
        "team": "home",
        "player_in": "Nicolò Cambiaghi",
        "player_out": "Arthur Theate"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Nicolò Cambiaghi"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Giangiacomo Magnani",
+       "player_out": "Claudio Gomes"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Joel Pohjanpalo",
+       "player_out": "Alessandro Gabrielloni"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Artem Dovbyk",
+       "player_out": "Jens Odgaard"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Matteo Darmian"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912258",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -57413,7 +57529,8 @@
          "num": "21",
          "pos": "SUB",
          "place": 0,
-         "in": true
+         "in": true,
+         "out": true
         },
         {
          "name": "Massimo Pessina",
@@ -57425,7 +57542,8 @@
          "name": "Artem Dovbyk",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Oussama El Azzouzi",
@@ -57487,13 +57605,15 @@
          "name": "Claudio Gomes",
          "num": "6",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Alessandro Gabrielloni",
          "num": "99",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Hernani",
@@ -57514,7 +57634,8 @@
          "name": "Giangiacomo Magnani",
          "num": "96",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mattia Perin",
@@ -57539,7 +57660,8 @@
          "name": "Joel Pohjanpalo",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pietro Salvatore Bertolino",
