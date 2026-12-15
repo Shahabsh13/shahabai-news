@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T19:08:07.174860Z",
+ "generated_at": "2026-12-15T19:38:06.763671Z",
  "window": {
   "from": "2026-12-10T00:00:00Z",
-  "to": "2026-12-17T19:08:07.174860Z"
+  "to": "2026-12-17T19:38:06.763671Z"
  },
  "leagues": [
   {
@@ -54646,8 +54646,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T18:00Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "CE Europa",
       "logo": "",
@@ -54672,9 +54672,59 @@
        "type": "yellow",
        "team": "home",
        "player": "Joan Mascaró Amer"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Joaquín Muñoz",
+       "player_out": "Haitam Abaida"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Juan Cruz",
+       "player_out": "Juani"
+      },
+      {
+       "minute": "68'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Marcel Sgró"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Albert Tolosa",
+       "player_out": "Teto Martín"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Flavio Ribeiro",
+       "player_out": "Guillem Cardelús"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rafa Rodríguez",
+       "player_out": "Jens Cajuste"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a4ca0062-4206-4da0-8cf9-c6045e7cb191/a4ca0062-4206-4da0-8cf9-c6045e7cb191.jpg",
+       "caption": "Carlos López makes a nice stop"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/8601f5a3-def0-431d-8bc4-419f617e8912/8601f5a3-def0-431d-8bc4-419f617e8912.jpg",
+       "caption": "Carlos López makes a great save"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938086",
      "lang": "en",
@@ -54725,13 +54775,15 @@
          "name": "Teto",
          "num": "18",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Guillem Cardelus",
          "num": "16",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Khalid Noureddine",
@@ -54799,7 +54851,8 @@
          "name": "Albert Tolosa",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marc Angles",
@@ -54823,7 +54876,8 @@
          "name": "Flavio André Ribeiro Guimaraes",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -54840,7 +54894,8 @@
          "name": "Juani",
          "num": "32",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "José Salinas",
@@ -54870,7 +54925,8 @@
          "name": "Haitam Abaida",
          "num": "7",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Izan Merino",
@@ -54888,7 +54944,8 @@
          "name": "Jens Cajuste",
          "num": "2",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Adam Aznou",
@@ -54914,7 +54971,8 @@
          "name": "Juan Cruz",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juan Berrocal",
@@ -54938,7 +54996,8 @@
          "name": "Joaquín Muñoz",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Adrián Niño",
@@ -54962,7 +55021,8 @@
          "name": "Rafa Rodríguez",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -54973,8 +55033,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T18:00Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Zamora CF",
       "logo": "",
@@ -54983,7 +55043,7 @@
      "away": {
       "name": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Estadio Ruta de la Plata",
@@ -55000,6 +55060,74 @@
        "type": "yellow",
        "team": "home",
        "player": "Unai Dufur"
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Diego Llorente"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Facundo Bernal"
+      },
+      {
+       "minute": "59'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rodrigo Riquelme",
+       "player_out": "José Antonio Morante"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Cucho Hernández",
+       "player_out": "Troy Parrott"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Javier Carbonell",
+       "player_out": "Pau Mascaró"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Diego Moreno",
+       "player_out": "Guillem Rodríguez"
+      },
+      {
+       "minute": "69'",
+       "type": "goal",
+       "team": "away",
+       "player": "Aitor Ruibal",
+       "assist": null
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mauro Costa",
+       "player_out": "Izan Yurrieta"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Isco",
+       "player_out": "Facundo Bernal"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Isaiah Navarro",
+       "player_out": "Carlos Ramos"
       }
      ],
      "images": [
@@ -55032,7 +55160,8 @@
          "name": "Guillem Rodríguez",
          "num": "2",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Eudald Vergés",
@@ -55062,7 +55191,8 @@
          "name": "Carlos Ramos Blanco",
          "num": "10",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Juanje",
@@ -55074,7 +55204,8 @@
          "name": "Pau Mascaró",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Fabián Urzain",
@@ -55086,7 +55217,8 @@
          "name": "Izan Yurrieta",
          "num": "20",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -55100,7 +55232,8 @@
          "name": "Diego Moreno",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "José Albert",
@@ -55124,13 +55257,15 @@
          "name": "Isaiah Navarro",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mauro Costa",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Eric Gómez",
@@ -55142,7 +55277,8 @@
          "name": "Javier Carbonell",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iker Piedra",
@@ -55195,19 +55331,22 @@
          "name": "José Morante",
          "num": "27",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Facundo Bernal",
          "num": "6",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Troy Parrott",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nelson Deossa",
@@ -55251,7 +55390,8 @@
          "name": "Rodrigo Riquelme",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Álvaro Valles",
@@ -55263,7 +55403,8 @@
          "name": "Isco",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Natan",
@@ -55281,7 +55422,8 @@
          "name": "Cucho Hernández",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
