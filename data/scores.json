@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T20:38:07.540672Z",
+ "generated_at": "2026-12-15T21:08:05.650863Z",
  "window": {
   "from": "2026-12-10T00:00:00Z",
-  "to": "2026-12-17T20:38:07.540672Z"
+  "to": "2026-12-17T21:08:05.650863Z"
  },
  "leagues": [
   {
@@ -55548,8 +55548,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Antequera CF",
       "logo": "",
@@ -55575,6 +55575,12 @@
        "team": "away",
        "player": "Gerard Moreno",
        "assist": null
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Sergi Cardona"
       }
      ],
      "images": [
@@ -55887,8 +55893,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "FC Cartagena",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
@@ -55897,7 +55903,7 @@
      "away": {
       "name": "Sevilla",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estadio Cartagonova",
@@ -55907,6 +55913,26 @@
        "type": "yellow",
        "team": "away",
        "player": "Nico Guillén"
+      },
+      {
+       "minute": "40'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Luca Löhr"
+      },
+      {
+       "minute": "42'",
+       "type": "goal",
+       "team": "away",
+       "player": "Manu Bueno",
+       "assist": "Peque Fernández"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Félix Correia",
+       "player_out": "Peque Fernández"
       }
      ],
      "images": [
@@ -55920,6 +55946,18 @@
       },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/449f307f-c808-4787-bd38-12a76517a3ff/449f307f-c808-4787-bd38-12a76517a3ff.jpg",
+       "caption": "Fran González with a nice save vs. FC Cartagena"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/6bfe83b8-4540-462a-9bd5-e6286d92bb21/6bfe83b8-4540-462a-9bd5-e6286d92bb21.jpg",
+       "caption": "Jhafets denies Sevilla with save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/de34d41e-39c7-4ecb-ae92-e83e65d5b905/de34d41e-39c7-4ecb-ae92-e83e65d5b905.jpg",
+       "caption": "Manu Bueno scores in the 42'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/dccf3e67-9795-4449-a519-b1a326c6cf73/dccf3e67-9795-4449-a519-b1a326c6cf73.jpg",
        "caption": "Fran González with a nice save vs. FC Cartagena"
       }
      ],
@@ -56118,7 +56156,8 @@
          "name": "Peque",
          "num": "10",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Nico Guillén",
@@ -56150,7 +56189,8 @@
          "name": "Felix Correia",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fábio Cardoso",
@@ -56227,8 +56267,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Real Zaragoza",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
@@ -56237,7 +56277,7 @@
      "away": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "Ibercaja Estadio",
@@ -56261,6 +56301,53 @@
        "team": "away",
        "player": "Karim Adeyemi",
        "assist": "João Cancelo"
+      },
+      {
+       "minute": "42'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gabriel Jesus",
+       "assist": "João Cancelo"
+      },
+      {
+       "minute": "43'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Diego González"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Iker Vadillo",
+       "player_out": "Pau Sans"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Diego Monzón",
+       "player_out": "Peter Ademo"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Anthony Gordon",
+       "player_out": "Karim Adeyemi"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Orian Goren",
+       "player_out": "Dani Olmo"
+      },
+      {
+       "minute": "48'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Jaime Tobajas"
       }
      ],
      "images": [
@@ -56271,6 +56358,18 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/5584791c-3e4e-40ab-8e75-9228d5f12a23/5584791c-3e4e-40ab-8e75-9228d5f12a23.jpg",
        "caption": "Karim Adeyemi slots in the goal for Barcelona"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/22e140b7-6d86-4a21-8ca4-2feeeca5cba3/22e140b7-6d86-4a21-8ca4-2feeeca5cba3.jpg",
+       "caption": "Joan Garcia makes a nice stop"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/835dbfce-432e-423d-b33c-84fdb8972ee1/835dbfce-432e-423d-b33c-84fdb8972ee1.jpg",
+       "caption": "Anartz Peña denies Barcelona with save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/8be5ce08-9b47-4f3a-85d7-3ae4fa87528a/8be5ce08-9b47-4f3a-85d7-3ae4fa87528a.jpg",
+       "caption": "Gabriel Jesus gets on the scoresheet for Barcelona"
       }
      ],
      "videos": [],
@@ -56329,13 +56428,15 @@
          "name": "Peter Ademo",
          "num": "6",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Pau Sans",
          "num": "9",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Hugo Pinilla",
@@ -56379,7 +56480,8 @@
          "name": "Diego Monzón",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marcos Marian Manolache",
@@ -56391,7 +56493,8 @@
          "name": "Iker Vadillo",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Terrer",
@@ -56468,7 +56571,8 @@
          "name": "Dani Olmo",
          "num": "20",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Gavi",
@@ -56486,7 +56590,8 @@
          "name": "Karim Adeyemi",
          "num": "14",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "João Cancelo",
@@ -56506,7 +56611,8 @@
          "name": "Anthony Gordon",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Álex Campos",
@@ -56542,7 +56648,8 @@
          "name": "Orian Goren",
          "num": "32",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Raphinha",
@@ -56856,8 +56963,8 @@
      "league": "ita.coppa_italia",
      "date": "2026-12-15T20:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "51'",
+     "minute": "51'",
      "home": {
       "name": "Bologna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
@@ -56877,6 +56984,18 @@
        "team": "home",
        "player": "Samuel Mbangula",
        "assist": "Federico Bernardeschi"
+      },
+      {
+       "minute": "40'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Roberto Piccoli"
+      },
+      {
+       "minute": "45'+1'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Pietro Ceccaroni"
       }
      ],
      "images": [],
@@ -57033,7 +57152,7 @@
        ]
       },
       "away": {
-       "formation": "4-2-3-1",
+       "formation": "3-4-2-1",
        "start": [
         {
          "name": "Mattia Fortin",
@@ -57044,43 +57163,43 @@
         {
          "name": "Tommaso Cassandro",
          "num": "84",
-         "pos": "RB",
+         "pos": "RM",
          "place": 2
         },
         {
-         "name": "Federico Barba",
-         "num": "93",
-         "pos": "LB",
-         "place": 3
-        },
-        {
-         "name": "Claudio Gomes",
-         "num": "6",
+         "name": "Andrea Bozzolan",
+         "num": "33",
          "pos": "LM",
-         "place": 4
-        },
-        {
-         "name": "Patryk Peda",
-         "num": "29",
-         "pos": "CD-R",
-         "place": 5
+         "place": 3
         },
         {
          "name": "Pietro Ceccaroni",
          "num": "32",
          "pos": "CD-L",
-         "place": 6
+         "place": 4
         },
         {
-         "name": "Emmanuel Gyasi",
-         "num": "11",
-         "pos": "AM-R",
-         "place": 7
+         "name": "Federico Barba",
+         "num": "93",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Patryk Peda",
+         "num": "29",
+         "pos": "CD-R",
+         "place": 6
         },
         {
          "name": "Jacopo Segre",
          "num": "8",
-         "pos": "RM",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Claudio Gomes",
+         "num": "6",
+         "pos": "CM-L",
          "place": 8
         },
         {
@@ -57092,13 +57211,13 @@
         {
          "name": "Hernani",
          "num": "23",
-         "pos": "AM",
+         "pos": "CF-R",
          "place": 10
         },
         {
-         "name": "Andrea Bozzolan",
-         "num": "33",
-         "pos": "AM-L",
+         "name": "Emmanuel Gyasi",
+         "num": "11",
+         "pos": "CF-L",
          "place": 11
         }
        ],
