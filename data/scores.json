@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T16:08:06.469063Z",
+ "generated_at": "2026-12-15T16:38:09.192781Z",
  "window": {
   "from": "2026-12-10T00:00:00Z",
-  "to": "2026-12-17T16:08:06.469063Z"
+  "to": "2026-12-17T16:38:09.192781Z"
  },
  "leagues": [
   {
@@ -34059,8 +34059,8 @@
      "league": "ksa.1",
      "date": "2026-12-15T14:50Z",
      "status": "live",
-     "status_text": "57'",
-     "minute": "57'",
+     "status_text": "87'",
+     "minute": "87'",
      "home": {
       "name": "Al Hazem",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
@@ -34069,7 +34069,7 @@
      "away": {
       "name": "Al Qadsiah",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-      "score": 3
+      "score": 6
      },
      "round": null,
      "venue": "Al-Hazm Club Stadium",
@@ -34107,6 +34107,97 @@
        "team": "away",
        "player": "Julián Quiñones",
        "assist": null
+      },
+      {
+       "minute": "64'",
+       "type": "goal",
+       "team": "away",
+       "player": "Julián Quiñones",
+       "assist": null
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohammed Turki Al Hamdani",
+       "player_out": "Ahmed Al-Nakhli"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulmalik Al Jaber",
+       "player_out": "Eyad Houssa"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Afimico Pululu",
+       "player_out": "Abdulaziz Aldhuwayhi"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Turki Al-Ammar",
+       "player_out": "Sani Suleiman"
+      },
+      {
+       "minute": "73'",
+       "type": "goal",
+       "team": "away",
+       "player": "Nacho",
+       "assist": null
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mahamadou Sangaré",
+       "player_out": "Julián Quiñones"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Al-Salem",
+       "player_out": "Mateo Retegui"
+      },
+      {
+       "minute": "76'",
+       "type": "goal",
+       "team": "away",
+       "player": "Abdullah Al-Salem",
+       "assist": null
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mory Konaté",
+       "player_out": "Aboubacar Bah"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulaziz Al-Aliwa",
+       "player_out": "Julian Weigl"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jaser Muneer Shleaah Ateeq",
+       "player_out": "Amir Sayoud"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Khalid Faisal Hasan Abduljawad",
+       "player_out": "Bonheur Mugisha"
       }
      ],
      "images": [],
@@ -34136,7 +34227,8 @@
          "name": "Ahmed Al-Nakhli",
          "num": "27",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Mohamed Amine Ben Hamida",
@@ -34160,25 +34252,29 @@
          "name": "Abdulaziz Aldhuwayhi",
          "num": "22",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Aboubacar Bah",
          "num": "24",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Amir Sayoud",
          "num": "10",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Bonheur Mugisha",
          "num": "17",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Aboubacar Diakite",
@@ -34204,7 +34300,8 @@
          "name": "Jaser Muneer Shleaah Ateeq",
          "num": "95",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Farhan Al-Azmi",
@@ -34216,7 +34313,8 @@
          "name": "Mohammed Turki Al Hamdani",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ibrahim Zaid",
@@ -34228,19 +34326,22 @@
          "name": "Mory Konaté",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Khalid Faisal Hasan Abduljawad",
          "num": "88",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Afimico Pululu",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -34263,7 +34364,8 @@
          "name": "Sani Suleiman",
          "num": "70",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Gastón Álvarez",
@@ -34287,7 +34389,8 @@
          "name": "Eyad Houssa",
          "num": "27",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Mohammed Al-Qahtani",
@@ -34299,19 +34402,22 @@
          "name": "Julián Quiñones",
          "num": "33",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Mateo Retegui",
          "num": "32",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Julian Weigl",
          "num": "5",
          "pos": "AM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -34319,13 +34425,15 @@
          "name": "Abdulmalik Al Jaber",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulaziz Al-Aliwa",
          "num": "46",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ahmed Al-Kassar",
@@ -34337,7 +34445,8 @@
          "name": "Mahamadou Sangaré",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Basel Al Abaadi",
@@ -34355,13 +34464,15 @@
          "name": "Abdullah Al-Salem",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Turki Al-Ammar",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ahmed Al Siyahi",
