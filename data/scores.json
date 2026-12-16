@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T16:08:06.818550Z",
+ "generated_at": "2026-12-16T16:38:11.784223Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T16:08:06.818550Z"
+  "to": "2026-12-18T16:38:11.784223Z"
  },
  "leagues": [
   {
@@ -25882,9 +25882,9 @@
      "id": "ksa.1-401900853",
      "league": "ksa.1",
      "date": "2026-12-16T14:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Fateh",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
@@ -25893,7 +25893,7 @@
      "away": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Al Fateh Club Stadium",
@@ -25957,13 +25957,65 @@
        "team": "away",
        "player": "Guga",
        "assist": null
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Faisal Al Abdulwahed",
+       "player_out": "Lukás Haraslín"
+      },
+      {
+       "minute": "85'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mansour Camara"
+      },
+      {
+       "minute": "86'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Faisal Al Abdulwahed"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Julien Domingues",
+       "player_out": "Muhammad Sawan"
+      },
+      {
+       "minute": "89'",
+       "type": "goal",
+       "team": "away",
+       "player": "Coba da Costa",
+       "assist": null
+      },
+      {
+       "minute": "90'+5'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Saad Al-Shurafa",
+       "player_out": "Abdulaziz Anwar Abdulrahman Al Suwailem"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "red",
+       "team": "home",
+       "player": "Faisal Al Abdulwahed"
+      },
+      {
+       "minute": "90'+6'",
+       "type": "yellow",
+       "team": "away",
+       "player": "John Buckley"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900853",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -25993,7 +26045,8 @@
          "name": "Abdulaziz Anwar Abdulrahman Al Suwailem",
          "num": "78",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Kennedy Boateng",
@@ -26024,7 +26077,8 @@
          "name": "Lukás Haraslín",
          "num": "10",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Mourad Batna",
@@ -26071,7 +26125,8 @@
          "name": "Faisal Al Abdulwahed",
          "num": "80",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fahad Zubaidi",
@@ -26096,7 +26151,8 @@
          "name": "Saad Al-Shurafa",
          "num": "49",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -26144,7 +26200,8 @@
          "name": "Muhammad Sawan",
          "num": "70",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Abdulrahman Al-Dossari",
@@ -26207,7 +26264,8 @@
          "name": "Julien Domingues",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Samer Al-Marwani",
@@ -26236,17 +26294,17 @@
      "league": "ksa.1",
      "date": "2026-12-16T14:45Z",
      "status": "live",
-     "status_text": "62'",
-     "minute": "62'",
+     "status_text": "90'+2'",
+     "minute": "90'+2'",
      "home": {
       "name": "Al Shabab",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-      "score": 1
+      "score": 4
      },
      "away": {
       "name": "Neom SC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Al-Shabab Club Stadium",
@@ -26289,6 +26347,83 @@
        "type": "yellow",
        "team": "away",
        "player": "Valentin Vada"
+      },
+      {
+       "minute": "66'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Yannick Carrasco",
+       "assist": null
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alexandre Lacazette",
+       "player_out": "Haroune Camara"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abbas Al Hassan",
+       "player_out": "Faisal Al-Ghamdi"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ahmed Al Anazi",
+       "player_out": "Islam Hawsawi"
+      },
+      {
+       "minute": "73'",
+       "type": "penalty",
+       "team": "away",
+       "player": "Saïd Benrahma",
+       "assist": null
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Thomas Partey",
+       "player_out": "Ricardo Mathias"
+      },
+      {
+       "minute": "83'",
+       "type": "goal",
+       "team": "home",
+       "player": "Thomas Partey",
+       "assist": null
+      },
+      {
+       "minute": "86'",
+       "type": "goal",
+       "team": "home",
+       "player": "Yacine Adli",
+       "assist": null
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulaziz Al Othman",
+       "player_out": "Georgios Masouras"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Awad Al Nashri",
+       "player_out": "Yacine Adli"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdullah Saeed",
+       "player_out": "Daniel Podence"
       }
      ],
      "images": [],
@@ -26343,13 +26478,15 @@
          "name": "Daniel Podence",
          "num": "11",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Yacine Adli",
          "num": "29",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Roger Martínez",
@@ -26361,7 +26498,8 @@
          "name": "Ricardo Mathias",
          "num": "49",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Yannick Carrasco",
@@ -26375,7 +26513,8 @@
          "name": "Awad Al Nashri",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al Mahasna",
@@ -26406,13 +26545,15 @@
          "name": "Thomas Partey",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdullah Saeed",
          "num": "37",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ali Makki",
@@ -26447,7 +26588,8 @@
          "name": "Islam Hawsawi",
          "num": "27",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Valentin Vada",
@@ -26471,13 +26613,15 @@
          "name": "Georgios Masouras",
          "num": "7",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Faisal Al-Ghamdi",
          "num": "8",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Saïd Benrahma",
@@ -26489,7 +26633,8 @@
          "name": "Haroune Camara",
          "num": "70",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Mohannad Abu Taha",
@@ -26515,13 +26660,15 @@
          "name": "Ahmed Al Anazi",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulaziz Al Othman",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ala Al-Hajji",
@@ -26533,7 +26680,8 @@
          "name": "Alexandre Lacazette",
          "num": "91",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al-Burayk",
@@ -26551,7 +26699,8 @@
          "name": "Abbas Al Hassan",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -26562,8 +26711,8 @@
      "league": "ksa.1",
      "date": "2026-12-16T16:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "39'",
+     "minute": "39'",
      "home": {
       "name": "Al Fayha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
@@ -26572,11 +26721,33 @@
      "away": {
       "name": "Al Nassr",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Al Majma'a Sport City Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "8'",
+       "type": "goal",
+       "team": "away",
+       "player": "Mohamed Simakan",
+       "assist": null
+      },
+      {
+       "minute": "35'",
+       "type": "goal",
+       "team": "away",
+       "player": "Samú Costa",
+       "assist": null
+      },
+      {
+       "minute": "36'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Aiman Yahya",
+       "player_out": "Nader Al Sharari"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900852",
@@ -26607,8 +26778,8 @@
          "place": 3
         },
         {
-         "name": "Hugo Moura",
-         "num": "5",
+         "name": "Alfa Semedo",
+         "num": "30",
          "pos": "CM-R",
          "place": 4
         },
@@ -26631,8 +26802,8 @@
          "place": 7
         },
         {
-         "name": "Alfa Semedo",
-         "num": "30",
+         "name": "Hugo Moura",
+         "num": "5",
          "pos": "CM-L",
          "place": 8
         },
@@ -26749,7 +26920,8 @@
          "name": "Nader Al Sharari",
          "num": "4",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Ângelo Gabriel",
@@ -26811,7 +26983,8 @@
          "name": "Aiman Yahya",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Raghid Al-Najjar",
@@ -42562,8 +42735,8 @@
      "league": "fifa.intercontinental_cup",
      "date": "2026-12-16T16:00Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Paris Saint-Germain",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
@@ -42576,7 +42749,15 @@
      },
      "round": null,
      "venue": "Ahmad bin Ali Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "19'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Arthur",
+       "player_out": "Percy Tau"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401931554",
@@ -42776,14 +42957,15 @@
          "place": 6
         },
         {
-         "name": "Thapelo Morena",
-         "num": "27",
+         "name": "Percy Tau",
+         "num": "7",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
-         "name": "Teboho Mokoena",
-         "num": "4",
+         "name": "Bathusi Jurry Aubaas",
+         "num": "15",
          "pos": "CM-R",
          "place": 8
         },
@@ -42794,14 +42976,14 @@
          "place": 9
         },
         {
-         "name": "Bathusi Jurry Aubaas",
-         "num": "15",
+         "name": "Teboho Mokoena",
+         "num": "4",
          "pos": "CM-L",
          "place": 10
         },
         {
-         "name": "Percy Tau",
-         "num": "7",
+         "name": "Thapelo Morena",
+         "num": "27",
          "pos": "LM",
          "place": 11
         }
@@ -42871,7 +43053,8 @@
          "name": "Arthur",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Zuko Mdunyelwa",
