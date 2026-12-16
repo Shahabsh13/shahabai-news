@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T21:08:07.823543Z",
+ "generated_at": "2026-12-16T21:38:29.402468Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T21:08:07.823543Z"
+  "to": "2026-12-18T21:38:29.402468Z"
  },
  "leagues": [
   {
@@ -42994,8 +42994,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "82'",
+     "minute": "82'",
      "home": {
       "name": "Arosa",
       "logo": "",
@@ -43004,7 +43004,7 @@
      "away": {
       "name": "Atlético Madrid",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "score": 1
+      "score": 5
      },
      "round": null,
      "venue": "Estadio de A Lomba",
@@ -43029,6 +43029,90 @@
        "team": "away",
        "player_in": "Jorge Castillo",
        "player_out": "Giuliano Simeone"
+      },
+      {
+       "minute": "53'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Koke",
+       "player_out": "Morten Hjulmand because of an injury"
+      },
+      {
+       "minute": "56'",
+       "type": "goal",
+       "team": "away",
+       "player": "Arnau Ortiz",
+       "assist": "Lee Kang-In"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jorge Maceira",
+       "player_out": "Álex Rey"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Antón Concheiro",
+       "player_out": "Mateo Arellano"
+      },
+      {
+       "minute": "60'",
+       "type": "goal",
+       "team": "away",
+       "player": "Arnau Ortiz",
+       "assist": "Jonathan David"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "José Rivera",
+       "player_out": "Marcos Remeseiro"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Martín Diz",
+       "player_out": "Inaki Martínez"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Johnny Cardoso",
+       "player_out": "Jonathan David"
+      },
+      {
+       "minute": "74'",
+       "type": "goal",
+       "team": "away",
+       "player": "Arnau Ortiz",
+       "assist": "Rodrigo Mendoza"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Obed Vargas",
+       "player_out": "Lee Kang-In"
+      },
+      {
+       "minute": "80'",
+       "type": "goal",
+       "team": "away",
+       "player": "Arnau Ortiz",
+       "assist": "Johnny Cardoso"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Adrian Lombao",
+       "player_out": "Hugo García because of an injury"
       }
      ],
      "images": [
@@ -43043,6 +43127,18 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/f15a6039-ac56-414d-9564-592b234f8778/f15a6039-ac56-414d-9564-592b234f8778.jpg",
        "caption": "José María Leobalde makes a great save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/4b685c36-00b1-4715-b5ae-a81545d842ff/4b685c36-00b1-4715-b5ae-a81545d842ff.jpg",
+       "caption": "Arnau Ortiz scores goal for Atlético Madrid"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/d0e30208-e82a-446f-8152-c46a4662d5b5/d0e30208-e82a-446f-8152-c46a4662d5b5.jpg",
+       "caption": "José María Leobalde denies Atlético Madrid with save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/d624109d-d3aa-4925-b930-0b84fbf9448a/d624109d-d3aa-4925-b930-0b84fbf9448a.jpg",
+       "caption": "Juan Musso makes a great save"
       }
      ],
      "videos": [],
@@ -43077,7 +43173,8 @@
          "name": "Hugo García Fernández",
          "num": "18",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Carlos Pacheco",
@@ -43095,25 +43192,29 @@
          "name": "Inaki Martínez",
          "num": "10",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Marcos Remeseiro",
          "num": "6",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Alejandro Rey Cantero",
          "num": "20",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Mateo Arellano",
          "num": "15",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Gabriel Palmás",
@@ -43127,13 +43228,15 @@
          "name": "José Rivera",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Antón Concheiro",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Carlos Torrado",
@@ -43151,7 +43254,8 @@
          "name": "Martín Diz",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pedro González",
@@ -43163,7 +43267,8 @@
          "name": "Jorge Maceira González",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alejandro Coira Villaverde",
@@ -43181,7 +43286,8 @@
          "name": "Adrian Lombao Chao",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Samu Santos",
@@ -43235,19 +43341,22 @@
          "name": "Lee Kang-In",
          "num": "7",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Morten Hjulmand",
          "num": "23",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Jonathan David",
          "num": "15",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Giuliano Simeone",
@@ -43268,7 +43377,8 @@
          "name": "Koke",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jorge Domínguez",
@@ -43298,7 +43408,8 @@
          "name": "Obed Vargas",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marcos Llorente",
@@ -43323,7 +43434,8 @@
          "name": "Johnny Cardoso",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jorge Castillo",
@@ -43347,17 +43459,17 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "79'",
+     "minute": "79'",
      "home": {
       "name": "Mirandés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Deportivo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estadio Municipal de Anduva",
@@ -43378,8 +43490,76 @@
        "minute": "45'",
        "type": "sub",
        "team": "home",
-       "player_in": "Miguel Auría Olazábal",
+       "player_in": "Miguel Auría",
        "player_out": "Aritz Arambarri"
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Jorge González"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Luismi Cruz"
+      },
+      {
+       "minute": "54'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Bil Nsongo",
+       "player_out": "Zakaria Eddahchouri because of an injury"
+      },
+      {
+       "minute": "54'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Adrià Altimira",
+       "player_out": "Ximo Navarro"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Iker Unzueta",
+       "player_out": "Jorge González"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nico Espinosa",
+       "player_out": "Riki de Moraes"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jonathan Asp Jensen",
+       "player_out": "Yeremay Hernández"
+      },
+      {
+       "minute": "67'",
+       "type": "goal",
+       "team": "home",
+       "player": "Raúl Martínez Moreno",
+       "assist": null
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Marcos Arriola",
+       "player_out": "David Dela"
+      },
+      {
+       "minute": "73'",
+       "type": "goal",
+       "team": "away",
+       "player": "Adama Traoré",
+       "assist": "Adrià Altimira"
       }
      ],
      "images": [
@@ -43394,6 +43574,14 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/f63679b9-f504-425e-8419-be4b42ce226e/f63679b9-f504-425e-8419-be4b42ce226e.jpg",
        "caption": "Edgar Badía with a nice save vs. Deportivo La Coruña"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/7855ff4c-e523-416d-9e03-fc57308e04a6/7855ff4c-e523-416d-9e03-fc57308e04a6.jpg",
+       "caption": "Edgar Badía denies Deportivo La Coruña with save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/5ad12db0-9e67-419c-a1a3-4d5bd2d1bbd1/5ad12db0-9e67-419c-a1a3-4d5bd2d1bbd1.jpg",
+       "caption": "Edgar Badía makes a great save"
       }
      ],
      "videos": [],
@@ -43459,19 +43647,22 @@
          "name": "Jorge González",
          "num": "12",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Ricardo de Moraes",
          "num": "19",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "David De La Iglesia Rey",
          "num": "7",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -43479,7 +43670,8 @@
          "name": "Iker Unzueta",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lozano",
@@ -43516,7 +43708,8 @@
          "name": "Nico Espinosa",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iker Pedernales",
@@ -43546,7 +43739,8 @@
          "name": "Marcos Gracia",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -43563,7 +43757,8 @@
          "name": "Ximo Navarro",
          "num": "23",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Angeliño",
@@ -43605,7 +43800,8 @@
          "name": "Zakaria Eddahchouri",
          "num": "9",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Luismi Cruz",
@@ -43617,7 +43813,8 @@
          "name": "Yeremay Hernández",
          "num": "10",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -43631,7 +43828,8 @@
          "name": "Jonathan Asp Jensen",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Martín Ochoa",
@@ -43655,7 +43853,8 @@
          "name": "Bil Nsongo",
          "num": "32",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lorenzo Amatucci",
@@ -43673,7 +43872,8 @@
          "name": "Adrià Altimira",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mario Soriano Carreno",
@@ -43702,17 +43902,17 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "82'",
+     "minute": "82'",
      "home": {
       "name": "Rayo Majadahonda",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Osasuna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Cerro del Espino",
@@ -43728,12 +43928,109 @@
        "type": "yellow",
        "team": "home",
        "player": "Daniel Gallardo"
+      },
+      {
+       "minute": "52'",
+       "type": "own_goal",
+       "team": "home",
+       "player": "Jorge Herrando"
+      },
+      {
+       "minute": "57'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Asier Osambela"
+      },
+      {
+       "minute": "58'",
+       "type": "goal",
+       "team": "home",
+       "player": "Rubén Quintanilla",
+       "assist": null
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Raúl Moro",
+       "player_out": "Jonathan Dubasin"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Aimar Oroz",
+       "player_out": "Asier Osambela"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ante Budimir",
+       "player_out": "Iker Muñoz"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jon Moncayola",
+       "player_out": "Rubén García"
+      },
+      {
+       "minute": "67'",
+       "type": "goal",
+       "team": "away",
+       "player": "Raúl García",
+       "assist": "Kike Barja"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Yuya Yoshimura",
+       "player_out": "Jeremy Jorge"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tarsi Aguado",
+       "player_out": "Antonio Amaro"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gonzalo Calçada",
+       "player_out": "José Cambra"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Dani Ramos",
+       "player_out": "Daniel Gallardo"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "David Del Pozo",
+       "player_out": "Manín"
       }
      ],
      "images": [
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/c7a03c3d-03c0-4c8d-b80b-3da878f09162/c7a03c3d-03c0-4c8d-b80b-3da878f09162.jpg",
        "caption": "Toni Fuidias makes a nice stop"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/4af779ff-090a-476c-96ad-5b07810ceec5/4af779ff-090a-476c-96ad-5b07810ceec5.jpg",
+       "caption": "Rubén Quintanilla finds the back of the net for Rayo Majadahonda"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/54e24bd1-f281-4e31-a76b-3bffa7623012/54e24bd1-f281-4e31-a76b-3bffa7623012.jpg",
+       "caption": "Raul García slots in the goal for Osasuna"
       }
      ],
      "videos": [],
@@ -43768,13 +44065,15 @@
          "name": "Antonio Amaro Mendo",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Daniel Gallardo",
          "num": "5",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Bema Sina",
@@ -43795,22 +44094,25 @@
          "place": 8
         },
         {
-         "name": "Manin Gonzaga",
-         "num": "19",
-         "pos": "F",
-         "place": 9
-        },
-        {
          "name": "José Cambra",
          "num": "21",
+         "pos": "F",
+         "place": 9,
+         "out": true
+        },
+        {
+         "name": "Manin Gonzaga",
+         "num": "19",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Jeremy Jorge",
          "num": "10",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -43830,13 +44132,15 @@
          "name": "Tarsi",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yuya Yoshimura",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Miguel Prieto",
@@ -43854,7 +44158,8 @@
          "name": "Daniel Ramos",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iñigo Ramos",
@@ -43872,13 +44177,15 @@
          "name": "Gonzalo Calçada",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "David Del Pozo",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -43907,7 +44214,8 @@
          "name": "Asier Osambela",
          "num": "29",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Rockson Yeboah",
@@ -43925,13 +44233,15 @@
          "name": "Rubén García",
          "num": "14",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Iker Muñoz",
          "num": "8",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Raúl García",
@@ -43943,7 +44253,8 @@
          "name": "Jonathan Dubasin",
          "num": "21",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Enrique Barja",
@@ -43963,13 +44274,15 @@
          "name": "Aimar Oroz",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ante Budimir",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Torró",
@@ -43981,7 +44294,8 @@
          "name": "Jon Moncayola",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Valentin Rosier",
@@ -44005,7 +44319,8 @@
          "name": "Raúl Moro",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alejandro Catena",
@@ -44028,8 +44343,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "79'",
+     "minute": "79'",
      "home": {
       "name": "Sant Andreu",
       "logo": "",
@@ -44038,7 +44353,7 @@
      "away": {
       "name": "Valencia",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Narcís Sala",
@@ -44056,6 +44371,62 @@
        "team": "away",
        "player_in": "David Otorbi",
        "player_out": "Ryunosuke Sato"
+      },
+      {
+       "minute": "58'",
+       "type": "goal",
+       "team": "away",
+       "player": "Hugo Duro",
+       "assist": null
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Umar Sadiq",
+       "player_out": "Dani Raba"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Filip Ugrinic",
+       "player_out": "Pepelu"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jesús Vázquez",
+       "player_out": "Pablo Maffeo"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Álex Bermejo",
+       "player_out": "Carles Garrido"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Andreu Hernández",
+       "player_out": "Javi Gómez"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Pablo Agudín",
+       "player_out": "Sergi Serrano"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Óscar Carrasco",
+       "player_out": "Pau Darbra"
       }
      ],
      "images": [
@@ -44070,6 +44441,22 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/54ff641a-afd9-4ab1-b9c8-f82a771125a8/54ff641a-afd9-4ab1-b9c8-f82a771125a8.jpg",
        "caption": "Alexis García finds the back of the net for Sant Andreu"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/f11047c9-fd6a-4fb8-aabc-8e22181a6f41/f11047c9-fd6a-4fb8-aabc-8e22181a6f41.jpg",
+       "caption": "Hugo Duro scores in the 58'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/07b00a39-730f-40fe-a744-0450202d9b75/07b00a39-730f-40fe-a744-0450202d9b75.jpg",
+       "caption": "Harvey Elliott hits the woodwork"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/f53fe422-c3b5-4a39-b0a2-cd0646f1edf6/f53fe422-c3b5-4a39-b0a2-cd0646f1edf6.jpg",
+       "caption": "Iñaki Álvarez makes a nice stop"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/82c7659e-4777-49ab-a403-645df2d296f4/82c7659e-4777-49ab-a403-645df2d296f4.jpg",
+       "caption": "Kayne Van Oevelen with a nice save vs. Sant Andreu"
       }
      ],
      "videos": [],
@@ -44104,13 +44491,15 @@
          "name": "Sergi Serrano",
          "num": "22",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Javi Gómez",
          "num": "20",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Carlos Blanco",
@@ -44128,7 +44517,8 @@
          "name": "Pau Darbra",
          "num": "7",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Jaume Tovar",
@@ -44140,7 +44530,8 @@
          "name": "Carles Garrido",
          "num": "19",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Alexis García",
@@ -44154,7 +44545,8 @@
          "name": "Oscar Carrasco",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Daniel Torices",
@@ -44178,13 +44570,15 @@
          "name": "Álex Bermejo",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pablo Agudín",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ramón Juan",
@@ -44208,7 +44602,8 @@
          "name": "Andreu",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sergi Armero",
@@ -44237,7 +44632,8 @@
          "name": "Pablo Maffeo",
          "num": "24",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Aaron Mayol",
@@ -44261,13 +44657,15 @@
          "name": "Dani Raba",
          "num": "19",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Pepelu",
          "num": "18",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Hugo Duro",
@@ -44325,13 +44723,15 @@
          "name": "Umar Sadiq",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jesús Vázquez",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "César Tárrega",
@@ -44361,7 +44761,8 @@
          "name": "Filip Ugrinic",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -44925,12 +45326,12 @@
      "league": "ita.coppa_italia",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "48'",
-     "minute": "48'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "Napoli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Fiorentina",
@@ -44970,16 +45371,51 @@
       {
        "minute": "45'",
        "type": "sub",
+       "team": "home",
+       "player_in": "Rasmus Højlund",
+       "player_out": "Lorenzo Lucca"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
        "team": "away",
        "player_in": "João Mário",
        "player_out": "Alieu Njie"
       },
       {
-       "minute": "45'",
+       "minute": "58'",
        "type": "sub",
        "team": "home",
-       "player_in": "Rasmus Højlund",
-       "player_out": "Lorenzo Lucca"
+       "player_in": "Costantino Favasuli",
+       "player_out": "Leonardo Spinazzola"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Cher Ndour",
+       "player_out": "Arthur Atta"
+      },
+      {
+       "minute": "72'",
+       "type": "goal",
+       "team": "home",
+       "player": "Costantino Favasuli",
+       "assist": null
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mateo Pellegrino",
+       "player_out": "Beto"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Christ Inao Oulaï",
+       "player_out": "Nicolò Fagioli"
       }
      ],
      "images": [],
@@ -45009,7 +45445,8 @@
          "name": "Leonardo Spinazzola",
          "num": "37",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Benoît Badiashile",
@@ -45086,7 +45523,8 @@
          "name": "Costantino Favasuli",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mathías Olivera",
@@ -45160,7 +45598,8 @@
          "name": "Nicolò Fagioli",
          "num": "44",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Radu Dragusin",
@@ -45184,13 +45623,15 @@
          "name": "Arthur Atta",
          "num": "14",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Beto",
          "num": "23",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Wilfried Gnonto",
@@ -45211,7 +45652,8 @@
          "name": "Cher Ndour",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Oliver Christensen",
@@ -45254,13 +45696,15 @@
          "name": "Mateo Pellegrino",
          "num": "32",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Christ Inao Oulaï",
          "num": "42",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pedro Gonçalves",
