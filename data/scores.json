@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T18:38:08.396608Z",
+ "generated_at": "2026-12-16T19:08:08.929278Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T18:38:08.396608Z"
+  "to": "2026-12-18T19:08:08.929278Z"
  },
  "leagues": [
   {
@@ -41562,8 +41562,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T18:00Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Castellón",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
@@ -41601,7 +41601,19 @@
        "type": "sub",
        "team": "home",
        "player_in": "Lucas Alcázar",
-       "player_out": "Francisco Castillo"
+       "player_out": "Fran Castillo"
+      },
+      {
+       "minute": "45'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Fabio Garcia-Moreno"
+      },
+      {
+       "minute": "48'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Agus Medina"
       }
      ],
      "images": [
@@ -41906,8 +41918,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T18:00Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Girona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
@@ -41916,7 +41928,7 @@
      "away": {
       "name": "Alavés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Estadi Montilivi",
@@ -41934,12 +41946,29 @@
        "team": "away",
        "player_in": "Ángel Pérez",
        "player_out": "Hugo Novoa because of an injury"
+      },
+      {
+       "minute": "45'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ivan Ruiz Morante"
+      },
+      {
+       "minute": "45'+2'",
+       "type": "goal",
+       "team": "away",
+       "player": "Carles Aleñá",
+       "assist": "Miguel Rodríguez"
       }
      ],
      "images": [
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/b0814b68-07fd-46a2-8226-0dd892090997/b0814b68-07fd-46a2-8226-0dd892090997.jpg",
        "caption": "Miguel Rodriguez slots in the goal for Alavés"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/1f15e1cd-fd56-4d9a-b5be-f3c8a3ecf224/1f15e1cd-fd56-4d9a-b5be-f3c8a3ecf224.jpg",
+       "caption": "Carles Aleñá gets on the scoresheet for Alavés"
       }
      ],
      "videos": [],
@@ -42095,7 +42124,7 @@
        ]
       },
       "away": {
-       "formation": "4-4-2",
+       "formation": "4-1-3-2",
        "start": [
         {
          "name": "Antonio Sivera",
@@ -42116,9 +42145,9 @@
          "place": 3
         },
         {
-         "name": "Pablo Ibáñez",
-         "num": "19",
-         "pos": "CM-R",
+         "name": "Carlos Protesoni",
+         "num": "23",
+         "pos": "SW",
          "place": 4
         },
         {
@@ -42141,21 +42170,21 @@
          "out": true
         },
         {
-         "name": "Carlos Protesoni",
-         "num": "23",
-         "pos": "CM-L",
+         "name": "Pablo Ibáñez",
+         "num": "19",
+         "pos": "CM",
          "place": 8
-        },
-        {
-         "name": "Toni Martínez",
-         "num": "11",
-         "pos": "CF-L",
-         "place": 9
         },
         {
          "name": "Miguel Rodríguez",
          "num": "22",
          "pos": "CF-R",
+         "place": 9
+        },
+        {
+         "name": "Toni Martínez",
+         "num": "11",
+         "pos": "CF-L",
          "place": 10
         },
         {
@@ -42169,73 +42198,73 @@
         {
          "name": "Grégoire Swiderski",
          "num": "31",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Adrián Rodríguez",
          "num": "13",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Ander Guevara",
          "num": "6",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Denis Suárez",
          "num": "4",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Mariano Díaz",
          "num": "9",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Selu Diallo",
          "num": "24",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Nahuel Tenaglia",
          "num": "14",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Youssef Lekhedim",
          "num": "3",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Nicolás Valentini",
          "num": "2",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Antonio Blanco",
          "num": "8",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Aitor Mañas",
          "num": "20",
-         "pos": "SUB",
+         "pos": null,
          "place": 0
         },
         {
          "name": "Ángel Pérez",
          "num": "7",
-         "pos": "SUB",
+         "pos": null,
          "place": 0,
          "in": true
         }
@@ -42248,8 +42277,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T18:00Z",
      "status": "live",
-     "status_text": "35'",
-     "minute": "35'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Reus FC Reddis",
       "logo": "",
@@ -42281,6 +42310,14 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/49776bb9-e8e5-48cd-915b-37b1a221f74b/49776bb9-e8e5-48cd-915b-37b1a221f74b.jpg",
        "caption": "Alya Camara hits the woodwork"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/485d6162-c12a-4828-bac3-ad0549eae34e/485d6162-c12a-4828-bac3-ad0549eae34e.jpg",
+       "caption": "Pol Fernández scores goal for Reddis"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/22af4cee-3f10-4f0a-8499-4baed1a0aad1/22af4cee-3f10-4f0a-8499-4baed1a0aad1.jpg",
+       "caption": "Daniel Parra with a nice save vs. Real Sociedad"
       }
      ],
      "videos": [],
