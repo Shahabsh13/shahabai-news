@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T15:38:15.316661Z",
+ "generated_at": "2026-12-16T16:08:06.818550Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T15:38:15.316661Z"
+  "to": "2026-12-18T16:08:06.818550Z"
  },
  "leagues": [
   {
@@ -25883,8 +25883,8 @@
      "league": "ksa.1",
      "date": "2026-12-16T14:30Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "Al Fateh",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
@@ -25893,7 +25893,7 @@
      "away": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Al Fateh Club Stadium",
@@ -25931,6 +25931,32 @@
        "team": "home",
        "player_in": "Abdulelah Al Khaibari",
        "player_out": "Muntathir Al Shaqaq"
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Coba da Costa"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohammed Al-Sahihi",
+       "player_out": "Hossam Essadak"
+      },
+      {
+       "minute": "69'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Mohammed Al-Sahihi"
+      },
+      {
+       "minute": "71'",
+       "type": "goal",
+       "team": "away",
+       "player": "Guga",
+       "assist": null
       }
      ],
      "images": [],
@@ -26010,7 +26036,8 @@
          "name": "Hossam Essadak",
          "num": "20",
          "pos": "CM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -26037,7 +26064,8 @@
          "name": "Mohammed Al-Sahihi",
          "num": "25",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Faisal Al Abdulwahed",
@@ -26208,12 +26236,12 @@
      "league": "ksa.1",
      "date": "2026-12-16T14:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+6'",
+     "status_text": "62'",
+     "minute": "62'",
      "home": {
       "name": "Al Shabab",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Neom SC",
@@ -26235,6 +26263,32 @@
        "team": "away",
        "player": "Mohannad Abu Taha",
        "assist": null
+      },
+      {
+       "minute": "57'",
+       "type": "goal",
+       "team": "home",
+       "player": "Roger Martínez",
+       "assist": null
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohammed Al Thani",
+       "player_out": "Abdullah Al Hawsawi"
+      },
+      {
+       "minute": "59'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Faisal Al-Ghamdi"
+      },
+      {
+       "minute": "60'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Valentin Vada"
       }
      ],
      "images": [],
@@ -26258,7 +26312,8 @@
          "name": "Abdullah Al Hawsawi",
          "num": "27",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Dhari Al Anazi",
@@ -26338,7 +26393,8 @@
          "name": "Mohammed Al Thani",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hammam Al-Hammami",
@@ -26505,18 +26561,18 @@
      "id": "ksa.1-401900852",
      "league": "ksa.1",
      "date": "2026-12-16T16:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Al Fayha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Al Nassr",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-      "score": null
+      "score": 1
      },
      "round": null,
      "venue": "Al Majma'a Sport City Stadium",
@@ -26524,7 +26580,266 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900852",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Orlando Mosquera",
+         "num": "52",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Mohammed Al Baqawi",
+         "num": "22",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Rayan Enad",
+         "num": "77",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Hugo Moura",
+         "num": "5",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Ziyad Al Sahafi",
+         "num": "21",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Omar Colley",
+         "num": "25",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Yago Souza",
+         "num": "40",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Alfa Semedo",
+         "num": "30",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Fashion Sakala",
+         "num": "10",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Lázaro",
+         "num": "17",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Ali Al Hussain",
+         "num": "6",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Mohammed Al Dowaish",
+         "num": "47",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulraouf Al Dakheel",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hameed Shoei Hazazi",
+         "num": "84",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nawaf Al-Harthi",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Turki Al Jaadi",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mansor Faiez Al-Beshe",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sultan Al Jarbi",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Danyal Al Habeeb",
+         "num": "67",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Malek Al Abdulmonam",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Bento",
+         "num": "24",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Nawaf Boushal",
+         "num": "12",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Salem Al Najdi",
+         "num": "83",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Samú Costa",
+         "num": "11",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Mohamed Simakan",
+         "num": "3",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Nader Al Sharari",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Ângelo Gabriel",
+         "num": "20",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Rakan Al Ghamdi",
+         "num": "56",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Cristiano Ronaldo",
+         "num": "7",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "João Félix",
+         "num": "79",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Sadio Mané",
+         "num": "10",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Hayder Abdulkareem",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sami Al-Najei",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdullah Al-Khaibari",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdullah Al-Hamdan",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Aiman Yahya",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Raghid Al-Najjar",
+         "num": "36",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Ghareeb",
+         "num": "29",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saad Haqawi",
+         "num": "60",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saad Al Nasser",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "ksa.1-401900848",
@@ -42246,18 +42561,18 @@
      "id": "fifa.intercontinental_cup-401931554",
      "league": "fifa.intercontinental_cup",
      "date": "2026-12-16T16:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Paris Saint-Germain",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Mamelodi Sundowns",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Ahmad bin Ali Stadium",
@@ -42265,7 +42580,326 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401931554",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Matvei Safonov",
+         "num": "39",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Achraf Hakimi",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Nuno Mendes",
+         "num": "25",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Vitinha",
+         "num": "17",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Marquinhos",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Willian Pacho",
+         "num": "51",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Warren Zaïre-Emery",
+         "num": "33",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "João Neves",
+         "num": "87",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Senny Mayulu",
+         "num": "24",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Ousmane Dembélé",
+         "num": "10",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Ferran Torres",
+         "num": "9",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Arthur Bar",
+         "num": "90",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Quentin Ndjantou",
+         "num": "47",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Fabián Ruiz",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Chevalier",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "David Boly",
+         "num": "42",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Hernández",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Digne",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mika Godts",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Illia Zabarnyi",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Maghnes Akliouche",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Beraldo",
+         "num": "4",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Axel Koukaba",
+         "num": "52",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dro Fernández",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "5-4-1",
+       "start": [
+        {
+         "name": "Ronwen Williams",
+         "num": "30",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Thabang Matuludi",
+         "num": "22",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Divine Lunga",
+         "num": "5",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Khulumani Ndamane",
+         "num": "3",
+         "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Mothobi Mvala",
+         "num": "40",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Malibongwe Khoza",
+         "num": "42",
+         "pos": "CD-R",
+         "place": 6
+        },
+        {
+         "name": "Thapelo Morena",
+         "num": "27",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Teboho Mokoena",
+         "num": "4",
+         "pos": "CM-R",
+         "place": 8
+        },
+        {
+         "name": "Marcelo Allende",
+         "num": "11",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Bathusi Jurry Aubaas",
+         "num": "15",
+         "pos": "CM-L",
+         "place": 10
+        },
+        {
+         "name": "Percy Tau",
+         "num": "7",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Denis Onyango",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Siyanda Mthanti",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Cassius Mailula",
+         "num": "33",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Iqraam Rayners",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lebo Mothiba",
+         "num": "35",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Antonio Van Wyk",
+         "num": "29",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Fawaaz Basadien",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Themba Zwane",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tsiki Ntsabeleng",
+         "num": "34",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Aubrey Modiba",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Arthur",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Zuko Mdunyelwa",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sphelele Mkhulise",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Grant Kekana",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ricardo Goss",
+         "num": "31",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     }
    ],
    "order": 15
