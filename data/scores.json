@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T20:57:36.649739Z",
+ "generated_at": "2026-12-16T21:08:07.823543Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T20:57:36.649739Z"
+  "to": "2026-12-18T21:08:07.823543Z"
  },
  "leagues": [
   {
@@ -42994,8 +42994,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Arosa",
       "logo": "",
@@ -43015,6 +43015,20 @@
        "team": "away",
        "player": "Cristian Romero",
        "assist": "Lee Kang-In"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dávid Hancko",
+       "player_out": "Cristian Romero"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jorge Castillo",
+       "player_out": "Giuliano Simeone"
       }
      ],
      "images": [
@@ -43208,7 +43222,8 @@
          "name": "Cristian Romero",
          "num": "21",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Robin Le Normand",
@@ -43238,7 +43253,8 @@
          "name": "Giuliano Simeone",
          "num": "20",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Arnau Ortiz",
@@ -43294,7 +43310,8 @@
          "name": "Dávid Hancko",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Miguel Cubo",
@@ -43312,7 +43329,8 @@
          "name": "Jorge Castillo",
          "num": "46",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jan Oblak",
@@ -43329,8 +43347,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "49'",
+     "minute": "49'",
      "home": {
       "name": "Mirandés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
@@ -43355,6 +43373,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Ximo Navarro"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Miguel Auría Olazábal",
+       "player_out": "Aritz Arambarri"
       }
      ],
      "images": [
@@ -43415,7 +43440,8 @@
          "name": "Aritz Arambarri",
          "num": "21",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Raúl Martínez Moreno",
@@ -43465,7 +43491,8 @@
          "name": "Miguel Auría Olazábal",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aron Rodrigo",
@@ -43675,8 +43702,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Rayo Majadahonda",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
@@ -44001,8 +44028,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "49'",
+     "minute": "49'",
      "home": {
       "name": "Sant Andreu",
       "logo": "",
@@ -44022,6 +44049,13 @@
        "team": "home",
        "player": "Alexis García",
        "assist": "Iñaki Álvarez"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "David Otorbi",
+       "player_out": "Ryunosuke Sato"
       }
      ],
      "images": [
@@ -44251,7 +44285,8 @@
          "name": "Ryunosuke Sato",
          "num": "39",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -44283,7 +44318,8 @@
          "name": "David Otorbi",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Umar Sadiq",
@@ -44889,8 +44925,8 @@
      "league": "ita.coppa_italia",
      "date": "2026-12-16T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+6'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Napoli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
@@ -44923,6 +44959,27 @@
        "team": "home",
        "player_in": "Matteo Politano",
        "player_out": "Giovane because of an injury"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Scott McTominay",
+       "player_out": "Luca Marianucci"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "João Mário",
+       "player_out": "Alieu Njie"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rasmus Højlund",
+       "player_out": "Lorenzo Lucca"
       }
      ],
      "images": [],
@@ -44970,7 +45027,8 @@
          "name": "Luca Marianucci",
          "num": "35",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Frank Anguissa",
@@ -44988,7 +45046,8 @@
          "name": "Lorenzo Lucca",
          "num": "20",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Giovane",
@@ -45058,7 +45117,8 @@
          "name": "Scott McTominay",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Noa Lang",
@@ -45070,7 +45130,8 @@
          "name": "Rasmus Højlund",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -45141,7 +45202,8 @@
          "name": "Alieu Njie",
          "num": "25",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -45167,7 +45229,8 @@
          "name": "Joao Victor",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luca Ranieri",
