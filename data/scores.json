@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T18:08:13.368356Z",
+ "generated_at": "2026-12-16T18:38:08.396608Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T18:08:13.368356Z"
+  "to": "2026-12-18T18:38:08.396608Z"
  },
  "leagues": [
   {
@@ -41562,8 +41562,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T18:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "Castellón",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
@@ -41572,7 +41572,7 @@
      "away": {
       "name": "Albacete",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Nou Estadi Castalia",
@@ -41582,10 +41582,42 @@
        "type": "goal",
        "team": "home",
        "player": "Varo",
-       "assist": "Raúl Sánchez"
+       "assist": "Hamza Bellari"
+      },
+      {
+       "minute": "21'",
+       "type": "red",
+       "team": "home",
+       "player": "Martín Conde"
+      },
+      {
+       "minute": "32'",
+       "type": "own_goal",
+       "team": "away",
+       "player": "Ilias Kostis"
+      },
+      {
+       "minute": "35'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Lucas Alcázar",
+       "player_out": "Francisco Castillo"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/66177c04-a6fd-49e2-a321-d67e3f44ed82/66177c04-a6fd-49e2-a321-d67e3f44ed82.jpg",
+       "caption": "Varo finds the back of the net for Castellón"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/079469e5-9e26-498b-977a-3209d6daf1d5/079469e5-9e26-498b-977a-3209d6daf1d5.jpg",
+       "caption": "Carlos Marín with a nice save vs. Castellón"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/f933d34b-4cf4-426b-aafc-3eead4be15d9/f933d34b-4cf4-426b-aafc-3eead4be15d9.jpg",
+       "caption": "Martín Conde receives a red vs. Albacete"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938088",
      "lang": "en",
@@ -41594,7 +41626,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-4-2",
+       "formation": "3-4-2-1",
        "start": [
         {
          "name": "Amir Saipi",
@@ -41603,39 +41635,39 @@
          "place": 1
         },
         {
-         "name": "Federico Ceccherini",
-         "num": "11",
-         "pos": "RB",
+         "name": "Hamza Bellari",
+         "num": "19",
+         "pos": "RM",
          "place": 2
         },
         {
          "name": "Raúl Sánchez",
          "num": "7",
-         "pos": "LB",
+         "pos": "LM",
          "place": 3
-        },
-        {
-         "name": "Francisco Castillo",
-         "num": "17",
-         "pos": "CM-R",
-         "place": 4
-        },
-        {
-         "name": "Ilias Kostis",
-         "num": "15",
-         "pos": "CD-R",
-         "place": 5
         },
         {
          "name": "Martín Conde",
          "num": "20",
          "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Ilias Kostis",
+         "num": "15",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Federico Ceccherini",
+         "num": "11",
+         "pos": "CD-R",
          "place": 6
         },
         {
-         "name": "Hamza Bellari",
-         "num": "19",
-         "pos": "RM",
+         "name": "Axel Pérez",
+         "num": "32",
+         "pos": "CM-R",
          "place": 7
         },
         {
@@ -41647,19 +41679,20 @@
         {
          "name": "Varo",
          "num": "23",
-         "pos": "CF-L",
+         "pos": "F",
          "place": 9
         },
         {
-         "name": "Axel Pérez",
-         "num": "32",
+         "name": "Francisco Castillo",
+         "num": "17",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Antonio Gala",
          "num": "27",
-         "pos": "LM",
+         "pos": "CF-L",
          "place": 11
         }
        ],
@@ -41704,7 +41737,8 @@
          "name": "Lucas Alcázar",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pablo Santiago",
@@ -41739,7 +41773,7 @@
        ]
       },
       "away": {
-       "formation": "4-2-3-1",
+       "formation": "3-4-2-1",
        "start": [
         {
          "name": "Carlos Marín",
@@ -41750,43 +41784,43 @@
         {
          "name": "José Corpas",
          "num": "17",
-         "pos": "RB",
+         "pos": "RM",
          "place": 2
         },
         {
          "name": "Miguel Scott Belem Escribano",
          "num": "35",
-         "pos": "LB",
+         "pos": "LM",
          "place": 3
         },
         {
-         "name": "Agus Medina",
-         "num": "4",
-         "pos": "LM",
+         "name": "Javi Villar",
+         "num": "8",
+         "pos": "CD-L",
          "place": 4
+        },
+        {
+         "name": "Pepe Sanchez",
+         "num": "23",
+         "pos": "CD",
+         "place": 5
         },
         {
          "name": "Antonio Velilla",
          "num": "28",
          "pos": "CD-R",
-         "place": 5
-        },
-        {
-         "name": "Pepe Sanchez",
-         "num": "23",
-         "pos": "CD-L",
          "place": 6
         },
         {
-         "name": "Agustín Albarracín",
-         "num": "32",
-         "pos": "AM-R",
+         "name": "Roberto González",
+         "num": "10",
+         "pos": "CM-R",
          "place": 7
         },
         {
-         "name": "Javi Villar",
-         "num": "8",
-         "pos": "RM",
+         "name": "Agus Medina",
+         "num": "4",
+         "pos": "CM-L",
          "place": 8
         },
         {
@@ -41796,15 +41830,15 @@
          "place": 9
         },
         {
-         "name": "Roberto González",
-         "num": "10",
-         "pos": "AM",
+         "name": "Agustín Albarracín",
+         "num": "32",
+         "pos": "CF-R",
          "place": 10
         },
         {
          "name": "Fabio Garcia-Moreno",
          "num": "39",
-         "pos": "AM-L",
+         "pos": "CF-L",
          "place": 11
         }
        ],
@@ -41872,8 +41906,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T18:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "Girona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
@@ -41882,12 +41916,32 @@
      "away": {
       "name": "Alavés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estadi Montilivi",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "6'",
+       "type": "goal",
+       "team": "away",
+       "player": "Miguel Rodríguez",
+       "assist": null
+      },
+      {
+       "minute": "31'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ángel Pérez",
+       "player_out": "Hugo Novoa because of an injury"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/b0814b68-07fd-46a2-8226-0dd892090997/b0814b68-07fd-46a2-8226-0dd892090997.jpg",
+       "caption": "Miguel Rodriguez slots in the goal for Alavés"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938085",
      "lang": "en",
@@ -42080,14 +42134,15 @@
          "place": 6
         },
         {
-         "name": "Carlos Protesoni",
-         "num": "23",
+         "name": "Hugo Novoa",
+         "num": "12",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
-         "name": "Carles Aleñá",
-         "num": "10",
+         "name": "Carlos Protesoni",
+         "num": "23",
          "pos": "CM-L",
          "place": 8
         },
@@ -42104,8 +42159,8 @@
          "place": 10
         },
         {
-         "name": "Hugo Novoa",
-         "num": "12",
+         "name": "Carles Aleñá",
+         "num": "10",
          "pos": "LM",
          "place": 11
         }
@@ -42181,7 +42236,8 @@
          "name": "Ángel Pérez",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -42192,12 +42248,12 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-16T18:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "35'",
+     "minute": "35'",
      "home": {
       "name": "Reus FC Reddis",
       "logo": "",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Real Sociedad",
@@ -42206,8 +42262,27 @@
      },
      "round": null,
      "venue": "Camp Nou Municipal",
-     "events": [],
-     "images": [],
+     "events": [
+      {
+       "minute": "30'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jon Pacheco"
+      },
+      {
+       "minute": "31'",
+       "type": "goal",
+       "team": "home",
+       "player": "Pol Fernández",
+       "assist": "Sergi Casals"
+      }
+     ],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/49776bb9-e8e5-48cd-915b-37b1a221f74b/49776bb9-e8e5-48cd-915b-37b1a221f74b.jpg",
+       "caption": "Alya Camara hits the woodwork"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938082",
      "lang": "en",
@@ -42361,7 +42436,7 @@
        ]
       },
       "away": {
-       "formation": "4-4-2",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Unai Marrero",
@@ -42384,7 +42459,7 @@
         {
          "name": "Beñat Turrientes",
          "num": "8",
-         "pos": "CM-R",
+         "pos": "LM",
          "place": 4
         },
         {
@@ -42402,31 +42477,31 @@
         {
          "name": "Daniel Díaz",
          "num": "30",
-         "pos": "LM",
+         "pos": "AM-R",
          "place": 7
         },
         {
          "name": "Yangel Herrera",
          "num": "21",
-         "pos": "CM-L",
+         "pos": "RM",
          "place": 8
         },
         {
          "name": "Orri Óskarsson",
          "num": "9",
-         "pos": "CF-L",
+         "pos": "F",
          "place": 9
         },
         {
          "name": "Luka Sucic",
          "num": "24",
-         "pos": "CF-R",
+         "pos": "AM",
          "place": 10
         },
         {
          "name": "Pablo Marín",
          "num": "15",
-         "pos": "RM",
+         "pos": "AM-L",
          "place": 11
         }
        ],
