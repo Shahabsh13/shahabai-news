@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T17:08:08.283717Z",
+ "generated_at": "2026-12-16T17:38:06.827786Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T17:08:08.283717Z"
+  "to": "2026-12-18T17:38:06.827786Z"
  },
  "leagues": [
   {
@@ -26711,17 +26711,17 @@
      "league": "ksa.1",
      "date": "2026-12-16T16:00Z",
      "status": "live",
-     "status_text": "47'",
-     "minute": "47'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Al Fayha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Al Nassr",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "Al Majma'a Sport City Stadium",
@@ -26752,6 +26752,26 @@
        "type": "goal",
        "team": "home",
        "player": "Lázaro",
+       "assist": null
+      },
+      {
+       "minute": "57'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Alfa Semedo"
+      },
+      {
+       "minute": "66'",
+       "type": "goal",
+       "team": "away",
+       "player": "Cristiano Ronaldo",
+       "assist": null
+      },
+      {
+       "minute": "73'",
+       "type": "goal",
+       "team": "home",
+       "player": "Alfa Semedo",
        "assist": null
       }
      ],
@@ -42742,8 +42762,8 @@
      "league": "fifa.intercontinental_cup",
      "date": "2026-12-16T16:00Z",
      "status": "live",
-     "status_text": "48'",
-     "minute": "48'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Paris Saint-Germain",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
@@ -42776,6 +42796,34 @@
        "type": "yellow",
        "team": "away",
        "player": "Thabang Matuludi"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Maghnes Akliouche",
+       "player_out": "Ferran Torres"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mika Godts",
+       "player_out": "Ousmane Dembélé"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fabián Ruiz",
+       "player_out": "Warren Zaïre-Emery"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Themba Zwane",
+       "player_out": "Thapelo Morena"
       }
      ],
      "images": [],
@@ -42829,7 +42877,8 @@
          "name": "Warren Zaïre-Emery",
          "num": "33",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "João Neves",
@@ -42847,13 +42896,15 @@
          "name": "Ousmane Dembélé",
          "num": "10",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Ferran Torres",
          "num": "9",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -42873,7 +42924,8 @@
          "name": "Fabián Ruiz",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Chevalier",
@@ -42903,7 +42955,8 @@
          "name": "Mika Godts",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Illia Zabarnyi",
@@ -42915,7 +42968,8 @@
          "name": "Maghnes Akliouche",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Beraldo",
@@ -43005,7 +43059,8 @@
          "name": "Thapelo Morena",
          "num": "27",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -43055,7 +43110,8 @@
          "name": "Themba Zwane",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tsiki Ntsabeleng",
