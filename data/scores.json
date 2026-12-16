@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T15:08:17.183188Z",
+ "generated_at": "2026-12-16T15:38:15.316661Z",
  "window": {
   "from": "2026-12-11T00:00:00Z",
-  "to": "2026-12-18T15:08:17.183188Z"
+  "to": "2026-12-18T15:38:15.316661Z"
  },
  "leagues": [
   {
@@ -25883,8 +25883,8 @@
      "league": "ksa.1",
      "date": "2026-12-16T14:30Z",
      "status": "live",
-     "status_text": "39'",
-     "minute": "39'",
+     "status_text": "49'",
+     "minute": "49'",
      "home": {
       "name": "Al Fateh",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
@@ -25910,6 +25910,27 @@
        "team": "home",
        "player": "Lukás Haraslín",
        "assist": null
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Guga",
+       "player_out": "Sultan Al-Shehri"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Zaydou Youssef",
+       "player_out": "Abdulaziz Al Fawaz"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulelah Al Khaibari",
+       "player_out": "Muntathir Al Shaqaq"
       }
      ],
      "images": [],
@@ -25921,7 +25942,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-4-2",
+       "formation": "5-3-2",
        "start": [
         {
          "name": "Adrian Semper",
@@ -25930,8 +25951,8 @@
          "place": 1
         },
         {
-         "name": "Mihai Lixandru",
-         "num": "8",
+         "name": "Ali Alamine Ali",
+         "num": "27",
          "pos": "RB",
          "place": 2
         },
@@ -25939,36 +25960,38 @@
          "name": "Muntathir Al Shaqaq",
          "num": "63",
          "pos": "LB",
-         "place": 3
-        },
-        {
-         "name": "Ali Al-Hassan",
-         "num": "6",
-         "pos": "CM-R",
-         "place": 4
-        },
-        {
-         "name": "Kennedy Boateng",
-         "num": "3",
-         "pos": "CD-R",
-         "place": 5
+         "place": 3,
+         "out": true
         },
         {
          "name": "Abdulaziz Anwar Abdulrahman Al Suwailem",
          "num": "78",
          "pos": "CD-L",
-         "place": 6
+         "place": 4
         },
         {
-         "name": "Ali Alamine Ali",
-         "num": "27",
-         "pos": "RM",
-         "place": 7
+         "name": "Kennedy Boateng",
+         "num": "3",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Mihai Lixandru",
+         "num": "8",
+         "pos": "CD-R",
+         "place": 6
         },
         {
          "name": "Abdulaziz Al Fawaz",
          "num": "18",
-         "pos": "CM-L",
+         "pos": "CM-R",
+         "place": 7,
+         "out": true
+        },
+        {
+         "name": "Ali Al-Hassan",
+         "num": "6",
+         "pos": "CM",
          "place": 8
         },
         {
@@ -25986,7 +26009,7 @@
         {
          "name": "Hossam Essadak",
          "num": "20",
-         "pos": "LM",
+         "pos": "CM-L",
          "place": 11
         }
        ],
@@ -26007,7 +26030,8 @@
          "name": "Abdulelah Al Khaibari",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al-Sahihi",
@@ -26037,7 +26061,8 @@
          "name": "Zaydou Youssef",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Saad Al-Shurafa",
@@ -26066,7 +26091,8 @@
          "name": "Sultan Al-Shehri",
          "num": "7",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Seydouba Cissé",
@@ -26134,7 +26160,8 @@
          "name": "Guga",
          "num": "99",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Alshammari",
@@ -26181,8 +26208,8 @@
      "league": "ksa.1",
      "date": "2026-12-16T14:45Z",
      "status": "live",
-     "status_text": "24'",
-     "minute": "24'",
+     "status_text": "HT",
+     "minute": "45'+6'",
      "home": {
       "name": "Al Shabab",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
@@ -26191,7 +26218,7 @@
      "away": {
       "name": "Neom SC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Al-Shabab Club Stadium",
@@ -26201,6 +26228,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Abdulmalik Al Oyayari"
+      },
+      {
+       "minute": "42'",
+       "type": "goal",
+       "team": "away",
+       "player": "Mohannad Abu Taha",
+       "assist": null
       }
      ],
      "images": [],
