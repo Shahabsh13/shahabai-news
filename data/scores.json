@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T17:38:08.954817Z",
+ "generated_at": "2026-12-17T18:08:09.448159Z",
  "window": {
   "from": "2026-12-12T00:00:00Z",
-  "to": "2026-12-19T17:38:08.954817Z"
+  "to": "2026-12-19T18:08:09.448159Z"
  },
  "leagues": [
   {
@@ -25778,13 +25778,13 @@
      "id": "ksa.1-401900850",
      "league": "ksa.1",
      "date": "2026-12-17T16:00Z",
-     "status": "live",
-     "status_text": "75'",
-     "minute": "75'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Abha",
@@ -25839,13 +25839,41 @@
        "team": "away",
        "player_in": "Feras Al Ghamdi",
        "player_out": "Abdullah Al Fahad"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulkarim Darisi",
+       "player_out": "Alimani Gory"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohamed Kanno",
+       "player_out": "Nasser Al-Dawsari"
+      },
+      {
+       "minute": "88'",
+       "type": "goal",
+       "team": "home",
+       "player": "Sergej Milinkovic-Savic",
+       "assist": null
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Amar Al Yuhaybi",
+       "player_out": "Michy Batshuayi"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900850",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -25874,7 +25902,8 @@
          "name": "Nasser Al-Dawsari",
          "num": "6",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Hassan Al-Tambakti",
@@ -25945,7 +25974,8 @@
          "name": "Mohamed Kanno",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al-Owais",
@@ -26024,7 +26054,8 @@
          "name": "Alimani Gory",
          "num": "11",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Mateo Borrell",
@@ -26037,7 +26068,8 @@
          "name": "Michy Batshuayi",
          "num": "44",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nabil Fekir",
@@ -26063,7 +26095,8 @@
          "name": "Amar Al Yuhaybi",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Majed Dawran",
@@ -26088,7 +26121,8 @@
          "name": "Abdulkarim Darisi",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Koshaim Al Karani",
@@ -43212,43 +43246,339 @@
      "id": "esp.copa_del_rey-401938068",
      "league": "esp.copa_del_rey",
      "date": "2026-12-17T18:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Cádiz",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Sporting Gijón",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Nuevo Mirandilla",
-     "events": [],
+     "events": [
+      {
+       "minute": "5'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jorge"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938068",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Jokin Ezkieta",
+         "num": "13",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Giorgi Gocholeishvili",
+         "num": "12",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Manuel Rivera Domínguez",
+         "num": "33",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Damián Rodríguez",
+         "num": "23",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Manuel Fernández",
+         "num": "6",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Bojan Kovacevic",
+         "num": "14",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Jandro Orellana",
+         "num": "18",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Efe Ugiagbe",
+         "num": "8",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "García Pascual",
+         "num": "9",
+         "pos": "AM",
+         "place": 9
+        },
+        {
+         "name": "Gonzalo Petit",
+         "num": "25",
+         "pos": "F",
+         "place": 10
+        },
+        {
+         "name": "Ibon Sánchez",
+         "num": "24",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Marc-Oliver Doué",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sergio Arribas",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dilan Zárate",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Javier Castro",
+         "num": "4",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Javi Ontiveros",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Juan Díaz",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Antonio Cordero",
+         "num": "16",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Raúl Martínez Martínez",
+         "num": "34",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Borja Vázquez",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Urko Izeta",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rubén Domínguez",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Vladyslav Kopotun",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Egoitz Arana",
+         "num": "13",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Iker Martínez",
+         "num": "26",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Diego Sanchez",
+         "num": "5",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Mamadou Loum",
+         "num": "21",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Aimar Duñabeitia",
+         "num": "24",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Jorge",
+         "num": "23",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Enol Prendes",
+         "num": "27",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Hugo Guillamón",
+         "num": "22",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Andrés Ferrari",
+         "num": "9",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Bruno Rubio",
+         "num": "36",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Pablo García",
+         "num": "3",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Mata",
+         "num": "34",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Antonio Casas",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Guillermo Rosas",
+         "num": "2",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Andrés Cuenca",
+         "num": "44",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Gaspar Campos",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pablo Vázquez",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Juan Otero",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nikita Iosifov",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "César Gelabert",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rubén Yáñez",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ignacio Martín",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "esp.copa_del_rey-401938073",
      "league": "esp.copa_del_rey",
      "date": "2026-12-17T18:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "4'",
+     "minute": "4'",
      "home": {
       "name": "FC Andorra",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Tenerife",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Estadi Nacional d'Andorra",
@@ -43256,7 +43586,290 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401938073",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Nico Ratti",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Álex Calvo",
+         "num": "7",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Andoni López",
+         "num": "18",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Sergio Molina",
+         "num": "14",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Lautaro Spatz",
+         "num": "3",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Diego Alende",
+         "num": "23",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Efe Akman",
+         "num": "8",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Randy Schneider",
+         "num": "16",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Nacho Quintana",
+         "num": "19",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Jordi Cano",
+         "num": "15",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Julian Rijkhoff",
+         "num": "9",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Thomas Carrique",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marc Domenech",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Gael Alonso",
+         "num": "4",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Pau López",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lautaro De León",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Diego Diaz",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hugo Solozabal",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Enes Sali",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tiago Olmedo Vila",
+         "num": "28",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marc Bombardó",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Moró Sidibe",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Stefan Golubović",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Gabriel Lozano",
+         "num": "40",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "César Álvarez",
+         "num": "19",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Sergio Fernández",
+         "num": "35",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Fabricio",
+         "num": "15",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Jorge Moreno",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "David Rodríguez Ramos",
+         "num": "2",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Noel López",
+         "num": "11",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Jesús Álvarez",
+         "num": "16",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Martin Pecar",
+         "num": "7",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Anes Krdzalic",
+         "num": "23",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Roko Jureskin",
+         "num": "3",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Juanjo",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Víctor Manuel De León Hernández",
+         "num": "36",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Daniel Fernández",
+         "num": "29",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Enric Gallego",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dani Martín",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yerover Gómez Vera",
+         "num": "34",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Baba Diocou",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Iván Chapela",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Christian Gomis",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mauro Pittón",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "esp.copa_del_rey-401938070",
