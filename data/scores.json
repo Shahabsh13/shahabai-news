@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T13:08:08.615603Z",
+ "generated_at": "2026-12-17T13:38:06.063973Z",
  "window": {
   "from": "2026-12-12T00:00:00Z",
-  "to": "2026-12-19T13:08:08.615603Z"
+  "to": "2026-12-19T13:38:06.063973Z"
  },
  "leagues": [
   {
@@ -872,9 +872,9 @@
      "id": "irn-e261ea9a-83a8-44c5-8418-d8247c07485d",
      "league": "irn",
      "date": "2026-12-17T11:30:00Z",
-     "status": "live",
-     "status_text": "شروع نیمه دوم",
-     "minute": 70,
+     "status": "finished",
+     "status_text": "پایان",
+     "minute": null,
      "home": {
       "name": "تراکتور",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2024/07/30/Untitled-1.png?width=72&q=100",
@@ -918,7 +918,7 @@
        "type": "sub",
        "team": "away",
        "player_in": "ایمان اکبری",
-       "player_out": "صادق بوصبیح"
+       "player_out": "محمد حسین‌زاده"
       },
       {
        "minute": "50'",
@@ -952,10 +952,47 @@
        "team": "home",
        "player_in": "سعید کریم‌آذر",
        "player_out": "صادق محرمی"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "امیرعلی خرمی",
+       "player_out": "مهدی شیری"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "شهریار مغانلو",
+       "player_out": "امیرحسین حسین‌زاده"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "امیرمسعود سرآبادانی"
+      },
+      {
+       "minute": "86'",
+       "type": "yellow",
+       "team": "away",
+       "player": "ابوالفضل کوهی"
       }
      ],
-     "images": [],
-     "videos": [],
+     "images": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADgR0AAgj0GVE.jpg",
+       "caption": "این‌بار ضربه را به تور زد 🏟 تراکتور [۱]-۰ نساجی ⚽️ اشترکالی 🔴 دقیقه ۳۹"
+      }
+     ],
+     "videos": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADgR0AAgj0GVE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADgR0AAgj0GVE.jpg",
+       "title": "این‌بار ضربه را به تور زد 🏟 تراکتور [۱]-۰ نساجی ⚽️ اشترکالی 🔴 دقیقه ۳۹"
+      }
+     ],
      "link": "https://football360.ir/match/e261ea9a-83a8-44c5-8418-d8247c07485d/لیگ-برتر-ایران-تراکتور-نساجی",
      "lang": "fa",
      "lineups": {
@@ -1022,6 +1059,21 @@
         {
          "name": "صادق محرمی",
          "num": 18,
+         "pos": "AM"
+        },
+        {
+         "name": "سعید کریم‌آذر",
+         "num": 88,
+         "pos": "AM"
+        },
+        {
+         "name": "امیرعلی خرمی",
+         "num": 27,
+         "pos": "AM"
+        },
+        {
+         "name": "شهریار مغانلو",
+         "num": 70,
          "pos": "AM"
         }
        ]
@@ -1116,12 +1168,12 @@
      "league": "irn",
      "date": "2026-12-17T12:00:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 54,
      "home": {
       "name": "شمس آذر قزوین",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/07/16/x.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "مس شهربابک",
@@ -1136,6 +1188,20 @@
        "type": "yellow",
        "team": "home",
        "player": "علی حسین‌زاده"
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "اهورا زند",
+       "player_out": "صابر حردانی"
+      },
+      {
+       "minute": "49'",
+       "type": "goal",
+       "team": "home",
+       "player": "علی حسین‌زاده",
+       "assist": null
       }
      ],
      "images": [],
@@ -1202,7 +1268,13 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "اهورا زند",
+         "num": 99,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -1272,18 +1344,18 @@
      "id": "irn-d5ad5645-caeb-480c-b9e6-91845e7903e8",
      "league": "irn",
      "date": "2026-12-17T13:30:00Z",
-     "status": "scheduled",
-     "status_text": "آغاز نشده",
-     "minute": null,
+     "status": "live",
+     "status_text": "نیمه اول",
+     "minute": 0,
      "home": {
       "name": "سپاهان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28733.png?width=72&q=100",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "آلومینیوم اراک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/10/29/Aluminium_Arak_Logo.png?width=72&q=100",
-      "score": null
+      "score": 0
      },
      "round": "16",
      "venue": null,
@@ -1291,7 +1363,132 @@
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/d5ad5645-caeb-480c-b9e6-91845e7903e8/لیگ-برتر-ایران-سپاهان-آلومینیوم-اراک",
-     "lang": "fa"
+     "lang": "fa",
+     "lineups": {
+      "home": {
+       "formation": null,
+       "start": [
+        {
+         "name": "سید حسین حسینی",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "احسان حاجی‌صفی",
+         "num": 28,
+         "pos": "LB"
+        },
+        {
+         "name": "یاسین جرجانی",
+         "num": 41,
+         "pos": "LCB"
+        },
+        {
+         "name": "محمدامین حزباوی",
+         "num": 5,
+         "pos": "RCB"
+        },
+        {
+         "name": "امید نورافکن",
+         "num": 19,
+         "pos": "RB"
+        },
+        {
+         "name": "ریکاردو آلوز",
+         "num": 10,
+         "pos": "LDM"
+        },
+        {
+         "name": "عباس حبیبی",
+         "num": 81,
+         "pos": "RDM"
+        },
+        {
+         "name": "مهدی لیموچی",
+         "num": 7,
+         "pos": "LAM"
+        },
+        {
+         "name": "محمدمهدی لطفی",
+         "num": 79,
+         "pos": "RAM"
+        },
+        {
+         "name": "آرش رضاوند",
+         "num": 88,
+         "pos": "AM"
+        },
+        {
+         "name": "کسری طاهری",
+         "num": 70,
+         "pos": "ST"
+        }
+       ],
+       "subs": []
+      },
+      "away": {
+       "formation": null,
+       "start": [
+        {
+         "name": "محمد خلیفه",
+         "num": 1,
+         "pos": "GK"
+        },
+        {
+         "name": "امیرمحمد کریمی",
+         "num": 14,
+         "pos": "LB"
+        },
+        {
+         "name": "امیر هوشمند",
+         "num": 4,
+         "pos": "LCB"
+        },
+        {
+         "name": "سینا شاه‌عباسی",
+         "num": 20,
+         "pos": "RCB"
+        },
+        {
+         "name": "مهدی مهدوی",
+         "num": 13,
+         "pos": "RB"
+        },
+        {
+         "name": "محمود مطلق‌زاده",
+         "num": 6,
+         "pos": "DM"
+        },
+        {
+         "name": "امیرحسین امانی‌پور",
+         "num": 99,
+         "pos": "LCM"
+        },
+        {
+         "name": "امیر نوری",
+         "num": 5,
+         "pos": "RCM"
+        },
+        {
+         "name": "بهرام گودرزی",
+         "num": 2,
+         "pos": "LW"
+        },
+        {
+         "name": "علیرضا رضایی",
+         "num": 19,
+         "pos": "RW"
+        },
+        {
+         "name": "رضا زلفی‌پور آرخلو",
+         "num": 77,
+         "pos": "ST"
+        }
+       ],
+       "subs": []
+      }
+     },
+     "detail_ok": true
     },
     {
      "id": "irn-66498765-1b5f-47f5-bbd2-46982c4f19eb",
