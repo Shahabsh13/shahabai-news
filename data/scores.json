@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T13:38:06.063973Z",
+ "generated_at": "2026-12-17T14:08:07.475805Z",
  "window": {
   "from": "2026-12-12T00:00:00Z",
-  "to": "2026-12-19T13:38:06.063973Z"
+  "to": "2026-12-19T14:08:07.475805Z"
  },
  "leagues": [
   {
@@ -995,6 +995,7 @@
      ],
      "link": "https://football360.ir/match/e261ea9a-83a8-44c5-8418-d8247c07485d/لیگ-برتر-ایران-تراکتور-نساجی",
      "lang": "fa",
+     "detail_ok": true,
      "lineups": {
       "home": {
        "formation": null,
@@ -1160,16 +1161,15 @@
         }
        ]
       }
-     },
-     "detail_ok": true
+     }
     },
     {
      "id": "irn-48c90851-0b5f-4648-9dd1-e368052741b6",
      "league": "irn",
      "date": "2026-12-17T12:00:00Z",
      "status": "live",
-     "status_text": "شروع نیمه دوم",
-     "minute": 54,
+     "status_text": "شروع بازی",
+     "minute": 90,
      "home": {
       "name": "شمس آذر قزوین",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/07/16/x.png?width=72&q=100",
@@ -1178,7 +1178,7 @@
      "away": {
       "name": "مس شهربابک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/mes.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "round": "16",
      "venue": null,
@@ -1202,10 +1202,41 @@
        "team": "home",
        "player": "علی حسین‌زاده",
        "assist": null
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "علیرضا ولی‌زاده",
+       "player_out": "همایون افتخاری"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "محمدپارسا رحیمی",
+       "player_out": "محمدمیلاد سورگی"
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "home",
+       "player": "اهورا زند"
       }
      ],
-     "images": [],
-     "videos": [],
+     "images": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADnh0AAgj0GVE.jpg",
+       "caption": "🏟🔸شمس‌آذر [۱]-۰ مس شهربابک🔸 ⚽️ علی حسین‌زاده 🔴 دقیقه ۴۹"
+      }
+     ],
+     "videos": [
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADnh0AAgj0GVE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADnh0AAgj0GVE.jpg",
+       "title": "🏟🔸شمس‌آذر [۱]-۰ مس شهربابک🔸 ⚽️ علی حسین‌زاده 🔴 دقیقه ۴۹"
+      }
+     ],
      "link": "https://football360.ir/match/48c90851-0b5f-4648-9dd1-e368052741b6/لیگ-برتر-ایران-شمس-آذر-قزوین-مس-شهربابک",
      "lang": "fa",
      "lineups": {
@@ -1273,6 +1304,16 @@
          "name": "اهورا زند",
          "num": 99,
          "pos": "AM"
+        },
+        {
+         "name": "مهرداد آقامحمدی",
+         "num": 17,
+         "pos": "AM"
+        },
+        {
+         "name": "محمدپارسا رحیمی",
+         "num": 26,
+         "pos": "AM"
         }
        ]
       },
@@ -1335,7 +1376,13 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "علیرضا ولی‌زاده",
+         "num": 10,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
@@ -1346,7 +1393,7 @@
      "date": "2026-12-17T13:30:00Z",
      "status": "live",
      "status_text": "نیمه اول",
-     "minute": 0,
+     "minute": 33,
      "home": {
       "name": "سپاهان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28733.png?width=72&q=100",
@@ -1359,7 +1406,14 @@
      },
      "round": "16",
      "venue": null,
-     "events": [],
+     "events": [
+      {
+       "minute": "22'",
+       "type": "yellow",
+       "team": "away",
+       "player": "رضا زلفی‌پور آرخلو"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/d5ad5645-caeb-480c-b9e6-91845e7903e8/لیگ-برتر-ایران-سپاهان-آلومینیوم-اراک",
@@ -1394,13 +1448,13 @@
          "pos": "RB"
         },
         {
-         "name": "ریکاردو آلوز",
-         "num": 10,
+         "name": "آرش رضاوند",
+         "num": 88,
          "pos": "LDM"
         },
         {
-         "name": "عباس حبیبی",
-         "num": 81,
+         "name": "ریکاردو آلوز",
+         "num": 10,
          "pos": "RDM"
         },
         {
@@ -1414,8 +1468,8 @@
          "pos": "RAM"
         },
         {
-         "name": "آرش رضاوند",
-         "num": 88,
+         "name": "عباس حبیبی",
+         "num": 81,
          "pos": "AM"
         },
         {
@@ -1440,13 +1494,18 @@
          "pos": "LB"
         },
         {
-         "name": "امیر هوشمند",
-         "num": 4,
+         "name": "علیرضا رضایی",
+         "num": 19,
          "pos": "LCB"
         },
         {
          "name": "سینا شاه‌عباسی",
          "num": 20,
+         "pos": "CB"
+        },
+        {
+         "name": "امیر هوشمند",
+         "num": 4,
          "pos": "RCB"
         },
         {
@@ -1457,27 +1516,22 @@
         {
          "name": "محمود مطلق‌زاده",
          "num": 6,
-         "pos": "DM"
-        },
-        {
-         "name": "امیرحسین امانی‌پور",
-         "num": 99,
-         "pos": "LCM"
+         "pos": "LDM"
         },
         {
          "name": "امیر نوری",
          "num": 5,
-         "pos": "RCM"
+         "pos": "RDM"
+        },
+        {
+         "name": "امیرحسین امانی‌پور",
+         "num": 99,
+         "pos": "LM"
         },
         {
          "name": "بهرام گودرزی",
          "num": 2,
-         "pos": "LW"
-        },
-        {
-         "name": "علیرضا رضایی",
-         "num": 19,
-         "pos": "RW"
+         "pos": "RM"
         },
         {
          "name": "رضا زلفی‌پور آرخلو",
