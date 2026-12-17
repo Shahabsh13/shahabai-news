@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T12:38:11.506136Z",
+ "generated_at": "2026-12-17T13:08:08.615603Z",
  "window": {
   "from": "2026-12-12T00:00:00Z",
-  "to": "2026-12-19T12:38:11.506136Z"
+  "to": "2026-12-19T13:08:08.615603Z"
  },
  "leagues": [
   {
@@ -874,7 +874,7 @@
      "date": "2026-12-17T11:30:00Z",
      "status": "live",
      "status_text": "شروع نیمه دوم",
-     "minute": 47,
+     "minute": 70,
      "home": {
       "name": "تراکتور",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2024/07/30/Untitled-1.png?width=72&q=100",
@@ -912,6 +912,46 @@
        "team": "home",
        "player": "تومیسلاو اشترکالی",
        "assist": null
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "ایمان اکبری",
+       "player_out": "صادق بوصبیح"
+      },
+      {
+       "minute": "50'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "صادق محرمی",
+       "player_out": "سجاد خادمی"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "احمدرضا محمدنژاد",
+       "player_out": "بهروز نوروزی‌فرد"
+      },
+      {
+       "minute": "59'",
+       "type": "yellow",
+       "team": "home",
+       "player": "فرشاد فرجی"
+      },
+      {
+       "minute": "69'",
+       "type": "yellow",
+       "team": "home",
+       "player": "مهدی شیری"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "سعید کریم‌آذر",
+       "player_out": "صادق محرمی"
       }
      ],
      "images": [],
@@ -978,7 +1018,13 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "صادق محرمی",
+         "num": 18,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -1039,7 +1085,28 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "ایمان اکبری",
+         "num": 81,
+         "pos": "AM"
+        },
+        {
+         "name": "افشین صادقی",
+         "num": 8,
+         "pos": "AM"
+        },
+        {
+         "name": "احمدرضا محمدنژاد",
+         "num": 10,
+         "pos": "AM"
+        },
+        {
+         "name": "پوریا رضازاده",
+         "num": 14,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
@@ -1049,8 +1116,8 @@
      "league": "irn",
      "date": "2026-12-17T12:00:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 25,
+     "status_text": "پایان نیمه اول",
+     "minute": 45,
      "home": {
       "name": "شمس آذر قزوین",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/07/16/x.png?width=72&q=100",
@@ -1063,7 +1130,14 @@
      },
      "round": "16",
      "venue": null,
-     "events": [],
+     "events": [
+      {
+       "minute": "22'",
+       "type": "yellow",
+       "team": "home",
+       "player": "علی حسین‌زاده"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/48c90851-0b5f-4648-9dd1-e368052741b6/لیگ-برتر-ایران-شمس-آذر-قزوین-مس-شهربابک",
@@ -1342,6 +1416,31 @@
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/08eed8f4-2470-4c21-963d-e4c55dd7078e/لیگ-برتر-ایران-صنعت-نفت-ذوبآهن",
+     "lang": "fa"
+    },
+    {
+     "id": "irn-daafa190-a301-4981-85d1-d52d6390dba7",
+     "league": "irn",
+     "date": "2026-12-19T12:45:00Z",
+     "status": "scheduled",
+     "status_text": "آغاز نشده",
+     "minute": null,
+     "home": {
+      "name": "گل گهر",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/08/10/389880_small.png?width=72&q=100",
+      "score": null
+     },
+     "away": {
+      "name": "پرسپولیس",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28730.png?width=72&q=100",
+      "score": null
+     },
+     "round": "16",
+     "venue": null,
+     "events": [],
+     "images": [],
+     "videos": [],
+     "link": "https://football360.ir/match/daafa190-a301-4981-85d1-d52d6390dba7/لیگ-برتر-ایران-گل-گهر-پرسپولیس",
      "lang": "fa"
     }
    ],
