@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T19:38:08.300779Z",
+ "generated_at": "2026-12-17T19:54:39.204500Z",
  "window": {
   "from": "2026-12-12T00:00:00Z",
-  "to": "2026-12-19T19:38:08.300779Z"
+  "to": "2026-12-19T19:54:39.204500Z"
  },
  "leagues": [
   {
@@ -43247,8 +43247,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-17T18:00Z",
      "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status_text": "ET",
+     "minute": "90'+5'",
      "home": {
       "name": "Cádiz",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
@@ -43257,7 +43257,7 @@
      "away": {
       "name": "Sporting Gijón",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Nuevo Mirandilla",
@@ -43368,6 +43368,31 @@
        "team": "home",
        "player_in": "Dilan Zárate",
        "player_out": "Jandro Orellana"
+      },
+      {
+       "minute": "80'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Diego Sanchez"
+      },
+      {
+       "minute": "82'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Iker Martínez"
+      },
+      {
+       "minute": "83'",
+       "type": "red",
+       "team": "home",
+       "player": "Borja Vázquez"
+      },
+      {
+       "minute": "84'",
+       "type": "goal",
+       "team": "away",
+       "player": "Aimar Duñabeitia",
+       "assist": "César Gelabert"
       }
      ],
      "images": [
@@ -43378,6 +43403,14 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7ba6f86f-99db-4edf-9f0d-c1b538bba839/7ba6f86f-99db-4edf-9f0d-c1b538bba839.jpg",
        "caption": "Jokin Ezkieta denies Sporting Gijón with save"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7eb6cc45-3f07-4da2-86c2-a46b15e47c6c/7eb6cc45-3f07-4da2-86c2-a46b15e47c6c.jpg",
+       "caption": "Borja Vázquez gets sent off vs. Sporting Gijón"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/24d8d216-9198-4a5f-9d39-8456c2bbea9c/24d8d216-9198-4a5f-9d39-8456c2bbea9c.jpg",
+       "caption": "Aimar Duñabeitia finds the back of the net for Sporting Gijón"
       }
      ],
      "videos": [],
@@ -43698,8 +43731,8 @@
      "league": "esp.copa_del_rey",
      "date": "2026-12-17T18:00Z",
      "status": "live",
-     "status_text": "74'",
-     "minute": "74'",
+     "status_text": "90'+1'",
+     "minute": "90'+1'",
      "home": {
       "name": "FC Andorra",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
@@ -43798,6 +43831,46 @@
        "type": "yellow",
        "team": "away",
        "player": "Fabricio"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Marc Domènech",
+       "player_out": "Randy Schneider"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Diego Díaz",
+       "player_out": "Álex Calvo"
+      },
+      {
+       "minute": "80'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Stefan Golubović"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Thomas Carrique",
+       "player_out": "Andoni López"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Baba Diocou",
+       "player_out": "Sergio Fernández"
+      },
+      {
+       "minute": "88'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Enric Gallego"
       }
      ],
      "images": [
@@ -43852,7 +43925,8 @@
          "name": "Andoni López",
          "num": "18",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Sergio Molina",
@@ -43883,7 +43957,8 @@
          "name": "Randy Schneider",
          "num": "16",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Jordi Cano",
@@ -43896,7 +43971,8 @@
          "name": "Álex Calvo",
          "num": "7",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Nacho Quintana",
@@ -43910,13 +43986,15 @@
          "name": "Thomas Carrique",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marc Domenech",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gael Alonso",
@@ -43940,7 +44018,8 @@
          "name": "Diego Diaz",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hugo Solozabal",
@@ -44001,7 +44080,8 @@
          "name": "Sergio Fernández",
          "num": "35",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Roko Jureskin",
@@ -44099,7 +44179,8 @@
          "name": "Baba Diocou",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iván Chapela",
