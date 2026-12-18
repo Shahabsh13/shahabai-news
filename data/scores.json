@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T18:08:10.930845Z",
+ "generated_at": "2026-12-18T18:38:11.063030Z",
  "window": {
   "from": "2026-12-13T00:00:00Z",
-  "to": "2026-12-20T18:08:10.930845Z"
+  "to": "2026-12-20T18:38:11.063030Z"
  },
  "leagues": [
   {
@@ -10598,8 +10598,8 @@
      "league": "ita.1",
      "date": "2026-12-18T17:30Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Frosinone",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
@@ -10608,7 +10608,7 @@
      "away": {
       "name": "Lazio",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Stadio Benito Stirpe",
@@ -10631,6 +10631,26 @@
        "team": "away",
        "player": "Fisayo Dele-Bashiru",
        "assist": "Gustav Isaksen"
+      },
+      {
+       "minute": "37'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Romano Floriani"
+      },
+      {
+       "minute": "44'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gustav Isaksen",
+       "assist": "Fisayo Dele-Bashiru"
+      },
+      {
+       "minute": "46'",
+       "type": "goal",
+       "team": "away",
+       "player": "Nicolò Rovella",
+       "assist": null
       }
      ],
      "images": [],
@@ -25217,8 +25237,8 @@
      "league": "tur.1",
      "date": "2026-12-18T17:00Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Amed SFK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
@@ -25259,6 +25279,53 @@
        "team": "home",
        "player_in": "Amadou Cissé",
        "player_out": "Ermal Krasniqi"
+      },
+      {
+       "minute": "65'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Richard Akonnor"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Janderson",
+       "player_out": "Sinclair Armstrong"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gökhan Gül",
+       "player_out": "Rayan Raveloson"
+      },
+      {
+       "minute": "69'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Cem Üstündag",
+       "player_out": "Rayan Lutin"
+      },
+      {
+       "minute": "72'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alexis Antunes"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ogün Bayrak",
+       "player_out": "Arda Okan Kurtulan"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Santos",
+       "player_out": "Rhaldney"
       }
      ],
      "images": [],
@@ -25319,7 +25386,8 @@
          "name": "Rayan Raveloson",
          "num": "22",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Gift Orban",
@@ -25331,7 +25399,8 @@
          "name": "Rayan Lutin",
          "num": "93",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Yira Sor",
@@ -25363,7 +25432,8 @@
          "name": "Cem Üstündag",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yakup Gi̇Ri̇Şen",
@@ -25393,7 +25463,8 @@
          "name": "Gökhan Gül",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Amadou Cissé",
@@ -25417,7 +25488,8 @@
          "name": "Arda Okan Kurtulan",
          "num": "2",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Richard Akonnor",
@@ -25447,7 +25519,8 @@
          "name": "Rhaldney",
          "num": "5",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Alex Matos",
@@ -25465,7 +25538,8 @@
          "name": "Sinclair Armstrong",
          "num": "22",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Juan",
@@ -25485,7 +25559,8 @@
          "name": "Janderson",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mehmet Ozturk",
@@ -25497,7 +25572,8 @@
          "name": "Ogün Bayrak",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Turaç Böke",
@@ -25509,7 +25585,8 @@
          "name": "Santos",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -25520,8 +25597,8 @@
      "league": "tur.1",
      "date": "2026-12-18T17:00Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "79'",
+     "minute": "79'",
      "home": {
       "name": "Kasimpasa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
@@ -25540,6 +25617,73 @@
        "type": "yellow",
        "team": "away",
        "player": "Mason Greenwood"
+      },
+      {
+       "minute": "62'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Haris Hajradinovic"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Adem Arous",
+       "player_out": "Marcus Rafferty"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kerem Aktürkoglu",
+       "player_out": "Irfan Can Kahveci"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Nene Dorgeles",
+       "player_out": "Mert Müldür"
+      },
+      {
+       "minute": "68'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Adrian Benedyczak"
+      },
+      {
+       "minute": "72'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Thiemoko Diarra"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ali Yavuz Kol",
+       "player_out": "Thiemoko Diarra"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ismail Yüksek",
+       "player_out": "N'Golo Kanté"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Romelu Lukaku",
+       "player_out": "Matteo Guendouzi"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kojo Peprah Oppong",
+       "player_out": "Archie Brown"
       }
      ],
      "images": [],
@@ -25593,7 +25737,8 @@
          "name": "Marcus Rafferty",
          "num": "19",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Andri Fannar Baldursson",
@@ -25617,7 +25762,8 @@
          "name": "Thiemoko Diarra",
          "num": "11",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -25649,7 +25795,8 @@
          "name": "Ali Yavuz Kol",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Guven Yalcin",
@@ -25661,7 +25808,8 @@
          "name": "Adem Arous",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Omer Bayram",
@@ -25696,19 +25844,22 @@
          "name": "Mert Müldür",
          "num": "18",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Archie Brown",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "N'Golo Kanté",
          "num": "91",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Milan Skriniar",
@@ -25726,13 +25877,15 @@
          "name": "Irfan Can Kahveci",
          "num": "17",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Matteo Guendouzi",
          "num": "6",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Vedat Muriqi",
@@ -25764,7 +25917,8 @@
          "name": "Kojo Peprah Oppong",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mert Yandas",
@@ -25776,19 +25930,22 @@
          "name": "Romelu Lukaku",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nene Dorgeles",
          "num": "45",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ismail Yüksek",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yiğit Demir",
@@ -25806,7 +25963,8 @@
          "name": "Kerem Aktürkoglu",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Munir Mercan",
