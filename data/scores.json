@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T14:38:11.067136Z",
+ "generated_at": "2026-12-18T15:08:12.925912Z",
  "window": {
   "from": "2026-12-13T00:00:00Z",
-  "to": "2026-12-20T14:38:11.067136Z"
+  "to": "2026-12-20T15:08:12.925912Z"
  },
  "leagues": [
   {
@@ -2214,9 +2214,9 @@
      "id": "irn-895674a2-b3fc-4c3e-a143-c563a3839708",
      "league": "irn",
      "date": "2026-12-18T12:45:00Z",
-     "status": "live",
-     "status_text": "شروع بازی",
-     "minute": 90,
+     "status": "finished",
+     "status_text": "پایان",
+     "minute": null,
      "home": {
       "name": "استقلال",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28723.png?width=72&q=100",
@@ -2278,16 +2278,16 @@
       },
       {
        "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "ابوالفضل موردی"
+      },
+      {
+       "minute": "81'",
        "type": "sub",
        "team": "away",
        "player_in": "مهدی بهرامی‌نژاد",
        "player_out": "سهیل فداکار"
-      },
-      {
-       "minute": "81'",
-       "type": "yellow",
-       "team": "away",
-       "player": "ابوالفضل موردی"
       },
       {
        "minute": "83'",
@@ -2307,6 +2307,12 @@
        "team": "away",
        "player_in": "مهدی رضایی",
        "player_out": "حسین شهابی"
+      },
+      {
+       "minute": "90'+2",
+       "type": "yellow",
+       "team": "away",
+       "player": "علی غلام‌زاده"
       }
      ],
      "images": [],
@@ -2464,6 +2470,11 @@
         {
          "name": "مهدی بهرامی‌نژاد",
          "num": 16,
+         "pos": "AM"
+        },
+        {
+         "name": "مهدی رضایی",
+         "num": 18,
          "pos": "AM"
         }
        ]
@@ -17019,9 +17030,9 @@
      "id": "ksa.1-401900849",
      "league": "ksa.1",
      "date": "2026-12-18T13:00Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Khaleej",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
@@ -17154,13 +17165,34 @@
        "team": "away",
        "player_in": "Clayton Diandy",
        "player_out": "Adil Boulbina"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Thamer Al Khaibri",
+       "player_out": "Angelo Fulgini"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Hussain Ahmed Al Issa",
+       "player_out": "Joshua King"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Al Zaid",
+       "player_out": "Enzo Millot"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900849",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -17220,13 +17252,15 @@
          "name": "Joshua King",
          "num": "7",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Angelo Fulgini",
          "num": "10",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Musa Barrow",
@@ -17253,7 +17287,8 @@
          "name": "Hussain Ahmed Al Issa",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Saleh Al-Jamaan",
@@ -17285,7 +17320,8 @@
          "name": "Thamer Al Khaibri",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ali Al Shaafi",
@@ -17339,7 +17375,8 @@
          "name": "Enzo Millot",
          "num": "20",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Idrissa Gueye",
@@ -17406,7 +17443,8 @@
          "name": "Abdullah Al Zaid",
          "num": "32",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hussain Al-Qahtani",
@@ -17436,26 +17474,298 @@
      "id": "ksa.1-401900846",
      "league": "ksa.1",
      "date": "2026-12-18T14:45Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "23'",
+     "minute": "23'",
      "home": {
       "name": "Al Taawoun",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Al Faisaly",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Al Taawon Club Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "12'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jaime Seoane"
+      },
+      {
+       "minute": "15'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Faris Al Ghamdi"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900846",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Mailson",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Mohammed Al Hurayji",
+         "num": "6",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Al Mufarrij",
+         "num": "32",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Aschraf El Mahdioui",
+         "num": "18",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Zineddine Belaïd",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Ibrahim Mahnashi",
+         "num": "40",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Faris Al Ghamdi",
+         "num": "16",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Parfait Guiagon",
+         "num": "8",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Abderrazak Hamdallah",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Mohammed Al Kuwaykibi",
+         "num": "7",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Younes El Bahraoui",
+         "num": "47",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Nedim Bajrami",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Nasser Al Haleel",
+         "num": "4",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Al Aqel",
+         "num": "17",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ali Ahmed Ali Halawi Sharahili",
+         "num": "87",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdullah Al-Jadani",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Awn Al-Saluli",
+         "num": "93",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rakan Altulayhi",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Al Saedi",
+         "num": "45",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Marin Petkov",
+         "num": "88",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-3-3",
+       "start": [
+        {
+         "name": "Mohammed Al-Hasawi",
+         "num": "26",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Yaseen Barnawi",
+         "num": "2",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Mohammed Al-Shanqiti",
+         "num": "50",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Flávio",
+         "num": "8",
+         "pos": "CM",
+         "place": 4
+        },
+        {
+         "name": "Abdoulaye Seck",
+         "num": "4",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Andrei Girotto",
+         "num": "5",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Théo Bongonda",
+         "num": "10",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Jaime Seoane",
+         "num": "20",
+         "pos": "LM",
+         "place": 8
+        },
+        {
+         "name": "Alexandre Mendy",
+         "num": "19",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Christian Bassogog",
+         "num": "13",
+         "pos": "RF",
+         "place": 10
+        },
+        {
+         "name": "Abdulaziz Al-Bishi",
+         "num": "24",
+         "pos": "LF",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Abdullah Subayt",
+         "num": "87",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Al Sharif",
+         "num": "77",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Khalid Al-Harbi",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hussain Al Zarie",
+         "num": "82",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdullah Almogren",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulelah Nassief",
+         "num": "21",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Jahfali",
+         "num": "70",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yousef Al Shammari",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Eid Al Muwallad",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     }
    ],
    "order": 8
