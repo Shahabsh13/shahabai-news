@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T20:38:10.758956Z",
+ "generated_at": "2026-12-18T21:08:13.263417Z",
  "window": {
   "from": "2026-12-13T00:00:00Z",
-  "to": "2026-12-20T20:38:10.758956Z"
+  "to": "2026-12-20T21:08:13.263417Z"
  },
  "leagues": [
   {
@@ -11125,12 +11125,12 @@
      "league": "ita.1",
      "date": "2026-12-18T19:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+1'",
+     "status_text": "63'",
+     "minute": "63'",
      "home": {
       "name": "Lecce",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Internazionale",
@@ -11160,6 +11160,41 @@
        "team": "away",
        "player": "Nicolò Barella",
        "assist": "Lautaro Martínez"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Konan N’Dri",
+       "player_out": "Amar Fatah"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tiago Gabriel",
+       "player_out": "Ali Dembélé"
+      },
+      {
+       "minute": "55'",
+       "type": "goal",
+       "team": "home",
+       "player": "Willem Geubbels",
+       "assist": "Konan N’Dri"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Curtis Jones",
+       "player_out": "Henrikh Mkhitaryan"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Marcus Thuram",
+       "player_out": "Lautaro Martínez"
       }
      ],
      "images": [],
@@ -11183,7 +11218,8 @@
          "name": "Ali Dembélé",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Antonino Gallo",
@@ -11225,7 +11261,8 @@
          "name": "Amar Ahmed",
          "num": "7",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Willem Geubbels",
@@ -11269,7 +11306,8 @@
          "name": "Konan N’Dri",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gaby Jean",
@@ -11305,7 +11343,8 @@
          "name": "Tiago Gabriel",
          "num": "44",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joel Monteiro",
@@ -11370,13 +11409,15 @@
          "name": "Henrikh Mkhitaryan",
          "num": "22",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Lautaro Martínez",
          "num": "10",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Pio Esposito",
@@ -11396,7 +11437,8 @@
          "name": "Marcus Thuram",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Leonardo Bovo",
@@ -11414,7 +11456,8 @@
          "name": "Curtis Jones",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Josep Martínez",
@@ -12949,12 +12992,12 @@
      "league": "ger.1",
      "date": "2026-12-18T19:30Z",
      "status": "live",
-     "status_text": "48'",
-     "minute": "48'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "Bayern Munich",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Werder Bremen",
@@ -12970,6 +13013,27 @@
        "team": "home",
        "player": "Luis Díaz",
        "assist": "Alphonso Davies"
+      },
+      {
+       "minute": "66'",
+       "type": "goal",
+       "team": "home",
+       "player": "Dayot Upamecano",
+       "assist": "Tom Bischof"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Paul Erevbenagie",
+       "player_out": "Justin Njinmah"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Noah Codjo-Evora",
+       "player_out": "Serge Gnabry"
       }
      ],
      "images": [],
@@ -13035,7 +13099,8 @@
          "name": "Serge Gnabry",
          "num": "7",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Lennart Karl",
@@ -13103,7 +13168,8 @@
          "name": "Noah Codjo-Evora",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -13168,7 +13234,8 @@
          "name": "Justin Njinmah",
          "num": "11",
          "pos": "RCF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Senne Lynen",
@@ -13206,7 +13273,8 @@
          "name": "Paul Bright Max Erevbenagie",
          "num": "38",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mats Heitmann",
@@ -23611,9 +23679,9 @@
      "id": "ned.1-401875503",
      "league": "ned.1",
      "date": "2026-12-18T19:00Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Telstar",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
@@ -23673,13 +23741,34 @@
        "team": "home",
        "player_in": "Noach Shenkman",
        "player_out": "Isaiah Ahmed"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Prince Aning",
+       "player_out": "Jeff Hardeveld"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fabiano Rust",
+       "player_out": "Rui Mendes"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fofin Turay",
+       "player_out": "Ar'Jany Martha"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875503",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -23727,7 +23816,8 @@
          "name": "Ar'jany Martha",
          "num": "42",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Nils Rossen",
@@ -23745,13 +23835,15 @@
          "name": "Rui Mendes",
          "num": "7",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Jeff Hardeveld",
          "num": "2",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -23784,7 +23876,8 @@
          "name": "Prince Aning",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nigel Ogidi Nwankwo",
@@ -23796,13 +23889,15 @@
          "name": "Fofin Turay",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fabiano Rust",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Finn Mulder",
