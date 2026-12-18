@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T15:55:13.857855Z",
+ "generated_at": "2026-12-18T16:08:30.024060Z",
  "window": {
   "from": "2026-12-13T00:00:00Z",
-  "to": "2026-12-20T15:55:13.857855Z"
+  "to": "2026-12-20T16:08:30.024060Z"
  },
  "leagues": [
   {
@@ -17475,12 +17475,12 @@
      "league": "ksa.1",
      "date": "2026-12-18T14:45Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "62'",
+     "minute": "62'",
      "home": {
       "name": "Al Taawoun",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Al Faisaly",
@@ -17522,6 +17522,32 @@
        "team": "home",
        "player": "Younes El Bahraoui",
        "assist": null
+      },
+      {
+       "minute": "49'",
+       "type": "goal",
+       "team": "home",
+       "player": "Younes El Bahraoui",
+       "assist": null
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Parfait Guiagon"
+      },
+      {
+       "minute": "52'",
+       "type": "red",
+       "team": "home",
+       "player": "Mohammed Al Hurayji"
+      },
+      {
+       "minute": "58'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nasser Al Haleel",
+       "player_out": "Parfait Guiagon"
       }
      ],
      "images": [],
@@ -17581,7 +17607,8 @@
          "name": "Parfait Guiagon",
          "num": "8",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Abderrazak Hamdallah",
@@ -17613,7 +17640,8 @@
          "name": "Nasser Al Haleel",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al Aqel",
