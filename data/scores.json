@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T15:08:12.925912Z",
+ "generated_at": "2026-12-18T15:38:14.476581Z",
  "window": {
   "from": "2026-12-13T00:00:00Z",
-  "to": "2026-12-20T15:08:12.925912Z"
+  "to": "2026-12-20T15:38:14.476581Z"
  },
  "leagues": [
   {
@@ -2319,6 +2319,7 @@
      "videos": [],
      "link": "https://football360.ir/match/895674a2-b3fc-4c3e-a143-c563a3839708/لیگ-برتر-ایران-استقلال-فجر-سپاسی",
      "lang": "fa",
+     "detail_ok": true,
      "lineups": {
       "home": {
        "formation": null,
@@ -2479,8 +2480,7 @@
         }
        ]
       }
-     },
-     "detail_ok": true
+     }
     },
     {
      "id": "irn-08eed8f4-2470-4c21-963d-e4c55dd7078e",
@@ -17475,12 +17475,12 @@
      "league": "ksa.1",
      "date": "2026-12-18T14:45Z",
      "status": "live",
-     "status_text": "23'",
-     "minute": "23'",
+     "status_text": "HT",
+     "minute": "45'+7'",
      "home": {
       "name": "Al Taawoun",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Faisaly",
@@ -17501,6 +17501,27 @@
        "type": "yellow",
        "team": "home",
        "player": "Faris Al Ghamdi"
+      },
+      {
+       "minute": "26'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Almogren",
+       "player_out": "Christian Bassogog"
+      },
+      {
+       "minute": "26'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Subayt",
+       "player_out": "Andrei Girotto"
+      },
+      {
+       "minute": "45'",
+       "type": "goal",
+       "team": "home",
+       "player": "Younes El Bahraoui",
+       "assist": null
       }
      ],
      "images": [],
@@ -17675,7 +17696,8 @@
          "name": "Andrei Girotto",
          "num": "5",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Théo Bongonda",
@@ -17699,7 +17721,8 @@
          "name": "Christian Bassogog",
          "num": "13",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Abdulaziz Al-Bishi",
@@ -17713,7 +17736,8 @@
          "name": "Abdullah Subayt",
          "num": "87",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulrahman Al Sharif",
@@ -17737,7 +17761,8 @@
          "name": "Abdullah Almogren",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulelah Nassief",
