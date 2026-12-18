@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T21:08:13.263417Z",
+ "generated_at": "2026-12-18T21:38:11.235591Z",
  "window": {
   "from": "2026-12-13T00:00:00Z",
-  "to": "2026-12-20T21:08:13.263417Z"
+  "to": "2026-12-20T21:38:11.235591Z"
  },
  "leagues": [
   {
@@ -11125,8 +11125,8 @@
      "league": "ita.1",
      "date": "2026-12-18T19:45Z",
      "status": "live",
-     "status_text": "63'",
-     "minute": "63'",
+     "status_text": "90'+3'",
+     "minute": "90'+3'",
      "home": {
       "name": "Lecce",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
@@ -11135,7 +11135,7 @@
      "away": {
       "name": "Internazionale",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "score": 3
+      "score": 5
      },
      "round": null,
      "venue": "Via Del Mare",
@@ -11195,6 +11195,55 @@
        "team": "away",
        "player_in": "Marcus Thuram",
        "player_out": "Lautaro Martínez"
+      },
+      {
+       "minute": "64'",
+       "type": "goal",
+       "team": "away",
+       "player": "Marcus Thuram",
+       "assist": "Francesco Pio Esposito"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Olaf Gorter",
+       "player_out": "Lassana Coulibaly"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ange-Yoan Bonny",
+       "player_out": "Francesco Pio Esposito"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alessandro Bastoni",
+       "player_out": "Yann Bisseck"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Joël Monteiro",
+       "player_out": "Youssef Maleh"
+      },
+      {
+       "minute": "83'",
+       "type": "goal",
+       "team": "away",
+       "player": "Ange-Yoan Bonny",
+       "assist": "Federico Dimarco"
+      },
+      {
+       "minute": "85'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Leonardo Bovio",
+       "player_out": "Djed Spence"
       }
      ],
      "images": [],
@@ -11249,7 +11298,8 @@
          "name": "Lassana Coulibaly",
          "num": "29",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Oumar Ngom",
@@ -11274,7 +11324,8 @@
          "name": "Youssef Maleh",
          "num": "14",
          "pos": "CM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -11288,7 +11339,8 @@
          "name": "Olaf Gorter",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohamed Kaba",
@@ -11350,7 +11402,8 @@
          "name": "Joel Monteiro",
          "num": "99",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Elijah Scott",
@@ -11373,7 +11426,8 @@
          "name": "Djed Spence",
          "num": "99",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Federico Dimarco",
@@ -11385,7 +11439,8 @@
          "name": "Yann Bisseck",
          "num": "31",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Manuel Akanji",
@@ -11423,7 +11478,8 @@
          "name": "Pio Esposito",
          "num": "94",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Aleksandar Stankovic",
@@ -11450,7 +11506,8 @@
          "name": "Leonardo Bovio",
          "num": "46",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Curtis Jones",
@@ -11475,7 +11532,8 @@
          "name": "Ange-Yoan Bonny",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luis Henrique",
@@ -11487,7 +11545,8 @@
          "name": "Alessandro Bastoni",
          "num": "95",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Raffaele Di Gennaro",
@@ -12991,9 +13050,9 @@
      "id": "ger.1-401884700",
      "league": "ger.1",
      "date": "2026-12-18T19:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Bayern Munich",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
@@ -13034,13 +13093,41 @@
        "team": "home",
        "player_in": "Noah Codjo-Evora",
        "player_out": "Serge Gnabry"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Bara Sapoko Ndiaye",
+       "player_out": "Lennart Karl"
+      },
+      {
+       "minute": "85'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Hiroki Ito",
+       "player_out": "Alphonso Davies"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Chuki",
+       "player_out": "Eren Dinkçi"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Felix Agu",
+       "player_out": "Arthur"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401884700",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -13063,7 +13150,8 @@
          "name": "Alphonso Davies",
          "num": "19",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Nathaniel Brown",
@@ -13106,7 +13194,8 @@
          "name": "Lennart Karl",
          "num": "42",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Luis Díaz",
@@ -13126,7 +13215,8 @@
          "name": "Hiroki Ito",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sven Ulreich",
@@ -13144,7 +13234,8 @@
          "name": "Bara Sapoko Ndiaye",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jonathan Tah",
@@ -13186,7 +13277,8 @@
          "name": "Arthur",
          "num": "13",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Marco Grüll",
@@ -13222,7 +13314,8 @@
          "name": "Eren Dinkci",
          "num": "18",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Niclas Füllkrug",
@@ -13255,7 +13348,8 @@
          "name": "Chuki",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Cedric Itten",
@@ -13298,7 +13392,8 @@
          "name": "Felix Agu",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
