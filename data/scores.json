@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T21:08:11.533795Z",
+ "generated_at": "2026-12-19T21:38:11.134152Z",
  "window": {
   "from": "2026-12-14T00:00:00Z",
-  "to": "2026-12-21T21:08:11.533795Z"
+  "to": "2026-12-21T21:38:11.134152Z"
  },
  "leagues": [
   {
@@ -7832,12 +7832,12 @@
      "league": "esp.1",
      "date": "2026-12-19T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+6'",
+     "status_text": "71'",
+     "minute": "71'",
      "home": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Real Sociedad",
@@ -7866,6 +7866,47 @@
        "type": "red",
        "team": "home",
        "player": "Gerard Martín"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "João Cancelo",
+       "player_out": "Karim Adeyemi"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Yangel Herrera",
+       "player_out": "Jon Gorrotxategi because of an injury"
+      },
+      {
+       "minute": "51'",
+       "type": "goal",
+       "team": "home",
+       "player": "João Cancelo",
+       "assist": "Raphinha"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Orri Óskarsson",
+       "player_out": "Takefusa Kubo"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Dominik Livakovic",
+       "player_out": "Joan García because of an injury"
+      },
+      {
+       "minute": "67'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jon Martín"
       }
      ],
      "images": [
@@ -7876,6 +7917,14 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/e66cac90-3de5-4c43-8198-91f668a723b9/e66cac90-3de5-4c43-8198-91f668a723b9.jpg",
        "caption": "Gerard Martín gets sent off vs. Real Sociedad"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/ffd21292-4a9f-4d70-9bfa-ad840a166c18/ffd21292-4a9f-4d70-9bfa-ad840a166c18.jpg",
+       "caption": "João Cancelo fires home a goal to give Barcelona a 3-0 lead"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/e148ba94-4dd3-4f49-a050-41a7efe7163c/e148ba94-4dd3-4f49-a050-41a7efe7163c.jpg",
+       "caption": "Raphinha's 2nd goal extends Barcelona's lead"
       }
      ],
      "videos": [],
@@ -7892,7 +7941,8 @@
          "name": "Joan García",
          "num": "1",
          "pos": "G",
-         "place": 1
+         "place": 1,
+         "out": true
         },
         {
          "name": "Jules Koundé",
@@ -7946,7 +7996,8 @@
          "name": "Karim Adeyemi",
          "num": "14",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Anthony Gordon",
@@ -7990,13 +8041,15 @@
          "name": "Dominik Livakovic",
          "num": "25",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "João Cancelo",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gabriel Jesus",
@@ -8049,7 +8102,8 @@
          "name": "Jon Gorrotxategi",
          "num": "4",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jon Martín",
@@ -8067,7 +8121,8 @@
          "name": "Takefusa Kubo",
          "num": "14",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Beñat Turrientes",
@@ -8105,7 +8160,8 @@
          "name": "Orri Óskarsson",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pablo Marín",
@@ -8159,7 +8215,8 @@
          "name": "Yangel Herrera",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jon Aramburu",
@@ -11178,8 +11235,8 @@
      "league": "ita.1",
      "date": "2026-12-19T19:45Z",
      "status": "live",
-     "status_text": "63'",
-     "minute": "63'",
+     "status_text": "90'+3'",
+     "minute": "90'+3'",
      "home": {
       "name": "AS Roma",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
@@ -11188,7 +11245,7 @@
      "away": {
       "name": "Juventus",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-      "score": 2
+      "score": 3
      },
      "round": null,
      "venue": "Olimpico",
@@ -11232,6 +11289,81 @@
        "team": "home",
        "player_in": "Manu Koné",
        "player_out": "Marten de Roon"
+      },
+      {
+       "minute": "63'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Evan Ndicka"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Francisco Conceição",
+       "player_out": "Nico González"
+      },
+      {
+       "minute": "67'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Teun Koopmeiners"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Daniele Ghilardi",
+       "player_out": "Emanuele Lulli"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rodrigo Mora",
+       "player_out": "Paulo Dybala"
+      },
+      {
+       "minute": "79'",
+       "type": "goal",
+       "team": "away",
+       "player": "Francisco Conceição",
+       "assist": null
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Santiago Castro",
+       "player_out": "Donyell Malen"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Pape Matar Sarr",
+       "player_out": "Weston McKennie"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Federico Gatti",
+       "player_out": "Andrea Cambiaso"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lloyd Kelly",
+       "player_out": "Jhon Lucumí"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kerim Alajbegovic",
+       "player_out": "Randal Kolo Muani"
       }
      ],
      "images": [],
@@ -11255,7 +11387,8 @@
          "name": "Emanuele Lulli",
          "num": "77",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Devyne Rensch",
@@ -11299,13 +11432,15 @@
          "name": "Donyell Malen",
          "num": "14",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Paulo Dybala",
          "num": "21",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Matìas Soulè",
@@ -11331,13 +11466,15 @@
          "name": "Daniele Ghilardi",
          "num": "87",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rodrigo Mora",
          "num": "86",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Konstantinos Koulierakis",
@@ -11356,7 +11493,8 @@
          "name": "Santiago Castro",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Niccolò Pisilli",
@@ -11386,13 +11524,15 @@
          "name": "Andrea Cambiaso",
          "num": "20",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Jhon Lucumí",
          "num": "26",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Bremer",
@@ -11410,7 +11550,8 @@
          "name": "Weston McKennie",
          "num": "22",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Teun Koopmeiners",
@@ -11428,13 +11569,15 @@
          "name": "Nico González",
          "num": "31",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Randal Kolo Muani",
          "num": "9",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -11448,7 +11591,8 @@
          "name": "Kerim Alajbegovic",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Daniele Rugani",
@@ -11460,7 +11604,8 @@
          "name": "Federico Gatti",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Neto",
@@ -11490,19 +11635,22 @@
          "name": "Francisco Conceição",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lloyd Kelly",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Pape Matar Sarr",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jérémie Boga",
@@ -18848,8 +18996,8 @@
      "league": "por.1",
      "date": "2026-12-19T20:30Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "HT",
+     "minute": "45'+6'",
      "home": {
       "name": "Arouca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
@@ -20572,8 +20720,8 @@
      "league": "ned.1",
      "date": "2026-12-19T20:00Z",
      "status": "live",
-     "status_text": "47'",
-     "minute": "47'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "FC Utrecht",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
@@ -20586,7 +20734,43 @@
      },
      "round": null,
      "venue": "Stadion Galgenwaard",
-     "events": [],
+     "events": [
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Marko Farji",
+       "player_out": "Maxence Rivera"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Niklas Vesterlund",
+       "player_out": "Siebe Horemans"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ángel Alarcón",
+       "player_out": "Nordin Amrabat"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Artem Stepanov",
+       "player_out": "Sem van Duijn"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alonzo Engwanda",
+       "player_out": "Joris van Overeem because of an injury"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875510",
@@ -20608,7 +20792,8 @@
          "name": "Siebe Horemans",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Arthur Zagre",
@@ -20617,10 +20802,11 @@
          "place": 3
         },
         {
-         "name": "Davy van den Berg",
-         "num": "34",
+         "name": "Joris van Overeem",
+         "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jakov Medic",
@@ -20638,11 +20824,12 @@
          "name": "Nordin Amrabat",
          "num": "39",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
-         "name": "Joris van Overeem",
-         "num": "8",
+         "name": "Davy van den Berg",
+         "num": "34",
          "pos": "RM",
          "place": 8
         },
@@ -20650,7 +20837,8 @@
          "name": "Sem van Duijn",
          "num": "17",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Dani de Wit",
@@ -20676,13 +20864,15 @@
          "name": "Alonzo Engwanda",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Niklas Vesterlund",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kevin Gadellaa",
@@ -20718,13 +20908,15 @@
          "name": "Artem Stepanov",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ángel Alarcón",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Guus Offerhaus",
@@ -20807,7 +20999,8 @@
          "name": "Maxence Rivera",
          "num": "7",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -20863,7 +21056,8 @@
          "name": "Marko Farji",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andries Noppert",
