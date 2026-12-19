@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T20:38:10.661210Z",
+ "generated_at": "2026-12-19T21:08:11.533795Z",
  "window": {
   "from": "2026-12-14T00:00:00Z",
-  "to": "2026-12-21T20:38:10.661210Z"
+  "to": "2026-12-21T21:08:11.533795Z"
  },
  "leagues": [
   {
@@ -7832,8 +7832,8 @@
      "league": "esp.1",
      "date": "2026-12-19T20:00Z",
      "status": "live",
-     "status_text": "33'",
-     "minute": "33'",
+     "status_text": "HT",
+     "minute": "45'+6'",
      "home": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
@@ -7860,6 +7860,12 @@
        "team": "home",
        "player": "Raphinha",
        "assist": null
+      },
+      {
+       "minute": "38'",
+       "type": "red",
+       "team": "home",
+       "player": "Gerard Martín"
       }
      ],
      "images": [
@@ -7868,8 +7874,8 @@
        "caption": "Raphinha scores 34 seconds into the match for Barcelona"
       },
       {
-       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/014490bd-2e38-4b51-8bf5-9a3a3ee7b360/014490bd-2e38-4b51-8bf5-9a3a3ee7b360.jpg",
-       "caption": "Raphinha with a Spectacular Goal"
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/e66cac90-3de5-4c43-8198-91f668a723b9/e66cac90-3de5-4c43-8198-91f668a723b9.jpg",
+       "caption": "Gerard Martín gets sent off vs. Real Sociedad"
       }
      ],
      "videos": [],
@@ -11172,8 +11178,8 @@
      "league": "ita.1",
      "date": "2026-12-19T19:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "63'",
+     "minute": "63'",
      "home": {
       "name": "AS Roma",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
@@ -11212,6 +11218,20 @@
        "type": "yellow",
        "team": "home",
        "player": "Marten de Roon"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Niccolò Pisilli",
+       "player_out": "Devyne Rensch"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Manu Koné",
+       "player_out": "Marten de Roon"
       }
      ],
      "images": [],
@@ -11241,7 +11261,8 @@
          "name": "Devyne Rensch",
          "num": "2",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Mario Hermoso",
@@ -11271,7 +11292,8 @@
          "name": "Marten de Roon",
          "num": "15",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Donyell Malen",
@@ -11327,7 +11349,8 @@
          "name": "Manu Koné",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Santiago Castro",
@@ -11339,7 +11362,8 @@
          "name": "Niccolò Pisilli",
          "num": "61",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -18824,12 +18848,12 @@
      "league": "por.1",
      "date": "2026-12-19T20:30Z",
      "status": "live",
-     "status_text": "7'",
-     "minute": "7'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "Arouca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Casa Pia",
@@ -18845,6 +18869,19 @@
        "team": "away",
        "player": "Jeremy Livolant",
        "assist": null
+      },
+      {
+       "minute": "14'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Barbero",
+       "assist": null
+      },
+      {
+       "minute": "28'",
+       "type": "yellow",
+       "team": "away",
+       "player": "André Geraldes"
       }
      ],
      "images": [],
@@ -20535,8 +20572,8 @@
      "league": "ned.1",
      "date": "2026-12-19T20:00Z",
      "status": "live",
-     "status_text": "35'",
-     "minute": "35'",
+     "status_text": "47'",
+     "minute": "47'",
      "home": {
       "name": "FC Utrecht",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
