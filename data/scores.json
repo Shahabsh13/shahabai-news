@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T21:38:11.134152Z",
+ "generated_at": "2026-12-19T22:08:12.058863Z",
  "window": {
   "from": "2026-12-14T00:00:00Z",
-  "to": "2026-12-21T21:38:11.134152Z"
+  "to": "2026-12-21T22:08:12.058863Z"
  },
  "leagues": [
   {
@@ -7831,9 +7831,9 @@
      "id": "esp.1-401882762",
      "league": "esp.1",
      "date": "2026-12-19T20:00Z",
-     "status": "live",
-     "status_text": "71'",
-     "minute": "71'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
@@ -7907,6 +7907,62 @@
        "type": "yellow",
        "team": "away",
        "player": "Jon Martín"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Xavi Espart",
+       "player_out": "Raphinha"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Pedri",
+       "player_out": "Dani Olmo"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Arsen Zakharyan",
+       "player_out": "Beñat Turrientes"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dani Díaz",
+       "player_out": "Gonçalo Guedes"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gabriel Jesus",
+       "player_out": "Fermín López"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ibai Aguirre",
+       "player_out": "Mikel Oyarzabal"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gavi",
+       "player_out": "Anthony Gordon"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jon Aramburu",
+       "player_out": "Héctor Fort"
       }
      ],
      "images": [
@@ -7930,7 +7986,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882762",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -7978,19 +8034,22 @@
          "name": "Fermín López",
          "num": "7",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Dani Olmo",
          "num": "20",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Raphinha",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Karim Adeyemi",
@@ -8003,7 +8062,8 @@
          "name": "Anthony Gordon",
          "num": "17",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -8017,7 +8077,8 @@
          "name": "Xavi Espart",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alejandro Balde",
@@ -8035,7 +8096,8 @@
          "name": "Gavi",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dominik Livakovic",
@@ -8055,7 +8117,8 @@
          "name": "Gabriel Jesus",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Wojciech Szczesny",
@@ -8067,7 +8130,8 @@
          "name": "Pedri",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marc Bernal",
@@ -8090,7 +8154,8 @@
          "name": "Héctor Fort",
          "num": "22",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Sergio Gómez",
@@ -8128,13 +8193,15 @@
          "name": "Beñat Turrientes",
          "num": "8",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Mikel Oyarzabal",
          "num": "10",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Luka Sucic",
@@ -8146,7 +8213,8 @@
          "name": "Gonçalo Guedes",
          "num": "11",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -8173,13 +8241,15 @@
          "name": "Arsen Zakharyan",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ibai Aguirre",
          "num": "26",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jon Pacheco",
@@ -8191,7 +8261,8 @@
          "name": "Daniel Díaz",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Carlos Soler",
@@ -8222,7 +8293,8 @@
          "name": "Jon Aramburu",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -11234,9 +11306,9 @@
      "id": "ita.1-401874813",
      "league": "ita.1",
      "date": "2026-12-19T19:45Z",
-     "status": "live",
-     "status_text": "90'+3'",
-     "minute": "90'+3'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "AS Roma",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
@@ -11370,7 +11442,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874813",
      "lang": "en",
-     "attendance": null,
+     "attendance": 65559,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -18996,8 +19068,8 @@
      "league": "por.1",
      "date": "2026-12-19T20:30Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+6'",
+     "status_text": "74'",
+     "minute": "74'",
      "home": {
       "name": "Arouca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
@@ -19030,6 +19102,33 @@
        "type": "yellow",
        "team": "away",
        "player": "André Geraldes"
+      },
+      {
+       "minute": "63'",
+       "type": "yellow",
+       "team": "away",
+       "player": "David Sousa"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Naïs Djouahra",
+       "player_out": "Gabriel Rukavina"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Aymen Zouin",
+       "player_out": "Mohamed Salah"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Henrique Araújo",
+       "player_out": "Cassiano"
       }
      ],
      "images": [],
@@ -19107,7 +19206,8 @@
          "name": "Gabrijel Rukavina",
          "num": "20",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -19169,7 +19269,8 @@
          "name": "Näis Djouahra",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Si-Hoo Park",
@@ -19240,7 +19341,8 @@
          "name": "Cassiano",
          "num": "90",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "João Rêgo",
@@ -19252,7 +19354,8 @@
          "name": "Mohamed Salah El Boukammiri",
          "num": "11",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -19302,13 +19405,15 @@
          "name": "Henrique Araújo",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aymen Zouin",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kevin Prieto",
@@ -20719,9 +20824,9 @@
      "id": "ned.1-401875510",
      "league": "ned.1",
      "date": "2026-12-19T20:00Z",
-     "status": "live",
-     "status_text": "77'",
-     "minute": "77'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "FC Utrecht",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
@@ -20769,13 +20874,54 @@
        "team": "home",
        "player_in": "Alonzo Engwanda",
        "player_out": "Joris van Overeem because of an injury"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Kevin Paredes",
+       "player_out": "Davy van den Berg"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hristiyan Petrov",
+       "player_out": "Sam Kersten"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Roberts Uldrikis",
+       "player_out": "Dylan Vente"
+      },
+      {
+       "minute": "86'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Kevin Paredes"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dirk Proper",
+       "player_out": "Nolhan Courtens"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Luca Oyen",
+       "player_out": "Levi Smans"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875510",
      "lang": "en",
-     "attendance": null,
+     "attendance": 22429,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -20831,7 +20977,8 @@
          "name": "Davy van den Berg",
          "num": "34",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Sem van Duijn",
@@ -20890,7 +21037,8 @@
          "name": "Kevin Paredes",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sergio Padt",
@@ -20957,13 +21105,15 @@
          "name": "Nolhan Courtens",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Sam Kersten",
          "num": "4",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Mees Hilgers",
@@ -20987,13 +21137,15 @@
          "name": "Dylan Vente",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Levi Smans",
          "num": "14",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Maxence Rivera",
@@ -21020,7 +21172,8 @@
          "name": "Dirk Proper",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Darling Bladi",
@@ -21044,13 +21197,15 @@
          "name": "Hristiyan Petrov",
          "num": "28",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Roberts Uldrikis",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marko Farji",
@@ -21069,7 +21224,8 @@
          "name": "Luca Oyen",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lanroy Machine",
