@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T15:38:11.362878Z",
+ "generated_at": "2026-12-19T15:46:58.922213Z",
  "window": {
   "from": "2026-12-14T00:00:00Z",
-  "to": "2026-12-21T15:38:11.362878Z"
+  "to": "2026-12-21T15:46:58.922213Z"
  },
  "leagues": [
   {
@@ -4071,8 +4071,8 @@
      "league": "eng.1",
      "date": "2026-12-19T15:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "45'+2'",
+     "minute": "45'+2'",
      "home": {
       "name": "AFC Bournemouth",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
@@ -4091,6 +4091,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Caleb Yirenkyi"
+      },
+      {
+       "minute": "45'+1'",
+       "type": "goal",
+       "team": "home",
+       "player": "António Silva",
+       "assist": null
       }
      ],
      "images": [],
@@ -4362,8 +4369,8 @@
      "league": "eng.1",
      "date": "2026-12-19T15:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "45'+2'",
+     "minute": "45'+2'",
      "home": {
       "name": "Leeds United",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
@@ -4526,7 +4533,7 @@
        ]
       },
       "away": {
-       "formation": "4-2-3-1",
+       "formation": "3-4-2-1",
        "start": [
         {
          "name": "Bernd Leno",
@@ -4535,45 +4542,45 @@
          "place": 1
         },
         {
-         "name": "Kenny Tete",
-         "num": "2",
-         "pos": "RB",
+         "name": "Timothy Castagne",
+         "num": "21",
+         "pos": "RM",
          "place": 2
         },
         {
          "name": "Antonee Robinson",
          "num": "33",
-         "pos": "LB",
-         "place": 3
-        },
-        {
-         "name": "Shea Charles",
-         "num": "19",
          "pos": "LM",
-         "place": 4
-        },
-        {
-         "name": "David Affengruber",
-         "num": "22",
-         "pos": "CD-R",
-         "place": 5
+         "place": 3
         },
         {
          "name": "Calvin Bassey",
          "num": "3",
          "pos": "CD-L",
-         "place": 6
+         "place": 4
         },
         {
-         "name": "Timothy Castagne",
-         "num": "21",
-         "pos": "AM-R",
-         "place": 7
+         "name": "David Affengruber",
+         "num": "22",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Kenny Tete",
+         "num": "2",
+         "pos": "CD-R",
+         "place": 6
         },
         {
          "name": "Sander Berge",
          "num": "16",
-         "pos": "RM",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Shea Charles",
+         "num": "19",
+         "pos": "CM-L",
          "place": 8
         },
         {
@@ -4585,13 +4592,13 @@
         {
          "name": "Tom Cairney",
          "num": "10",
-         "pos": "AM",
+         "pos": "CF-R",
          "place": 10
         },
         {
          "name": "Alex Iwobi",
          "num": "17",
-         "pos": "AM-L",
+         "pos": "CF-L",
          "place": 11
         }
        ],
@@ -4659,12 +4666,12 @@
      "league": "eng.1",
      "date": "2026-12-19T15:00Z",
      "status": "live",
-     "status_text": "37'",
-     "minute": "37'",
+     "status_text": "45'",
+     "minute": "45'",
      "home": {
       "name": "Manchester City",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Hull City",
@@ -4679,6 +4686,19 @@
        "type": "yellow",
        "team": "away",
        "player": "Sorba Thomas"
+      },
+      {
+       "minute": "41'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Brooke Norton-Cuffy"
+      },
+      {
+       "minute": "42'",
+       "type": "goal",
+       "team": "home",
+       "player": "Enzo Fernández",
+       "assist": null
       }
      ],
      "images": [],
@@ -6058,8 +6078,8 @@
      "league": "esp.1",
      "date": "2026-12-19T15:15Z",
      "status": "live",
-     "status_text": "20'",
-     "minute": "20'",
+     "status_text": "29'",
+     "minute": "29'",
      "home": {
       "name": "Valencia",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
@@ -8489,8 +8509,8 @@
      "league": "ita.1",
      "date": "2026-12-19T14:00Z",
      "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status_text": "89'",
+     "minute": "89'",
      "home": {
       "name": "Sassuolo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
@@ -8602,6 +8622,32 @@
        "team": "home",
        "player_in": "Benja Domínguez",
        "player_out": "Armand Laurienté"
+      },
+      {
+       "minute": "79'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Benjamín Domínguez"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Vincent Sierro"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Kieron Bowie",
+       "player_out": "Sebastiano Esposito"
+      },
+      {
+       "minute": "85'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Darryl Bakola",
+       "player_out": "Nemanja Matic"
       }
      ],
      "images": [],
@@ -8638,7 +8684,8 @@
          "name": "Nemanja Matic",
          "num": "18",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Jay Idzes",
@@ -8668,7 +8715,8 @@
          "name": "Sebastiano Esposito",
          "num": "94",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Domenico Berardi",
@@ -8746,7 +8794,8 @@
          "name": "Kieron Bowie",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Stefano Turati",
@@ -8764,7 +8813,8 @@
          "name": "Darryl Bakola",
          "num": "50",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Benjamín Domínguez",
@@ -9491,8 +9541,8 @@
      "league": "ger.1",
      "date": "2026-12-19T14:30Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "58'",
+     "minute": "58'",
      "home": {
       "name": "Bayer Leverkusen",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
@@ -9789,8 +9839,8 @@
      "league": "ger.1",
      "date": "2026-12-19T14:30Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "59'",
+     "minute": "59'",
      "home": {
       "name": "FC Augsburg",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
@@ -9817,6 +9867,18 @@
        "team": "away",
        "player_in": "Marvin Pieringer",
        "player_out": "Steffen Tigges because of an injury"
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Stefano Marino"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Han-Noah Massengo"
       }
      ],
      "images": [],
@@ -10090,8 +10152,8 @@
      "league": "ger.1",
      "date": "2026-12-19T14:30Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "58'",
+     "minute": "58'",
      "home": {
       "name": "Mainz",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
@@ -10411,17 +10473,17 @@
      "league": "ger.1",
      "date": "2026-12-19T14:30Z",
      "status": "live",
-     "status_text": "49'",
-     "minute": "49'",
+     "status_text": "58'",
+     "minute": "58'",
      "home": {
       "name": "SV Elversberg",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Hamburg SV",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "URSAPHARM-Arena an der Kaiserlinde",
@@ -10431,6 +10493,20 @@
        "type": "yellow",
        "team": "away",
        "player": "Alexander Røssing-Lelesiit"
+      },
+      {
+       "minute": "49'",
+       "type": "goal",
+       "team": "away",
+       "player": "Albert Grønbaek",
+       "assist": "Zakaria El Ouahdi"
+      },
+      {
+       "minute": "52'",
+       "type": "goal",
+       "team": "home",
+       "player": "Francis-Ikechukwu Onyeka",
+       "assist": null
       }
      ],
      "images": [],
@@ -15613,8 +15689,8 @@
      "league": "ned.1",
      "date": "2026-12-19T15:30Z",
      "status": "live",
-     "status_text": "8'",
-     "minute": "8'",
+     "status_text": "17'",
+     "minute": "17'",
      "home": {
       "name": "Excelsior",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
@@ -15666,8 +15742,8 @@
          "place": 3
         },
         {
-         "name": "Irakli Yegoian",
-         "num": "8",
+         "name": "Rick Meissen",
+         "num": "3",
          "pos": "CM",
          "place": 4
         },
@@ -15690,8 +15766,8 @@
          "place": 7
         },
         {
-         "name": "Rick Meissen",
-         "num": "3",
+         "name": "Irakli Yegoian",
+         "num": "8",
          "pos": "LM",
          "place": 8
         },
