@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T18:08:16.595176Z",
+ "generated_at": "2026-12-19T18:38:10.151222Z",
  "window": {
   "from": "2026-12-14T00:00:00Z",
-  "to": "2026-12-21T18:08:16.595176Z"
+  "to": "2026-12-21T18:38:10.151222Z"
  },
  "leagues": [
   {
@@ -5332,8 +5332,8 @@
      "league": "eng.1",
      "date": "2026-12-19T17:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "51'",
+     "minute": "51'",
      "home": {
       "name": "Liverpool",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
@@ -5358,7 +5358,13 @@
        "type": "goal",
        "team": "home",
        "player": "Cody Gakpo",
-       "assist": null
+       "assist": "Florian Wirtz"
+      },
+      {
+       "minute": "48'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Jérémy Jacquet"
       }
      ],
      "images": [],
@@ -7186,8 +7192,8 @@
      "league": "esp.1",
      "date": "2026-12-19T17:30Z",
      "status": "live",
-     "status_text": "37'",
-     "minute": "37'",
+     "status_text": "HT",
+     "minute": "45'+9'",
      "home": {
       "name": "Osasuna",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
@@ -7246,6 +7252,30 @@
        "team": "away",
        "player": "Georges Mikautadze",
        "assist": "Sergi Cardona"
+      },
+      {
+       "minute": "45'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Aimar Oroz"
+      },
+      {
+       "minute": "45'+5'",
+       "type": "red",
+       "team": "home",
+       "player": "Enzo Boyomo"
+      },
+      {
+       "minute": "45'+8'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Nicolas Pépé"
+      },
+      {
+       "minute": "45'+8'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Jon Moncayola"
       }
      ],
      "images": [
@@ -7256,6 +7286,22 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/85f99e33-1224-4782-ade4-e934596df99b/85f99e33-1224-4782-ade4-e934596df99b.jpg",
        "caption": "Carlos Romero scores in the 8'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/1697b7dc-557b-4bd7-aaa2-72f7d7a8c57f/1697b7dc-557b-4bd7-aaa2-72f7d7a8c57f.jpg",
+       "caption": "Georges Mikautadze scores in the 31'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/3aa2b1d5-a8e4-4295-9b75-66956c0eb319/3aa2b1d5-a8e4-4295-9b75-66956c0eb319.jpg",
+       "caption": "Georges Mikautadze gets on the scoresheet for Villarreal"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/e41bfec6-70dd-42c8-8f7f-de1612bd39bd/e41bfec6-70dd-42c8-8f7f-de1612bd39bd.jpg",
+       "caption": "Jon Moncayola gets on the scoresheet for Osasuna"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/cc460ba9-3b60-4b91-a791-79177a6b3a3f/cc460ba9-3b60-4b91-a791-79177a6b3a3f.jpg",
+       "caption": "Flavien-Enzo Boyomo gets sent off vs. Villarreal"
       }
      ],
      "videos": [],
@@ -10146,8 +10192,8 @@
      "league": "ita.1",
      "date": "2026-12-19T17:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+4'",
+     "status_text": "75'",
+     "minute": "75'",
      "home": {
       "name": "AC Milan",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -10156,7 +10202,7 @@
      "away": {
       "name": "Como",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "San Siro",
@@ -10174,6 +10220,34 @@
        "team": "home",
        "player": "Christian Pulisic",
        "assist": "Fikayo Tomori"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Yan Couto",
+       "player_out": "Maxence Caqueret"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Luis Milla",
+       "player_out": "Marc Oliver Kempf"
+      },
+      {
+       "minute": "62'",
+       "type": "goal",
+       "team": "away",
+       "player": "Nico Paz",
+       "assist": null
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ardon Jashari",
+       "player_out": "Davide Bartesaghi"
       }
      ],
      "images": [],
@@ -10203,7 +10277,8 @@
          "name": "Davide Bartesaghi",
          "num": "33",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Strahinja Pavlovic",
@@ -10333,7 +10408,8 @@
          "name": "Ardon Jashari",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -10374,7 +10450,8 @@
          "name": "Marc-Oliver Kempf",
          "num": "2",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Assane Diao",
@@ -10404,7 +10481,8 @@
          "name": "Maxence Caqueret",
          "num": "8",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10466,13 +10544,15 @@
          "name": "Yan Couto",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luis Milla",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mauro Vigorito",
@@ -12694,8 +12774,8 @@
      "league": "ger.1",
      "date": "2026-12-19T17:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "RB Leipzig",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
@@ -12721,6 +12801,12 @@
        "type": "red",
        "team": "away",
        "player": "Waldemar Anton"
+      },
+      {
+       "minute": "43'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ezechiel Banzuzi"
       }
      ],
      "images": [],
@@ -17304,8 +17390,8 @@
      "league": "por.1",
      "date": "2026-12-19T18:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "35'",
+     "minute": "35'",
      "home": {
       "name": "Alverca",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
@@ -17473,7 +17559,7 @@
        ]
       },
       "away": {
-       "formation": "4-2-3-1",
+       "formation": "4-3-3",
        "start": [
         {
          "name": "Lucão",
@@ -17494,9 +17580,9 @@
          "place": 3
         },
         {
-         "name": "Gil Martins",
-         "num": "20",
-         "pos": "LM",
+         "name": "Zé Carlos",
+         "num": "6",
+         "pos": "CM",
          "place": 4
         },
         {
@@ -17512,15 +17598,15 @@
          "place": 6
         },
         {
-         "name": "Murilo",
-         "num": "77",
-         "pos": "AM-R",
+         "name": "Santi García",
+         "num": "10",
+         "pos": "RM",
          "place": 7
         },
         {
-         "name": "Zé Carlos",
-         "num": "6",
-         "pos": "RM",
+         "name": "Gil Martins",
+         "num": "20",
+         "pos": "LM",
          "place": 8
         },
         {
@@ -17530,15 +17616,15 @@
          "place": 9
         },
         {
-         "name": "Santi García",
-         "num": "10",
-         "pos": "AM",
+         "name": "Murilo",
+         "num": "77",
+         "pos": "RF",
          "place": 10
         },
         {
          "name": "Agustín Moreira",
          "num": "27",
-         "pos": "AM-L",
+         "pos": "LF",
          "place": 11
         }
        ],
@@ -18606,12 +18692,12 @@
      "league": "ned.1",
      "date": "2026-12-19T17:45Z",
      "status": "live",
-     "status_text": "22'",
-     "minute": "22'",
+     "status_text": "HT",
+     "minute": "45'+1'",
      "home": {
       "name": "Fortuna Sittard",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Sparta Rotterdam",
@@ -18626,6 +18712,13 @@
        "type": "yellow",
        "team": "home",
        "player": "Daley Sinkgraven"
+      },
+      {
+       "minute": "36'",
+       "type": "goal",
+       "team": "home",
+       "player": "Syb van Ottele",
+       "assist": "Daley Sinkgraven"
       }
      ],
      "images": [],
