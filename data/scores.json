@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T21:38:10.434649Z",
+ "generated_at": "2026-12-20T22:08:20.494298Z",
  "window": {
   "from": "2026-12-15T00:00:00Z",
-  "to": "2026-12-22T21:38:10.434649Z"
+  "to": "2026-12-22T22:08:20.494298Z"
  },
  "leagues": [
   {
@@ -10445,9 +10445,9 @@
      "id": "esp.1-401882763",
      "league": "esp.1",
      "date": "2026-12-20T20:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Deportivo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
@@ -10529,9 +10529,65 @@
        "team": "away",
        "player": "Jude Bellingham",
        "assist": "Kylian Mbappé"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Vinícius Júnior",
+       "player_out": "Arda Güler"
+      },
+      {
+       "minute": "84'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Miguel Loureiro"
+      },
+      {
+       "minute": "87'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Kylian Mbappé"
+      },
+      {
+       "minute": "87'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Marc Casadó"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Trent Alexander-Arnold",
+       "player_out": "Jude Bellingham"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Endrick",
+       "player_out": "Kylian Mbappé"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Denzel Dumfries",
+       "player_out": "Yan Diomande"
+      },
+      {
+       "minute": "89'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Adrià Altimira"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
+       "caption": "Real Madrid cruises 3-0 on the road"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/6523187e-c91b-40a0-a923-ad8f31218be5/6523187e-c91b-40a0-a923-ad8f31218be5.jpg",
        "caption": "Kylian Mbappé scores from the spot"
@@ -10539,12 +10595,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/60eae46b-3906-4d13-a526-cb4ea1b7bfc5/60eae46b-3906-4d13-a526-cb4ea1b7bfc5.jpg",
        "caption": "Kylian Mbappé scores in the 65'"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/b5678bf4-e732-49aa-bd28-732b40481d0b/b5678bf4-e732-49aa-bd28-732b40481d0b.jpg",
+       "caption": "Jude Bellingham finds the back of the net for Real Madrid"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882763",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -10746,7 +10806,8 @@
          "name": "Arda Güler",
          "num": "15",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Eduardo Camavinga",
@@ -10759,19 +10820,22 @@
          "name": "Kylian Mbappé",
          "num": "10",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Jude Bellingham",
          "num": "5",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Yan Diomande",
          "num": "25",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10785,7 +10849,8 @@
          "name": "Trent Alexander-Arnold",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andriy Lunin",
@@ -10797,7 +10862,8 @@
          "name": "Vinícius Júnior",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Bernardo Silva",
@@ -10810,7 +10876,8 @@
          "name": "Endrick",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Éder Militão",
@@ -10840,7 +10907,8 @@
          "name": "Denzel Dumfries",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Carlos Espí",
@@ -15139,9 +15207,9 @@
      "id": "ita.1-401874777",
      "league": "ita.1",
      "date": "2026-12-20T19:45Z",
-     "status": "live",
-     "status_text": "90'+3'",
-     "minute": "90'+3'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Atalanta",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
@@ -15264,7 +15332,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401874777",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -24815,8 +24883,8 @@
      "league": "por.1",
      "date": "2026-12-20T20:30Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "82'",
+     "minute": "82'",
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
@@ -24825,7 +24893,7 @@
      "away": {
       "name": "Vitória de Guimaraes",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estádio de São Miguel",
@@ -24848,6 +24916,68 @@
        "team": "home",
        "player_in": "Edgar Antunes",
        "player_out": "Tiago Duarte"
+      },
+      {
+       "minute": "55'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fernando",
+       "player_out": "João Vasconcelos"
+      },
+      {
+       "minute": "55'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tiago Ribeiro",
+       "player_out": "Gonçalo Paciência"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Arnel Jakupović",
+       "player_out": "Alioune Ndoye"
+      },
+      {
+       "minute": "63'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gustavo da Silva",
+       "assist": "Arnel Jakupović"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Vinícius Lopes",
+       "player_out": "Brenner"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Welinton Torrão",
+       "player_out": "Sorriso"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alan",
+       "player_out": "Samu"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Miguel Nogueira",
+       "player_out": "Oumar Camara"
+      },
+      {
+       "minute": "76'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Henrique Silva"
       }
      ],
      "images": [],
@@ -24902,7 +25032,8 @@
          "name": "Brenner",
          "num": "10",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Pedro Ferreira",
@@ -24914,19 +25045,22 @@
          "name": "Gonçalo Paciência",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "João Gonçalves",
          "num": "17",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Sorriso",
          "num": "99",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -24934,7 +25068,8 @@
          "name": "Fernando",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Edgar Antunes",
@@ -24965,7 +25100,8 @@
          "name": "Tiago Ribeiro",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Daniel Borges",
@@ -24995,13 +25131,15 @@
          "name": "Vinícius Lopes",
          "num": "70",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Welinton Torrão",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -25060,19 +25198,22 @@
          "name": "Alioune Ndoye",
          "num": "24",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Samu",
          "num": "20",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Oumar Camara",
          "num": "7",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -25098,7 +25239,8 @@
          "name": "Alan",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yeimar Mosquera",
@@ -25122,13 +25264,15 @@
          "name": "Arnel Jakupovic",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Miguel Nogueira",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Thiago Balieiro",
