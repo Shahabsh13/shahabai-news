@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T21:10:47.965943Z",
+ "generated_at": "2026-12-20T21:38:10.434649Z",
  "window": {
   "from": "2026-12-15T00:00:00Z",
-  "to": "2026-12-22T21:10:47.965943Z"
+  "to": "2026-12-22T21:38:10.434649Z"
  },
  "leagues": [
   {
@@ -10446,8 +10446,8 @@
      "league": "esp.1",
      "date": "2026-12-20T20:00Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Deportivo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
@@ -10456,7 +10456,7 @@
      "away": {
       "name": "Real Madrid",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Riazor",
@@ -10480,12 +10480,65 @@
        "team": "away",
        "player_in": "Bernardo Silva",
        "player_out": "Eduardo Camavinga"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Luismi Cruz",
+       "player_out": "David Mella"
+      },
+      {
+       "minute": "65'",
+       "type": "goal",
+       "team": "away",
+       "player": "Kylian Mbappé",
+       "assist": "Arda Güler"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Marc Casadó",
+       "player_out": "Lorenzo Amatucci"
+      },
+      {
+       "minute": "70'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Adama Traoré",
+       "player_out": "Mario Soriano"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Riki Rodríguez",
+       "player_out": "Diego Villares"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Yeremay Hernández",
+       "player_out": "Pierre-Emerick Aubameyang"
+      },
+      {
+       "minute": "78'",
+       "type": "goal",
+       "team": "away",
+       "player": "Jude Bellingham",
+       "assist": "Kylian Mbappé"
       }
      ],
      "images": [
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/6523187e-c91b-40a0-a923-ad8f31218be5/6523187e-c91b-40a0-a923-ad8f31218be5.jpg",
        "caption": "Kylian Mbappé scores from the spot"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/60eae46b-3906-4d13-a526-cb4ea1b7bfc5/60eae46b-3906-4d13-a526-cb4ea1b7bfc5.jpg",
+       "caption": "Kylian Mbappé scores in the 65'"
       }
      ],
      "videos": [],
@@ -10520,7 +10573,8 @@
          "name": "Mario Soriano Carreno",
          "num": "21",
          "pos": "CM-R",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Lucas Noubi",
@@ -10538,13 +10592,15 @@
          "name": "David Mella",
          "num": "11",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Lorenzo Amatucci",
          "num": "16",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Bil Nsongo",
@@ -10556,13 +10612,15 @@
          "name": "Pierre-Emerick Aubameyang",
          "num": "7",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Diego Villares",
          "num": "8",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10570,7 +10628,8 @@
          "name": "Marc Casadó",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Arnau Comas",
@@ -10582,7 +10641,8 @@
          "name": "Adama Traoré",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dani Barcia",
@@ -10594,13 +10654,15 @@
          "name": "Yeremay Hernández",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Riki Rodríguez",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Álvaro Fernández",
@@ -10624,7 +10686,8 @@
          "name": "Luismi Cruz",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Angeliño",
@@ -15077,12 +15140,12 @@
      "league": "ita.1",
      "date": "2026-12-20T19:45Z",
      "status": "live",
-     "status_text": "65'",
-     "minute": "65'",
+     "status_text": "90'+3'",
+     "minute": "90'+3'",
      "home": {
       "name": "Atalanta",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Napoli",
@@ -15139,6 +15202,62 @@
        "team": "home",
        "player_in": "Éderson",
        "player_out": "Franck Kessie"
+      },
+      {
+       "minute": "65'",
+       "type": "goal",
+       "team": "home",
+       "player": "Nikola Krstovic",
+       "assist": "Nicola Zalewski"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Stanislav Lobotka",
+       "player_out": "Billy Gilmour"
+      },
+      {
+       "minute": "67'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alisson Santos",
+       "player_out": "Matteo Politano"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Frank Anguissa",
+       "player_out": "Noa Lang"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gianluca Gaetano",
+       "player_out": "Nicola Zalewski"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Sead Kolasinac",
+       "player_out": "Charles De Ketelaere"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gianluca Scamacca",
+       "player_out": "Nikola Krstovic"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "David Neres",
+       "player_out": "Rasmus Højlund"
       }
      ],
      "images": [],
@@ -15206,19 +15325,22 @@
          "name": "Nikola Krstovic",
          "num": "90",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Charles De Ketelaere",
          "num": "17",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Nicola Zalewski",
          "num": "59",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -15264,7 +15386,8 @@
          "name": "Gianluca Gaetano",
          "num": "70",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lazar Samardzic",
@@ -15282,13 +15405,15 @@
          "name": "Gianluca Scamacca",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sead Kolasinac",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Relja Obric",
@@ -15342,7 +15467,8 @@
          "name": "Billy Gilmour",
          "num": "6",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Scott McTominay",
@@ -15354,19 +15480,22 @@
          "name": "Rasmus Højlund",
          "num": "19",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Matteo Politano",
          "num": "21",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Noa Lang",
          "num": "70",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -15393,25 +15522,29 @@
          "name": "Alisson Santos",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "David Neres",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Frank Anguissa",
          "num": "99",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Stanislav Lobotka",
          "num": "68",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Claudio Pugliese",
@@ -24682,8 +24815,8 @@
      "league": "por.1",
      "date": "2026-12-20T20:30Z",
      "status": "live",
-     "status_text": "41'",
-     "minute": "41'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
@@ -24702,6 +24835,19 @@
        "type": "yellow",
        "team": "away",
        "player": "Lohann Doucet"
+      },
+      {
+       "minute": "41'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Samu"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Edgar Antunes",
+       "player_out": "Tiago Duarte"
       }
      ],
      "images": [],
@@ -24725,7 +24871,8 @@
          "name": "Tiago Duarte",
          "num": "80",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Guilherme Romão",
@@ -24793,7 +24940,8 @@
          "name": "Edgar Antunes",
          "num": "98",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ythallo",
