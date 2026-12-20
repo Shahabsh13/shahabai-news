@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T19:08:10.858257Z",
+ "generated_at": "2026-12-20T19:38:08.422053Z",
  "window": {
   "from": "2026-12-15T00:00:00Z",
-  "to": "2026-12-22T19:08:10.858257Z"
+  "to": "2026-12-22T19:38:08.422053Z"
  },
  "leagues": [
   {
@@ -9547,9 +9547,9 @@
      "id": "esp.1-401882766",
      "league": "esp.1",
      "date": "2026-12-20T17:30Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Alavés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
@@ -9640,27 +9640,62 @@
        "minute": "79'",
        "type": "sub",
        "team": "away",
-       "player_in": "Ezequiel Ponce",
-       "player_out": "Martim Neto"
+       "player_in": "Josan",
+       "player_out": "Tete Morente"
       },
       {
        "minute": "79'",
        "type": "sub",
        "team": "away",
-       "player_in": "Josan",
-       "player_out": "Tete Morente"
+       "player_in": "Ezequiel Ponce",
+       "player_out": "Martim Neto"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Carlos Protesoni",
+       "player_out": "Pablo Ibáñez"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Xanet Oláiz",
+       "player_out": "Jonny Otto"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mariano Díaz",
+       "player_out": "Lucas Boyé"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ezequiel Ponce"
       }
      ],
      "images": [
       {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/293fa46f-3eca-4ff8-b035-fefda91d4806/293fa46f-3eca-4ff8-b035-fefda91d4806.jpg",
+       "caption": "Alavés vs. Elche - Game Highlights"
+      },
+      {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/bd100b42-e604-4aa5-abd8-cfb0cca984e2/bd100b42-e604-4aa5-abd8-cfb0cca984e2.jpg",
        "caption": "Toni Martínez finds the back of the net for Alavés"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/eced8520-2619-4691-bfe5-c1cf23529f43/eced8520-2619-4691-bfe5-c1cf23529f43.jpg",
+       "caption": "Lucas Boyé scores goal for Alavés"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882766",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -9689,7 +9724,8 @@
          "name": "Jonny",
          "num": "17",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Ville Koski",
@@ -9707,7 +9743,8 @@
          "name": "Pablo Ibáñez",
          "num": "19",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Denis Suárez",
@@ -9720,7 +9757,8 @@
          "name": "Lucas Boyé",
          "num": "15",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Toni Martínez",
@@ -9766,7 +9804,8 @@
          "name": "Carlos Protesoni",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Carles Aleñá",
@@ -9785,7 +9824,8 @@
          "name": "Mariano Díaz",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Youssef Lekhedim",
@@ -9797,7 +9837,8 @@
          "name": "Xanet Oláiz",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Selu Diallo",
@@ -9968,13 +10009,13 @@
      "id": "esp.1-401882761",
      "league": "esp.1",
      "date": "2026-12-20T17:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Getafe",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Levante",
@@ -10048,13 +10089,61 @@
        "team": "away",
        "player_in": "Víctor García",
        "player_out": "Hugo Sotelo"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Francho Serrano",
+       "player_out": "Mario Martín because of an injury"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Enes Ünal",
+       "assist": null
+      },
+      {
+       "minute": "90'+2'",
+       "type": "red",
+       "team": "away",
+       "player": "Nacho Pérez"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Yanis Musuayi",
+       "player_out": "Iván Romero"
+      },
+      {
+       "minute": "90'+6'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Yanis Kasonga Musuayi"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ramón Terrats"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/390ec89f-dd46-4caf-a66d-4eafb2da61ad/390ec89f-dd46-4caf-a66d-4eafb2da61ad.jpg",
+       "caption": "Enes Ünal slots home penalty for Getafe"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/ecfc7643-3d89-4af3-9703-cdfc772244b9/ecfc7643-3d89-4af3-9703-cdfc772244b9.jpg",
+       "caption": "Nacho Pérez gets sent off vs. Getafe"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882761",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -10127,7 +10216,8 @@
          "name": "Mario Martín",
          "num": "6",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10179,7 +10269,8 @@
          "name": "Francho Serrano",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Saba Sazonov",
@@ -10265,7 +10356,8 @@
          "name": "Iván Romero",
          "num": "9",
          "pos": "LM",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10304,7 +10396,8 @@
          "name": "Yanis Kasonga Musuayi",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Axel Tape",
@@ -17997,8 +18090,8 @@
      "league": "ger.1",
      "date": "2026-12-20T18:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Schalke 04",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
@@ -18030,6 +18123,27 @@
        "type": "yellow",
        "team": "home",
        "player": "Adrian Gantenbein"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jan Leszczynski",
+       "player_out": "Ko Itakura"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Robin Hack",
+       "player_out": "Franck Honorat"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hugo Bolin",
+       "player_out": "Florian Neuhaus"
       }
      ],
      "images": [],
@@ -18198,7 +18312,8 @@
          "name": "Kou Itakura",
          "num": "6",
          "pos": "CD",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Kevin Diks",
@@ -18216,7 +18331,8 @@
          "name": "Florian Neuhaus",
          "num": "10",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Tim Kleindienst",
@@ -18228,7 +18344,8 @@
          "name": "Franck Honorat",
          "num": "9",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Wael Mohya",
@@ -18260,7 +18377,8 @@
          "name": "Jan Leszczynski",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Shuto Machino",
@@ -18272,13 +18390,15 @@
          "name": "Robin Hack",
          "num": "25",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hugo Bolin",
          "num": "38",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Isac Lidberg",
@@ -23387,12 +23507,12 @@
      "league": "por.1",
      "date": "2026-12-20T18:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+2'",
+     "status_text": "75'",
+     "minute": "75'",
      "home": {
       "name": "Estrela",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Maritimo",
@@ -23414,6 +23534,47 @@
        "team": "away",
        "player": "Simo",
        "assist": "Vladan Danilović"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rafa Soares",
+       "player_out": "Lucas Mincarelli"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Beni Souza",
+       "player_out": "Alisson Souza"
+      },
+      {
+       "minute": "47'",
+       "type": "goal",
+       "team": "home",
+       "player": "Leandro Antonetti",
+       "assist": null
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Eddy Doué",
+       "player_out": "Lovro Zvonarek"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Nilton Varela",
+       "player_out": "Paulo Henrique"
+      },
+      {
+       "minute": "73'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Eddy Doué"
       }
      ],
      "images": [],
@@ -23443,7 +23604,8 @@
          "name": "Lucas Mincarelli",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Kevin Höög Jansson",
@@ -23467,7 +23629,8 @@
          "name": "Alisson Souza",
          "num": "80",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Joan Jordán",
@@ -23485,7 +23648,8 @@
          "name": "Lovro Zvonarek",
          "num": "14",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Ianis Stoica",
@@ -23499,7 +23663,8 @@
          "name": "Bénito",
          "num": "93",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "René Mitongo",
@@ -23535,13 +23700,15 @@
          "name": "Eddy Doué",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rafa Soares",
          "num": "55",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Emerson Vanga",
@@ -23582,7 +23749,8 @@
          "name": "Paulo Henrique",
          "num": "23",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Vladan Danilovic",
@@ -23591,14 +23759,14 @@
          "place": 4
         },
         {
-         "name": "Romain Correia",
-         "num": "44",
+         "name": "Rafael Fernandes",
+         "num": "4",
          "pos": "CD-R",
          "place": 5
         },
         {
-         "name": "Rafael Fernandes",
-         "num": "4",
+         "name": "Romain Correia",
+         "num": "44",
          "pos": "CD-L",
          "place": 6
         },
@@ -23680,7 +23848,8 @@
          "name": "Nilton",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alfonso Pastor",
@@ -27275,8 +27444,8 @@
      "league": "ned.1",
      "date": "2026-12-20T19:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "PSV Eindhoven",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
