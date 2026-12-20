@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T14:46:43.044327Z",
+ "generated_at": "2026-12-20T15:08:12.792132Z",
  "window": {
   "from": "2026-12-15T00:00:00Z",
-  "to": "2026-12-22T14:46:43.044327Z"
+  "to": "2026-12-22T15:08:12.792132Z"
  },
  "leagues": [
   {
@@ -4986,8 +4986,8 @@
      "league": "eng.1",
      "date": "2026-12-20T14:00Z",
      "status": "live",
-     "status_text": "45'+1'",
-     "minute": "45'+1'",
+     "status_text": "49'",
+     "minute": "49'",
      "home": {
       "name": "Brighton & Hove Albion",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
@@ -5293,8 +5293,8 @@
      "league": "eng.1",
      "date": "2026-12-20T14:00Z",
      "status": "live",
-     "status_text": "45'+1'",
-     "minute": "45'+1'",
+     "status_text": "HT",
+     "minute": "45'+8'",
      "home": {
       "name": "Nottingham Forest",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
@@ -5597,8 +5597,8 @@
      "league": "eng.1",
      "date": "2026-12-20T14:00Z",
      "status": "live",
-     "status_text": "45'+2'",
-     "minute": "45'+2'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Sunderland",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
@@ -5607,7 +5607,7 @@
      "away": {
       "name": "Crystal Palace",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Stadium of Light",
@@ -5624,6 +5624,26 @@
        "type": "yellow",
        "team": "away",
        "player": "Darío Osorio"
+      },
+      {
+       "minute": "45'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Jules Ahoka"
+      },
+      {
+       "minute": "45'+3'",
+       "type": "goal",
+       "team": "away",
+       "player": "Darío Osorio",
+       "assist": "Jefferson Lerma"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dwight McNeil",
+       "player_out": "Darío Osorio"
       }
      ],
      "images": [],
@@ -5822,7 +5842,8 @@
          "name": "Darío Osorio",
          "num": "24",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Yéremy Pino",
@@ -5848,7 +5869,8 @@
          "name": "Dwight McNeil",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucca Benetton",
@@ -7878,9 +7900,9 @@
      "id": "esp.1-401882759",
      "league": "esp.1",
      "date": "2026-12-20T13:00Z",
-     "status": "live",
-     "status_text": "86'",
-     "minute": "86'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Rayo Vallecano",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -8000,9 +8022,40 @@
        "team": "away",
        "player": "Adrián Niño",
        "assist": null
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jens Cajuste",
+       "player_out": "David Larrubia"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Adrián López Molina",
+       "player_out": "Óscar González"
+      },
+      {
+       "minute": "90'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Marash Kumbulla",
+       "player_out": "Óscar Valentín"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Pathé Ciss"
       }
      ],
      "images": [
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7b25bca5-8dbb-4afd-8b49-dab170c9d11a/7b25bca5-8dbb-4afd-8b49-dab170c9d11a.jpg",
+       "caption": "Rayo Vallecano vs. Málaga - Game Highlights"
+      },
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/4c9edd9d-b5db-40d3-bc4b-64208d2ce548/4c9edd9d-b5db-40d3-bc4b-64208d2ce548.jpg",
        "caption": "Adrián Niño slots in the goal for Málaga"
@@ -8022,12 +8075,16 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/c93442ce-1c92-4947-8d15-9cd1e8a23350/c93442ce-1c92-4947-8d15-9cd1e8a23350.jpg",
        "caption": "Alfonso Herrero makes a nice stop"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/2bb5d6af-1cb1-4121-a354-d059a13277ac/2bb5d6af-1cb1-4121-a354-d059a13277ac.jpg",
+       "caption": "Adrián Niño gets on the scoresheet for Málaga"
       }
      ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882759",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -8056,7 +8113,8 @@
          "name": "Óscar Valentín",
          "num": "23",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Mujaid Sadick",
@@ -8141,7 +8199,8 @@
          "name": "Marash Kumbulla",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Randy Nteka",
@@ -8197,7 +8256,8 @@
          "name": "Óscar González",
          "num": "26",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Rafa Rodríguez",
@@ -8223,7 +8283,8 @@
          "name": "David Larrubia",
          "num": "10",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Pablo Martínez",
@@ -8269,7 +8330,8 @@
          "name": "Adrián López Molina",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Adam Aznou",
@@ -8288,7 +8350,8 @@
          "name": "Jens Cajuste",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ramón Enríquez",
@@ -11309,8 +11372,8 @@
      "league": "ita.1",
      "date": "2026-12-20T14:00Z",
      "status": "live",
-     "status_text": "45'",
-     "minute": "45'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Torino",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
@@ -11348,7 +11411,14 @@
        "type": "sub",
        "team": "away",
        "player_in": "Alessandro Romano",
-       "player_out": "Yerry Mina"
+       "player_out": "Yerry Mina because of an injury"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alieu Fadera",
+       "player_out": "Yukinari Sugawara"
       }
      ],
      "images": [],
@@ -11517,7 +11587,8 @@
          "name": "Yukinari Sugawara",
          "num": "28",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Adam Obert",
@@ -11586,7 +11657,8 @@
          "name": "Alieu Fadera",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Yanis Massolin",
@@ -11664,8 +11736,8 @@
      "league": "ita.1",
      "date": "2026-12-20T14:00Z",
      "status": "live",
-     "status_text": "45'+1'",
-     "minute": "45'+1'",
+     "status_text": "49'",
+     "minute": "49'",
      "home": {
       "name": "Venezia",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -11704,6 +11776,12 @@
        "type": "yellow",
        "team": "away",
        "player": "Leonardo Colombo"
+      },
+      {
+       "minute": "45'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Akor Adams"
       }
      ],
      "images": [],
@@ -14535,8 +14613,8 @@
      "league": "ger.1",
      "date": "2026-12-20T14:30Z",
      "status": "live",
-     "status_text": "17'",
-     "minute": "17'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "SC Freiburg",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
@@ -14555,7 +14633,13 @@
        "type": "goal",
        "team": "home",
        "player": "Yuito Suzuki",
-       "assist": null
+       "assist": "Lukas Kübler"
+      },
+      {
+       "minute": "36'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Angelo Stiller"
       }
      ],
      "images": [],
@@ -21814,8 +21898,8 @@
      "league": "ned.1",
      "date": "2026-12-20T13:30Z",
      "status": "live",
-     "status_text": "56'",
-     "minute": "56'",
+     "status_text": "78'",
+     "minute": "78'",
      "home": {
       "name": "Feyenoord Rotterdam",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
@@ -21824,7 +21908,7 @@
      "away": {
       "name": "FC Twente",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-      "score": 1
+      "score": 4
      },
      "round": null,
      "venue": "De Kuip",
@@ -21880,6 +21964,55 @@
        "team": "away",
        "player": "Daouda Weidmann",
        "assist": "Sondre Ørjasæter"
+      },
+      {
+       "minute": "63'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Nigel Groenewald",
+       "player_out": "Filip Thorvaldsen"
+      },
+      {
+       "minute": "65'",
+       "type": "goal",
+       "team": "away",
+       "player": "Daouda Weidmann",
+       "assist": "Sondre Ørjasæter"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nacho Ferri",
+       "player_out": "Tobias van den Elshout"
+      },
+      {
+       "minute": "71'",
+       "type": "goal",
+       "team": "away",
+       "player": "Younes Taha",
+       "assist": null
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Luciano Valente",
+       "player_out": "Javi López"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gaoussou Diarra",
+       "player_out": "Gjivai Zechiël"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mats Deijl",
+       "player_out": "Givairo Read because of an injury"
       }
      ],
      "images": [],
@@ -21903,19 +22036,22 @@
          "name": "Givairo Read",
          "num": "26",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Javi López",
          "num": "16",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Gjivai Zechiël",
          "num": "8",
          "pos": "CM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Thijs Kraaijeveld",
@@ -21952,7 +22088,8 @@
          "name": "Tobias van den Elshout",
          "num": "22",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Anis Hadj Moussa",
@@ -21966,7 +22103,8 @@
          "name": "Gaoussou Diarra",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jerayno Schaken",
@@ -21984,7 +22122,8 @@
          "name": "Nacho Ferri",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sem Steijn",
@@ -22008,7 +22147,8 @@
          "name": "Luciano Valente",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jakub Moder",
@@ -22027,7 +22167,8 @@
          "name": "Mats Deijl",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gijs Smal",
@@ -22080,7 +22221,8 @@
          "name": "Filip Thorvaldsen",
          "num": "17",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Ramiz Zerrouki",
@@ -22156,7 +22298,8 @@
          "name": "Nigel Groenewald",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marko Pjaca",
@@ -22179,8 +22322,8 @@
      "league": "ned.1",
      "date": "2026-12-20T13:30Z",
      "status": "live",
-     "status_text": "55'",
-     "minute": "55'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "SC Cambuur",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
@@ -22189,7 +22332,7 @@
      "away": {
       "name": "FC Groningen",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Kooi Stadium",
@@ -22213,6 +22356,54 @@
        "team": "home",
        "player": "Sami Bouhoudane",
        "assist": "Rafik El Arguioui"
+      },
+      {
+       "minute": "56'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alvin Vilhelm Valdemar Nordin"
+      },
+      {
+       "minute": "59'",
+       "type": "goal",
+       "team": "away",
+       "player": "Tika De Jonge",
+       "assist": "Thom van Bergen"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fabian Kvam",
+       "player_out": "Jason Çeka"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ethan Apkakou",
+       "player_out": "Mathieu Maertens"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ryan Metu",
+       "player_out": "Alvin Nordin"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tyrique Mercera",
+       "player_out": "Wouter Prins"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Wout Asselman",
+       "player_out": "Daan Visser because of an injury"
       }
      ],
      "images": [],
@@ -22254,7 +22445,8 @@
          "name": "Daan Visser",
          "num": "20",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Billy Van Duijl",
@@ -22266,13 +22458,15 @@
          "name": "Jason Ceka",
          "num": "30",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Mathieu Maertens",
          "num": "33",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Sami Bouhoudane",
@@ -22304,7 +22498,8 @@
          "name": "Ethan Apkakou",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iwan Henstra",
@@ -22334,7 +22529,8 @@
          "name": "Wout Asselman",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luca Plogmann",
@@ -22352,7 +22548,8 @@
          "name": "Fabian Kvam",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rik Mulders",
@@ -22387,7 +22584,8 @@
          "name": "Wouter Prins",
          "num": "2",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Tika De Jonge",
@@ -22450,13 +22648,15 @@
          "name": "Tyrique Mercera",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ryan Metu",
          "num": "34",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nils Eggens",
@@ -22499,7 +22699,8 @@
          "num": "16",
          "pos": "SUB",
          "place": 0,
-         "in": true
+         "in": true,
+         "out": true
         },
         {
          "name": "Jismerai Dillema",
@@ -25037,9 +25238,9 @@
      "id": "tur.1-401888214",
      "league": "tur.1",
      "date": "2026-12-20T13:00Z",
-     "status": "live",
-     "status_text": "86'",
-     "minute": "86'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Samsunspor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
@@ -25048,7 +25249,7 @@
      "away": {
       "name": "Gaziantep FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Samsun 19 Mayis Stadium",
@@ -25146,13 +25347,26 @@
        "team": "home",
        "player_in": "Elayis Tavsan",
        "player_out": "Tanguy Coulibaly"
+      },
+      {
+       "minute": "89'",
+       "type": "goal",
+       "team": "away",
+       "player": "Myenty Abena",
+       "assist": null
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Abakar Sylla"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888214",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
