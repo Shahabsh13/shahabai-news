@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T18:08:12.739020Z",
+ "generated_at": "2026-12-20T18:38:20.630215Z",
  "window": {
   "from": "2026-12-15T00:00:00Z",
-  "to": "2026-12-22T18:08:12.739020Z"
+  "to": "2026-12-22T18:38:20.630215Z"
  },
  "leagues": [
   {
@@ -6213,9 +6213,9 @@
      "id": "eng.1-401879204",
      "league": "eng.1",
      "date": "2026-12-20T16:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Arsenal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
@@ -6321,13 +6321,54 @@
        "team": "home",
        "player_in": "Eberechi Eze",
        "player_out": "Noni Madueke"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Shea Lacey",
+       "player_out": "Bryan Mbeumo"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Matheus Cunha",
+       "player_out": "Kobbie Mainoo"
+      },
+      {
+       "minute": "83'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Noussair Mazraoui"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Martín Zubimendi",
+       "player_out": "Bruno Guimarães"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mikel Merino",
+       "player_out": "Martin Ødegaard"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Joshua Zirkzee",
+       "player_out": "Noussair Mazraoui"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401879204",
      "lang": "en",
-     "attendance": null,
+     "attendance": 60259,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -6357,7 +6398,8 @@
          "name": "Bruno Guimarães",
          "num": "39",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Ezri Konsa",
@@ -6394,7 +6436,8 @@
          "name": "Martin Ødegaard",
          "num": "8",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Christos Tzolis",
@@ -6415,7 +6458,8 @@
          "name": "Mikel Merino",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kepa Arrizabalaga",
@@ -6427,7 +6471,8 @@
          "name": "Martín Zubimendi",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jurriën Timber",
@@ -6475,7 +6520,8 @@
          "name": "Noussair Mazraoui",
          "num": "3",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Diogo Dalot",
@@ -6506,13 +6552,15 @@
          "name": "Bryan Mbeumo",
          "num": "19",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Kobbie Mainoo",
          "num": "37",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Marcus Rashford",
@@ -6539,7 +6587,8 @@
          "name": "Matheus Cunha",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Patrick Dorgu",
@@ -6577,13 +6626,15 @@
          "name": "Shea Lacey",
          "num": "31",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joshua Zirkzee",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Karl Darlow",
@@ -9497,8 +9548,8 @@
      "league": "esp.1",
      "date": "2026-12-20T17:30Z",
      "status": "live",
-     "status_text": "37'",
-     "minute": "37'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Alavés",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
@@ -9511,7 +9562,21 @@
      },
      "round": null,
      "venue": "Mendizorrotza",
-     "events": [],
+     "events": [
+      {
+       "minute": "41'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kevin Lomónaco",
+       "player_out": "Pedro Bigas because of an injury"
+      },
+      {
+       "minute": "44'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ángel Pérez"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882766",
@@ -9696,7 +9761,8 @@
          "name": "Pedro Bigas",
          "num": "6",
          "pos": "CD-L",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Javier Morcillo",
@@ -9788,7 +9854,8 @@
          "name": "Kevin Lomónaco",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gonzalo Villar",
@@ -9811,8 +9878,8 @@
      "league": "esp.1",
      "date": "2026-12-20T17:30Z",
      "status": "live",
-     "status_text": "36'",
-     "minute": "36'",
+     "status_text": "47'",
+     "minute": "47'",
      "home": {
       "name": "Getafe",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
@@ -9837,6 +9904,12 @@
        "type": "yellow",
        "team": "home",
        "player": "Dani Carvajal"
+      },
+      {
+       "minute": "43'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Nacho Pérez"
       }
      ],
      "images": [],
@@ -13970,8 +14043,8 @@
      "league": "ita.1",
      "date": "2026-12-20T17:00Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "Genoa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
@@ -13980,11 +14053,61 @@
      "away": {
       "name": "Udinese",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-      "score": 0
+      "score": 2
      },
      "round": null,
      "venue": "Stadio Luigi Ferraris",
-     "events": [],
+     "events": [
+      {
+       "minute": "59'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tommaso Baldanzi",
+       "player_out": "Junior Messias"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Oier Zarraga",
+       "player_out": "Sandi Lovric"
+      },
+      {
+       "minute": "68'",
+       "type": "goal",
+       "team": "away",
+       "player": "Oier Zarraga",
+       "assist": "Jurgen Ekkelenkamp"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Stephan El Shaarawy",
+       "player_out": "Mikael Ellertsson"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Lorenzo Venturino",
+       "player_out": "Djibril Sow"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Idrissa Gueye",
+       "player_out": "Vakoun Bayo"
+      },
+      {
+       "minute": "77'",
+       "type": "goal",
+       "team": "away",
+       "player": "Idrissa Gueye",
+       "assist": "Hassane Kamara"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875045",
@@ -14006,7 +14129,8 @@
          "name": "Mikael Ellertsson",
          "num": "77",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Mario Mitaj",
@@ -14042,7 +14166,8 @@
          "name": "Djibril Sow",
          "num": "97",
          "pos": "CM-L",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Milutin Osmajic",
@@ -14054,7 +14179,8 @@
          "name": "Junior Messias",
          "num": "10",
          "pos": "CF-R",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Hamed Traoré",
@@ -14098,7 +14224,8 @@
          "name": "Stephan El Shaarawy",
          "num": "92",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Cody Drameh",
@@ -14116,7 +14243,8 @@
          "name": "Lorenzo Venturino",
          "num": "76",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alexsandro Amorim",
@@ -14134,7 +14262,8 @@
          "name": "Tommaso Baldanzi",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Leo Østigard",
@@ -14199,7 +14328,8 @@
          "name": "Sandi Lovric",
          "num": "4",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Jurgen Ekkelenkamp",
@@ -14211,7 +14341,8 @@
          "name": "Bayo Youssouf",
          "num": "15",
          "pos": "CF-L",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Nicolò Zaniolo",
@@ -14291,7 +14422,8 @@
          "name": "Idrissa Gueye",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jakub Piotrowski",
@@ -14315,7 +14447,8 @@
          "name": "Oier Zarraga",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -17214,18 +17347,18 @@
      "id": "ger.1-401884694",
      "league": "ger.1",
      "date": "2026-12-20T16:30Z",
-     "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "1. FC Union Berlin",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "TSG Hoffenheim",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-      "score": 4
+      "score": 5
      },
      "round": null,
      "venue": "Stadion An der Alten Försterei",
@@ -17343,13 +17476,41 @@
        "team": "away",
        "player_in": "Valentin Lässig",
        "player_out": "Patrick Wimmer"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tim Skarke",
+       "player_out": "Jeong Woo-Yeong"
+      },
+      {
+       "minute": "79'",
+       "type": "goal",
+       "team": "home",
+       "player": "Leopold Querfeld",
+       "assist": "Livan Burcu"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alexander Prass",
+       "player_out": "Vladimír Coufal"
+      },
+      {
+       "minute": "90'",
+       "type": "goal",
+       "team": "away",
+       "player": "Valentin Lässig",
+       "assist": "Andrej Kramaric"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401884694",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -17398,7 +17559,8 @@
          "name": "Jeong Woo-Yeong",
          "num": "11",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Aljoscha Kemlein",
@@ -17484,7 +17646,8 @@
          "name": "Tim Skarke",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -17520,7 +17683,8 @@
          "name": "Vladimír Coufal",
          "num": "34",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Koki Machida",
@@ -17574,7 +17738,8 @@
          "name": "Alexander Prass",
          "num": "22",
          "pos": null,
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luca Philipp",
@@ -17629,18 +17794,18 @@
      "id": "ger.1-401884693",
      "league": "ger.1",
      "date": "2026-12-20T18:30Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "8'",
+     "minute": "8'",
      "home": {
       "name": "Schalke 04",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Borussia Mönchengladbach",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Veltins Arena",
@@ -17648,7 +17813,266 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401884693",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "3-4-2-1",
+       "start": [
+        {
+         "name": "Loris Karius",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Adrian Gantenbein",
+         "num": "17",
+         "pos": "RM",
+         "place": 2
+        },
+        {
+         "name": "Dejan Ljubicic",
+         "num": "21",
+         "pos": "LM",
+         "place": 3
+        },
+        {
+         "name": "Hasan Kurucay",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Nikola Katic",
+         "num": "25",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Mert Can Ayhan",
+         "num": "43",
+         "pos": "CD-R",
+         "place": 6
+        },
+        {
+         "name": "Soufian El-Faouzi",
+         "num": "23",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Satoshi Tanaka",
+         "num": "13",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Moussa Sylla",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Kenan Karaman",
+         "num": "19",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Hwang Hee-Chan",
+         "num": "7",
+         "pos": "CF-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Janik Bachmann",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Luca Vozar",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Finn Porath",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Timo Becker",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Kevin Müller",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Adil Aouchiche",
+         "num": "24",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ron Schallenberg",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Edin Dzeko",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Junior Adamu",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "3-4-2-1",
+       "start": [
+        {
+         "name": "Daniel Batz",
+         "num": "33",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Joe Scally",
+         "num": "29",
+         "pos": "RM",
+         "place": 2
+        },
+        {
+         "name": "Jens Castrop",
+         "num": "17",
+         "pos": "LM",
+         "place": 3
+        },
+        {
+         "name": "Fabio Chiarodia",
+         "num": "2",
+         "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Kou Itakura",
+         "num": "6",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Kevin Diks",
+         "num": "4",
+         "pos": "CD-R",
+         "place": 6
+        },
+        {
+         "name": "Zento Uno",
+         "num": "47",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Florian Neuhaus",
+         "num": "10",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Tim Kleindienst",
+         "num": "11",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Franck Honorat",
+         "num": "9",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Wael Mohya",
+         "num": "36",
+         "pos": "CF-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Kevin Stöger",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Moritz Nicolas",
+         "num": "1",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "David Herold",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jan Leszczynski",
+         "num": "5",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Shuto Machino",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Robin Hack",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hugo Bolin",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Isac Lidberg",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mathieu Nguefack",
+         "num": "34",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     }
    ],
    "order": 5
@@ -22741,8 +23165,8 @@
      "league": "por.1",
      "date": "2026-12-20T18:00Z",
      "status": "live",
-     "status_text": "5'",
-     "minute": "5'",
+     "status_text": "35'",
+     "minute": "35'",
      "home": {
       "name": "Estrela",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
@@ -22751,11 +23175,25 @@
      "away": {
       "name": "Maritimo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estádio José Gomes",
-     "events": [],
+     "events": [
+      {
+       "minute": "17'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Martín Tejón"
+      },
+      {
+       "minute": "29'",
+       "type": "goal",
+       "team": "away",
+       "player": "Simo",
+       "assist": "Vladan Danilović"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885365",
