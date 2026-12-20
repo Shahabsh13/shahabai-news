@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T22:08:20.494298Z",
+ "generated_at": "2026-12-20T22:13:50.811551Z",
  "window": {
   "from": "2026-12-15T00:00:00Z",
-  "to": "2026-12-22T22:08:20.494298Z"
+  "to": "2026-12-22T22:13:50.811551Z"
  },
  "leagues": [
   {
@@ -24883,8 +24883,8 @@
      "league": "por.1",
      "date": "2026-12-20T20:30Z",
      "status": "live",
-     "status_text": "82'",
-     "minute": "82'",
+     "status_text": "88'",
+     "minute": "88'",
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
@@ -24978,6 +24978,13 @@
        "type": "yellow",
        "team": "home",
        "player": "Henrique Silva"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Victor Andersson",
+       "player_out": "Gustavo Silva"
       }
      ],
      "images": [],
@@ -25186,7 +25193,8 @@
          "name": "Gustavo da Silva",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Gonçalo Nogueira",
@@ -25284,7 +25292,8 @@
          "name": "Victor Andersson",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Telmo Arcanjo",
