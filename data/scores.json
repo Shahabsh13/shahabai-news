@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T18:48:22.467289Z",
+ "generated_at": "2026-12-21T19:08:09.720897Z",
  "window": {
   "from": "2026-12-16T00:00:00Z",
-  "to": "2026-12-23T18:48:22.467289Z"
+  "to": "2026-12-23T19:08:09.720897Z"
  },
  "leagues": [
   {
@@ -22720,18 +22720,18 @@
      "id": "ksa.1-401900903",
      "league": "ksa.1",
      "date": "2026-12-21T17:00Z",
-     "status": "live",
-     "status_text": "86'",
-     "minute": "86'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Ittihad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Al Shabab",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-      "score": 3
+      "score": 4
      },
      "round": null,
      "venue": "Prince Abdullah Al-Faisal Stadium",
@@ -22844,13 +22844,54 @@
        "team": "home",
        "player_in": "Muath",
        "player_out": "Abdi Faris"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Awad Al Nashri",
+       "player_out": "Abdullah Al Hawsawi"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sultan",
+       "player_out": "Dhari Al Anazi"
+      },
+      {
+       "minute": "88'",
+       "type": "goal",
+       "team": "home",
+       "player": "Saleh Al-Shehri",
+       "assist": null
+      },
+      {
+       "minute": "90'",
+       "type": "goal",
+       "team": "away",
+       "player": "Yannick Carrasco",
+       "assist": null
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ricardo Mathias"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "goal",
+       "team": "home",
+       "player": "George Ilenikhena",
+       "assist": null
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900903",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -23004,13 +23045,15 @@
          "name": "Abdullah Al Hawsawi",
          "num": "27",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Dhari Al Anazi",
          "num": "21",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Josh Brownhill",
@@ -23094,13 +23137,15 @@
          "name": "Awad Al Nashri",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Sultan",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al Mahasna",
@@ -25340,21 +25385,36 @@
      "league": "por.1",
      "date": "2026-12-21T18:45Z",
      "status": "live",
-     "status_text": "1'",
-     "minute": "1'",
+     "status_text": "21'",
+     "minute": "21'",
      "home": {
       "name": "Rio Ave",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Benfica",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Estádio do Rio Ave",
-     "events": [],
+     "events": [
+      {
+       "minute": "11'",
+       "type": "goal",
+       "team": "home",
+       "player": "Tamble",
+       "assist": null
+      },
+      {
+       "minute": "19'",
+       "type": "goal",
+       "team": "away",
+       "player": "Alexander Bah",
+       "assist": null
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885360",
@@ -25405,7 +25465,7 @@
         {
          "name": "Sebastian Clemmensen",
          "num": "80",
-         "pos": "LM",
+         "pos": "RM",
          "place": 7
         },
         {
@@ -25429,7 +25489,7 @@
         {
          "name": "Diogo Bezerra",
          "num": "7",
-         "pos": "RM",
+         "pos": "LM",
          "place": 11
         }
        ],
@@ -32895,9 +32955,9 @@
      "id": "tur.1-401888220",
      "league": "tur.1",
      "date": "2026-12-21T17:00Z",
-     "status": "live",
-     "status_text": "90'+1'",
-     "minute": "90'+1'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Trabzonspor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
@@ -32906,7 +32966,7 @@
      "away": {
       "name": "Kocaelispor",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Papara Park",
@@ -32997,13 +33057,20 @@
        "team": "home",
        "player_in": "Paul Onuachu",
        "player_out": "Melih Kabasakal"
+      },
+      {
+       "minute": "90'+5'",
+       "type": "goal",
+       "team": "away",
+       "player": "Tobias Gulliksen",
+       "assist": null
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401888220",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
