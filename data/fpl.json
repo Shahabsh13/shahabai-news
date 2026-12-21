@@ -645,8 +645,8 @@
             "bonus": 0
           }
         ],
-        "news": "Unspecified injury - 75% chance of playing",
-        "news_fa": "آسیب نامشخص - 75٪ احتمال بازی"
+        "news": "Illness - 75% chance of playing",
+        "news_fa": "بیماری - 75٪ احتمال بازی کردن"
       },
       {
         "name": "Saka",
@@ -2687,7 +2687,7 @@
           "pos": "FWD",
           "pos_fa": "مهاجم",
           "price": 6.5,
-          "selected_by": 27.9,
+          "selected_by": 28.0,
           "mine": false,
           "id": 346,
           "form": 7.3,
@@ -3114,7 +3114,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.5,
-        "selected_by": 27.9,
+        "selected_by": 28.0,
         "mine": false,
         "id": 346,
         "form": 7.3,
@@ -4602,7 +4602,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.5,
-        "selected_by": 27.9,
+        "selected_by": 28.0,
         "mine": false,
         "id": 346,
         "form": 7.3,
@@ -4699,7 +4699,7 @@
             "bonus": 3
           }
         ],
-        "count": 215177
+        "count": 216488
       },
       {
         "name": "Barnes",
@@ -4805,7 +4805,7 @@
             "bonus": 3
           }
         ],
-        "count": 138980
+        "count": 139895
       },
       {
         "name": "O.Dango",
@@ -4911,7 +4911,7 @@
             "bonus": 0
           }
         ],
-        "count": 60723
+        "count": 61257
       },
       {
         "name": "Thiago",
@@ -5017,7 +5017,7 @@
             "bonus": 0
           }
         ],
-        "count": 59135
+        "count": 59705
       },
       {
         "name": "N.Jackson",
@@ -5123,7 +5123,7 @@
             "bonus": 0
           }
         ],
-        "count": 58096
+        "count": 58451
       }
     ],
     "transfers_out": [
@@ -5231,7 +5231,7 @@
             "bonus": 0
           }
         ],
-        "count": 175959
+        "count": 177188
       },
       {
         "name": "Tavernier",
@@ -5337,7 +5337,7 @@
             "bonus": 0
           }
         ],
-        "count": 129368
+        "count": 130484
       },
       {
         "name": "Isak",
@@ -5443,7 +5443,7 @@
             "bonus": 0
           }
         ],
-        "count": 120466
+        "count": 121252
       },
       {
         "name": "Calafiori",
@@ -5549,71 +5549,93 @@
             "bonus": 0
           }
         ],
-        "count": 80446
+        "count": 81564
       },
       {
-        "name": "Virgil",
-        "team": "LIV",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_14-66.webp",
-        "pos": "DEF",
-        "pos_fa": "مدافع",
-        "price": 6.4,
-        "selected_by": 12.3,
+        "name": "Gibbs-White",
+        "team": "NFO",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_17-66.webp",
+        "pos": "MID",
+        "pos_fa": "هافبک",
+        "price": 8.0,
+        "selected_by": 15.5,
         "mine": false,
-        "id": 356,
-        "form": 2.2,
-        "ep_next": 0.6,
-        "total_points": 56,
-        "status": "d",
-        "chance": 25,
+        "id": 480,
+        "form": 5.0,
+        "ep_next": 5.0,
+        "total_points": 69,
+        "status": "a",
+        "chance": 100,
         "fixtures": [
           {
             "gw": 17,
-            "opp": "HUL",
+            "opp": "MUN",
             "home": false,
             "fdr": 3
           },
           {
             "gw": 18,
-            "opp": "AVL",
+            "opp": "NEW",
             "home": false,
             "fdr": 3
           },
           {
             "gw": 19,
-            "opp": "COV",
+            "opp": "FUL",
             "home": true,
             "fdr": 2
           },
           {
             "gw": 20,
-            "opp": "SUN",
-            "home": false,
+            "opp": "HUL",
+            "home": true,
             "fdr": 3
           },
           {
             "gw": 21,
-            "opp": "CRY",
-            "home": true,
-            "fdr": 2
+            "opp": "MCI",
+            "home": false,
+            "fdr": 5
           }
         ],
         "recent": [
           {
             "gw": 12,
-            "opp": "EVE",
-            "home": false,
-            "points": 4,
+            "opp": "CHE",
+            "home": true,
+            "points": 13,
             "minutes": 90,
-            "goals": 0,
+            "goals": 2,
             "assists": 0,
             "cs": 0,
-            "bonus": 0
+            "bonus": 1
           },
           {
             "gw": 13,
-            "opp": "SUN",
+            "opp": "HUL",
+            "home": false,
+            "points": 8,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 14,
+            "opp": "BHA",
             "home": true,
+            "points": 3,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 15,
+            "opp": "SUN",
+            "home": false,
             "points": 2,
             "minutes": 90,
             "goals": 0,
@@ -5622,51 +5644,29 @@
             "bonus": 0
           },
           {
-            "gw": 14,
-            "opp": "CHE",
-            "home": false,
-            "points": 1,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 15,
-            "opp": "LEE",
-            "home": true,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
             "gw": 16,
-            "opp": "TOT",
+            "opp": "EVE",
             "home": true,
-            "points": 0,
-            "minutes": 0,
+            "points": 2,
+            "minutes": 90,
             "goals": 0,
             "assists": 0,
             "cs": 0,
             "bonus": 0
           }
         ],
-        "count": 42250
+        "count": 42572
       }
     ]
   },
-  "generated_at": "2026-12-21T09:08:38.046637Z",
+  "generated_at": "2026-12-21T09:39:03.233369Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8103463,
+  "overall_rank": 8103461,
   "total_points": 754,
   "gw": 16,
   "gw_points": 73,
-  "gw_rank": 3675942,
+  "gw_rank": 3675939,
   "bank": 0.1,
   "team_value": 103.1,
   "next_gw": 17,
@@ -7440,7 +7440,7 @@
     "gw": 16,
     "finished": false,
     "chip": null,
-    "generated_at": "2026-12-21T09:08:38.081674Z",
+    "generated_at": "2026-12-21T09:39:03.405180Z",
     "points": 73,
     "hit": 0,
     "average": 62,
