@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T21:08:28.551910Z",
+ "generated_at": "2026-12-21T21:38:10.931812Z",
  "window": {
   "from": "2026-12-16T00:00:00Z",
-  "to": "2026-12-23T21:08:28.551910Z"
+  "to": "2026-12-23T21:38:10.931812Z"
  },
  "leagues": [
   {
@@ -6726,12 +6726,12 @@
      "league": "eng.1",
      "date": "2026-12-21T20:00Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Chelsea",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Aston Villa",
@@ -6778,6 +6778,53 @@
        "type": "yellow",
        "team": "away",
        "player": "João Gomes"
+      },
+      {
+       "minute": "55'",
+       "type": "red",
+       "team": "away",
+       "player": "João Gomes"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Cole Palmer",
+       "player_out": "Malo Gusto"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "João Pedro",
+       "player_out": "Roméo Lavia"
+      },
+      {
+       "minute": "68'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Alysson"
+      },
+      {
+       "minute": "73'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ibrahim Mbaye",
+       "player_out": "Alysson"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tyrone Mings",
+       "player_out": "Matty Cash"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Emiliano Buendía",
+       "player_out": "Johan Manzambi"
       }
      ],
      "images": [],
@@ -6801,7 +6848,8 @@
          "name": "Malo Gusto",
          "num": "27",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Pep Chavarría",
@@ -6813,7 +6861,8 @@
          "name": "Romeo Lavia",
          "num": "45",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Josh Acheampong",
@@ -6863,7 +6912,8 @@
          "name": "João Pedro",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Geovany Quenda",
@@ -6899,7 +6949,8 @@
          "name": "Cole Palmer",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marco Palestra",
@@ -6928,7 +6979,8 @@
          "name": "Matty Cash",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Ian Maatsen",
@@ -6958,7 +7010,8 @@
          "name": "Alysson",
          "num": "47",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Boubacar Kamara",
@@ -6982,7 +7035,8 @@
          "name": "Johan Manzambi",
          "num": "44",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -7002,7 +7056,8 @@
          "name": "Emiliano Buendía",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Matteo Ruggeri",
@@ -7014,7 +7069,8 @@
          "name": "Tyrone Mings",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ross Barkley",
@@ -7038,7 +7094,8 @@
          "name": "Ibrahim Mbaye",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -11298,12 +11355,12 @@
      "league": "esp.1",
      "date": "2026-12-21T20:00Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+6'",
+     "status_text": "75'",
+     "minute": "75'",
      "home": {
       "name": "Athletic Club",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Real Betis",
@@ -11338,6 +11395,68 @@
        "type": "yellow",
        "team": "home",
        "player": "Aymeric Laporte"
+      },
+      {
+       "minute": "49'",
+       "type": "goal",
+       "team": "home",
+       "player": "Robert Navarro",
+       "assist": "Oihan Sancet"
+      },
+      {
+       "minute": "51'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Junior Firpo"
+      },
+      {
+       "minute": "56'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Beñat Prados",
+       "player_out": "Beñat Gerenabarrena because of an injury"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jesús Areso",
+       "player_out": "Hugo Rincón"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Álvaro Fidalgo",
+       "player_out": "Isco"
+      },
+      {
+       "minute": "61'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "José Antonio Morante",
+       "player_out": "Héctor Bellerín because of an injury"
+      },
+      {
+       "minute": "66'",
+       "type": "goal",
+       "team": "home",
+       "player": "Nico Williams",
+       "assist": null
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Rodrigo Riquelme",
+       "player_out": "Abde Ezzalzouli"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Troy Parrott",
+       "player_out": "Cucho Hernández"
       }
      ],
      "images": [
@@ -11348,6 +11467,10 @@
       {
        "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/e7667cf8-cd70-4769-9f72-d37971514187/e7667cf8-cd70-4769-9f72-d37971514187.jpg",
        "caption": "Iñaki Williams sees red against Real Betis"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/92260add-cd02-4244-9bc6-d2444048d228/92260add-cd02-4244-9bc6-d2444048d228.jpg",
+       "caption": "Robert Navarro slots in the goal for Athletic Club"
       }
      ],
      "videos": [],
@@ -11370,7 +11493,8 @@
          "name": "Hugo Rincón",
          "num": "15",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Yuri Berchiche",
@@ -11382,7 +11506,8 @@
          "name": "Beñat Gerenabarrena",
          "num": "24",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Dani Vivian",
@@ -11457,7 +11582,8 @@
          "name": "Beñat Prados",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Christian Imga",
@@ -11481,7 +11607,8 @@
          "name": "Jesús Areso",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Alejandro Rego",
@@ -11517,7 +11644,8 @@
          "name": "Héctor Bellerín",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Junior Firpo",
@@ -11559,19 +11687,22 @@
          "name": "Cucho Hernández",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Isco",
          "num": "22",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Abde Ezzalzouli",
          "num": "10",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -11603,7 +11734,8 @@
          "name": "Troy Parrott",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Facundo Bernal",
@@ -11615,7 +11747,8 @@
          "name": "Rodrigo Riquelme",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Iker Losada",
@@ -11627,13 +11760,15 @@
          "name": "Álvaro Fidalgo",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "José Morante",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fran García",
@@ -26461,17 +26596,17 @@
      "league": "por.1",
      "date": "2026-12-21T20:45Z",
      "status": "live",
-     "status_text": "20'",
-     "minute": "20'",
+     "status_text": "HT",
+     "minute": "45'+3'",
      "home": {
       "name": "FC Famalicao",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "FC Porto",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Estádio Municipal 22 de Junho",
@@ -26488,6 +26623,45 @@
        "type": "yellow",
        "team": "away",
        "player": "Pepê"
+      },
+      {
+       "minute": "21'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Tom van de Looi"
+      },
+      {
+       "minute": "26'",
+       "type": "goal",
+       "team": "home",
+       "player": "Óscar Aranda",
+       "assist": "Mathias de Amorim"
+      },
+      {
+       "minute": "30'",
+       "type": "goal",
+       "team": "away",
+       "player": "Samu Aghehowa",
+       "assist": "Alberto Costa"
+      },
+      {
+       "minute": "34'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jakub Kiwior"
+      },
+      {
+       "minute": "39'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Victor Froholdt"
+      },
+      {
+       "minute": "45'+2'",
+       "type": "goal",
+       "team": "away",
+       "player": "Borja Sainz",
+       "assist": null
       }
      ],
      "images": [],
