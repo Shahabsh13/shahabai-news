@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T21:38:10.931812Z",
+ "generated_at": "2026-12-21T22:08:12.884955Z",
  "window": {
   "from": "2026-12-16T00:00:00Z",
-  "to": "2026-12-23T21:38:10.931812Z"
+  "to": "2026-12-23T22:08:12.884955Z"
  },
  "leagues": [
   {
@@ -6725,9 +6725,9 @@
      "id": "eng.1-401879202",
      "league": "eng.1",
      "date": "2026-12-21T20:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Chelsea",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
@@ -6825,13 +6825,40 @@
        "team": "away",
        "player_in": "Emiliano Buendía",
        "player_out": "Johan Manzambi"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Valentín Barco",
+       "player_out": "Pep Chavarría"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ross Barkley",
+       "player_out": "John McGinn"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Aaron Wan-Bissaka",
+       "player_out": "Nicolas Jackson"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Valentín Barco"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401879202",
      "lang": "en",
-     "attendance": null,
+     "attendance": 39699,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -6855,7 +6882,8 @@
          "name": "Pep Chavarría",
          "num": "29",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Romeo Lavia",
@@ -6925,7 +6953,8 @@
          "name": "Valentín Barco",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mike Penders",
@@ -7023,13 +7052,15 @@
          "name": "Nicolas Jackson",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "John McGinn",
          "num": "7",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Johan Manzambi",
@@ -7044,7 +7075,8 @@
          "name": "Aaron Wan-Bissaka",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marco Bizot",
@@ -7076,7 +7108,8 @@
          "name": "Ross Barkley",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Brian Madjo",
@@ -11354,9 +11387,9 @@
      "id": "esp.1-401882765",
      "league": "esp.1",
      "date": "2026-12-21T20:00Z",
-     "status": "live",
-     "status_text": "75'",
-     "minute": "75'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Athletic Club",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
@@ -11457,6 +11490,39 @@
        "team": "away",
        "player_in": "Troy Parrott",
        "player_out": "Cucho Hernández"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mikel Jauregizar",
+       "player_out": "Robert Navarro"
+      },
+      {
+       "minute": "80'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Alejandro Rego",
+       "player_out": "Peio Canales"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fran García",
+       "player_out": "Junior Firpo"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Natan"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Nelson Deossa"
       }
      ],
      "images": [
@@ -11476,7 +11542,7 @@
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401882765",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -11525,7 +11591,8 @@
          "name": "Robert Navarro",
          "num": "23",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Iñigo Ruiz de Galarreta",
@@ -11558,7 +11625,8 @@
          "name": "Mikel Jauregizar",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Álex Padilla",
@@ -11614,14 +11682,16 @@
          "name": "Alejandro Rego",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Peio Canales",
          "num": "28",
          "pos": "SUB",
          "place": 0,
-         "in": true
+         "in": true,
+         "out": true
         },
         {
          "name": "Aitor Paredes",
@@ -11651,7 +11721,8 @@
          "name": "Junior Firpo",
          "num": "23",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Marc Roca",
@@ -11774,7 +11845,8 @@
          "name": "Fran García",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -26596,12 +26668,12 @@
      "league": "por.1",
      "date": "2026-12-21T20:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "60'",
+     "minute": "60'",
      "home": {
       "name": "FC Famalicao",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "FC Porto",
@@ -26661,6 +26733,13 @@
        "type": "goal",
        "team": "away",
        "player": "Borja Sainz",
+       "assist": null
+      },
+      {
+       "minute": "50'",
+       "type": "goal",
+       "team": "home",
+       "player": "Óscar Aranda",
        "assist": null
       }
      ],

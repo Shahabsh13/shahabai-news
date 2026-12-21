@@ -1721,6 +1721,112 @@
           "points": 8
         },
         {
+          "name": "Suzuki",
+          "team": "AVL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7_1-66.webp",
+          "pos": "GK",
+          "pos_fa": "دروازه‌بان",
+          "price": 5.1,
+          "selected_by": 3.7,
+          "mine": false,
+          "id": 597,
+          "form": 3.6,
+          "ep_next": 3.6,
+          "total_points": 55,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 17,
+              "opp": "LEE",
+              "home": true,
+              "fdr": 3
+            },
+            {
+              "gw": 18,
+              "opp": "LIV",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 19,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 20,
+              "opp": "EVE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 21,
+              "opp": "MUN",
+              "home": true,
+              "fdr": 2
+            }
+          ],
+          "recent": [
+            {
+              "gw": 12,
+              "opp": "IPS",
+              "home": false,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 13,
+              "opp": "EVE",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "CRY",
+              "home": true,
+              "points": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "COV",
+              "home": false,
+              "points": 6,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 16,
+              "opp": "CHE",
+              "home": false,
+              "points": 7,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 1
+            }
+          ],
+          "points": 7
+        },
+        {
           "name": "Leno",
           "team": "FUL",
           "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_54_1-66.webp",
@@ -1825,112 +1931,6 @@
             }
           ],
           "points": 7
-        },
-        {
-          "name": "Trafford",
-          "team": "LEE",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_2_1-66.webp",
-          "pos": "GK",
-          "pos_fa": "دروازه‌بان",
-          "price": 5.2,
-          "selected_by": 11.2,
-          "mine": false,
-          "id": 385,
-          "form": 5.4,
-          "ep_next": 5.4,
-          "total_points": 83,
-          "status": "a",
-          "chance": null,
-          "fixtures": [
-            {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 18,
-              "opp": "HUL",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 19,
-              "opp": "EVE",
-              "home": true,
-              "fdr": 3
-            },
-            {
-              "gw": 20,
-              "opp": "MCI",
-              "home": true,
-              "fdr": 4
-            },
-            {
-              "gw": 21,
-              "opp": "TOT",
-              "home": false,
-              "fdr": 3
-            }
-          ],
-          "recent": [
-            {
-              "gw": 12,
-              "opp": "COV",
-              "home": true,
-              "points": 7,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 13,
-              "opp": "MCI",
-              "home": false,
-              "points": 1,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "IPS",
-              "home": true,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "points": 11,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 3
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
-              "home": true,
-              "points": 6,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            }
-          ],
-          "points": 6
         }
       ],
       "DEF": [
@@ -3628,7 +3628,7 @@
             "opp": "AVL",
             "home": true,
             "points": 2,
-            "minutes": 79,
+            "minutes": 90,
             "goals": 0,
             "assists": 0,
             "cs": 0,
@@ -4477,11 +4477,11 @@
             "gw": 16,
             "opp": "CHE",
             "home": false,
-            "points": 0,
-            "minutes": 54,
+            "points": 2,
+            "minutes": 87,
             "goals": 0,
             "assists": 0,
-            "cs": 0,
+            "cs": 1,
             "bonus": 0
           }
         ],
@@ -4699,7 +4699,7 @@
             "bonus": 3
           }
         ],
-        "count": 248931
+        "count": 252727
       },
       {
         "name": "Barnes",
@@ -4805,7 +4805,7 @@
             "bonus": 3
           }
         ],
-        "count": 164534
+        "count": 167994
       },
       {
         "name": "O.Dango",
@@ -4911,7 +4911,7 @@
             "bonus": 0
           }
         ],
-        "count": 75801
+        "count": 78238
       },
       {
         "name": "Thiago",
@@ -5017,7 +5017,7 @@
             "bonus": 0
           }
         ],
-        "count": 75132
+        "count": 77474
       },
       {
         "name": "Muharemović",
@@ -5026,7 +5026,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.4,
-        "selected_by": 15.0,
+        "selected_by": 15.1,
         "mine": true,
         "id": 334,
         "form": 5.4,
@@ -5123,7 +5123,7 @@
             "bonus": 0
           }
         ],
-        "count": 73035
+        "count": 74827
       }
     ],
     "transfers_out": [
@@ -5134,7 +5134,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.8,
-        "selected_by": 31.5,
+        "selected_by": 31.4,
         "mine": true,
         "id": 79,
         "form": 3.0,
@@ -5231,7 +5231,7 @@
             "bonus": 0
           }
         ],
-        "count": 213871
+        "count": 222803
       },
       {
         "name": "Tavernier",
@@ -5240,7 +5240,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.9,
-        "selected_by": 36.3,
+        "selected_by": 36.2,
         "mine": true,
         "id": 68,
         "form": 3.6,
@@ -5337,7 +5337,7 @@
             "bonus": 0
           }
         ],
-        "count": 167799
+        "count": 175114
       },
       {
         "name": "Isak",
@@ -5443,7 +5443,7 @@
             "bonus": 0
           }
         ],
-        "count": 142949
+        "count": 147213
       },
       {
         "name": "Calafiori",
@@ -5549,7 +5549,7 @@
             "bonus": 0
           }
         ],
-        "count": 111614
+        "count": 115519
       },
       {
         "name": "Gibbs-White",
@@ -5655,18 +5655,18 @@
             "bonus": 0
           }
         ],
-        "count": 55249
+        "count": 57091
       }
     ]
   },
-  "generated_at": "2026-12-21T21:38:51.767820Z",
+  "generated_at": "2026-12-21T22:08:44.294580Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8164444,
+  "overall_rank": 8166198,
   "total_points": 754,
   "gw": 16,
   "gw_points": 73,
-  "gw_rank": 4297582,
+  "gw_rank": 4308295,
   "bank": 0.1,
   "team_value": 103.1,
   "next_gw": 17,
@@ -6028,7 +6028,7 @@
       "ep_next": 5.4,
       "total_points": 85,
       "gw_points": 6,
-      "selected_by": 15.0,
+      "selected_by": 15.1,
       "status": "a",
       "chance": null,
       "news": "",
@@ -6252,7 +6252,7 @@
       "ep_next": 3.6,
       "total_points": 84,
       "gw_points": 3,
-      "selected_by": 36.3,
+      "selected_by": 36.2,
       "status": "a",
       "chance": null,
       "news": "",
@@ -6700,7 +6700,7 @@
       "ep_next": 3.0,
       "total_points": 82,
       "gw_points": 2,
-      "selected_by": 31.5,
+      "selected_by": 31.4,
       "status": "a",
       "chance": null,
       "news": "",
@@ -7440,7 +7440,7 @@
     "gw": 16,
     "finished": false,
     "chip": null,
-    "generated_at": "2026-12-21T21:38:51.901592Z",
+    "generated_at": "2026-12-21T22:08:44.427516Z",
     "points": 73,
     "hit": 0,
     "average": 62,
