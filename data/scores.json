@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T15:38:11.277789Z",
+ "generated_at": "2026-12-21T16:08:13.204323Z",
  "window": {
   "from": "2026-12-16T00:00:00Z",
-  "to": "2026-12-23T15:38:11.277789Z"
+  "to": "2026-12-23T16:08:13.204323Z"
  },
  "leagues": [
   {
@@ -22294,8 +22294,8 @@
      "league": "ksa.1",
      "date": "2026-12-21T14:45Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "63'",
+     "minute": "63'",
      "home": {
       "name": "Al Riyadh",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
@@ -22304,7 +22304,7 @@
      "away": {
       "name": "Al Hilal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "score": 3
+      "score": 4
      },
      "round": null,
      "venue": "Prince Faisal bin Fahd Stadium",
@@ -22335,6 +22335,41 @@
        "team": "away",
        "player": "Ollie Watkins",
        "assist": null
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Hossam Majrashi",
+       "player_out": "Abdul Keita"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ali Lajami",
+       "player_out": "Hassan Al-Tambakti"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Essam Bahri",
+       "player_out": "Hussain Al Shurafaa"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Sultan Alessa",
+       "player_out": "Teddy Okou"
+      },
+      {
+       "minute": "60'",
+       "type": "goal",
+       "team": "away",
+       "player": "Theo Hernández",
+       "assist": null
       }
      ],
      "images": [],
@@ -22346,7 +22381,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-5-1",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Milan Borjan",
@@ -22367,9 +22402,9 @@
          "place": 3
         },
         {
-         "name": "Bernard Mensah",
-         "num": "43",
-         "pos": "CM-R",
+         "name": "Victor Lekhal",
+         "num": "22",
+         "pos": "LM",
          "place": 4
         },
         {
@@ -22387,14 +22422,16 @@
         {
          "name": "Teddy Okou",
          "num": "10",
-         "pos": "RM",
-         "place": 7
+         "pos": "AM-R",
+         "place": 7,
+         "out": true
         },
         {
-         "name": "Victor Lekhal",
-         "num": "22",
-         "pos": "CM-L",
-         "place": 8
+         "name": "Abdul Keita",
+         "num": "6",
+         "pos": "RM",
+         "place": 8,
+         "out": true
         },
         {
          "name": "Leandro Antunes",
@@ -22403,16 +22440,17 @@
          "place": 9
         },
         {
-         "name": "Abdul Keita",
-         "num": "6",
+         "name": "Bernard Mensah",
+         "num": "43",
          "pos": "AM",
          "place": 10
         },
         {
          "name": "Hussain Al Shurafaa",
          "num": "19",
-         "pos": "LM",
-         "place": 11
+         "pos": "AM-L",
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -22438,13 +22476,15 @@
          "name": "Sultan Alessa",
          "num": "2",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hossam Majrashi",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulilah Al Tale",
@@ -22462,7 +22502,8 @@
          "name": "Essam Bahri",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ahmed Al Anazi",
@@ -22473,7 +22514,7 @@
        ]
       },
       "away": {
-       "formation": "4-2-3-1",
+       "formation": "4-3-3",
        "start": [
         {
          "name": "Yassine Bounou",
@@ -22494,16 +22535,17 @@
          "place": 3
         },
         {
-         "name": "Mohamed Kanno",
-         "num": "28",
-         "pos": "LM",
+         "name": "Rúben Neves",
+         "num": "8",
+         "pos": "CM",
          "place": 4
         },
         {
          "name": "Hassan Al-Tambakti",
          "num": "87",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Kalidou Koulibaly",
@@ -22512,15 +22554,15 @@
          "place": 6
         },
         {
-         "name": "Gabriel Martinelli",
-         "num": "7",
-         "pos": "AM-R",
+         "name": "Sergej Milinkovic-Savic",
+         "num": "22",
+         "pos": "RM",
          "place": 7
         },
         {
-         "name": "Rúben Neves",
-         "num": "8",
-         "pos": "RM",
+         "name": "Mohamed Kanno",
+         "num": "28",
+         "pos": "LM",
          "place": 8
         },
         {
@@ -22530,15 +22572,15 @@
          "place": 9
         },
         {
-         "name": "Sergej Milinkovic-Savic",
-         "num": "22",
-         "pos": "AM",
+         "name": "Gabriel Martinelli",
+         "num": "7",
+         "pos": "RF",
          "place": 10
         },
         {
          "name": "Crysencio Summerville",
          "num": "38",
-         "pos": "AM-L",
+         "pos": "LF",
          "place": 11
         }
        ],
@@ -22589,7 +22631,8 @@
          "name": "Ali Lajami",
          "num": "78",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nasser Al-Dawsari",
