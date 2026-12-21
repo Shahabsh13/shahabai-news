@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T16:08:13.204323Z",
+ "generated_at": "2026-12-21T16:38:11.286979Z",
  "window": {
   "from": "2026-12-16T00:00:00Z",
-  "to": "2026-12-23T16:08:13.204323Z"
+  "to": "2026-12-23T16:38:11.286979Z"
  },
  "leagues": [
   {
@@ -22294,8 +22294,8 @@
      "league": "ksa.1",
      "date": "2026-12-21T14:45Z",
      "status": "live",
-     "status_text": "63'",
-     "minute": "63'",
+     "status_text": "90'+3'",
+     "minute": "90'+3'",
      "home": {
       "name": "Al Riyadh",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
@@ -22370,6 +22370,66 @@
        "team": "away",
        "player": "Theo Hernández",
        "assist": null
+      },
+      {
+       "minute": "67'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Gabriel Martinelli"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Hamad Al-Yami",
+       "player_out": "Mohammed Mahzari"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mohammed Al-Owais",
+       "player_out": "Yassine Bounou"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Moteb Al-Harbi",
+       "player_out": "Theo Hernández"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Sabri Abdu Dahal",
+       "player_out": "Gabriel Martinelli"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulilah Al Tale",
+       "player_out": "Awad Dahal"
+      },
+      {
+       "minute": "82'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mohamed Kanno"
+      },
+      {
+       "minute": "86'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mohammed Al-Owais"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Battal Al Harthi",
+       "player_out": "Leandro Antunes"
       }
      ],
      "images": [],
@@ -22393,7 +22453,8 @@
          "name": "Awad Dahal",
          "num": "32",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Sulaiman Hazazi",
@@ -22437,7 +22498,8 @@
          "name": "Leandro Antunes",
          "num": "77",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Bernard Mensah",
@@ -22490,13 +22552,15 @@
          "name": "Abdulilah Al Tale",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Battal Al Harthi",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Essam Bahri",
@@ -22520,19 +22584,22 @@
          "name": "Yassine Bounou",
          "num": "37",
          "pos": "G",
-         "place": 1
+         "place": 1,
+         "out": true
         },
         {
          "name": "Mohammed Mahzari",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Theo Hernández",
          "num": "19",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Rúben Neves",
@@ -22575,7 +22642,8 @@
          "name": "Gabriel Martinelli",
          "num": "7",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Crysencio Summerville",
@@ -22595,19 +22663,22 @@
          "name": "Moteb Al-Harbi",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hamad Al-Yami",
          "num": "88",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Al-Owais",
          "num": "33",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Salem Al-Dawsari",
@@ -22625,7 +22696,8 @@
          "name": "Sabri Abdu Dahal",
          "num": "72",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ali Lajami",
