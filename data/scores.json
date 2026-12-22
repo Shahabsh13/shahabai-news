@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T20:08:12.851855Z",
+ "generated_at": "2026-12-22T20:38:11.750495Z",
  "window": {
   "from": "2026-12-17T00:00:00Z",
-  "to": "2026-12-24T20:08:12.851855Z"
+  "to": "2026-12-24T20:38:11.750495Z"
  },
  "leagues": [
   {
@@ -26033,17 +26033,17 @@
      "league": "por.1",
      "date": "2026-12-22T18:45Z",
      "status": "live",
-     "status_text": "66'",
-     "minute": "66'",
+     "status_text": "90'+6'",
+     "minute": "90'+6'",
      "home": {
       "name": "Braga",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Académico de Viseu",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-      "score": 0
+      "score": 2
      },
      "round": null,
      "venue": "Estádio Municipal de Braga",
@@ -26067,6 +26067,103 @@
        "team": "away",
        "player_in": "Nils Mortimer",
        "player_out": "Álvaro Zamora"
+      },
+      {
+       "minute": "69'",
+       "type": "goal",
+       "team": "away",
+       "player": "Nils Mortimer",
+       "assist": "Cihan Kahraman"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gabri Martínez",
+       "player_out": "Gabriel Silva"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Alejandro Mestanza",
+       "player_out": "Cihan Kahraman"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Valery Fernández",
+       "player_out": "João Guilherme"
+      },
+      {
+       "minute": "74'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Ewerton"
+      },
+      {
+       "minute": "76'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Pau Víctor",
+       "assist": null
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jovan Milosevic",
+       "player_out": "Fran Navarro"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Diego Rodrigues",
+       "player_out": "Jean-Baptiste Gorby"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mario Dorgeles",
+       "player_out": "Pau Víctor"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Paulinho",
+       "player_out": "Tomás Domingos"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Robinho",
+       "player_out": "Anthony Correia"
+      },
+      {
+       "minute": "88'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Demir Ege Tiknaz",
+       "player_out": "João Moutinho"
+      },
+      {
+       "minute": "90'",
+       "type": "goal",
+       "team": "away",
+       "player": "André Clóvis",
+       "assist": "Valery Fernández"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "penalty",
+       "team": "home",
+       "player": "Ricardo Horta",
+       "assist": null
       }
      ],
      "images": [],
@@ -26102,7 +26199,8 @@
          "name": "Gorby",
          "num": "29",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Sergio Barcia",
@@ -26120,19 +26218,22 @@
          "name": "Gabriel Silva",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "João Moutinho",
          "num": "8",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Fran Navarro",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Ricardo Horta",
@@ -26144,7 +26245,8 @@
          "name": "Pau Víctor",
          "num": "10",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -26152,7 +26254,8 @@
          "name": "Demir Ege Tiknaz",
          "num": "34",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Vítor Carvalho",
@@ -26164,7 +26267,8 @@
          "name": "Diego Rodrigues",
          "num": "50",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Bright Arrey-Mbi",
@@ -26194,7 +26298,8 @@
          "name": "Mario Dorgeles",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Afonso Sousa",
@@ -26206,13 +26311,15 @@
          "name": "Jovan Milosevic",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gabri Martínez",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tiago Sá",
@@ -26235,7 +26342,8 @@
          "name": "Tomás Domingos",
          "num": "21",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Gu Costa",
@@ -26253,7 +26361,8 @@
          "name": "Anthony Correia",
          "num": "41",
          "pos": "CD-R",
-         "place": 5
+         "place": 5,
+         "out": true
         },
         {
          "name": "Niklaos Michelis",
@@ -26265,13 +26374,15 @@
          "name": "João Guilherme",
          "num": "31",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Cihan Kahraman",
          "num": "8",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "André Clóvis",
@@ -26310,7 +26421,8 @@
          "name": "Alejandro Mestanza",
          "num": "45",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nils Mortimer",
@@ -26335,7 +26447,8 @@
          "name": "Paulinho",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andro Babic",
@@ -26347,13 +26460,15 @@
          "name": "Robinho",
          "num": "75",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Valery Fernández",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Juan Soriano",
