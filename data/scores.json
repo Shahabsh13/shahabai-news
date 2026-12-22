@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T21:38:09.327052Z",
+ "generated_at": "2026-12-22T22:08:09.844849Z",
  "window": {
   "from": "2026-12-17T00:00:00Z",
-  "to": "2026-12-24T21:38:09.327052Z"
+  "to": "2026-12-24T22:08:09.844849Z"
  },
  "leagues": [
   {
@@ -26491,12 +26491,12 @@
      "league": "por.1",
      "date": "2026-12-22T20:45Z",
      "status": "live",
-     "status_text": "45'+3'",
-     "minute": "45'+3'",
+     "status_text": "52'",
+     "minute": "52'",
      "home": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Estoril",
@@ -26536,6 +26536,13 @@
        "type": "yellow",
        "team": "away",
        "player": "Ricard Sánchez"
+      },
+      {
+       "minute": "49'",
+       "type": "goal",
+       "team": "home",
+       "player": "Rodrigo Zalazar",
+       "assist": "Luís Guilherme"
       }
      ],
      "images": [],
@@ -26547,7 +26554,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "4-2-3-1",
+       "formation": "3-4-2-1",
        "start": [
         {
          "name": "Kaique",
@@ -26556,45 +26563,45 @@
          "place": 1
         },
         {
-         "name": "Iván Fresneda",
-         "num": "22",
-         "pos": "RB",
+         "name": "Luis Guilherme",
+         "num": "31",
+         "pos": "RM",
          "place": 2
         },
         {
          "name": "Salvador Blopa",
          "num": "70",
-         "pos": "LB",
-         "place": 3
-        },
-        {
-         "name": "Silas Andersen",
-         "num": "4",
          "pos": "LM",
-         "place": 4
-        },
-        {
-         "name": "Eduardo Felicíssimo",
-         "num": "73",
-         "pos": "CD-R",
-         "place": 5
+         "place": 3
         },
         {
          "name": "Gonçalo Inácio",
          "num": "25",
          "pos": "CD-L",
-         "place": 6
+         "place": 4
         },
         {
-         "name": "Luis Guilherme",
-         "num": "31",
-         "pos": "AM-R",
-         "place": 7
+         "name": "Eduardo Felicíssimo",
+         "num": "73",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Iván Fresneda",
+         "num": "22",
+         "pos": "CD-R",
+         "place": 6
         },
         {
          "name": "Sergi Altimira",
          "num": "5",
-         "pos": "RM",
+         "pos": "CM-R",
+         "place": 7
+        },
+        {
+         "name": "Silas Andersen",
+         "num": "4",
+         "pos": "CM-L",
          "place": 8
         },
         {
@@ -26606,13 +26613,13 @@
         {
          "name": "Rodrigo Zalazar",
          "num": "17",
-         "pos": "AM",
+         "pos": "CF-R",
          "place": 10
         },
         {
          "name": "Flávio Gonçalves",
          "num": "58",
-         "pos": "AM-L",
+         "pos": "CF-L",
          "place": 11
         }
        ],
