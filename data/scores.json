@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T22:08:09.844849Z",
+ "generated_at": "2026-12-22T22:38:09.075933Z",
  "window": {
   "from": "2026-12-17T00:00:00Z",
-  "to": "2026-12-24T22:08:09.844849Z"
+  "to": "2026-12-24T22:38:09.075933Z"
  },
  "leagues": [
   {
@@ -26491,12 +26491,12 @@
      "league": "por.1",
      "date": "2026-12-22T20:45Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Estoril",
@@ -26543,6 +26543,94 @@
        "team": "home",
        "player": "Rodrigo Zalazar",
        "assist": "Luís Guilherme"
+      },
+      {
+       "minute": "54'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Axel Camblan"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Fernando Medrano",
+       "player_out": "Antef Tsoungui"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Milan Robin",
+       "player_out": "Axel Camblan"
+      },
+      {
+       "minute": "62'",
+       "type": "goal",
+       "team": "home",
+       "player": "Luis Guilherme",
+       "assist": "Luis Suárez"
+      },
+      {
+       "minute": "64'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Flávio Gonçalves"
+      },
+      {
+       "minute": "64'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Jordan Holsgrove"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Issa Doumbia",
+       "player_out": "Silas Andersen"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Fotis Ioannidis",
+       "player_out": "Luis Suárez"
+      },
+      {
+       "minute": "75'",
+       "type": "goal",
+       "team": "home",
+       "player": "Fotis Ioannidis",
+       "assist": "Rodrigo Zalazar"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Peixinho",
+       "player_out": "Rafik Guitane"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Pedro Carvalho",
+       "player_out": "Ricard Sánchez"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "João Simões",
+       "player_out": "Flávio Gonçalves"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Pedro Lima",
+       "player_out": "Rodrigo Zalazar"
       }
      ],
      "images": [],
@@ -26554,7 +26642,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "3-4-2-1",
+       "formation": "4-2-3-1",
        "start": [
         {
          "name": "Kaique",
@@ -26563,64 +26651,68 @@
          "place": 1
         },
         {
-         "name": "Luis Guilherme",
-         "num": "31",
-         "pos": "RM",
+         "name": "Iván Fresneda",
+         "num": "22",
+         "pos": "RB",
          "place": 2
         },
         {
          "name": "Salvador Blopa",
          "num": "70",
-         "pos": "LM",
+         "pos": "LB",
          "place": 3
+        },
+        {
+         "name": "Silas Andersen",
+         "num": "4",
+         "pos": "LM",
+         "place": 4,
+         "out": true
+        },
+        {
+         "name": "Eduardo Felicíssimo",
+         "num": "73",
+         "pos": "CD-R",
+         "place": 5
         },
         {
          "name": "Gonçalo Inácio",
          "num": "25",
          "pos": "CD-L",
-         "place": 4
-        },
-        {
-         "name": "Eduardo Felicíssimo",
-         "num": "73",
-         "pos": "CD",
-         "place": 5
-        },
-        {
-         "name": "Iván Fresneda",
-         "num": "22",
-         "pos": "CD-R",
          "place": 6
+        },
+        {
+         "name": "Luis Guilherme",
+         "num": "31",
+         "pos": "AM-R",
+         "place": 7
         },
         {
          "name": "Sergi Altimira",
          "num": "5",
-         "pos": "CM-R",
-         "place": 7
-        },
-        {
-         "name": "Silas Andersen",
-         "num": "4",
-         "pos": "CM-L",
+         "pos": "RM",
          "place": 8
         },
         {
          "name": "Luis Suárez",
          "num": "97",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Rodrigo Zalazar",
          "num": "17",
-         "pos": "CF-R",
-         "place": 10
+         "pos": "AM",
+         "place": 10,
+         "out": true
         },
         {
          "name": "Flávio Gonçalves",
          "num": "58",
-         "pos": "CF-L",
-         "place": 11
+         "pos": "AM-L",
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -26640,7 +26732,8 @@
          "name": "Pedro Lima",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Geny Catamo",
@@ -26676,13 +26769,15 @@
          "name": "Fotis Ioannidis",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "João Simões",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ibrahima Ba",
@@ -26694,7 +26789,8 @@
          "name": "Issa Doumbia",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -26711,13 +26807,15 @@
          "name": "Ricard Sánchez",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Axel Camblan",
          "num": "9",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Samuel Amissah",
@@ -26741,7 +26839,8 @@
          "name": "Rafik Guitane",
          "num": "99",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Jordan Holsgrove",
@@ -26759,7 +26858,8 @@
          "name": "Antef Tsoungui",
          "num": "5",
          "pos": "CM-L",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "João Carvalho",
@@ -26797,7 +26897,8 @@
          "name": "Milan Robin",
          "num": "44",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Kelian Baruti Liamba",
@@ -26809,7 +26910,8 @@
          "name": "Peixinho",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tiago Brito",
@@ -26827,13 +26929,15 @@
          "name": "Pedro Carvalho",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fernando Medrano",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Xavier Sintes",
