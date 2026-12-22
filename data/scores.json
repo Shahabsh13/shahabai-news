@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T22:38:09.075933Z",
+ "generated_at": "2026-12-22T23:08:09.885837Z",
  "window": {
   "from": "2026-12-17T00:00:00Z",
-  "to": "2026-12-24T22:38:09.075933Z"
+  "to": "2026-12-24T23:08:09.885837Z"
  },
  "leagues": [
   {
@@ -26490,9 +26490,9 @@
      "id": "por.1-401885358",
      "league": "por.1",
      "date": "2026-12-22T20:45Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Sporting CP",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
@@ -26631,13 +26631,27 @@
        "team": "home",
        "player_in": "Pedro Lima",
        "player_out": "Rodrigo Zalazar"
+      },
+      {
+       "minute": "84'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Tiago Brito",
+       "player_out": "Jordan Holsgrove"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Geny Catamo",
+       "player_out": "Luís Guilherme"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885358",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -26685,7 +26699,8 @@
          "name": "Luis Guilherme",
          "num": "31",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Sergi Altimira",
@@ -26739,7 +26754,8 @@
          "name": "Geny Catamo",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Eduardo Quaresma",
@@ -26846,7 +26862,8 @@
          "name": "Jordan Holsgrove",
          "num": "10",
          "pos": "CM-R",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Yanis Begraoui",
@@ -26917,7 +26934,8 @@
          "name": "Tiago Brito",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luís Gomes",
