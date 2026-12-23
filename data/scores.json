@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T13:38:26.016408Z",
+ "generated_at": "2026-12-23T14:08:08.670651Z",
  "window": {
   "from": "2026-12-18T00:00:00Z",
-  "to": "2026-12-25T13:38:26.016408Z"
+  "to": "2026-12-25T14:08:08.670651Z"
  },
  "leagues": [
   {
@@ -2069,6 +2069,7 @@
      "videos": [],
      "link": "https://football360.ir/match/14629c7d-6fd9-421b-9849-5723cbf93b33/لیگ-برتر-ایران-مس-شهربابک-استقلال-خوزستان",
      "lang": "fa",
+     "detail_ok": true,
      "lineups": {
       "home": {
        "formation": null,
@@ -2244,16 +2245,15 @@
         }
        ]
       }
-     },
-     "detail_ok": true
+     }
     },
     {
      "id": "irn-685ac5b9-9247-4ebc-a1ec-15b3456184ed",
      "league": "irn",
      "date": "2026-12-23T11:45:00Z",
-     "status": "live",
-     "status_text": "شروع نیمه دوم",
-     "minute": 82,
+     "status": "finished",
+     "status_text": "پایان",
+     "minute": null,
      "home": {
       "name": "ملوان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/08/05/1200px-Malava_7Twlrii.png?width=72&q=100",
@@ -2304,8 +2304,8 @@
        "minute": "46'",
        "type": "sub",
        "team": "home",
-       "player_in": "مهدی یونس‌پور",
-       "player_out": "فرزاد طیبی‌پور"
+       "player_in": "قائم اسلامی‌خواه",
+       "player_out": "رضا مرزبان"
       },
       {
        "minute": "63'",
@@ -2333,6 +2333,26 @@
        "team": "home",
        "player_in": "محسن علافی",
        "player_out": "علیرضا رمضانی"
+      },
+      {
+       "minute": "84'",
+       "type": "yellow",
+       "team": "away",
+       "player": "محمدمهدی قایدی حیدری"
+      },
+      {
+       "minute": "85'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "حسین قارلقی",
+       "player_out": "عارف آقاسی"
+      },
+      {
+       "minute": "90'+3",
+       "type": "sub",
+       "team": "away",
+       "player_in": "محمدحسین اسلامی",
+       "player_out": "یاسر آسانی"
       }
      ],
      "images": [
@@ -2444,6 +2464,11 @@
          "pos": "AM"
         },
         {
+         "name": "محسن علافی",
+         "num": 13,
+         "pos": "AM"
+        },
+        {
          "name": "قائم اسلامی‌خواه",
          "num": 10,
          "pos": "AM"
@@ -2514,7 +2539,18 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "محمدمهدی قایدی حیدری",
+         "num": 26,
+         "pos": "AM"
+        },
+        {
+         "name": "حسین قارلقی",
+         "num": 45,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
@@ -2525,7 +2561,7 @@
      "date": "2026-12-23T13:30:00Z",
      "status": "live",
      "status_text": "نیمه اول",
-     "minute": 3,
+     "minute": 12,
      "home": {
       "name": "آلومینیوم اراک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/10/29/Aluminium_Arak_Logo.png?width=72&q=100",
@@ -2538,7 +2574,27 @@
      },
      "round": "17",
      "venue": null,
-     "events": [],
+     "events": [
+      {
+       "minute": "22'",
+       "type": "yellow",
+       "team": "home",
+       "player": "امیر نوری"
+      },
+      {
+       "minute": "26'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "مهدی شیری",
+       "player_out": "سعید کریم‌آذر"
+      },
+      {
+       "minute": "29'",
+       "type": "yellow",
+       "team": "away",
+       "player": "شجاع خلیل‌زاده"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/6256a886-757d-4ef9-a4f0-4bc16059ebdc/لیگ-برتر-ایران-آلومینیوم-اراک-تراکتور",
@@ -2664,7 +2720,13 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "مهدی شیری",
+         "num": 2,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
