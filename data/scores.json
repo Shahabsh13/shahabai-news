@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T12:38:10.986044Z",
+ "generated_at": "2026-12-23T13:08:10.763593Z",
  "window": {
   "from": "2026-12-18T00:00:00Z",
-  "to": "2026-12-25T12:38:10.986044Z"
+  "to": "2026-12-25T13:08:10.763593Z"
  },
  "leagues": [
   {
@@ -1989,8 +1989,8 @@
      "league": "irn",
      "date": "2026-12-23T11:30:00Z",
      "status": "live",
-     "status_text": "پایان نیمه اول",
-     "minute": 45,
+     "status_text": "شروع نیمه دوم",
+     "minute": 60,
      "home": {
       "name": "مس شهربابک",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/mes.png?width=72&q=100",
@@ -2003,7 +2003,29 @@
      },
      "round": "17",
      "venue": null,
-     "events": [],
+     "events": [
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "سجاد جعفری",
+       "player_out": "امیر روستایی"
+      },
+      {
+       "minute": "60'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "محمدحسین زواری",
+       "player_out": "امیرمحمد سیمان پورشیجانی"
+      },
+      {
+       "minute": "65'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "سجاد بازگیر",
+       "player_out": "عارف رستمی"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/14629c7d-6fd9-421b-9849-5723cbf93b33/لیگ-برتر-ایران-مس-شهربابک-استقلال-خوزستان",
@@ -2068,7 +2090,13 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "سجاد جعفری",
+         "num": 40,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
@@ -2140,16 +2168,16 @@
      "date": "2026-12-23T11:45:00Z",
      "status": "live",
      "status_text": "شروع نیمه دوم",
-     "minute": 45,
+     "minute": 46,
      "home": {
       "name": "ملوان",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/08/05/1200px-Malava_7Twlrii.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "استقلال",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28723.png?width=72&q=100",
-      "score": 1
+      "score": 2
      },
      "round": "17",
      "venue": null,
@@ -2173,12 +2201,40 @@
        "team": "away",
        "player": "سامان فلاح",
        "assist": null
+      },
+      {
+       "minute": "45'+5",
+       "type": "yellow",
+       "team": "away",
+       "player": "روزبه چشمی"
+      },
+      {
+       "minute": "45'+7",
+       "type": "goal",
+       "team": "home",
+       "player": "ماهان بهشتی",
+       "assist": null
+      },
+      {
+       "minute": "46'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "قائم اسلامی‌خواه",
+       "player_out": "فرزاد طیبی‌پور"
       }
      ],
      "images": [
       {
        "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADwCcAAv4vYFE.jpg",
        "caption": "سحرخیزان، به آسانی! 🏟 ملوان ۰-[۱] استقلال ⚽️ سحرخیزان 🔴 دقیقه ۳۱"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD0ScAAv4vYFE.jpg",
+       "caption": "سامان به تیم سابقش گل زد! 🏟 ملوان ۰-[۲] استقلال ⚽️ فلاح 🔴 دقیقه ۳+۴۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD1CcAAv4vYFE.jpg",
+       "caption": "کاشته مسی‌طور بهشتی! 🏟 ملوان [۱]-۲ استقلال ⚽️ بهشتی 🔴 دقیقه ۷+۴۵"
       }
      ],
      "videos": [
@@ -2186,6 +2242,16 @@
        "url": "https://static.football360.ir/nesta2/media/posts_media/AgADwCcAAv4vYFE.mp4",
        "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADwCcAAv4vYFE.jpg",
        "title": "سحرخیزان، به آسانی! 🏟 ملوان ۰-[۱] استقلال ⚽️ سحرخیزان 🔴 دقیقه ۳۱"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgAD0ScAAv4vYFE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD0ScAAv4vYFE.jpg",
+       "title": "سامان به تیم سابقش گل زد! 🏟 ملوان ۰-[۲] استقلال ⚽️ فلاح 🔴 دقیقه ۳+۴۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgAD1CcAAv4vYFE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD1CcAAv4vYFE.jpg",
+       "title": "کاشته مسی‌طور بهشتی! 🏟 ملوان [۱]-۲ استقلال ⚽️ بهشتی 🔴 دقیقه ۷+۴۵"
       }
      ],
      "link": "https://football360.ir/match/685ac5b9-9247-4ebc-a1ec-15b3456184ed/لیگ-برتر-ایران-ملوان-استقلال",
@@ -2439,6 +2505,31 @@
      "images": [],
      "videos": [],
      "link": "https://football360.ir/match/8b19e11c-e4b7-4155-bb9c-dc32d15cee64/لیگ-برتر-ایران-نساجی-صنعت-نفت",
+     "lang": "fa"
+    },
+    {
+     "id": "irn-264e2e43-6e7e-4f96-8f3f-6b0728e7b6c2",
+     "league": "irn",
+     "date": "2026-12-25T12:45:00Z",
+     "status": "scheduled",
+     "status_text": "آغاز نشده",
+     "minute": null,
+     "home": {
+      "name": "پرسپولیس",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/14/28730.png?width=72&q=100",
+      "score": null
+     },
+     "away": {
+      "name": "چادرملو اردکان",
+      "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/chad_7aXOuUw.png?width=72&q=100",
+      "score": null
+     },
+     "round": "17",
+     "venue": null,
+     "events": [],
+     "images": [],
+     "videos": [],
+     "link": "https://football360.ir/match/264e2e43-6e7e-4f96-8f3f-6b0728e7b6c2/لیگ-برتر-ایران-پرسپولیس-چادرملو-اردکان",
      "lang": "fa"
     }
    ],
