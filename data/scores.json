@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T12:08:14.498974Z",
+ "generated_at": "2026-12-24T12:38:12.788942Z",
  "window": {
   "from": "2026-12-19T00:00:00Z",
-  "to": "2026-12-26T12:08:14.498974Z"
+  "to": "2026-12-26T12:38:12.788942Z"
  },
  "leagues": [
   {
@@ -1538,8 +1538,8 @@
      "league": "irn",
      "date": "2026-12-24T11:30:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 20,
+     "status_text": "پایان نیمه اول",
+     "minute": 45,
      "home": {
       "name": "ذوب‌آهن",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2020/11/03/%D8%B0%D9%88%D8%A8_%D8%A2%D9%87%D9%86.png?width=72&q=100",
@@ -1548,7 +1548,7 @@
      "away": {
       "name": "خیبر خرم‌آباد",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/03/23/kheybar_TcfmesC.png?width=72&q=100",
-      "score": 0
+      "score": 1
      },
      "round": "17",
      "venue": null,
@@ -1572,12 +1572,29 @@
        "team": "away",
        "player_in": "مسعود محبی",
        "player_out": "طاها شریعتی"
+      },
+      {
+       "minute": "41'",
+       "type": "yellow",
+       "team": "home",
+       "player": "محمود قائدرحمتی"
+      },
+      {
+       "minute": "45'+3",
+       "type": "goal",
+       "team": "away",
+       "player": "عیسی مرادی",
+       "assist": null
       }
      ],
      "images": [
       {
        "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADqyQAAv3FaFE.jpg",
        "caption": "🏟 ذوب‌آهن [۱]-۰ خیبر ⚽️ محمود قائدرحمتی 🔴 دقیقه ۱۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADwCQAAv3FaFE.jpg",
+       "caption": "سر خورد و پاس گل داد! 🏟 ذوب‌آهن ۱-[۱] خیبر ⚽️ عیسی مرادی 🔴 دقیقه ۳+۴۵"
       }
      ],
      "videos": [
@@ -1585,6 +1602,11 @@
        "url": "https://static.football360.ir/nesta2/media/posts_media/AgADqyQAAv3FaFE.mp4",
        "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADqyQAAv3FaFE.jpg",
        "title": "🏟 ذوب‌آهن [۱]-۰ خیبر ⚽️ محمود قائدرحمتی 🔴 دقیقه ۱۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgADwCQAAv3FaFE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgADwCQAAv3FaFE.jpg",
+       "title": "سر خورد و پاس گل داد! 🏟 ذوب‌آهن ۱-[۱] خیبر ⚽️ عیسی مرادی 🔴 دقیقه ۳+۴۵"
       }
      ],
      "link": "https://football360.ir/match/271a7450-37a2-4f97-a34a-41b2f09d128b/لیگ-برتر-ایران-ذوبآهن-خیبر-خرمآباد",
@@ -1726,8 +1748,8 @@
      "league": "irn",
      "date": "2026-12-24T11:30:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 23,
+     "status_text": "شروع نیمه دوم",
+     "minute": 46,
      "home": {
       "name": "فجر سپاسی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/10/27/300px-Fajr_Sr_U1QxqBs.png?width=72&q=100",
@@ -1847,7 +1869,13 @@
          "pos": "RS"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "ابوالفضل موردی",
+         "num": 29,
+         "pos": "AM"
+        }
+       ]
       },
       "away": {
        "formation": null,
