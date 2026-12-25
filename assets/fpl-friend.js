@@ -84,12 +84,18 @@
     var hist = picksData.entry_history || {}, bank = hist.bank != null ? hist.bank : (entry.last_deadline_bank || 0);
     var pending = [];
     if (nxt) ctx.transfers.forEach(function (t) {
-      if (t.event === nxt.id) {
-        pending.push(t);
-        picks.forEach(function (p) { if (p.element === t.element_out) p.element = t.element_in; });
-        bank += (t.element_out_cost || 0) - (t.element_in_cost || 0);
-      }
+      if (t.event === nxt.id) { pending.push(t); bank += (t.element_out_cost || 0) - (t.element_in_cost || 0); }
     });
+    /* the incoming player takes the sold player's slot (starter/bench, C/V); chains (A→B then B→C) resolve in any list order */
+    var left = pending.slice(), moved = true;
+    while (left.length && moved) {
+      moved = false;
+      left = left.filter(function (t) {
+        var p = picks.filter(function (x) { return x.element === t.element_out; })[0];
+        if (!p || picks.some(function (x) { return x.element === t.element_in; })) return true;
+        p.element = t.element_in; moved = true; return false;
+      });
+    }
     var upcoming = upcomingMap(teams, ctx.fixtures), rich = ctx.rich || {};
     function player(eid, pick) {
       var e = els[eid], news = e.news || "", fx = upcoming[e.team] || [], r = rich[eid] || {};

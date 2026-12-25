@@ -1012,6 +1012,18 @@
       .fp-mod .x-pf { margin-top: 2px; }
       @media (prefers-reduced-motion: reduce) { .fp-pl.is-sbjust, .v9-hint { animation: none; } .v9-hint, .v9-sr__sh { transition: none; } }
       .fp-pcl { margin: 6px 2px 0; font-size: 11.5px; color: var(--x-ink-2); }
+      .fp-rf { display: flex; align-items: center; gap: 8px; min-height: 32px; margin: 8px 2px 4px; font-size: 12px; color: var(--x-ink-2); }
+      .fp-rf__tr { font-weight: 600; color: var(--x-ink); }
+      .fp-rf__tr bdi { color: var(--x-red); }
+      .fp-rf__msg { color: var(--x-accent); font-weight: 600; transition: opacity .2s var(--x-ease); }
+      .fp-rf__msg:empty { display: none; }
+      .fp-rf__b { flex: none; margin-inline-start: auto; position: relative; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border: 1px solid var(--x-rule); border-radius: 50%; background: var(--x-card); color: var(--x-ink-2); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: color .14s var(--x-ease), border-color .14s var(--x-ease); }
+      .fp-rf__b::after { content: ""; position: absolute; inset: -6px; }
+      .fp-rf__b:active { color: var(--x-accent); border-color: var(--x-accent); }
+      .fp-rf__b svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .fp-rf__b.is-busy { color: var(--x-accent); }
+      .fp-rf__b.is-busy svg { animation: x-spin .8s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { .fp-rf__b.is-busy svg { animation-duration: 2s; } }
       .fp-pcl i { font-style: normal; font-size: 9px; }
       .fp-pcl .is-up { color: #2f8a52; } .fp-pcl .is-down { color: #c2453b; }
       .v9-dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
@@ -2494,7 +2506,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 6.4,
-        "selected_by": 11.7,
+        "selected_by": 11.6,
         "mine": false,
         "id": 356,
         "form": 1.4,
@@ -3029,7 +3041,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 5.1,
-        "selected_by": 3.8,
+        "selected_by": 3.7,
         "mine": false,
         "id": 183,
         "form": 4.8,
@@ -4848,7 +4860,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 5.1,
-          "selected_by": 6.4,
+          "selected_by": 6.5,
           "mine": false,
           "id": 127,
           "form": 7.0,
@@ -6339,7 +6351,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.8,
-        "selected_by": 32.8,
+        "selected_by": 32.7,
         "mine": true,
         "id": 68,
         "form": 3.6,
@@ -6445,7 +6457,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.0,
-        "selected_by": 29.7,
+        "selected_by": 29.6,
         "mine": false,
         "id": 166,
         "form": 5.4,
@@ -6657,7 +6669,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 9.2,
-        "selected_by": 22.0,
+        "selected_by": 21.9,
         "mine": true,
         "id": 379,
         "form": 2.0,
@@ -7180,7 +7192,7 @@
             "bonus": 3
           }
         ],
-        "count": 465442
+        "count": 467852
       },
       {
         "name": "João Pedro",
@@ -7286,7 +7298,7 @@
             "bonus": 0
           }
         ],
-        "count": 446496
+        "count": 451472
       },
       {
         "name": "Thiago",
@@ -7295,7 +7307,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.9,
-        "selected_by": 11.1,
+        "selected_by": 11.2,
         "mine": false,
         "id": 106,
         "form": 3.2,
@@ -7392,7 +7404,7 @@
             "bonus": 0
           }
         ],
-        "count": 320176
+        "count": 323796
       },
       {
         "name": "Barnes",
@@ -7498,7 +7510,7 @@
             "bonus": 3
           }
         ],
-        "count": 309333
+        "count": 310763
       },
       {
         "name": "O.Dango",
@@ -7507,7 +7519,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.4,
-        "selected_by": 5.4,
+        "selected_by": 5.5,
         "mine": false,
         "id": 95,
         "form": 7.8,
@@ -7604,7 +7616,7 @@
             "bonus": 0
           }
         ],
-        "count": 245054
+        "count": 247825
       }
     ],
     "transfers_out": [
@@ -7712,7 +7724,7 @@
             "bonus": 0
           }
         ],
-        "count": 615890
+        "count": 621090
       },
       {
         "name": "Tavernier",
@@ -7721,7 +7733,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.8,
-        "selected_by": 32.8,
+        "selected_by": 32.7,
         "mine": true,
         "id": 68,
         "form": 3.6,
@@ -7818,7 +7830,7 @@
             "bonus": 0
           }
         ],
-        "count": 501937
+        "count": 506460
       },
       {
         "name": "Isak",
@@ -7827,7 +7839,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 9.2,
-        "selected_by": 22.0,
+        "selected_by": 21.9,
         "mine": true,
         "id": 379,
         "form": 2.0,
@@ -7924,7 +7936,7 @@
             "bonus": 0
           }
         ],
-        "count": 322000
+        "count": 324272
       },
       {
         "name": "Calafiori",
@@ -8030,7 +8042,7 @@
             "bonus": 0
           }
         ],
-        "count": 279350
+        "count": 281473
       },
       {
         "name": "N.Jackson",
@@ -8039,7 +8051,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.0,
-        "selected_by": 29.7,
+        "selected_by": 29.6,
         "mine": false,
         "id": 166,
         "form": 5.4,
@@ -8136,14 +8148,14 @@
             "bonus": 0
           }
         ],
-        "count": 277190
+        "count": 279949
       }
     ]
   },
-  "generated_at": "2026-12-25T20:08:43.611757Z",
+  "generated_at": "2026-12-25T20:38:47.369453Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8240409,
+  "overall_rank": 8240408,
   "total_points": 754,
   "gw": 16,
   "gw_points": 73,
@@ -8733,7 +8745,7 @@
       "ep_next": 3.6,
       "total_points": 84,
       "gw_points": 3,
-      "selected_by": 32.8,
+      "selected_by": 32.7,
       "status": "a",
       "chance": null,
       "news": "",
@@ -9069,7 +9081,7 @@
       "ep_next": 2.0,
       "total_points": 76,
       "gw_points": 2,
-      "selected_by": 22.0,
+      "selected_by": 21.9,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -9921,7 +9933,7 @@
     "gw": 16,
     "finished": true,
     "chip": null,
-    "generated_at": "2026-12-25T20:08:43.692882Z",
+    "generated_at": "2026-12-25T20:38:47.463619Z",
     "points": 73,
     "hit": 0,
     "average": 68,
@@ -13388,6 +13400,7 @@
     }
     var TA = FA ? FDATA : FPL;
     if (FA) j = FA;
+    if (FOWN && FA && fplAiSec === "rec") h += '<p class="x-fpl__note">پیشنهادها با تیم جدید حساب شد</p>';
     if (fplAiSec === "rec") {
       if (sbOn()) return h + sbView();
       h += grp("ترنسفر");
@@ -14270,6 +14283,7 @@
     el.hidden = !on;
     var nbody = $("x-newsbody");
     if (!on) { if (nbody) nbody.classList.remove("x-fpl-solo"); return; }
+    fLiveCheck();
     var j = FPL, h = "", dl = parseDate(j.deadline), md = fplMode();
     /* T: the team shown in «تیم من»; the owner's fpl.json itself for the owner's id */
     var T = md === "owner" ? j : md === "friend" ? (FDATA || { team_name: "Team " + FID }) : { team_name: "Fantasy Premier League" };
@@ -14303,6 +14317,7 @@
       else if (!FDATA) h += '<p class="x-ai__soon">در حال بارگذاری…</p>';
     }
     if (squad.length) {
+      h += fRfHTML(T);
       var idx = squad.map(function (p, i) { return { p: p, i: i }; });
       var st = idx.filter(function (o) { return o.p.starter; }), bn = idx.filter(function (o) { return !o.p.starter; });
       var chip = function (o) { return playerChip(o.p, o.i); };
@@ -14338,6 +14353,7 @@
     var tb = e.target.closest("[data-tab]");
     if (tb) { if (fplTab !== tb.dataset.tab) { fplTab = tb.dataset.tab; fplEnter = true; renderFpl(); var nb = $("x-fpl").querySelector('[data-tab="' + fplTab + '"]'); if (nb) nb.focus(); } return; }
     if (fplTab === "clubs" && cClick(e)) return;
+    if (e.target.closest("[data-frf]")) { fRf(); return; }
     var sb = e.target.closest("[data-aisec]");
     if (sb) { if (fplAiSec !== sb.dataset.aisec) { fplAiSec = sb.dataset.aisec; try { localStorage.setItem(AISEC_KEY, fplAiSec); } catch (e) {} fplEnter = true; renderFpl(); var ns = $("x-fpl").querySelector('[data-aisec="' + fplAiSec + '"]'); if (ns) ns.focus(); } return; }
     var pk = fplTab === "ai" && !e.target.closest("[data-w]") && e.target.closest("[data-aiplan]");
@@ -14426,7 +14442,14 @@
   try { FID = (localStorage.getItem(FID_KEY) || "").replace(/\D/g, ""); } catch (e) {}
   try { var fc0 = JSON.parse(localStorage.getItem(FIDC_KEY) || "null"); if (fc0 && String(fc0.id) === FID && Array.isArray(fc0.squad)) FDATA = fc0; } catch (e) {}
   function fplOwnerId() { return String((FPL && FPL.entry_id) || FPL_OWNER); }
-  function fplMode() { return !FID ? "none" : FID === fplOwnerId() ? "owner" : "friend"; }
+  /* v95 «به‌روزرسانی تیم»: transfers made since the last deadline (/entry/{id}/transfers/, event = next GW) are applied on the device.
+     For the owner, while fpl.json / fpl_ai.json are still on the old squad, the device engine (fpl-friend.js) builds the team: FOWN = true
+     makes the owner's id run on the friend path (FDATA). Kept in localStorage "fplLive" {id, gw, dl} with FDATA in fpl_entry_cache,
+     dropped after the deadline or once the server data has the same squad. */
+  var FOWN = false, FLIVE_KEY = "fplLive", fRfBusy = false, fRfMsg = "", fRfT = 0;
+  function fLiveGet() { try { return JSON.parse(localStorage.getItem(FLIVE_KEY) || "null"); } catch (e) { return null; } }
+  try { var lv0 = fLiveGet(), dl0 = lv0 && parseDate(lv0.dl); if (lv0 && FDATA && String(lv0.id) === FID && FID === fplOwnerId() && (!dl0 || Date.now() < dl0.getTime())) FOWN = true; else if (lv0) localStorage.removeItem(FLIVE_KEY); } catch (e) {}
+  function fplMode() { return !FID ? "none" : FID === fplOwnerId() ? (FOWN && FDATA ? "friend" : "owner") : "friend"; }
   function fplTeam() { var m = fplMode(); return m === "owner" ? FPL : m === "friend" ? FDATA : null; }
   window.fplFriendData = function () { return fplMode() === "friend" ? FDATA : null; };
   function fDigits(s) { return String(s || "").replace(/[۰-۹]/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹".indexOf(d); }).replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }).replace(/\D/g, ""); }
@@ -14525,7 +14548,7 @@
   }
   /* other ids get the owner's full analysis on the device: assets/fpl-friend.js (port of collect_fpl.py + fpl_ai.py,
      same predictions from fpl_ai.json) and GLPK (assets/glpk.js, same MILP as the server); the lite builder above is the fallback */
-  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "94";
+  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "95";
   function fEngine() {
     if (!FENG) FENG = new Promise(function (res, rej) {
       if (window.FPLF) { res(window.FPLF); return; }
@@ -14597,6 +14620,75 @@
     var body = st && st.lg ? aiLeague({ league: st.lg }) : st && st.err ? '<p class="x-fid__off" role="status">سرور فانتزی در دسترس نیست</p>' : aiSoon();
     return pick + body + (st && st.lg && st.lg.partial ? '<p class="x-fpl__note">50 تیم اول جدول (و تیم تو) بررسی شد</p>' : "");
   }
+  function fSig(T) {
+    return arr(T && T.squad).slice().sort(function (a, b) { return (+a.slot || 0) - (+b.slot || 0); }).map(function (p) { return p.id + (p.captain ? "c" : "") + (p.vice ? "v" : ""); }).join(",") + "|" + (T && T.bank);
+  }
+  function fIds(l) { return arr(l).map(function (p) { return +(p && p.id); }).sort(function (a, b) { return a - b; }).join(","); }
+  function fLiveOff() {
+    var own = FID === fplOwnerId();
+    FOWN = false; SB = null;
+    try { localStorage.removeItem(FLIVE_KEY); if (own) localStorage.removeItem(FIDC_KEY); } catch (e) {}
+    if (own) { FDATA = null; FBLD = null; LGA = {}; }
+  }
+  /* owner override ends after its deadline, when the next GW moved on, or once fpl.json + fpl_ai.json carry the same squad */
+  function fLiveCheck() {
+    if (!FOWN) return;
+    var lv = fLiveGet(), dl = lv && parseDate(lv.dl);
+    if (!lv || !FDATA || FID !== fplOwnerId() || (dl && Date.now() >= dl.getTime()) || (FPL && has(FPL.next_gw) && has(lv.gw) && +FPL.next_gw > +lv.gw)) { fLiveOff(); return; }
+    if (FPL && FPLAI && !aiBad(FPLAI.my_team) && fSig(FPL) === fSig(FDATA) && (+FPL.pending_transfers || 0) === (+FDATA.pending_transfers || 0) &&
+      fIds(FPLAI.my_team.players) === fIds(FDATA.squad) && +FPLAI.next_gw === +FDATA.next_gw) fLiveOff();
+  }
+  /* are the transfers already in the team shown? (net in all in the squad, net out all gone) */
+  function fApplied(T, pend) {
+    var s = {}, d = {}, k;
+    arr(T && T.squad).forEach(function (p) { if (p) s[p.id] = 1; });
+    pend.forEach(function (t) { d[t.element_in] = (d[t.element_in] || 0) + 1; d[t.element_out] = (d[t.element_out] || 0) - 1; });
+    for (k in d) { if (d[k] > 0 && !s[k]) return false; if (d[k] < 0 && s[k]) return false; }
+    return true;
+  }
+  /* «N انتقال · هزینه −4» for the transfers made since the last deadline */
+  function fTrInfo(T) {
+    var n = T ? +T.pending_transfers || 0 : 0, an = T && T.analysis, ft = an && an.suggestions && an.suggestions.free_transfers;
+    var av = ft && has(ft.available) ? +ft.available : null;
+    return { n: n, hit: av != null ? Math.max(0, n - av) * 4 : 0 };
+  }
+  function fRfHTML(T) {
+    var tr = fTrInfo(T);
+    return '<div class="fp-rf"><span class="fp-rf__msg" id="x-fpl-rfm" role="status" aria-live="polite">' + esc(fRfMsg) + "</span>" +
+      (tr.n ? '<span class="fp-rf__tr">' + fa(tr.n) + " انتقال" + (tr.hit ? ' · هزینه <bdi dir="ltr">−' + en(tr.hit) + "</bdi>" : "") + "</span>" : "") +
+      '<button type="button" class="fp-rf__b' + (fRfBusy ? " is-busy" : "") + '" data-frf aria-label="به‌روزرسانی تیم" title="به‌روزرسانی تیم" aria-busy="' + fRfBusy + '">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.5 4.5v4h-4"/></svg></button></div>';
+  }
+  function fRfPaint() {
+    var b = $("x-fpl") && $("x-fpl").querySelector("[data-frf]"); if (!b) return;
+    b.classList.toggle("is-busy", fRfBusy); b.setAttribute("aria-busy", String(fRfBusy));
+  }
+  function fRf() {
+    var md = fplMode(); if (fRfBusy || md === "none" || !window.fetch) return;
+    var id = FID, T = fplTeam(), ngw = +((FPL && FPL.next_gw) || (FPLAI && FPLAI.next_gw) || (T && T.next_gw) || 0);
+    var before = fSig(T), pb = T ? +T.pending_transfers || 0 : 0, own = id === fplOwnerId();
+    fRfBusy = true; fRfMsg = ""; var m0 = $("x-fpl-rfm"); if (m0) m0.textContent = ""; fRfPaint();
+    var fin = function (m) {
+      fRfBusy = false; if (id !== FID) return;
+      fRfMsg = m; clearTimeout(fRfT);
+      fRfT = setTimeout(function () { fRfMsg = ""; var x = $("x-fpl-rfm"); if (x) x.textContent = ""; }, 4000);
+      renderFpl();
+    };
+    fj("/entry/" + id + "/transfers/").then(function (trs) {
+      var pend = arr(trs).filter(function (t) { return t && ngw && +t.event === ngw; });
+      if (ngw && fApplied(T, pend) && pb === pend.length) { fin("تغییری نبود"); return; }
+      fBusy = true;
+      return fBuild(id).then(function (d) {
+        fBusy = false; if (id !== FID) return;
+        if (own && !(d && d.ai && d.analysis)) { fin("سرور فانتزی در دسترس نیست"); return; }
+        FDATA = d; fErr = false; SB = null;
+        try { localStorage.setItem(FIDC_KEY, JSON.stringify(d)); } catch (e) {}
+        if (own) { FOWN = true; try { localStorage.setItem(FLIVE_KEY, JSON.stringify({ id: id, gw: d.next_gw, dl: d.deadline, at: Date.now() })); } catch (e) {} }
+        fRow();
+        fin(fSig(d) !== before || (+d.pending_transfers || 0) !== pb ? "تیم به‌روز شد" : "تغییری نبود");
+      }, function (er) { fBusy = false; throw er; });
+    }).catch(function () { fin("سرور فانتزی در دسترس نیست"); });
+  }
   function fRefresh() {
     if (fplMode() !== "friend" || fBusy || !window.fetch) return;
     var id = FID; fBusy = true; fAt = Date.now();
@@ -14612,8 +14704,8 @@
     });
   }
   function fSet(id) {
-    FID = id; FDATA = null; fErr = false; fFormErr = "";
-    try { if (id) localStorage.setItem(FID_KEY, id); else { localStorage.removeItem(FID_KEY); } localStorage.removeItem(FIDC_KEY); } catch (e) {}
+    FID = id; FDATA = null; fErr = false; fFormErr = ""; FOWN = false; fRfMsg = "";
+    try { if (id) localStorage.setItem(FID_KEY, id); else { localStorage.removeItem(FID_KEY); } localStorage.removeItem(FIDC_KEY); localStorage.removeItem(FLIVE_KEY); } catch (e) {}
     fplSel = null; lgOpen = {}; lgfOpen = {}; LGF = {}; LGA = {}; lgaSel = null; FBLD = null;
     renderFpl(); fRow(); fRefresh();
   }

@@ -59,12 +59,19 @@ def main():
             for t in get(f"entry/{ENTRY_ID}/transfers/"):
                 if t.get("event") == nxt["id"]:
                     pending.append(t)
-                    for p in picks:
-                        if p["element"] == t["element_out"]:
-                            p["element"] = t["element_in"]
                     bank += t.get("element_out_cost", 0) - t.get("element_in_cost", 0)
         except Exception:
             pass
+    # incoming player takes the sold player's slot; chains (A->B then B->C) resolve in any list order
+    left, moved = list(pending), True
+    while left and moved:
+        moved, rest = False, []
+        for t in left:
+            p = next((x for x in picks if x["element"] == t["element_out"]), None)
+            if p is None or any(x["element"] == t["element_in"] for x in picks):
+                rest.append(t); continue
+            p["element"] = t["element_in"]; moved = True
+        left = rest
 
     # Next 3 fixtures per team.
     upcoming = {tid: [] for tid in teams}
