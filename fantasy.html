@@ -32,6 +32,7 @@
         <kbd>/</kbd>
       </label>
       <div class="view-switch" role="group" aria-label="View mode">
+        <button class="view-button" data-view="my-team" type="button">My Team</button>
         <button class="view-button active" data-view="teams" type="button">Teams</button>
         <button class="view-button" data-view="players" type="button">Players</button>
       </div>
@@ -47,6 +48,7 @@
 
     <section id="team-grid" class="team-grid" aria-live="polite"></section>
     <section id="player-grid" class="player-grid" aria-live="polite" hidden></section>
+    <section id="my-team-panel" class="my-team-panel" aria-live="polite" hidden></section>
     <p id="empty-state" class="empty-state" hidden>No teams or players match your search.</p>
   </main>
 
