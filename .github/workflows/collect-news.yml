@@ -37,6 +37,15 @@ jobs:
           path: ~/.cache/news-emb
           key: news-emb-${{ github.run_id }}
           restore-keys: news-emb-
+      - name: Fetch reader category feedback
+        run: |
+          # corrections readers sent from the site (worker KV); keep the existing file if the worker is unreachable
+          if curl -fsS --max-time 20 https://shahab-news-push.shahab-shahroodbari.workers.dev/feedback -o /tmp/fb.json \
+             && python3 -c "import json; d=json.load(open('/tmp/fb.json')); assert isinstance(d,list); json.dump(d,open('data/cat-feedback.json','w'),ensure_ascii=False,indent=1)"; then
+            echo "feedback entries: $(python3 -c "import json;print(len(json.load(open('data/cat-feedback.json'))))")"
+          else
+            echo 'feedback fetch failed; keeping data/cat-feedback.json'
+          fi
       - name: Collect recent RSS items
         env:
           FASTEMBED_CACHE_PATH: ~/.cache/fastembed
@@ -49,7 +58,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/news.json data/news-lite.json data/bodies
+          git add data/news.json data/news-lite.json data/bodies data/cat-feedback.json
           if git diff --cached --quiet; then
             echo 'No changes in news data.'
           else
