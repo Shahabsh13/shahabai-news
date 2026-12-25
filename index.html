@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#f6f4ef" />
     <script>
       /* the manifest and icon-192.png live next to the page on GitHub Pages; added here so previews do not request them */
-      try { if (/^https?:$/.test(location.protocol) && !/amazonaws\.com$|(^|\.)hark\.com$/i.test(location.hostname)) { var x_mf = document.createElement("link"); x_mf.rel = "manifest"; x_mf.href = "manifest" + ".webmanifest"; document.head.appendChild(x_mf); var x_ati = document.createElement("link"); x_ati.rel = "apple-touch-icon"; x_ati.href = "icon-192.png"; document.head.appendChild(x_ati); } } catch (e) {}
+      try { if (/^https?:$/.test(location.protocol) && !/amazonaws\.com$|(^|\.)hark\.com$/i.test(location.hostname)) { var x_mf = document.createElement("link"); x_mf.rel = "manifest"; x_mf.href = "manifest" + ".webmanifest"; document.head.appendChild(x_mf); var x_ati = document.createElement("link"); x_ati.rel = "apple-touch-icon"; x_ati.href = "apple-touch-icon.png"; document.head.appendChild(x_ati); [["image/svg+xml", "favicon.svg", ""], ["image/png", "favicon-32.png", "32x32"]].forEach(function (f) { var l = document.createElement("link"); l.rel = "icon"; l.type = f[0]; l.href = f[1]; if (f[2]) l.setAttribute("sizes", f[2]); document.head.appendChild(l); }); } } catch (e) {}
     </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1242,6 +1242,10 @@
       .x-ai__ups { padding-inline-start: 72px; color: var(--x-ink-2); }
       .x-ai__ups b { color: var(--x-ink); }
       .x-ai__pl { cursor: default; }
+      button.x-ai__pl { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+      .x-pf__sep { flex: none; width: 1px; height: 20px; background: var(--x-rule); margin: 0 2px; }
+      .x-pf button[data-aichip][aria-pressed="true"] { border-color: var(--x-accent); background: var(--x-accent-soft); color: var(--x-accent); }
+      .x-ai__chx { font-size: 11px; font-weight: 700; color: var(--x-accent); }
       .x-ai__pp { font-size: 11px; font-weight: 700; line-height: 16px; padding: 0 6px; border-radius: 999px; background: rgba(0,0,0,.38); color: #fff; white-space: nowrap; }
       .fp-bench .x-ai__pp { background: var(--x-card); color: var(--x-ink); box-shadow: inset 0 0 0 1px var(--x-rule); }
       .x-ai__vd { margin-inline-start: auto; }
@@ -8204,7 +8208,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-25T22:38:43.941246Z",
+  "generated_at": "2026-12-25T22:45:09.369749Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
   "overall_rank": 8240407,
@@ -9985,7 +9989,7 @@
     "gw": 16,
     "finished": true,
     "chip": null,
-    "generated_at": "2026-12-25T22:38:43.986402Z",
+    "generated_at": "2026-12-25T22:45:09.408012Z",
     "points": 73,
     "hit": 0,
     "average": 68,
@@ -11958,7 +11962,7 @@
     var on = state.view === "all" && state.cat === "همه" && !state.q && DAYS.length && state.day === DAYS[0].key;
     var list = on ? ITEMS.filter(function (x) { return x.raw && x.raw.top && !isHidden(x.cat); }) : [];
     list = list.sort(function (a, b) { return (+b.raw.imp || 0) - (+a.raw.imp || 0) || b.ts - a.ts; }).slice(0, 5);
-    if (!list.length) { el.hidden = true; el.innerHTML = ""; return; }
+    if (!list.length) { el.hidden = true; el.innerHTML = ""; delete el.dataset.k; return; }
     var key = list.map(function (x) { return x.id + ":" + x.cat + ":" + (newsLang === "en" && x.foreign ? "e" : "f"); }).join(",");
     el.hidden = false;
     if (el.dataset.k === key) {
@@ -12934,8 +12938,19 @@
   function aiTid() { return fplMode() === "friend" && !FOWN ? "f" + FID : "me"; }
   /* a chip view (wc / fh) is for looking only: kept in memory for this visit, never saved, so the saved default stays a transfer plan */
   var aiChipView = null;
-  function aiPlanGet(gw) { if (aiChipView && aiChipView.t === aiTid() && String(aiChipView.gw) === String(gw)) return aiChipView.k; try { var o = JSON.parse(localStorage.getItem(AIPLAN_KEY) || "{}"), r = o && o[aiTid()]; return r && String(r.gw) === String(gw) ? r.k : null; } catch (e) { return null; } }
-  function aiPlanSet(gw, k) { aiChipView = k === "wc" || k === "fh" ? { t: aiTid(), gw: gw, k: k } : null; if (aiChipView) return; try { var o = JSON.parse(localStorage.getItem(AIPLAN_KEY) || "{}") || {}; o[aiTid()] = { gw: gw, k: k }; localStorage.setItem(AIPLAN_KEY, JSON.stringify(o)); } catch (e) {} }
+  /* v100: wildcard / free hit are saved like the transfer plans, plus x = "bb" (bench boost) / "tc" (triple captain) on a transfer plan;
+     one chip per GW, so wc / fh clear x */
+  function aiPlRec() { try { var o = JSON.parse(localStorage.getItem(AIPLAN_KEY) || "{}"), r = o && o[aiTid()]; return r && typeof r === "object" ? r : null; } catch (e) { return null; } }
+  function aiPlanGet(gw) { var r = aiPlRec(); return r && String(r.gw) === String(gw) ? r.k : null; }
+  function aiXGet(gw) { var r = aiPlRec(); return r && String(r.gw) === String(gw) && (r.x === "bb" || r.x === "tc") ? r.x : null; }
+  function aiPlanSet(gw, k, x) {
+    try {
+      var o = JSON.parse(localStorage.getItem(AIPLAN_KEY) || "{}") || {}, r = o[aiTid()];
+      if (x === undefined) x = r && String(r.gw) === String(gw) ? r.x || null : null;
+      if (k === "wc" || k === "fh") x = null;
+      o[aiTid()] = { gw: gw, k: k, x: x || null }; localStorage.setItem(AIPLAN_KEY, JSON.stringify(o));
+    } catch (e) {}
+  }
   function aiGw(j) { return j && j.next_gw != null ? j.next_gw : arr(j && j.gws)[0] != null ? arr(j.gws)[0] : FPLAI && FPLAI.next_gw != null ? FPLAI.next_gw : ""; }
   function aiOpts(j) {
     var op = j && j.optimizer;
@@ -12945,9 +12960,12 @@
     var zero = ps.filter(function (p) { return !(+p.transfers); })[0] || { transfers: 0, hits: 0, moves: [] }, i = 0, o = [{ k: aiPk(zero), p: zero, lab: "بدون انتقال", hc: 0 }];
     ps.forEach(function (p) { if (+p.transfers) o.push({ k: aiPk(p), p: p, lab: "پیشنهاد " + en(++i), hc: aiHc(p) }); });
     /* wildcard / free hit: view-only, their exported 15 */
-    var CN = { wildcard: ["wc", "وایلدکارت"], freehit: ["fh", "فری‌هیت"] }, ch = j.chips;
-    if (!aiBad(ch)) arr(ch.hints).forEach(function (x) {
-      if (x && CN[x.chip] && arr(x.squad).length === 15) o.push({ k: CN[x.chip][0], p: { transfers: 0, hits: 0, moves: [] }, sq: arr(x.squad), lab: CN[x.chip][1], hc: 0, chip: x.chip });
+    var CN = { wildcard: ["wc", "وایلدکارت"], freehit: ["fh", "فری‌هیت"] }, ch = j.chips, SQ = {};
+    if (!aiBad(ch)) arr(ch.hints).forEach(function (x) { if (x && CN[x.chip] && arr(x.squad).length === 15) SQ[x.chip] = arr(x.squad); });
+    var sc0 = FPLAI && j !== FPLAI && !aiBad(FPLAI.chips) && FID === fplOwnerId() && String(aiGw(FPLAI)) === String(aiGw(j)) ? FPLAI.chips : null;
+    if (sc0) arr(sc0.hints).forEach(function (x) { if (x && CN[x.chip] && arr(x.squad).length === 15 && SQ[x.chip]) SQ[x.chip] = arr(x.squad); });
+    ["wildcard", "freehit"].forEach(function (c) {
+      if (SQ[c]) o.push({ k: CN[c][0], p: { transfers: 0, hits: 0, moves: [] }, sq: SQ[c].map(Number), lab: CN[c][1], hc: 0, chip: c });
     });
     /* default: the AI's pick when it is free, else the best free plan; a plan that gains nothing → no transfer */
     var free = o.filter(function (x) { return !x.hc; }), def = rec && !aiHc(rec) ? aiPk(rec) : null;
@@ -12958,7 +12976,10 @@
     }
     if (!o.some(function (x) { return x.k === def; })) def = o[0].k;
     var gw = aiGw(j), sv = aiPlanGet(gw), sel = sv && o.some(function (x) { return x.k === sv; }) ? sv : def;
-    return { o: o, sel: sel, def: def, gw: gw, cur: o.filter(function (x) { return x.k === sel; })[0] };
+    var av = {}; if (!aiBad(ch)) arr(ch.available).forEach(function (c) { if (c && c.name) av[c.name] = 1; });
+    var xs = [["bb", "bboost", "بنچ بوست"], ["tc", "3xc", "کاپیتان سه‌برابر"]].filter(function (c) { return av[c[1]]; });
+    var xx = aiXGet(gw); if (sel === "wc" || sel === "fh" || !xs.some(function (c) { return c[0] === xx; })) xx = null;
+    return { o: o, sel: sel, def: def, gw: gw, cur: o.filter(function (x) { return x.k === sel; })[0], xs: xs, x: xx };
   }
   function aiPlIdx(j) {
     var src = (j && arr(j.players).length ? j.players : FPLAI && FPLAI.players) || [];
@@ -13067,42 +13088,59 @@
         if (!aiBad(op) && op.next_gw_lineup && arr(op.next_gw_lineup.xi).length && lp === cur.k) lu = op.next_gw_lineup;
         else if (!(+cur.p.transfers) && (j._lu || (!aiBad(mt) && mt.lineup_next))) lu = j._lu || mt.lineup_next;
       }
-      top = '<div class="x-pf x-ai__lups" role="group" aria-label="ترکیب برای کدام برنامه">' + PO.o.map(function (x) {
+      top = '<div class="x-pf x-ai__lups" role="group" aria-label="ترکیب برای کدام برنامه یا چیپ">' + PO.o.map(function (x) {
         return '<button type="button" data-aiplan="' + x.k + '" data-aiw="l" aria-pressed="' + (x.k === PO.sel) + '">' + x.lab + (x.hc ? ' <bdi dir="ltr">−' + en(x.hc) + "</bdi>" : "") + "</button>";
-      }).join("") + "</div>";
+      }).join("") + (PO.xs.length ? '<span class="x-pf__sep" aria-hidden="true"></span>' + PO.xs.map(function (c) {
+        return '<button type="button" data-aichip="' + c[0] + '" aria-pressed="' + (PO.x === c[0]) + '">' + c[2] + "</button>";
+      }).join("") : "") + "</div>";
       if (!lu) return top + '<p class="x-ai__soon">ترکیب این برنامه آماده نیست</p>';
     } else if (!aiBad(op) && op.next_gw_lineup && arr(op.next_gw_lineup.xi).length) { lu = op.next_gw_lineup; viaRec = !!(op.recommended && +op.recommended.transfers); }
     else if (!aiBad(mt) && mt.lineup_next && arr(mt.lineup_next.xi).length) lu = mt.lineup_next;
     else if (j._lu && arr(j._lu.xi).length) lu = j._lu;
     if (!lu) return aiSoon();
-    var sq = arr((fplTeam() || FPL || {}).squad), sh = {};
-    sq.forEach(function (p) { if (p && p.id != null) sh[p.id] = p.shirt; });
-    var cid = lu.captain && lu.captain.id, vid = lu.vice && lu.vice.id;
+    var sq = arr((fplTeam() || FPL || {}).squad), sh = {}, own = {};
+    sq.forEach(function (p, i) { if (p && p.id != null) { sh[p.id] = p.shirt; own[p.id] = pKey(p, i); } });
+    if (!CB) cLoad();
+    var cid = lu.captain && lu.captain.id, vid = lu.vice && lu.vice.id, X3 = cur && PO.x === "tc";
+    /* v100: every player opens the player sheet (own squad key, else the «تیم‌ها» club data); club shirts for incoming players too */
     var pl = function (p, bi) {
       if (!p || typeof p !== "object") return "";
-      var c = cid != null && p.id === cid, v = !c && vid != null && p.id === vid;
-      var ex = c ? '<span class="fp-cv fp-cv--c" title="کاپیتان">C</span>' : v ? '<span class="fp-cv fp-cv--v" title="کمک‌کاپیتان">V</span>' : "";
-      return '<div class="fp-pl x-ai__pl">' + shirtHTML({ team: p.team, shirt: sh[p.id] }, "", ex) +
+      var c = cid != null && p.id === cid, v = !c && vid != null && p.id === vid, ce = CB && p.id != null ? CB.els[p.id] : null;
+      var key = own[p.id] != null ? own[p.id] : ce ? "c" + p.id : null, shirt = sh[p.id] || (ce ? cShirt((ce.club || {}).code, ce.pos || p.pos) : "");
+      var ex = c ? '<span class="fp-cv fp-cv--c" title="' + (X3 ? "کاپیتان سه‌برابر" : "کاپیتان") + '">' + (X3 ? "3×" : "C") + "</span>" : v ? '<span class="fp-cv fp-cv--v" title="کمک‌کاپیتان">V</span>' : "";
+      var inner = shirtHTML({ team: p.team, shirt: shirt }, "", ex) +
         '<span class="fp-pl__n" dir="ltr">' + (bi ? bi + ". " : "") + esc(p.name || "") + "</span>" +
-        '<span class="x-ai__pp" dir="ltr" aria-label="پیش‌بینی ' + en(p.pred, 1) + '">' + en(p.pred, 1) + "</span></div>";
+        '<span class="x-ai__pp" dir="ltr" aria-label="پیش‌بینی ' + en(p.pred, 1) + '">' + en(p.pred, 1) + "</span>";
+      return key ? '<button type="button" class="fp-pl x-ai__pl" data-p="' + esc(key) + '" aria-haspopup="dialog" aria-label="' + esc((p.name || "") + "، جزئیات") + '">' + inner + "</button>" : '<div class="fp-pl x-ai__pl">' + inner + "</div>";
     };
     var xi = arr(lu.xi).filter(function (p) { return p && typeof p === "object"; }), gw = j.next_gw != null ? j.next_gw : arr(j.gws)[0];
     var hc = cur ? cur.hc : 0, net = has(lu.exp_points) ? +lu.exp_points - hc : null, z0 = cur && cur.k !== PO.o[0].k ? aiOptLu(j, PO.o[0]) : null;
     if (!z0 && cur && cur.k !== PO.o[0].k && !aiBad(mt) && mt.lineup_next) z0 = mt.lineup_next;
+    /* chip points: bench boost adds the bench, triple captain adds the captain once more (vs the plan without the chip) */
+    var xb = function (L) {
+      if (!cur || !PO.x || !L) return 0;
+      if (PO.x === "bb") return arr(L.bench).reduce(function (s, p) { return s + (p && has(p.pred) ? +p.pred : 0); }, 0);
+      return L.captain && has(L.captain.pred) ? +L.captain.pred : 0;
+    };
+    var xv = Math.round(xb(lu) * 100) / 100, net0 = net;
+    if (has(net) && xv) net = Math.round((net + xv) * 100) / 100;
+    if (z0 && has(z0.exp_points) && PO && PO.x) z0 = { exp_points: Math.round((+z0.exp_points + xb(z0)) * 100) / 100 };
     var h = top + (cur ? '<p class="x-wk__sum"><span>ترکیب برای: <b>' + cur.lab + "</b></span>" + (+cur.p.transfers ? "<span>" + arr(cur.p.moves).filter(function (m) { return m && m.in; }).map(function (m) { return nmE(m.out) + " ← " + nmE(m.in); }).join("، ") + "</span>" : "") + "</p>" : "") +
       '<p class="x-wk__sum">' + (gw != null ? '<span>هفته <b dir="ltr">' + en(gw) + "</b></span>" : "") +
       (lu.formation ? '<span class="x-wk__tag" dir="ltr">' + esc(lu.formation) + "</span>" : "") +
-      (has(net) ? "<span>مجموع پیش‌بینی <b>" + aiN(net) + "</b>" + (hc ? ' <small dir="ltr">(' + en(lu.exp_points, 1) + " − " + en(hc) + ")</small>" : "") + "</span>" : "") +
+      (has(net) ? "<span>مجموع پیش‌بینی <b>" + aiN(net) + "</b>" + (hc || xv ? ' <small dir="ltr">(' + en(lu.exp_points, 1) + (hc ? " − " + en(hc) : "") + (xv ? " + " + en(xv, 1) : "") + ")</small>" : "") + "</span>" : "") +
       (has(net) && z0 && has(z0.exp_points) ? "<span>نسبت به بدون انتقال " + enS(Math.round((net - z0.exp_points) * 10) / 10, 1) + "</span>" : "") + "</p>" +
       (cur && cur.chip ? '<p class="x-fpl__note">فقط برای دیدن؛ ' + (cur.chip === "freehit" ? "تیم یک‌هفته‌ای فری‌هیت" : "تیم کامل 15 نفره‌ی وایلدکارت") + "</p>" : "") +
-      '<p class="x-fpl__note">' + (viaRec ? "با انتقال‌های پیشنهادی؛ " : "") + "امتیاز کاپیتان دو برابر حساب شده" + (hc ? "؛ جریمه‌ی انتقال کم شده" : "") + "</p>" + luCmp(lu, net, cur);
+      '<p class="x-fpl__note">' + (viaRec ? "با انتقال‌های پیشنهادی؛ " : "") + (X3 ? "امتیاز کاپیتان سه برابر حساب شده" : "امتیاز کاپیتان دو برابر حساب شده") +
+      (cur && PO.x === "bb" ? "؛ امتیاز نیمکت هم حساب شده" : "") + (hc ? "؛ جریمه‌ی انتقال کم شده" : "") +
+      (PO && PO.xs.length ? "؛ هر هفته فقط یک چیپ" : "") + "</p>" + luCmp(lu, net0, cur);
     h += '<div class="fp-pitch" role="group" aria-label="بهترین ترکیب هفته‌ی بعد"><i class="fp-pitch__box fp-pitch__box--t" aria-hidden="true"></i><i class="fp-pitch__box fp-pitch__box--b" aria-hidden="true"></i>' +
       ["GK", "DEF", "MID", "FWD"].map(function (pos) {
         var r = xi.filter(function (p) { return p.pos === pos; });
         return r.length ? '<div class="fp-row">' + r.map(function (p) { return pl(p); }).join("") + "</div>" : "";
       }).join("") + "</div>";
     var bn = arr(lu.bench).filter(function (p) { return p && typeof p === "object"; });
-    if (bn.length) h += '<div class="fp-bench" role="group" aria-label="نیمکت به ترتیب"><p class="fp-bench__h">نیمکت به ترتیب</p><div class="fp-row">' + bn.map(function (p, i) { return pl(p, i + 1); }).join("") + "</div></div>";
+    if (bn.length) h += '<div class="fp-bench" role="group" aria-label="نیمکت به ترتیب"><p class="fp-bench__h">نیمکت به ترتیب' + (cur && PO.x === "bb" ? ' <span class="x-ai__chx">· بنچ بوست</span>' : "") + '</p><div class="fp-row">' + bn.map(function (p, i) { return pl(p, i + 1); }).join("") + "</div></div>";
     if (cur) { h = top + '<div class="x-ai__lu' + (aiPlanFade ? " is-fade" : "") + '">' + h.slice(top.length) + "</div>"; aiPlanFade = false; }
     return h;
   }
@@ -13503,6 +13541,7 @@
       h += aiCard("بررسی پست‌ها", j ? aiPositions(j.my_team) : aiSoon());
       h += grp("ترکیب");
       h += aiCard("ترکیب هفته‌ی بعد", j ? aiLineup(j) : aiSoon());
+      if (j && !aiBad(j.chips)) h += aiCard("چیپ‌ها · بهترین هفته", v9ChipsCard(j));
       h += grp("برنامه");
       h += aiCard("برنامه‌ی چند هفته‌ای", (j ? v9Plan(j) : aiSoon()) + v9FxD(j));
     } else {
@@ -13565,7 +13604,7 @@
       if (!r[1] && CB) s.fx = CB.raw.fx;
       CB = cbIndex(s); cbErr = false; cbBusy = false;
       try { localStorage.setItem(CB_KEY, JSON.stringify(s)); } catch (e) {}
-      if (fplTab === "clubs" || (fplTab === "ai" && sbOn())) renderFpl();
+      if (fplTab === "clubs" || (fplTab === "ai" && (sbOn() || fplAiSec === "rec"))) renderFpl();
       if (fpOpen && fpKey === "sb") { var sr = $("sb-r"); if (sr) sr.innerHTML = sbRes(); } else sbRepaint();
       if (fpOpen && typeof fpKey === "string" && fpKey.indexOf("mt:") === 0) { var mr = $("mt-r"); if (mr) mr.innerHTML = mtRes(); }
     }, function () { cbBusy = false; if (!CB) { cbErr = true; if (fplTab === "clubs") renderFpl(); if (fpOpen && fpKey === "sb") { var sr2 = $("sb-r"); if (sr2) sr2.innerHTML = sbRes(); } } });
@@ -14244,10 +14283,31 @@
     });
     return out;
   }
-  function v9Plan(j) {
-    var C = v9Ctx(); if (!C || !FPLAI || !v9Gws().length) return aiSoon();
+  function v9Pl(j) {
+    var C = v9Ctx(); if (!C || !FPLAI || !v9Gws().length) return null;
     var PO = j ? aiOpts(j) : null, key = C.k + "|" + (PO ? PO.sel : "") + "|" + (CB ? 1 : 0);
     if (!V9PL || V9PL.k !== key) { var pl = v9PlanCalc(C, j); V9PL = { k: key, pl: pl, ch: v9Chips(pl, j, C) }; }
+    return V9PL;
+  }
+  /* v100 «چیپ‌ها · بهترین هفته»: own card under «ترکیب هفته‌ی بعد»; a chip is picked in the pill row above the lineup */
+  function v9ChipsCard(j) {
+    var V = v9Pl(j), ch = V ? V.ch : [], PO = j ? aiOpts(j) : null, h = "";
+    var CK = { wildcard: "wc", freehit: "fh", bboost: "bb", "3xc": "tc" };
+    if (ch.length) h += '<ul class="x-wk__list">' + ch.map(function (c) {
+      var k = CK[c.name], sl = !!PO && (PO.sel === k || PO.x === k);
+      return '<li' + (sl ? ' class="is-sel"' : "") + '><div class="x-wk__row"><b>' + esc(c.fa) + '</b><span class="x-wk__tag" dir="ltr">GW ' + en(c.gw) + "</span>" +
+        '<span class="x-ai__vd x-an__chip' + (c.worth ? " is-up" : "") + '">' + (c.worth ? "ارزش دارد" : "کم‌ارزش") + "</span>" + (sl ? '<span class="x-ai__chx">انتخاب شده</span>' : "") + "</div>" +
+        '<p class="x-fpl__note">' + c.why + (c.exp != null ? ' · تا <bdi dir="ltr">GW ' + en(c.exp) + "</bdi>" : "") + "</p></li>";
+    }).join("") + "</ul>";
+    else h += '<p class="x-fpl__muted">' + (V ? "چیپی در دسترس نیست" : "در حال آماده‌سازی…") + "</p>";
+    var cxn = j && !aiBad(j.chips) ? j.chips.expiry_note_fa : "";
+    if (cxn) h += '<p class="x-fpl__note">' + esc(cxn) + "</p>";
+    if (ch.length && PO) h += '<p class="x-fpl__note">برای دیدن ترکیب و امتیاز با چیپ، آن را از ردیف بالای «ترکیب هفته‌ی بعد» انتخاب کن</p>';
+    return h;
+  }
+  function v9Plan(j) {
+    var C = v9Ctx(); if (!C || !FPLAI || !v9Gws().length) return aiSoon();
+    v9Pl(j);
     var pl = V9PL.pl, h = '<p class="x-fpl__note">قانون: حداکثر ' + aiN(C.maxFt) + " انتقال ذخیره؛ جریمه فقط وقتی سود بیشتر از " + aiN(4 + V9_MARGIN) + " باشد</p>";
     h += '<ol class="x-wk__list v9-pl">' + pl.map(function (P, i) {
       var mv = P.mv.length ? P.mv.map(function (m) { return '<span class="v9-pl__m">' + nmE(m.o.name) + " ← " + nmE(m.c.name) + (has(m.g) && !P.fixed ? " " + enS(Math.round(m.g * 10) / 10, 1) : "") + "</span>"; }).join("") :
@@ -14258,21 +14318,6 @@
         '<div class="v9-pl__b">' + mv + "</div>" +
         '<p class="x-fpl__note">' + (P.fixed ? "طبق برنامه‌ی انتخاب‌شده در «ترنسفر» · " : "") + "کاپیتان " + nmE(P.cap ? P.cap.name : "—") + " · بانک " + aiP(P.bank) + "</p></li>";
     }).join("") + "</ol>";
-    var ch = V9PL.ch;
-    /* the only chips list (v94): best GW per chip; wildcard / free hit rows keep the v89 view-only lineup button */
-    var CK = { wildcard: "wc", freehit: "fh" }, vw = 0;
-    if (ch.length) h += '<p class="x-lg__sub">چیپ‌ها · بهترین هفته</p><ul class="x-wk__list">' + ch.map(function (c) {
-      var k = CK[c.name], ok = !!PO && !!k && PO.o.some(function (o) { return o.k === k; }), sl = ok && PO.sel === k;
-      if (ok) vw++;
-      return '<li' + (sl ? ' class="is-sel"' : "") + '><div class="x-wk__row"><b>' + esc(c.fa) + '</b><span class="x-wk__tag" dir="ltr">GW ' + en(c.gw) + "</span>" +
-        '<span class="x-ai__vd x-an__chip' + (c.worth ? " is-up" : "") + '">' + (c.worth ? "ارزش دارد" : "کم‌ارزش") + "</span>" +
-        (ok ? '<button type="button" class="v94-chv" data-aiplan="' + k + '" data-aiw="c" aria-pressed="' + sl + '" aria-label="' + esc(c.fa + "؛ ترکیب پیشنهادی این چیپ را در «ترکیب هفته‌ی بعد» نشان بده") + '">' + (sl ? "در حال نمایش" : "دیدن ترکیب") + "</button>" : "") + "</div>" +
-        '<p class="x-fpl__note">' + c.why + (c.exp != null ? ' · تا <bdi dir="ltr">GW ' + en(c.exp) + "</bdi>" : "") + "</p></li>";
-    }).join("") + "</ul>";
-    else if (j && !aiBad(j.chips)) h += '<p class="x-lg__sub">چیپ‌ها</p><p class="x-fpl__muted">چیپی در دسترس نیست</p>';
-    var cxn = j && !aiBad(j.chips) ? j.chips.expiry_note_fa : "";
-    if (cxn) h += '<p class="x-fpl__note">' + esc(cxn) + "</p>";
-    if (vw) h += '<p class="x-fpl__note">«دیدن ترکیب» تیم پیشنهادی وایلدکارت/فری‌هیت را فقط برای دیدن در «ترکیب هفته‌ی بعد» نشان می‌دهد</p>';
     h += '<p class="x-fpl__note">عدد هر هفته = پیش‌بینی بهترین ترکیب با کاپیتان، منهای جریمه. بقیه‌ی هفته‌ها با پیش‌بینی فعلی حساب شده و بعد از هر هفته عوض می‌شود.</p>';
     return h;
   }
@@ -14460,6 +14505,16 @@
     if (e.target.closest("[data-frf]")) { fRf(); return; }
     var sb = e.target.closest("[data-aisec]");
     if (sb) { if (fplAiSec !== sb.dataset.aisec) { fplAiSec = sb.dataset.aisec; try { localStorage.setItem(AISEC_KEY, fplAiSec); } catch (e) {} fplEnter = true; renderFpl(); var ns = $("x-fpl").querySelector('[data-aisec="' + fplAiSec + '"]'); if (ns) ns.focus(); } return; }
+    var xc = fplTab === "ai" && e.target.closest("[data-aichip]");
+    if (xc) {
+      var PJx = fplAiPj(), POx = PJx && aiOpts(PJx);
+      if (POx) {
+        var nx = POx.x === xc.dataset.aichip ? null : xc.dataset.aichip;
+        aiPlanSet(POx.gw, POx.cur && POx.cur.chip ? POx.def : POx.sel, nx); aiPlanFade = true; renderFpl();
+        var fb = $("x-fpl").querySelector('[data-aichip="' + xc.dataset.aichip + '"]'); if (fb) fb.focus({ preventScroll: true });
+      }
+      return;
+    }
     var pk = fplTab === "ai" && !e.target.closest("[data-w]") && e.target.closest("[data-aiplan]");
     if (pk) {
       var PJ = fplAiPj(), PO = PJ && aiOpts(PJ);
@@ -14849,7 +14904,7 @@
   }
   /* other ids get the owner's full analysis on the device: assets/fpl-friend.js (port of collect_fpl.py + fpl_ai.py,
      same predictions from fpl_ai.json) and GLPK (assets/glpk.js, same MILP as the server); the lite builder above is the fallback */
-  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "99";
+  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "100";
   function fEngine() {
     if (!FENG) FENG = new Promise(function (res, rej) {
       if (window.FPLF) { res(window.FPLF); return; }
@@ -15142,7 +15197,8 @@
   }
   /* «N انتقال · هزینه −4» for the transfers made since the last deadline */
   function fTrInfo(T) {
-    if (T && T.sync) return { n: +T.sync.made || 0, hit: +T.sync.cost || 0, fpl: true };
+    /* v100: FPL transfers.cost is the price of each extra transfer; the hit is only for transfers beyond the limit (null limit = WC/FH, free) */
+    if (T && T.sync) { var sm = +T.sync.made || 0, sl = T.sync.limit; return { n: sm, hit: sl == null || sl === "" ? 0 : Math.max(0, sm - (+sl || 0)) * (+T.sync.cost || 0), fpl: true }; }
     var n = T ? +T.pending_transfers || 0 : 0, an = T && T.analysis, ft = an && an.suggestions && an.suggestions.free_transfers;
     var av = ft && has(ft.available) ? +ft.available : null;
     return { n: n, hit: av != null ? Math.max(0, n - av) * 4 : 0 };

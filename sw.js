@@ -1,9 +1,9 @@
 // Shahab News service worker: shell stale-while-revalidate, data network-first with offline copy, news images from the offline image cache.
-const CACHE = 'shahab-news-v99';
+const CACHE = 'shahab-news-v100';
 const DATA = 'shahab-data';   // persistent: data/*.json + live prices
 const IMG = 'shahab-img';     // persistent: news images saved by the download button (page manages it)
 const KEEP = [CACHE, DATA, IMG];
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hark.css', './hark.js', './hero-mist.jpg'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon.svg', './favicon-32.png', './badge-96.png', './hark.css', './hark.js', './hero-mist.jpg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})))));
   self.skipWaiting();
@@ -49,7 +49,7 @@ self.addEventListener('push', e => {
   try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data ? e.data.text() : '' }; }
   e.waitUntil(self.registration.showNotification(d.title || 'دستیار خبری', {
     body: d.body || '', tag: d.tag || undefined, dir: 'rtl', lang: 'fa',
-    icon: './icon-192.png', badge: './icon-192.png', data: { url: d.url || './' }
+    icon: './icon-192.png', badge: './badge-96.png', data: { url: d.url || './' }
   }));
 });
 self.addEventListener('notificationclick', e => {
