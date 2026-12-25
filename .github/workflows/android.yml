@@ -73,7 +73,8 @@ jobs:
           set -euo pipefail
           APK=android/app/build/outputs/apk/release/app-release.apk
           BT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)
-          "$BT"apksigner verify --print-certs "$APK" | grep -E "Signer #1 certificate (DN|SHA-256)"
+          ls -l android/app/build/outputs/apk/release/
+          "$BT"apksigner verify --verbose --print-certs "$APK" 2>&1 | grep -viE "^WARNING" | head -20
           "$BT"aapt dump badging "$APK" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label|application-icon-160|launchable-activity|uses-permission)" || true
           ls -l "$APK"; sha256sum "$APK"
           cp "$APK" news-assistant.apk
