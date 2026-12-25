@@ -1,0 +1,72 @@
+name: Android app (prototype APK)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/android.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-build
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: JS hook unit tests (mocked FPL page)
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium >/dev/null
+          python android/tests/test_fpl_hook.py
+
+      - name: Build debug APK
+        working-directory: android
+        run: gradle --no-daemon assembleDebug
+
+      - name: Inspect APK (aapt dump badging)
+        run: |
+          APK=android/app/build/outputs/apk/debug/app-debug.apk
+          AAPT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)aapt
+          "$AAPT" dump badging "$APK" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label|application-label-fa|application-icon-160|launchable-activity|uses-permission)" || true
+          ls -l "$APK"
+          sha256sum "$APK"
+          cp "$APK" "news-assistant-proto-${{ github.run_number }}.apk"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-assistant-proto-${{ github.run_number }}
+          path: news-assistant-proto-${{ github.run_number }}.apk
+
+      - name: Publish prerelease
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: app-proto-${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          name: دستیار خبری — نمونهٔ اولیه ${{ github.run_number }}
+          prerelease: true
+          body: |
+            Prototype APK (debug-signed) — step 1: FPL sign-in inside a WebView and reading the pending team.
+            Commit ${{ github.sha }}.
+          files: news-assistant-proto-${{ github.run_number }}.apk
