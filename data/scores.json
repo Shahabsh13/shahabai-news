@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T12:08:09.555920Z",
+ "generated_at": "2026-12-25T12:38:09.842684Z",
  "window": {
   "from": "2026-12-20T00:00:00Z",
-  "to": "2026-12-27T12:08:09.555920Z"
+  "to": "2026-12-27T12:38:09.842684Z"
  },
  "leagues": [
   {
@@ -1812,8 +1812,8 @@
      "league": "irn",
      "date": "2026-12-25T11:30:00Z",
      "status": "live",
-     "status_text": "نیمه اول",
-     "minute": 36,
+     "status_text": "پایان نیمه اول",
+     "minute": 45,
      "home": {
       "name": "نساجی",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/06/06/Nassaji.png?width=72&q=100",
@@ -1822,7 +1822,7 @@
      "away": {
       "name": "صنعت نفت",
       "logo": "https://static.football360.ir/nesta2/media/uploads/teams/2020/11/03/%D8%B5%D9%86%D8%B9%D8%AA_%D9%86%D9%81%D8%AA_%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86.png?width=72&q=100",
-      "score": 1
+      "score": 2
      },
      "round": "17",
      "venue": null,
@@ -1833,12 +1833,45 @@
        "team": "away",
        "player": "اریک باگناما بوکوم",
        "assist": "متین کریم‌زاده"
+      },
+      {
+       "minute": "29'",
+       "type": "yellow",
+       "team": "away",
+       "player": "علی طاهران"
+      },
+      {
+       "minute": "35'",
+       "type": "penalty",
+       "team": "home",
+       "player": "هومن ربیع‌زاده"
+      },
+      {
+       "minute": "43'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "خشایار زبرجد",
+       "player_out": "محمد عباسی"
+      },
+      {
+       "minute": "45'+6",
+       "type": "penalty",
+       "team": "away",
+       "player": "طالب ریکانی"
       }
      ],
      "images": [
       {
        "url": "https://static.football360.ir/nesta2/media/posts_media/covers/Screenshot_2026-12-25_151721.png",
        "caption": "گل اول صنعت نفت"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD1CUAAv3FcFE.jpg",
+       "caption": "از روی نقطه پنالتی 🏟 نساجی [۱]-۱ صنعت‌نفت ⚽️ هومن ربیع‌زاده 🔴 دقیقه ۳۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD3CUAAv3FcFE.jpg",
+       "caption": "پنالتی‌های موفق این فصل طالب 🏟 نساجی ۱-[۲] صنعت‌نفت ⚽️ طالب ریکانی 🔴 دقیقه ۶+۴۵"
       }
      ],
      "videos": [
@@ -1846,6 +1879,16 @@
        "url": "https://static.football360.ir/nesta2/media/posts_media/Live_1920x1080_SPzsRYm.mp4",
        "image": "https://static.football360.ir/nesta2/media/posts_media/covers/Screenshot_2026-12-25_151721.png",
        "title": "گل اول صنعت نفت"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgAD1CUAAv3FcFE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD1CUAAv3FcFE.jpg",
+       "title": "از روی نقطه پنالتی 🏟 نساجی [۱]-۱ صنعت‌نفت ⚽️ هومن ربیع‌زاده 🔴 دقیقه ۳۵"
+      },
+      {
+       "url": "https://static.football360.ir/nesta2/media/posts_media/AgAD3CUAAv3FcFE.mp4",
+       "image": "https://static.football360.ir/nesta2/media/posts_media/covers/AgAD3CUAAv3FcFE.jpg",
+       "title": "پنالتی‌های موفق این فصل طالب 🏟 نساجی ۱-[۲] صنعت‌نفت ⚽️ طالب ریکانی 🔴 دقیقه ۶+۴۵"
       }
      ],
      "link": "https://football360.ir/match/8b19e11c-e4b7-4155-bb9c-dc32d15cee64/لیگ-برتر-ایران-نساجی-صنعت-نفت",
@@ -1971,7 +2014,13 @@
          "pos": "ST"
         }
        ],
-       "subs": []
+       "subs": [
+        {
+         "name": "خشایار زبرجد",
+         "num": 8,
+         "pos": "AM"
+        }
+       ]
       }
      },
      "detail_ok": true
