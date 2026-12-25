@@ -534,7 +534,7 @@
   }
 
   function buildAi(solve, ctx, fpl, ai) {
-    var P = allPlayers(ctx, ai), out = { current_gw: ai.current_gw, next_gw: ai.next_gw, deadline: ai.deadline, gws: P.gws, model: ai.model, players: ai.players, generated_at: ai.generated_at, computed_at: new Date().toISOString() };
+    var P = allPlayers(ctx, ai), out = { rules: { max_ft: 1 + ((ctx.bs.game_settings || {}).max_extra_free_transfers != null ? +ctx.bs.game_settings.max_extra_free_transfers : 4), hit: HIT }, current_gw: ai.current_gw, next_gw: ai.next_gw, deadline: ai.deadline, gws: P.gws, model: ai.model, players: ai.players, generated_at: ai.generated_at, computed_at: new Date().toISOString() };
     var mt;
     try { mt = myTeam(ctx, fpl, P.byId, P.allp, P.w); out.my_team = mt.mt; }
     catch (ex) { out.my_team = { error: "my_team failed: " + ex }; return Promise.resolve({ out: out, P: P }); }
@@ -555,13 +555,13 @@
         return Promise.all([get("/entry/" + r.entry + "/history/").catch(function () { return {}; }),
           get("/entry/" + r.entry + "/event/" + curGw + "/picks/").catch(function () { return { picks: [] }; })]).then(function (x) { return [r, x[0] || {}, x[1] || { picks: [] }]; });
       }).then(function (data) {
-        var managers = [], owners = {}, byId = P.byId;
+        var managers = [], owners = {}, capd = {}, byId = P.byId;
         data.filter(Boolean).forEach(function (d) {
           var r = d[0], h = d[1], pk = d[2], cur = h.current || [], last = cur[cur.length - 1] || {};
           var ids = (pk.picks || []).map(function (p) { return p.element; }).filter(function (i) { return byId[i]; });
           var cap = ((pk.picks || []).filter(function (p) { return p.is_captain; })[0] || {}).element;
           var team = ids.map(function (i) { return byId[i]; }), predNext = team.length === 15 ? lineup(team, 0).exp_points : null, isMe = r.entry === me;
-          if (!isMe) ids.forEach(function (i) { owners[i] = (owners[i] || 0) + 1; });
+          if (!isMe) { ids.forEach(function (i) { owners[i] = (owners[i] || 0) + 1; }); if (byId[cap]) capd[cap] = (capd[cap] || 0) + 1; }
           managers.push({ entry: r.entry, name: r.player_name, team_name: r.entry_name, rank: r.rank, last_rank: r.last_rank, total: r.total, gw_points: r.event_total,
             team_value: (last.value || 0) / 10, bank: (last.bank || 0) / 10, transfers_total: sum(cur, function (x) { return x.event_transfers || 0; }),
             chips_used: (h.chips || []).map(function (c) { return { name: c.name, gw: c.event }; }), active_chip: pk.active_chip || null,
@@ -580,6 +580,8 @@
         var ranked = managers.filter(function (m) { return m.pred_next != null; }).sort(by(function (m) { return m.pred_next; }, true));
         return { id: lid, name: (st.league || {}).name, gw: curGw, managers: managers, my_rank: meM ? meM.rank : null, rivals: nRiv, rival_captains: capsS,
           pred_next_order: ranked.map(function (m) { return m.name; }), differentials: { mine: diffs, threats: threats }, partial: !!(st.standings || {}).has_next,
+          /* rivals only: id -> [owning, captaining] (same as fpl_ai.py league().ownership) */
+          ownership: (function () { var o = {}; keys(owners).sort(function (a, b) { return owners[b] - owners[a]; }).forEach(function (i) { o[i] = [owners[i], capd[i] || 0]; }); return o; })(),
           note_fa: "پیش‌بینی هفته بعد هر مدیر = بهترین ترکیب و کاپیتان از ۱۵ بازیکن آخرش (بدون انتقال جدید)" };
       });
     });

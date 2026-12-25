@@ -19,6 +19,8 @@ import fpl_model  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FPL_JSON = ROOT / "data" / "fpl.json"
 OUT = ROOT / "data" / "fpl_ai.json"
+PRED_HIST = ROOT / "data" / "fpl_pred_history.json"   # {"gws": {"17": {"at": iso, "p": {id: pred}}}}, last PRED_KEEP GWs
+PRED_KEEP = 6
 MODELS = ROOT / "models"
 META = ROOT / "models" / "fpl_points_meta.json"
 API = "https://fantasy.premierleague.com/api/"
@@ -218,6 +220,47 @@ def _extra_fields(x):
             "floor_gw": x["floor_gw"], "ceiling_gw": x["ceiling_gw"], "p_start_gw": x["p_start_gw"]}
 
 
+def price_moves(bs):
+    """Estimate of tonight's price change per player (heuristic, not FPL's formula): net transfers this GW
+    (transfers_in_event - transfers_out_event) against a threshold that grows with ownership
+    (owners = selected_by_percent x total_players). A change already made this GW (cost_change_event)
+    raises the bar for another one the same way. Returns {id: (dir, progress)}; dir 1 rise / -1 fall / 0,
+    progress = |net| / threshold (1 = at the line), 2 dp."""
+    total = fnum(bs.get("total_players")) or 1e7
+    out = {}
+    for e in bs["elements"]:
+        net = fnum(e.get("transfers_in_event")) - fnum(e.get("transfers_out_event"))
+        owners = fnum(e.get("selected_by_percent")) / 100 * total
+        cc = fnum(e.get("cost_change_event"))
+        if net >= 0:
+            thr = max(total * 0.0012, owners * 0.06) * (1 + max(0.0, cc))
+        else:
+            thr = max(total * 0.0008, owners * 0.035) * (1 + max(0.0, -cc))
+        if e.get("status") in ("i", "s", "u", "n") and net > 0:
+            thr *= 1.5   # flagged players rise less readily
+        prog = abs(net) / thr if thr else 0.0
+        d = (1 if net > 0 else -1) if prog >= 1 else 0
+        out[e["id"]] = (d, round(min(prog, 9.99), 2))
+    return out
+
+
+def save_pred_history(nxt_id, allp):
+    """Snapshot of next-GW predictions (id -> pred[0], 2 dp; zeros dropped), overwritten each run until the
+    deadline moves next_gw on, so the kept copy is the last pre-deadline one. Keeps the last PRED_KEEP GWs."""
+    try:
+        h = json.loads(PRED_HIST.read_text(encoding="utf-8"))
+        if not isinstance(h.get("gws"), dict):
+            raise ValueError
+    except Exception:
+        h = {"gws": {}}
+    h["gws"][str(nxt_id)] = {"at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+                             "p": {str(p["id"]): round(p["pred"][0], 2) for p in allp if p["pred"] and p["pred"][0] > 0}}
+    keep = sorted(h["gws"], key=int)[-PRED_KEEP:]
+    h["gws"] = {k: h["gws"][k] for k in keep}
+    h["note"] = "last pre-deadline fpl_ai.py prediction (expected points incl. availability) per player for each GW"
+    PRED_HIST.write_text(json.dumps(h, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 # ------------------------------------------------------------------ lineup helpers
 def best_xi(players, key):
     """players: list of dicts with pos and key(p) -> score. Returns (score, xi, formation, bench)."""
@@ -343,10 +386,21 @@ def main():
             out["model"]["model_trained_at"] = meta.get("trained_at")
     except Exception:
         out["model"] = {"type": "LightGBM", "rows_predicted": nrows}
+    try:
+        pm = price_moves(bs)
+    except Exception:
+        pm = {}
+    out["rules"] = {"max_ft": 1 + int((bs.get("game_settings") or {}).get("max_extra_free_transfers", 4)),
+                    "hit": HIT, "total_players": bs.get("total_players")}
     out["players"] = [{"id": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"], "price": p["price"],
                        "own": p["own"], "pred": p["pred"], "total5": round(p["total5"], 1),
-                       **{k: p[k] for k in EXTRA_KEYS}}
+                       **{k: p[k] for k in EXTRA_KEYS},
+                       **({"pc": pm[p["id"]][0], "pc_p": pm[p["id"]][1]} if p["id"] in pm else {})}
                       for p in sorted(allp, key=lambda p: -p["total5"])]
+    try:
+        save_pred_history(nxt_id, allp)
+    except Exception as ex:
+        print("pred history failed:", ex)
 
     # ---------------- my team
     try:
@@ -596,7 +650,7 @@ def league(cur_gw, by_id, my_ids):
         return r, h, pk
 
     data = pmap(one, rows)
-    managers, owners = [], {}
+    managers, owners, capd = [], {}, {}
     for r, h, pk in data:
         last = (h.get("current") or [{}])[-1]
         ids = [p["element"] for p in pk.get("picks", []) if p["element"] in by_id]
@@ -610,6 +664,8 @@ def league(cur_gw, by_id, my_ids):
         if not is_me:
             for i in ids:
                 owners[i] = owners.get(i, 0) + 1
+            if cap in by_id:
+                capd[cap] = capd.get(cap, 0) + 1
         managers.append({"entry": r["entry"], "name": r["player_name"], "team_name": r["entry_name"],
                          "rank": r["rank"], "last_rank": r.get("last_rank"), "total": r["total"],
                          "gw_points": r["event_total"], "team_value": last.get("value", 0) / 10,
@@ -640,6 +696,8 @@ def league(cur_gw, by_id, my_ids):
             "rival_captains": dict(sorted(caps.items(), key=lambda x: -x[1])),
             "pred_next_order": [m["name"] for m in ranked],
             "differentials": {"mine": diffs, "threats": threats},
+            # rivals only (not me): id -> [owning, captaining]; aggregate counts, no per-rival detail
+            "ownership": {str(i): [c, capd.get(i, 0)] for i, c in sorted(owners.items(), key=lambda x: -x[1])},
             "note_fa": "پیش‌بینی هفته بعد هر مدیر = بهترین ترکیب و کاپیتان از ۱۵ بازیکن آخرش (بدون انتقال جدید)"}
 
 

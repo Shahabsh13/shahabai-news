@@ -924,6 +924,56 @@
       .cx-pred span { display: flex; flex-direction: column; align-items: center; padding: 5px 2px; border-radius: 10px; background: var(--x-paper-2); }
       .cx-pred small { font-size: 11px; color: var(--x-ink-2); }
       .cx-pred b { font-size: 14px; }
+      .v9-pred em { font-style: normal; font-size: 10.5px; line-height: 14px; color: var(--x-ink-2); white-space: nowrap; }
+      .v9-pred em.v9-ps { opacity: .8; }
+      .v9-rg { margin: 2px 0 10px; }
+      .v9-rg__hd { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-size: 13px; }
+      .v9-rg__hd b { font-size: 17px; }
+      .v9-rg__ps { margin-inline-start: auto; font-size: 12px; color: var(--x-ink-2); }
+      .v9-rg__bar { position: relative; height: 10px; margin-top: 8px; border-radius: 999px; background: var(--x-paper-2); }
+      .v9-rg__band { position: absolute; top: 0; bottom: 0; border-radius: 999px; background: var(--x-accent-soft); box-shadow: inset 0 0 0 1px var(--x-accent); }
+      .v9-rg__dot { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--x-accent); box-shadow: 0 0 0 2px var(--x-card); }
+      .v9-rg__ax { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-top: 3px; font-size: 12px; color: var(--x-ink-2); }
+      .v9-rg__ax small { font-size: 11px; text-align: center; }
+      .fp-pc { position: absolute; bottom: 0; inset-inline-start: -3px; z-index: 2; width: 15px; height: 15px; border-radius: 50%; font-size: 8px; line-height: 15px; text-align: center; color: #fff; box-shadow: 0 0 0 1.5px rgba(255,255,255,.9); }
+      .fp-pc.is-up { background: #2f8a52; }
+      .fp-pc.is-down { background: #c2453b; }
+      .fp-sbb { position: absolute; top: 8px; inset-inline-end: 8px; z-index: 3; min-height: 30px; padding: 0 12px; border: 0; border-radius: 999px; background: rgba(255,255,255,.92); color: #1b2a20; font: inherit; font-size: 12px; font-weight: 700; box-shadow: 0 1px 2px rgba(0,0,0,.18); cursor: pointer; transition: background-color .14s var(--x-ease); }
+      .fp-sbb.is-on { background: #1f2a24; color: #fff; }
+      .fp-sbb:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+      .fp-pitch.is-sb, .fp-pitch.has-sbb { padding-top: 44px; }
+      .fp-pl.is-sbnew .fp-pl__n { background: #fff7d6; box-shadow: 0 0 0 1.5px #e8c25a; }
+      .fp-pcl { margin: 6px 2px 0; font-size: 11.5px; color: var(--x-ink-2); }
+      .fp-pcl i { font-style: normal; font-size: 9px; }
+      .fp-pcl .is-up { color: #2f8a52; } .fp-pcl .is-down { color: #c2453b; }
+      .v9-dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
+      .v9-dl > div { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 8px 4px; border-radius: 12px; background: var(--x-paper-2); text-align: center; }
+      .v9-dl small { font-size: 11px; color: var(--x-ink-2); }
+      .v9-dl b { font-size: 13px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .v9-sb__ft { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .v9-sb__ft .cx-btn { margin-top: 12px; }
+      .v9-sb__ft .cx-btn[disabled] { opacity: .45; cursor: default; }
+      .v9-pl { padding: 0; margin: 6px 0 0; }
+      .v9-pl__b { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 4px; font-size: 13px; }
+      .v9-pl__m { white-space: nowrap; }
+      .v9-cap > li.is-mine { background: var(--x-accent-soft); border-radius: 10px; padding-inline: 8px; border-top-color: transparent; }
+      .v9-cap > li.is-mine + li { border-top-color: transparent; }
+      .v9-cap .x-wk__row { flex-wrap: wrap; }
+      .v9-ac { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; }
+      .v9-ac > li { display: grid; grid-template-columns: minmax(0, 1fr) 54px 46px 46px; align-items: center; gap: 4px; min-height: 30px; padding: 3px 0; border-top: 1px solid var(--x-rule); }
+      .v9-ac > li > span:not(:first-child) { text-align: center; }
+      .v9-ac__n { display: flex; align-items: center; gap: 4px; min-width: 0; overflow: hidden; white-space: nowrap; }
+      .v9-ac__hd { font-size: 11px; color: var(--x-ink-2); border-top: 0 !important; min-height: 20px !important; }
+      .v9-ac__t { font-weight: 700; }
+      .cx-row__m .v9-bars { align-self: flex-start; }
+      .v9-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; margin-top: 2px; }
+      .v9-bars i { display: block; width: 5px; min-height: 2px; border-radius: 2px 2px 1px 1px; background: var(--x-accent); opacity: .85; }
+      .v9-bars i.is-zero { background: var(--x-rule); }
+      .v9-bars em { font-style: normal; font-size: 11px; line-height: 14px; color: var(--x-ink-2); margin-inline-start: 4px; }
+      .v9-fxd { margin-top: 12px; }
+      .v9-fxd > summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--x-accent); min-height: 32px; display: flex; align-items: center; }
+      .v9-fxd[open] > summary ~ * { animation: xFpIn .14s var(--x-ease) both; }
+      @media (prefers-reduced-motion: reduce) { .fp-sbb { transition: none; } .v9-fxd[open] > summary ~ * { animation: none; } }
       .cx-kv { list-style: none; margin: 0; padding: 0; }
       .cx-kv li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 5px 0; font-size: 13px; }
       .cx-kv li + li { border-top: 1px solid var(--x-rule); }
@@ -2352,7 +2402,7 @@
     <script type="application/json" id="deadlines-fallback">
 {"updated":"2026-12-02","note":"موعد پایه قانونی است؛ تمدیدها با اطلاعیه سازمان امور مالیاتی و تأمین اجتماعی اعلام می‌شوند.","source":"https://www.maliano.ir/tax-calendar/1405","items":[{"title":"مالیات حقوق آبان","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آبان","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2026-12-21","date_fa":"۳۰ آذر ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق آذر","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه آذر","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده پاییز ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-01-20","date_fa":"۳۰ دی ۱۴۰۵","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق دی","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه دی","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-02-19","date_fa":"۳۰ بهمن ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"مالیات حقوق بهمن","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه بهمن","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-03-20","date_fa":"۲۹ اسفند ۱۴۰۵","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"ارزش افزوده زمستان ۱۴۰۵","kind":"پرداخت مالیات و عوارض","who":"همه مشمولان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۴ قانون مالیات بر ارزش افزوده"},{"title":"مالیات حقوق اسفند","kind":"فهرست و پرداخت","who":"پرداخت‌کنندگان حقوق","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۸۶ ق.م.م"},{"title":"لیست و حق بیمه اسفند","kind":"تأمین اجتماعی","who":"کارفرمایان","date":"2027-04-20","date_fa":"۳۱ فروردین ۱۴۰۶","basis":"ماده ۳۹ قانون تأمین اجتماعی"},{"title":"اظهارنامه عملکرد ۱۴۰۵ صاحبان مشاغل","kind":"اظهارنامه و پرداخت","who":"صاحبان مشاغل","date":"2027-06-21","date_fa":"۳۱ خرداد ۱۴۰۶","basis":"ماده ۱۰۰ ق.م.م"},{"title":"اظهارنامه عملکرد اشخاص حقوقی (سال مالی منتهی به اسفند ۱۴۰۵)","kind":"اظهارنامه و پرداخت","who":"اشخاص حقوقی","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۱۱۰ ق.م.م"},{"title":"اظهارنامه درآمد اجاره املاک ۱۴۰۵","kind":"اظهارنامه","who":"موجران","date":"2027-07-22","date_fa":"۳۱ تیر ۱۴۰۶","basis":"ماده ۸۰ ق.م.م"}]}
     </script>
-    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-25T16:08:34.781588Z", "window_hours": 120, "count": 3757, "feed_errors": [{"source": "مهر فرهنگ و هنر", "error": "The read operation timed out"}, {"source": "مهر فرهنگ و هنر", "error": "The read operation timed out"}], "items": [{"id": "1c664f2b5312d482", "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day", "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-25T16:07:43Z", "summary": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.", "category": "علم و فضا", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png", "status": "needs_review", "title_fa": "طوفان های ایالات متحده بیش از 200000 نفر را بدون برق می گذارد و سفر در روز کریسمس مختل شده است", "summary_fa": "برق حدود 239000 مشتری عمدتاً در ساحل شرقی قطع شده و صدها پرواز لغو شده است.", "cat_by": "src"}, {"id": "139c497e0486bb73", "title": "خدابنده‌لو: پرسپولیس در آزادی تیم متفاوتی است/ محبی می‌گفت مرتکب خطا نشده و داور در تصمیماتش کمی مردد بود", "url": "https://www.khabarvarzeshi.com/news/567690/%D8%AE%D8%AF%D8%A7%D8%A8%D9%86%D8%AF%D9%87-%D9%84%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA%DB%8C-%D8%A7%D8%B3%D8%AA-%D9%85%D8%AD%D8%A8%DB%8C-%D9%85%DB%8C-%DA%AF%D9%81%D8%AA-%D9%85%D8%B1%D8%AA%DA%A9%D8%A8", "source": "خبرورزشی", "published_at": "2026-12-25T16:07:38Z", "summary": "محمد خدابنده‌لو، هافبک پرسپولیس بعد از پیروزی برابر چادرملو با اشاره به اهمیت بازگشایی ورزشگاه آزادی گفت: دوست دارم هرچه زودتر ورزشگاه آزادی را آماده کنند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459798.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "خدابنده‌لو: پرسپولیس در آزادی تیم متفاوتی است/ محبی می‌گفت مرتکب خطا نشده و داور در تصمیماتش کمی مردد بود", "summary_fa": "محمد خدابنده‌لو، هافبک پرسپولیس بعد از پیروزی برابر چادرملو با اشاره به اهمیت بازگشایی ورزشگاه آزادی گفت: دوست دارم هرچه زودتر ورزشگاه آزادی را آماده کنند."}, {"id": "92a0dc5e247a8c11", "title": "بلاتکلیفی، سهم دانشجویان اسکاتلندی از اعتصاب استادان", "url": "https://www.isna.ir/news/1405100401573/%D8%A8%D9%84%D8%A7%D8%AA%DA%A9%D9%84%DB%8C%D9%81%DB%8C-%D8%B3%D9%87%D9%85-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%DA%A9%D8%A7%D8%AA%D9%84%D9%86%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%D8%A7%D9%86", "source": "ایسنا علمی", "published_at": "2026-12-25T16:05:00Z", "summary": "ماه‌ها اعتصاب در دانشگاه کالدونین گلاسگو، حالا علاوه بر اختلاف میان مدیران و استادان، به دغدغه‌ای جدی برای دانشجویان تبدیل شده است. دانشجویانی که هفته‌ها از کلاس‌های درس و آموزش‌های عملی محروم مانده‌اند، نمی‌دانند نمرات نهایی‌شان چگونه محاسبه خواهد شد و آیا فرصت جبران عقب‌ماندگی‌های آموزشی را خواهند داشت یا خیر.", "category": "علم و فضا", "src_cat": "علم و فضا", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106532.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "بلاتکلیفی، سهم دانشجویان اسکاتلندی از اعتصاب استادان", "summary_fa": "ماه‌ها اعتصاب در دانشگاه کالدونین گلاسگو، حالا علاوه بر اختلاف میان مدیران و استادان، به دغدغه‌ای جدی برای دانشجویان تبدیل شده است. دانشجویانی که هفته‌ها از کلاس‌های درس و آموزش‌های عملی محروم مانده‌اند، نمی‌دانند نمرات نهایی‌شان چگونه محاسبه خواهد شد و آیا فرصت جبران عقب‌ماندگی‌های آموزشی را خواهند داشت یا خیر."}, {"id": "07142d05e5c9869a", "title": "حادثه مرگبار در سیستان و بلوچستان؛ خودرو سوخت به بمبی از آتش تبدیل شد + تعداد فوتی‌ها", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316697-%D8%AD%D8%A7%D8%AF%D8%AB%D9%87-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D9%88%D8%AE%D8%AA-%D8%A8%D9%87-%D8%A8%D9%85%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%A2%D8%AA%D8%B4-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B4%D8%AF-%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D9%81%D9%88%D8%AA%DB%8C-%D9%87%D8%A7", "source": "دنیای اقتصاد", "published_at": "2026-12-25T16:04:06Z", "summary": "وانت نیسان حامل بنزین در یک حادثه ناگهانی در جنوب سیستان و بلوچستان به گلوله‌ای آتشین تبدیل شده و جان راننده خود را به طرز فجیعی گرفت.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "حادثه مرگبار در سیستان و بلوچستان؛ خودرو سوخت به بمبی از آتش تبدیل شد + تعداد فوتی‌ها", "summary_fa": "وانت نیسان حامل بنزین در یک حادثه ناگهانی در جنوب سیستان و بلوچستان به گلوله‌ای آتشین تبدیل شده و جان راننده خود را به طرز فجیعی گرفت."}, {"id": "745a06e7d6ebc2f9", "title": "پرسپولیس تیم اول ایران با همین ترکیب قهرمان است/ به محمودی گفتم هر وقت جام را بالا بردیم شاید بگویم پنج درصد خوب بودی/ انشالله دوست خوبم طارمی بیاید", "url": "https://www.khabarvarzeshi.com/news/567689/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%DB%8C%D9%85-%D8%A7%D9%88%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D9%87%D9%85%DB%8C%D9%86-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA", "source": "خبرورزشی", "published_at": "2026-12-25T16:02:38Z", "summary": "محمدحسین کنعانی‌زادگان، کاپیتان مصدوم پرسپولیس واکنش جالبی به پیشنهاد جذب مهدی طارمی نشان داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457097.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "پرسپولیس تیم اول ایران با همین ترکیب قهرمان است/ به محمودی گفتم هر وقت جام را بالا بردیم شاید بگویم پنج درصد خوب بودی/ انشالله دوست خوبم طارمی بیاید", "summary_fa": "محمدحسین کنعانی‌زادگان، کاپیتان مصدوم پرسپولیس واکنش جالبی به پیشنهاد جذب مهدی طارمی نشان داد."}, {"id": "dfb03eba995fd070", "title": "پروژه تخریب تارتار لو رفت؛ پای سرمربی استقلال در میان است؟", "url": "https://www.khabarvarzeshi.com/news/567679/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%AA%D8%AE%D8%B1%DB%8C%D8%A8-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%84%D9%88-%D8%B1%D9%81%D8%AA-%D9%BE%D8%A7%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA", "source": "خبرورزشی", "published_at": "2026-12-25T16:02:00Z", "summary": "مهدی تارتار نیم‌فصل پرحاشیه‌ای را در پرسپولیس پشت سر گذاشت؛ از انتقاد به خریدهای تابستانی و سلیقه نقل‌وانتقالاتی‌اش تا فشارهای سکوها. با این حال، نتایج پرسپولیس نشان می‌دهد کارنامه سرمربی سرخ‌ها چندان هم با حجم انتقادها تناسب نداشت.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457115.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "پروژه تخریب تارتار لو رفت؛ پای سرمربی استقلال در میان است؟", "summary_fa": "مهدی تارتار نیم‌فصل پرحاشیه‌ای را در پرسپولیس پشت سر گذاشت؛ از انتقاد به خریدهای تابستانی و سلیقه نقل‌وانتقالاتی‌اش تا فشارهای سکوها. با این حال، نتایج پرسپولیس نشان می‌دهد کارنامه سرمربی سرخ‌ها چندان هم با حجم انتقادها تناسب نداشت."}, {"id": "44b051e43d4633db", "title": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished - Polygon.com", "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfaFVsQTJoVzBoS0IxRzItbVpaY1Nka1BkYTZvZ2lJVUtRckw1SVpTQ1UwLXN5R1dPLThnRkVJLVhfQmc2MDlpMmdEdGl6VUdoV204X0pQdDdxNVRwVkpwN2ZJMDljeVYwQzA4R1pONA?oc=5", "source": "Google News — video game industry", "published_at": "2026-12-25T16:00:17Z", "summary": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished Polygon.com", "category": "صنعت بازی", "src_cat": "صنعت بازی", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "سازندگان The Witcher 3 نشان می‌دهند که چرا بزرگترین بازی‌های آنها هرگز واقعاً به پایان نمی‌رسد - Polygon.com", "summary_fa": "سازندگان The Witcher 3 نشان می‌دهند که چرا بزرگترین بازی‌های آنها هرگز واقعاً به پایان نمی‌رسد Polygon.com"}, {"id": "bc8796d91111ff45", "title": "vivo teases a new Pro Max phone, could belong to the Y600 series", "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php", "source": "GSMArena", "published_at": "2026-12-25T16:00:02Z", "summary": "vivo unveiled the Y600 Pro in April this year with a 10,200mAh battery, followed by the standard Y600, which packs a 10,000mAh cell. The company has now started teasing a new Pro Max phone, which we suspect could be part of the Y600 lineup. In a video shared on Weibo, vivo offered a first look at the upcoming phone's design. The \"Flare\" element could also be a dedicated button for activating the LED flash. The phone appears to feature a metal frame and is shown in a gold finish. vivo also revealed that its upcoming Pro Max phone will feature five major durability...", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "vivo یک گوشی جدید Pro Max را می‌بیند که می‌تواند متعلق به سری Y600 باشد", "summary_fa": "ویوو Y600 Pro را در آوریل امسال با یک باتری 10200 میلی آمپر ساعتی معرفی کرد و پس از آن Y600 استاندارد با یک سلول 10000 میلی آمپر ساعتی عرضه شد. این شرکت اکنون شروع به آزمایش یک گوشی جدید Pro Max کرده است، که ما گمان می کنیم می تواند بخشی از سری Y600 باشد. در ویدئویی که در Weibo به اشتراک گذاشته شد، vivo اولین نگاهی به طراحی گوشی آینده ارائه کرد. عنصر \"شعله ور\" همچنین می تواند یک دکمه اختصاصی برای فعال کردن L باشد"}, {"id": "39789467e155193e", "title": "Gamers Don’t Want New Video Games: Only 10% of Steam Playtime in 2026 Went to New Releases - www.levelup.com", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmxZWjlYVks4T2dSVGxmdmpMZjBxOGVQUE5IU0YwOU9GVm93UG80THd0OHNZaWtZZlVUVklFN0ZocDdDbG5IbldidTVtVXBqblM1LUNUb084Qi1lR25VX2hUWHhCMTZHdV8ySmRNVWlfSDZNaE5CSi1sVUVTbjdubjh2M3I2cG1MVmZYc3ktc2Fhbzg0M0MtQmVJLVRNUXA3S1F1X004OEJYdmJRaGUtWUV4ajJ6bkNlM3hLRQ?oc=5", "source": "Google News — video game industry", "published_at": "2026-12-25T16:00:00Z", "summary": "Gamers Don’t Want New Video Games: Only 10% of Steam Playtime in 2026 Went to New Releases www.levelup.com", "category": "صنعت بازی", "src_cat": "صنعت بازی", "image_url": null, "status": "needs_review", "cat_by": "kw", "title_fa": "گیمرها بازی‌های ویدیویی جدید نمی‌خواهند: تنها 10 درصد از زمان پخش Steam در سال 2026 به نسخه‌های جدید اختصاص یافت - www.levelup.com", "summary_fa": "گیمرها بازی‌های ویدیویی جدید نمی‌خواهند: تنها 10 درصد از زمان پخش Steam در سال 2026 به نسخه‌های جدید اختصاص یافت www.levelup.com"}, {"id": "c3bc48df2ee7ba5a", "title": "تارتار: اولویتم استفاده از بازیکن ایرانی است تا خارجی", "url": "https://www.isna.ir/news/1405100401672/%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA%D9%85-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA-%D8%AA%D8%A7-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C", "source": "ایسنا ورزشی", "published_at": "2026-12-25T15:57:40Z", "summary": "سرمربی تیم فوتبال پرسپولیس می‌گوید دستش روی نیمکت خالی بود.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/10/24/4/64027045.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "تارتار: اولویتم استفاده از بازیکن ایرانی است تا خارجی", "summary_fa": "سرمربی تیم فوتبال پرسپولیس می‌گوید دستش روی نیمکت خالی بود."}, {"id": "6209ad608a9449a2", "title": "غریب‌آبادی: توسعه همکاری‌های امنیتی و مقابله با تهدیدات نوظهور ضرورت دارد", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316692-%D8%BA%D8%B1%DB%8C%D8%A8-%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7%D8%AA-%D9%86%D9%88%D8%B8%D9%87%D9%88%D8%B1-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AF%D8%A7%D8%B1%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-25T15:55:39Z", "summary": "معاون عراقچی در دیدار با رئیس کمیته اجرایی ضدتروریسم سازمان همکاری شانگهای، بر ضرورت تقویت همکاری‌های امنیتی و اطلاعاتی میان کشورهای عضو، مقابله با تهدیدات نوظهور و توجه به ابعاد مختلف تروریسم، از جمله تروریسم دولتی، تأکید کرد.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "غریب‌آبادی: توسعه همکاری‌های امنیتی و مقابله با تهدیدات نوظهور ضرورت دارد", "summary_fa": "معاون عراقچی در دیدار با رئیس کمیته اجرایی ضدتروریسم سازمان همکاری شانگهای، بر ضرورت تقویت همکاری‌های امنیتی و اطلاعاتی میان کشورهای عضو، مقابله با تهدیدات نوظهور و توجه به ابعاد مختلف تروریسم، از جمله تروریسم دولتی، تأکید کرد."}, {"id": "ac28bc580faf1925", "title": "ویدیو| اعتراف سرمربی چادرملو بعد از شکست برابر پرسپولیس", "url": "https://www.khabarvarzeshi.com/news/567687/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3", "source": "خبرورزشی", "published_at": "2026-12-25T15:53:08Z", "summary": "سعید اخباری، سرمربی چادرملو بعد از شکست برابر پرسپولیس گفت: خیلی مقاومت کردیم اما نشد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459820.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| اعتراف سرمربی چادرملو بعد از شکست برابر پرسپولیس", "summary_fa": "سعید اخباری، سرمربی چادرملو بعد از شکست برابر پرسپولیس گفت: خیلی مقاومت کردیم اما نشد."}, {"id": "9211f6efdb64c9fc", "title": "سرمربی فوتسال پالایش نفت: باختیم اما یکی از بهترین بازی‌های فصل‌مان بود", "url": "https://www.isna.ir/news/1405100401671/%D8%A8%D8%A7%D8%AE%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%D8%A7-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D9%81%D8%B5%D9%84-%D9%85%D8%A7%D9%86-%D8%A8%D9%88%D8%AF-%D8%A7%D8%B2-%DA%AF%D9%87%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1", "source": "ایسنا ورزشی", "published_at": "2026-12-25T15:50:20Z", "summary": "سرمربی تیم فوتسال پالایش نفت اصفهان با بیان اینکه تیمش یکی از بهترین بازی‌های خود را به نمایش گذاشت، گفت: به‌غیر از هفت دقیقه از نیمه نخست، حتی پس از دریافت گل نیز عملکرد بسیار خوبی داشتیم، اما معتقدم برخی تصمیمات داوری، به‌ویژه در صحنه گل دوم، تمرکز تیم ما را بر هم زد.", "category": "سایر ورزش‌ها", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/10/23/4/64026150.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "سرمربی فوتسال پالایش نفت: باختیم اما یکی از بهترین بازی‌های فصل‌مان بود", "summary_fa": "سرمربی تیم فوتسال پالایش نفت اصفهان با بیان اینکه تیمش یکی از بهترین بازی‌های خود را به نمایش گذاشت، گفت: به‌غیر از هفت دقیقه از نیمه نخست، حتی پس از دریافت گل نیز عملکرد بسیار خوبی داشتیم، اما معتقدم برخی تصمیمات داوری، به‌ویژه در صحنه گل دوم، تمرکز تیم ما را بر هم زد."}, {"id": "ecc48ff0e6a6f3ed", "title": "فوری| مثلث طلایی در لیست پرسپولیس/ تارتار پیشنهاد به سه ستاره محبوب را تایید کرد", "url": "https://www.khabarvarzeshi.com/news/567683/%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AB%D9%84%D8%AB-%D8%B7%D9%84%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D9%84%DB%8C%D8%B3%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D8%A8%D9%87-%D8%B3%D9%87-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87", "source": "خبرورزشی", "published_at": "2026-12-25T15:50:04Z", "summary": "مهدی تارتار، سرمربی پرسپولیس، در نشست خبری پس از پیروزی مقابل چادرملو، حضور سه مهره کلیدی یعنی مهدی طارمی، احمد نوراللهی و محمد قربانی را در فهرست خریدهای زمستانی خود تایید کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459832.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "فوری| مثلث طلایی در لیست پرسپولیس/ تارتار پیشنهاد به سه ستاره محبوب را تایید کرد", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس، در نشست خبری پس از پیروزی مقابل چادرملو، حضور سه مهره کلیدی یعنی مهدی طارمی، احمد نوراللهی و محمد قربانی را در فهرست خریدهای زمستانی خود تایید کرد."}, {"id": "253c9735fcc2a60f", "title": "مراسم یادبود آیت الله سید محسن خرازی", "url": "https://www.isna.ir/photo/1405100401670/%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%DB%8C%D8%A7%D8%AF%D8%A8%D9%88%D8%AF-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%B3%DB%8C%D8%AF-%D9%85%D8%AD%D8%B3%D9%86-%D8%AE%D8%B1%D8%A7%D8%B2%DB%8C", "source": "ایسنا سیاسی", "published_at": "2026-12-25T15:50:03Z", "summary": "", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106786.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "مراسم یادبود آیت الله سید محسن خرازی"}, {"id": "f602da3392f7b44e", "title": "بحران به لپ‌تاپ‌های گیمینگ رسید؛ محصول گران‌قیمت MSI بدون گرافیک مجزا معرفی شد", "url": "https://www.zoomit.ir/laptop/473764-msi-cyborg-15-c3m-launch", "source": "زومیت", "published_at": "2026-12-25T15:50:00Z", "summary": "ام‌اس‌آی لپ‌تاپ گیمینگ جدید Cyborg 15 C3M را بدون پردازنده‌ی گرافیکی مجزا و با قیمت چشمگیر رونمایی کرد.", "category": "صنعت بازی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/msi-cyborg-15-gaming-laptop-6b2e04dd8459ffbfb3b1ae94?w=1920&q=75", "status": "needs_review", "cat_by": "kw", "title_fa": "بحران به لپ‌تاپ‌های گیمینگ رسید؛ محصول گران‌قیمت MSI بدون گرافیک مجزا معرفی شد", "summary_fa": "ام‌اس‌آی لپ‌تاپ گیمینگ جدید Cyborg 15 C3M را بدون پردازنده‌ی گرافیکی مجزا و با قیمت چشمگیر رونمایی کرد."}, {"id": "343738edce124062", "title": "زن و شوهر اسرائیلی به جرم جاسوسی برای ایران محکوم شدند", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316690-%D8%B2%D9%86-%D8%B4%D9%88%D9%87%D8%B1-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84%DB%8C-%D8%A8%D9%87-%D8%AC%D8%B1%D9%85-%D8%AC%D8%A7%D8%B3%D9%88%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%AD%DA%A9%D9%88%D9%85-%D8%B4%D8%AF%D9%86%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-25T15:47:55Z", "summary": "دادستانی کل رژیم صهیونیستی از محکومیت یک زن و شوهر ساکن شهر لُد به اتهام جاسوسی برای ایران خبر داد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "زن و شوهر اسرائیلی به جرم جاسوسی برای ایران محکوم شدند", "summary_fa": "دادستانی کل رژیم صهیونیستی از محکومیت یک زن و شوهر ساکن شهر لُد به اتهام جاسوسی برای ایران خبر داد."}, {"id": "af1aaeb82c794fed", "title": "تمجید مهدی رحمتی از بازیکنانش", "url": "https://www.isna.ir/news/1405100401667/%D8%AA%D9%85%D8%AC%DB%8C%D8%AF-%D9%85%D9%87%D8%AF%DB%8C-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86%D8%B4", "source": "ایسنا ورزشی", "published_at": "2026-12-25T15:46:34Z", "summary": "سرمربی تیم فوتبال گل گهر سیرجان درباره بازی جمعه چهارم دی‌ماه تیمش مقابل فولاد توضیحاتی ارائه داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2023/11/06/4/62793729.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "تمجید مهدی رحمتی از بازیکنانش", "summary_fa": "سرمربی تیم فوتبال گل گهر سیرجان درباره بازی جمعه چهارم دی‌ماه تیمش مقابل فولاد توضیحاتی ارائه داد."}, {"id": "6142173b01dab63a", "title": "سرمربی تیم فوتسال گهرزمین: کامبک مقابل پالایش نفت برای ما بسیار مهم بود", "url": "https://www.isna.ir/news/1405100401666/%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%DA%AF%D9%87%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%DA%A9%D8%A7%D9%85%D8%A8%DA%A9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%D9%86%D9%81%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%A7-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1", "source": "ایسنا ورزشی", "published_at": "2026-12-25T15:46:27Z", "summary": "سرمربی تیم فوتسال گهرزمین سیرجان گفت: با وجود شایستگی‌هایی که در دیدار هفته گذشته داشتیم، روی دو اتفاق نتیجه را واگذار کردیم، اما امروز با تلاش بازیکنان توانستیم به روند پیروزی بازگردیم و سه امتیاز این دیدار را به‌دست آوریم.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/15/4/64056283.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "سرمربی تیم فوتسال گهرزمین: کامبک مقابل پالایش نفت برای ما بسیار مهم بود", "summary_fa": "سرمربی تیم فوتسال گهرزمین سیرجان گفت: با وجود شایستگی‌هایی که در دیدار هفته گذشته داشتیم، روی دو اتفاق نتیجه را واگذار کردیم، اما امروز با تلاش بازیکنان توانستیم به روند پیروزی بازگردیم و سه امتیاز این دیدار را به‌دست آوریم."}, {"id": "c6d2ac14894832b1", "title": "دلیل اشک‌های معنادار مهاجم پرسپولیس مشخص شد", "url": "https://www.khabarvarzeshi.com/news/567678/%D8%AF%D9%84%DB%8C%D9%84-%D8%A7%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D9%85%D8%B9%D9%86%D8%A7%D8%AF%D8%A7%D8%B1-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-25T15:45:00Z", "summary": "ایگور سرگیف که مدت‌ها نیمکت‌نشین بود و شایعاتی درباره جدایی‌اش شنیده می‌شد، با گل سه‌امتیازی مقابل چادرملو ناجی پرسپولیس شد و در پایان مسابقه اشک ریخت.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459866.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "دلیل اشک‌های معنادار مهاجم پرسپولیس مشخص شد", "summary_fa": "ایگور سرگیف که مدت‌ها نیمکت‌نشین بود و شایعاتی درباره جدایی‌اش شنیده می‌شد، با گل سه‌امتیازی مقابل چادرملو ناجی پرسپولیس شد و در پایان مسابقه اشک ریخت."}, {"id": "43c2e2e1428db8b6", "title": "ویدیو| تماشای تمرین استقلال از دریچه‌ای خاص", "url": "https://www.khabarvarzeshi.com/news/567681/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%DA%86%D9%87-%D8%A7%DB%8C-%D8%AE%D8%A7%D8%B5", "source": "خبرورزشی", "published_at": "2026-12-25T15:41:57Z", "summary": "بخش‌هایی از تمرین تیم استقلال در سالن وزنه را از دریچه دوربین این باشگاه تماشا کنید.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459868.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| تماشای تمرین استقلال از دریچه‌ای خاص", "summary_fa": "بخش‌هایی از تمرین تیم استقلال در سالن وزنه را از دریچه دوربین این باشگاه تماشا کنید."}, {"id": "edffd7f76da1401e", "title": "مطهری قهر کرد و از ورزشگاه خارج شد", "url": "https://www.isna.ir/news/1405100401662/%D9%85%D8%B7%D9%87%D8%B1%DB%8C-%D9%82%D9%87%D8%B1-%DA%A9%D8%B1%D8%AF-%D9%88-%D8%A7%D8%B2-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%B4%D8%AF", "source": "ایسنا ورزشی", "published_at": "2026-12-25T15:41:22Z", "summary": "سرمربی تیم فوتبال فولاد خوزستان از ورزشگاه خارج شد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/off/isfahan/2026/08/17/4/63938038.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "مطهری قهر کرد و از ورزشگاه خارج شد", "summary_fa": "سرمربی تیم فوتبال فولاد خوزستان از ورزشگاه خارج شد."}, {"id": "a55abd1656607511", "title": "کنعانی‌زادگان: بهترین تیم ایران و آسیا هستیم/ دوست داریم طارمی به پرسپولیس بیاید", "url": "https://www.isna.ir/news/1405100401657/%DA%A9%D9%86%D8%B9%D8%A7%D9%86%DB%8C-%D8%B2%D8%A7%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%87%D8%B3%D8%AA%DB%8C%D9%85-%D8%AF%D9%88%D8%B3%D8%AA-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C", "source": "ایسنا ورزشی", "published_at": "2026-12-25T15:40:00Z", "summary": "کاپیتان تیم فوتبال پرسپولیس می‌گوید این تیم با همین کادر و بازیکنان می‌تواند قهرمان شود.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2024/12/16/4/63285815.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "کنعانی‌زادگان: بهترین تیم ایران و آسیا هستیم/ دوست داریم طارمی به پرسپولیس بیاید", "summary_fa": "کاپیتان تیم فوتبال پرسپولیس می‌گوید این تیم با همین کادر و بازیکنان می‌تواند قهرمان شود."}, {"id": "53b031d2654d5bfd", "title": "آیزنکوت: ما آماده و خواهان جنگ هستیم/ اهداف جنگ هنوز محقق نشده‌اند", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316687-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D9%85%D8%A7-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D9%87%D8%B3%D8%AA%DB%8C%D9%85-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%AC%D9%86%DA%AF-%D9%87%D9%86%D9%88%D8%B2-%D9%85%D8%AD%D9%82%D9%82-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D9%86%D8%AF", "source": "دنیای اقتصاد", "published_at": "2026-12-25T15:38:38Z", "summary": "نخست وزیر رژیم صهیونیستی در دیدار با رئیس موساد تاکید کرد که اهداف جنگ هنوز محقق نشده‌اند.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "آیزنکوت: ما آماده و خواهان جنگ هستیم/ اهداف جنگ هنوز محقق نشده‌اند", "summary_fa": "نخست وزیر رژیم صهیونیستی در دیدار با رئیس موساد تاکید کرد که اهداف جنگ هنوز محقق نشده‌اند."}, {"id": "d5e1f603cc61c9be", "title": "جدول لیگ برتر| تغییر صدرنشین/ تساوی‌های نفسگیر و یک پیروزی/ جایگاه جدید پرسپولیس و استقلال", "url": "https://www.khabarvarzeshi.com/news/567677/%D8%AC%D8%AF%D9%88%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D9%87%D8%A7%DB%8C-%D9%86%D9%81%D8%B3%DA%AF%DB%8C%D8%B1-%D9%88-%DB%8C%DA%A9-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C", "source": "خبرورزشی", "published_at": "2026-12-25T15:34:43Z", "summary": "تیم پرسپولیس با پیروزی مقابل چادرملو در هفته هفدهم لیگ برتر موقتا صدرنشین شد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459860.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "جدول لیگ برتر| تغییر صدرنشین/ تساوی‌های نفسگیر و یک پیروزی/ جایگاه جدید پرسپولیس و استقلال", "summary_fa": "تیم پرسپولیس با پیروزی مقابل چادرملو در هفته هفدهم لیگ برتر موقتا صدرنشین شد."}, {"id": "a9f031fb35c2cd00", "title": "یک نفتکش در سواحل عربستان هدف قرار گرفت", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316685-%DB%8C%DA%A9-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D8%AF%D8%B1-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%AF%D9%81-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-25T15:32:00Z", "summary": "سازمان تجارت دریایی انگلیس از حمله به یک نفتکش در مقابل سواحل عربستان خبر داد.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "یک نفتکش در سواحل عربستان هدف قرار گرفت", "summary_fa": "سازمان تجارت دریایی انگلیس از حمله به یک نفتکش در مقابل سواحل عربستان خبر داد."}, {"id": "1cf73d7541b4c905", "title": "هزینه پنهان مهاجرت برای اقتصاد ایران چقدر است؟", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%AF%D9%86%DB%8C%D8%A7-5/4316662-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%BE%D9%86%D9%87%D8%A7%D9%86-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%DA%86%D9%82%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-25T15:30:45Z", "summary": "دنیای اقتصاد: پرونده «کوچ تخصص» باشگاه اقتصاددانان روزنامه «دنیای اقتصاد» به وجه کمتر دیده‌شده مهاجرت می‌پردازد: شرایط متخصصانی که هنوز در ایران مانده‌اند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "هزینه پنهان مهاجرت برای اقتصاد ایران چقدر است؟", "summary_fa": "دنیای اقتصاد: پرونده «کوچ تخصص» باشگاه اقتصاددانان روزنامه «دنیای اقتصاد» به وجه کمتر دیده‌شده مهاجرت می‌پردازد: شرایط متخصصانی که هنوز در ایران مانده‌اند."}, {"id": "e2b84eda3737aa11", "title": "گزارش تصویری| برد پرسپولیس مقابل چادرملو؛ پای سرگیف به گل باز شد", "url": "https://www.khabarvarzeshi.com/photo/567670/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%A8%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88", "source": "خبرورزشی", "published_at": "2026-12-25T15:30:00Z", "summary": "پرسپولیس در دیداری از هفته هفدهم لیگ برتر ایران با تک گل ایگور سرگیف از سد چادرملو گذشت./ عکس‌ها: محمدرضا صفرپور و مهدی زارع", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459828.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "گزارش تصویری| برد پرسپولیس مقابل چادرملو؛ پای سرگیف به گل باز شد", "summary_fa": "پرسپولیس در دیداری از هفته هفدهم لیگ برتر ایران با تک گل ایگور سرگیف از سد چادرملو گذشت./ عکس‌ها: محمدرضا صفرپور و مهدی زارع"}, {"id": "1ab7ad3f04d1a7f6", "title": "از یخچال انسان تا بادیگارد کونگ‌فوکار؛ عجیب‌ترین گجت‌های سال ۲۰۲۶", "url": "https://www.zoomit.ir/gadget/473752-weirdest-gadgets-inventions-2026-featured", "source": "زومیت", "published_at": "2026-12-25T15:30:00Z", "summary": "از سوسک‌های غواص و تانک جاروبرقی تا تبدیل عکس به رایحه، اختراعات عجیب سال ۲۰۲۶ گاهی مشکلات واقعی و گاهی مشکلاتی خیالی را حل می‌کنند.", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/strange-gadgets-of-2026-6b2d7e0e8459ffbfb3b1ae7d?w=1920&q=75", "status": "needs_review", "cat_by": "url", "title_fa": "از یخچال انسان تا بادیگارد کونگ‌فوکار؛ عجیب‌ترین گجت‌های سال ۲۰۲۶", "summary_fa": "از سوسک‌های غواص و تانک جاروبرقی تا تبدیل عکس به رایحه، اختراعات عجیب سال ۲۰۲۶ گاهی مشکلات واقعی و گاهی مشکلاتی خیالی را حل می‌کنند."}, {"id": "e8579f4ec4a68c08", "title": "دانشمندان هلیکوپتری به اندازه یک سکه ساختند که ۴ برابر وزنش بار حمل می‌کند [تماشا کنید]", "url": "https://digiato.com/robotics/researchers-build-a-coin-sized-drone-that-can-carry-four-times-its-weight", "source": "دیجیاتو", "published_at": "2026-12-25T15:30:00Z", "summary": "محققان دانشگاه واشنگتن هلیکوپتر ۳.۳ سانتی‌متری ساخته‌اند که با وجود وزن کمتر از ۱.۶ گرم، می‌تواند تا چهار برابر وزن خود بار حمل کند. The post دانشمندان هلیکوپتری به اندازه یک سکه ساختند که ۴ برابر وزنش بار حمل می‌کند [تماشا کنید] appeared first on دیجیاتو .", "category": "اقتصاد، طلا و ارز", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "cat_by": "kw", "title_fa": "دانشمندان هلیکوپتری به اندازه یک سکه ساختند که ۴ برابر وزنش بار حمل می‌کند [تماشا کنید]", "summary_fa": "محققان دانشگاه واشنگتن هلیکوپتر ۳.۳ سانتی‌متری ساخته‌اند که با وجود وزن کمتر از ۱.۶ گرم، می‌تواند تا چهار برابر وزن خود بار حمل کند. The post دانشمندان هلیکوپتری به اندازه یک سکه ساختند که ۴ برابر وزنش بار حمل می‌کند [تماشا کنید] appeared first on دیجیاتو ."}], "slim": true}</script>
+    <script type="application/json" id="fallback-data">{"generated_at": "2026-12-25T17:08:24.401914Z", "window_hours": 120, "count": 3761, "feed_errors": [{"source": "مجله خبری حسابداری و امور مالیاتی", "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"}, {"source": "اقتصادآنلاین", "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"}, {"source": "مهر فرهنگ و هنر", "error": "The read operation timed out"}], "items": [{"id": "8777cd659c3cb5ab", "title": "امارات در آماده‌باش کامل/ وحشت شدید حاکمان از حملات سایبری احتمالی", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316708-%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%DA%A9%D8%A7%D9%85%D9%84-%D9%88%D8%AD%D8%B4%D8%AA-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AD%D8%A7%DA%A9%D9%85%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C", "source": "دنیای اقتصاد", "published_at": "2026-12-25T17:04:38Z", "summary": "منابع خبری از وحشت حاکمان امارات از حملات سایبری احتمالی خبر دادند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "امارات در آماده‌باش کامل/ وحشت شدید حاکمان از حملات سایبری احتمالی", "summary_fa": "منابع خبری از وحشت حاکمان امارات از حملات سایبری احتمالی خبر دادند."}, {"id": "28c39f15d844823e", "title": "برد استقلال در وقت اضافه", "url": "https://www.isna.ir/news/1405100401700/%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%88%D9%82%D8%AA-%D8%A7%D8%B6%D8%A7%D9%81%D9%87", "source": "ایسنا ورزشی", "published_at": "2026-12-25T17:03:41Z", "summary": "هفته هشتم لیگ برتر بسکتبال زنان با پیروزی تیم‌های فولاد مبارکه سپاهان، قهوه باتسام مشهد، استقلال تهران و نفت آبادان به پایان رسید؛ استقلال در حساس‌ترین دیدار این هفته پس از تساوی در وقت قانونی، در وقت اضافه پیشرو را شکست داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106896.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "برد استقلال در وقت اضافه", "summary_fa": "هفته هشتم لیگ برتر بسکتبال زنان با پیروزی تیم‌های فولاد مبارکه سپاهان، قهوه باتسام مشهد، استقلال تهران و نفت آبادان به پایان رسید؛ استقلال در حساس‌ترین دیدار این هفته پس از تساوی در وقت قانونی، در وقت اضافه پیشرو را شکست داد."}, {"id": "44c529afec64c0c2", "title": "اسامی بازیکنان تیم ملی امید برای دیدار دوستانه با عراق", "url": "https://www.isna.ir/news/1405100401697/%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AF%D9%88%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82", "source": "ایسنا ورزشی", "published_at": "2026-12-25T17:01:11Z", "summary": "کادرفنی تیم ملی امید اسامی بازیکنان دعوت شده به اردوی دی ماه را اعلام کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106902.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "اسامی بازیکنان تیم ملی امید برای دیدار دوستانه با عراق", "summary_fa": "کادرفنی تیم ملی امید اسامی بازیکنان دعوت شده به اردوی دی ماه را اعلام کرد."}, {"id": "5adf554a41b2009b", "title": "ویدیو| واکنش تارتار به تعویض شهرآبادی/ خبرنگار: به خاطر از دست دادن آن موقعیت بود؟", "url": "https://www.khabarvarzeshi.com/news/567696/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AA%D8%B9%D9%88%DB%8C%D8%B6-%D8%B4%D9%87%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA", "source": "خبرورزشی", "published_at": "2026-12-25T17:01:00Z", "summary": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر چادرملو به تعویض پوریا شهرآبادی در بین دو نیمه واکنش متفاوتی نشان داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/04/4/457048.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| واکنش تارتار به تعویض شهرآبادی/ خبرنگار: به خاطر از دست دادن آن موقعیت بود؟", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر چادرملو به تعویض پوریا شهرآبادی در بین دو نیمه واکنش متفاوتی نشان داد."}, {"id": "75e52bf72b46c732", "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg", "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss", "source": "BBC World", "published_at": "2026-12-25T17:00:53Z", "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df51/live/64baff90-007f-11f2-9fe4-03042059f9c8.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "جسد Sbahle Mpisane، 33 ساله آفریقای جنوبی در ژوهانسبورگ پیدا شد", "summary_fa": "پلیس می گوید Mpisane، یک اینفلوئنسر تناسب اندام و ستاره تلویزیون واقعیت، چاقو خورده است."}, {"id": "873086dd6af0908d", "title": "سکوت بازیکن پرسپولیس درباره تیم ملی", "url": "https://www.isna.ir/news/1405100401696/%D8%B3%DA%A9%D9%88%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C", "source": "ایسنا ورزشی", "published_at": "2026-12-25T17:00:00Z", "summary": "بازیکن تیم فوتبال پرسپولیس می‌گوید دوست دارد احمدنورالهی به این تیم بازگردد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106894.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "سکوت بازیکن پرسپولیس درباره تیم ملی", "summary_fa": "بازیکن تیم فوتبال پرسپولیس می‌گوید دوست دارد احمدنورالهی به این تیم بازگردد."}, {"id": "b67502eb10486505", "title": "فوری| لیست تیم ملی امید اعلام شد/ سهمیه پرسپولیس و استقلال در فهرست یحیی گل‌محمدی", "url": "https://www.khabarvarzeshi.com/news/567701/%D9%81%D9%88%D8%B1%DB%8C-%D9%84%DB%8C%D8%B3%D8%AA-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF-%D8%B3%D9%87%D9%85%DB%8C%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1", "source": "خبرورزشی", "published_at": "2026-12-25T16:57:35Z", "summary": "کادرفنی تیم ملی امید اسامی بازیکنان دعوت شده به اردوی دی ماه را اعلام کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459889.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "فوری| لیست تیم ملی امید اعلام شد/ سهمیه پرسپولیس و استقلال در فهرست یحیی گل‌محمدی", "summary_fa": "کادرفنی تیم ملی امید اسامی بازیکنان دعوت شده به اردوی دی ماه را اعلام کرد."}, {"id": "c9bd27e860853400", "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World", "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071", "source": "Variety", "published_at": "2026-12-25T16:57:22Z", "summary": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series starring Daniel Radcliffe, Emma Watson and Rupert Grint. Now, 25 years after the Wizarding World first came to life on […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000_67d84a.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "نقد \"هری پاتر\": HBO یک بازگشت عجیب و جادویی به دنیای جادوگران ارائه می کند", "summary_fa": "نزدیک به 30 سال از J.K. رمان رولینگ \"هری پاتر و سنگ فیلسوف\" در بریتانیا عرضه شد و به سرعت به یک حس جهانی تبدیل شد. تنها چهار سال بعد، برادران وارنر مجموعه فیلمی را با بازی دنیل رادکلیف، اما واتسون و روپرت گرینت راه اندازی کرد. اکنون، 25 سال پس از اینکه دنیای جادوگران برای اولین بار در […]"}, {"id": "3647d53562f1178a", "title": "بقائی: قدرت‌های جهان از درس‌های تاریخ عبرت بگیرند/ هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیماتش در امان نیست", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316717-%D8%A8%D9%82%D8%A7%D8%A6%DB%8C-%D9%82%D8%AF%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AF%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%B9%D8%A8%D8%B1%D8%AA-%D8%A8%DA%AF%DB%8C%D8%B1%D9%86%D8%AF-%D9%87%DB%8C%DA%86-%D9%82%D8%AF%D8%B1%D8%AA-%D8%B9%D9%86%D8%A7%D9%86-%DA%AF%D8%B3%DB%8C%D8%AE%D8%AA%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%A7%D9%85%D8%AF-%D8%AA%D8%B5%D9%85%DB%8C%D9%85%D8%A7%D8%AA%D8%B4-%D8%AF%D8%B1-%D8%A7%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D8%B3%D8%AA", "source": "دنیای اقتصاد", "published_at": "2026-12-25T16:55:48Z", "summary": "سخنگوی وزارت امور خارجه در پیامی نوشت: درس رودکی برای جهان امروز این است که تاریخ نباید فقط روایت شود، بلکه باید از آن آموخت؛ چرا که هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیماتش در امان نیست.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "بقائی: قدرت‌های جهان از درس‌های تاریخ عبرت بگیرند/ هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیماتش در امان نیست", "summary_fa": "سخنگوی وزارت امور خارجه در پیامی نوشت: درس رودکی برای جهان امروز این است که تاریخ نباید فقط روایت شود، بلکه باید از آن آموخت؛ چرا که هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیماتش در امان نیست."}, {"id": "6b7a47c862654ffd", "title": "همایش «زلزله بم، آینده ایمن و تاب‌آور» برگزار شد/ ضرورت آموزش مداوم شهروندان", "url": "https://www.isna.ir/news/1405100401694/%D9%87%D9%85%D8%A7%DB%8C%D8%B4-%D8%B2%D9%84%D8%B2%D9%84%D9%87-%D8%A8%D9%85-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%A7%DB%8C%D9%85%D9%86-%D9%88-%D8%AA%D8%A7%D8%A8-%D8%A2%D9%88%D8%B1-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D8%B4%D8%AF-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4", "source": "ایسنا اقتصادی", "published_at": "2026-12-25T16:53:08Z", "summary": "همایش تخصصی «زلزله بم، آینده ایمن و تاب‌آور» با تاکید بر درس‌های تلخ و لزوم آمادگی پیش‌دستانه با حضور جمعی از اساتید، پژوهشگران و دانشجویان دانشگاه علمی و کاربردی، جمعه چهارم دی در بم برگزار شد.", "category": "علم و فضا", "src_cat": "اقتصاد، طلا و ارز", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106900.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "همایش «زلزله بم، آینده ایمن و تاب‌آور» برگزار شد/ ضرورت آموزش مداوم شهروندان", "summary_fa": "همایش تخصصی «زلزله بم، آینده ایمن و تاب‌آور» با تاکید بر درس‌های تلخ و لزوم آمادگی پیش‌دستانه با حضور جمعی از اساتید، پژوهشگران و دانشجویان دانشگاه علمی و کاربردی، جمعه چهارم دی در بم برگزار شد."}, {"id": "e04300a7527d1d9b", "title": "نشست خبری سخنگوی سپاه به مناسبت سال نو میلادی", "url": "https://www.mehrnews.com/photo/7053242/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D8%B3%D8%A7%D9%84-%D9%86%D9%88-%D9%85%DB%8C%D9%84%D8%A7%D8%AF%DB%8C", "source": "مهر سیاسی", "published_at": "2026-12-25T16:50:24Z", "summary": "", "category": "فوتبال ایران", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2026/12/25/4/6314530.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "نشست خبری سخنگوی سپاه به مناسبت سال نو میلادی"}, {"id": "18fb7dea83e88f2a", "title": "واکنش حنیف عمران‌زاده به شعار \"آی بدو، آی دو\" توسط پرسپولیسی‌ها", "url": "https://www.isna.ir/news/1405100401673/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AD%D9%86%DB%8C%D9%81-%D8%B9%D9%85%D8%B1%D8%A7%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A8%D9%87-%D8%B4%D8%B9%D8%A7%D8%B1-%D8%A2%DB%8C-%D8%A8%D8%AF%D9%88-%D8%A2%DB%8C-%D8%AF%D9%88-%D8%A2%D9%86-%D8%B4%D8%B9%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%8C%DA%A9%DB%8C", "source": "ایسنا ورزشی", "published_at": "2026-12-25T16:50:00Z", "summary": "حنیف عمران‌زاده، مربی چادرملو پس از شکست یک بر صفر برابر پرسپولیس اظهار کرد: اگر از همان اول می‌گفتند به آسیا نمی‌روید بهتر بود.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2025/10/05/4/63608988.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "واکنش حنیف عمران‌زاده به شعار \"آی بدو، آی دو\" توسط پرسپولیسی‌ها", "summary_fa": "حنیف عمران‌زاده، مربی چادرملو پس از شکست یک بر صفر برابر پرسپولیس اظهار کرد: اگر از همان اول می‌گفتند به آسیا نمی‌روید بهتر بود."}, {"id": "df6f125f62ec8232", "title": "زیارت متفاوت دختر رئیس‌جمهور ازبکستان؛ وقتی حضور در کعبه جهانی شد +فیلم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316701-%D8%B2%DB%8C%D8%A7%D8%B1%D8%AA-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%AF%D8%AE%D8%AA%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A7%D8%B2%D8%A8%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%88%D9%82%D8%AA%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%DA%A9%D8%B9%D8%A8%D9%87-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%B4%D8%AF-%D9%81%DB%8C%D9%84%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-25T16:47:14Z", "summary": "حضور سعیده میرزیایوا، دختر رئیس‌جمهور ازبکستان در مکه در رسانه‌های عربی پربازدید شد.", "category": "فوتبال ایران", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "زیارت متفاوت دختر رئیس‌جمهور ازبکستان؛ وقتی حضور در کعبه جهانی شد +فیلم", "summary_fa": "حضور سعیده میرزیایوا، دختر رئیس‌جمهور ازبکستان در مکه در رسانه‌های عربی پربازدید شد."}, {"id": "fb27749e28d7fad5", "title": "ویدیو| تارتار: چرا گل سالم پرسپولیس مردود شد؟/ برای ما کلاس بگذارند چون تصمیمات داوران روی صحنه‌های مشابه عجیب است", "url": "https://www.khabarvarzeshi.com/news/567695/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%DA%86%D8%B1%D8%A7-%DA%AF%D9%84-%D8%B3%D8%A7%D9%84%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%B1%D8%AF%D9%88%D8%AF-%D8%B4%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-25T16:46:00Z", "summary": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر چادرملو به انتقاد از عملکرد داوری پرداخت و گفت: کارشناس داوری نیستم ولی آنقدر تجربه دارم که دو صحنه مشابه را می‌بینم بفهمم که یا هر دو صحنه خطاست یا هر دو خطا نیست.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459888.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| تارتار: چرا گل سالم پرسپولیس مردود شد؟/ برای ما کلاس بگذارند چون تصمیمات داوران روی صحنه‌های مشابه عجیب است", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس بعد از پیروزی برابر چادرملو به انتقاد از عملکرد داوری پرداخت و گفت: کارشناس داوری نیستم ولی آنقدر تجربه دارم که دو صحنه مشابه را می‌بینم بفهمم که یا هر دو صحنه خطاست یا هر دو خطا نیست."}, {"id": "689bc46abd00ac11", "title": "تفاوت کشورها از نگاه کارلوس کیروش؛ ژاپنی‌ها مطیع هستند اما این بازیکنان اقتدارت را زیر سوال می‌برند", "url": "https://www.khabarvarzeshi.com/news/567576/%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%DA%A9%DB%8C%D8%B1%D9%88%D8%B4-%DA%98%D8%A7%D9%BE%D9%86%DB%8C-%D9%87%D8%A7-%D9%85%D8%B7%DB%8C%D8%B9-%D9%87%D8%B3%D8%AA%D9%86%D8%AF", "source": "خبرورزشی", "published_at": "2026-12-25T16:45:00Z", "summary": "کیروش با اشاره به تجربه هدایت ۹ تیم ملی، از تأثیر تفاوت‌های فرهنگی و شناخت روحیات بازیکنان بر سبک مربیگری و رهبری یک تیم گفت.", "category": "سایر ورزش‌ها", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/24/4/459708.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "تفاوت کشورها از نگاه کارلوس کیروش؛ ژاپنی‌ها مطیع هستند اما این بازیکنان اقتدارت را زیر سوال می‌برند", "summary_fa": "کیروش با اشاره به تجربه هدایت ۹ تیم ملی، از تأثیر تفاوت‌های فرهنگی و شناخت روحیات بازیکنان بر سبک مربیگری و رهبری یک تیم گفت."}, {"id": "cdad4a2571c73274", "title": "تیکدری: کادرفنی صلاح می‌دانند من بازی کنم یا ابوالفضل جلالی/ برای ما چیزی از قهرمانی مهم‌تر نیست", "url": "https://www.khabarvarzeshi.com/news/567697/%D8%AA%DB%8C%DA%A9%D8%AF%D8%B1%DB%8C-%DA%A9%D8%A7%D8%AF%D8%B1%D9%81%D9%86%DB%8C-%D8%B5%D9%84%D8%A7%D8%AD-%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D9%86%D8%AF-%D9%85%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D9%86%D9%85-%DB%8C%D8%A7-%D8%A7%D8%A8%D9%88%D8%A7%D9%84%D9%81%D8%B6%D9%84-%D8%AC%D9%84%D8%A7%D9%84%DB%8C", "source": "خبرورزشی", "published_at": "2026-12-25T16:40:00Z", "summary": "مهدی تیکدری، مدافع چپ پرسپولیس در مورد عملکرد بازیکنان جوان گفت: آینده این باشگاه مال آنها است.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459830.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "تیکدری: کادرفنی صلاح می‌دانند من بازی کنم یا ابوالفضل جلالی/ برای ما چیزی از قهرمانی مهم‌تر نیست", "summary_fa": "مهدی تیکدری، مدافع چپ پرسپولیس در مورد عملکرد بازیکنان جوان گفت: آینده این باشگاه مال آنها است."}, {"id": "4eeeb3f4aab53933", "title": "اختلاف تیکدری و ابوالفضل جلالی در پرسپولیس؟", "url": "https://www.isna.ir/news/1405100401661/%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D8%AA%DB%8C%DA%A9%D8%AF%D8%B1%DB%8C-%D9%88-%D8%A7%D8%A8%D9%88%D8%A7%D9%84%D9%81%D8%B6%D9%84-%D8%AC%D9%84%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3", "source": "ایسنا ورزشی", "published_at": "2026-12-25T16:40:00Z", "summary": "مدافع تیم فوتبال پرسپولیس می‌گوید با تشخیص کادر فنی این تیم در سمت چپ بازی می‌کند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/04/4/64081542.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "اختلاف تیکدری و ابوالفضل جلالی در پرسپولیس؟", "summary_fa": "مدافع تیم فوتبال پرسپولیس می‌گوید با تشخیص کادر فنی این تیم در سمت چپ بازی می‌کند."}, {"id": "1e9e8cfe56787e47", "title": "اکوان: انتقادات هواداران باید منصفانه باشد/ مطهری رویاهای بزرگی دارد", "url": "https://www.isna.ir/news/1405100401690/%D8%A7%DA%A9%D9%88%D8%A7%D9%86-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D9%86%D8%B5%D9%81%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B4%D8%AF-%D9%85%D8%B7%D9%87%D8%B1%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C", "source": "ایسنا ورزشی", "published_at": "2026-12-25T16:39:13Z", "summary": "بازیکن تیم فوتبال فولاد خوزستان با تأکید بر اینکه انتقادات هواداران باید منصفانه باشد، گفت: مطهری آدمی است که رویاهای بزرگی دارد و دوست دارد تیم در بازی‌های خانگی نتیجه بگیرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/02/4/64078712.jpg", "status": "needs_review", "cat_by": "ai", "title_fa": "اکوان: انتقادات هواداران باید منصفانه باشد/ مطهری رویاهای بزرگی دارد", "summary_fa": "بازیکن تیم فوتبال فولاد خوزستان با تأکید بر اینکه انتقادات هواداران باید منصفانه باشد، گفت: مطهری آدمی است که رویاهای بزرگی دارد و دوست دارد تیم در بازی‌های خانگی نتیجه بگیرد."}, {"id": "782de8b91b2bc7f5", "title": "عراقچی: کشورهای منطقه حالا فهمیده‌اند حضور آمریکا چه پیامدهایی دارد/ با حضور آمریکا در منطقه قفقاز و آسیای مرکزی مخالفیم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316706-%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%AD%D8%A7%D9%84%D8%A7-%D9%81%D9%87%D9%85%DB%8C%D8%AF%D9%87-%D8%A7%D9%86%D8%AF-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%DA%86%D9%87-%D9%BE%DB%8C%D8%A7%D9%85%D8%AF%D9%87%D8%A7%DB%8C%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%A8%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D9%82%D9%81%D9%82%D8%A7%D8%B2-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%85%D8%AE%D8%A7%D9%84%D9%81%DB%8C%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-25T16:38:37Z", "summary": "وزیر امور خارجه با انتقاد از اهداف آمریکا برای حضور در منطقه، این حضور را سیاسی و سلطه‌طلبانه توصیف کرد.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "عراقچی: کشورهای منطقه حالا فهمیده‌اند حضور آمریکا چه پیامدهایی دارد/ با حضور آمریکا در منطقه قفقاز و آسیای مرکزی مخالفیم", "summary_fa": "وزیر امور خارجه با انتقاد از اهداف آمریکا برای حضور در منطقه، این حضور را سیاسی و سلطه‌طلبانه توصیف کرد."}, {"id": "f76e7ef3a529e6d0", "title": "بقایی: هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیم‌هایش مصون نیست", "url": "https://www.mehrnews.com/news/7053239/%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D9%87%DB%8C%DA%86-%D9%82%D8%AF%D8%B1%D8%AA-%D8%B9%D9%86%D8%A7%D9%86-%DA%AF%D8%B3%DB%8C%D8%AE%D8%AA%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%A7%D9%85%D8%AF-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D9%87%D8%A7%DB%8C%D8%B4-%D9%85%D8%B5%D9%88%D9%86-%D9%86%DB%8C%D8%B3%D8%AA", "source": "مهر سیاسی", "published_at": "2026-12-25T16:37:02Z", "summary": "سخنگوی وزارت خارجه با اشاره به روز گرامیداشت رودکی نوشت: هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیم‌هایش مصون نیست و هیچ پیشرفتی بدون درس‌آموزی از تجربه‌های تلخ گذشته پا نمی‌گیرد.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://media.mehrnews.com/d/2026/12/24/4/6313224.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "بقایی: هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیم‌هایش مصون نیست", "summary_fa": "سخنگوی وزارت خارجه با اشاره به روز گرامیداشت رودکی نوشت: هیچ قدرت عنان‌گسیخته‌ای از پیامد تصمیم‌هایش مصون نیست و هیچ پیشرفتی بدون درس‌آموزی از تجربه‌های تلخ گذشته پا نمی‌گیرد."}, {"id": "ca8c6e914873ab7e", "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’", "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427", "source": "Variety", "published_at": "2026-12-25T16:36:57Z", "summary": "Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders. […]", "category": "سینما و سریال", "src_cat": "سینما و سریال", "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-72129563.jpg", "status": "needs_review", "cat_by": "url", "title_fa": "اسکات ایستوود از طرفداران برای «عشق و حمایت» پس از مرگ پدر کلینت تشکر می کند: «خانواده ما می توانند آن را احساس کنند»", "summary_fa": "اسکات ایستوود برای اولین بار پس از مرگ پدرش، بازیگر و کارگردان افسانه ای، کلینت ایستوود، در روز سه شنبه در 96 سالگی علناً صحبت کرده است. ایستوود در ادای احترامی در اینستاگرام خود با عکسی از او به عنوان یک کودک نوپا که روی شانه های پدرش نشسته است، نوشت: \"با تشکر از همه محبت و حمایت، خانواده ما می توانند آن را احساس کنند.\" […]"}, {"id": "d349078a70510a48", "title": "ویدیو| تارتار: طارمی و نوراللهی را می‌خواهم فقط مانده رضایت باشگاه‌های مقابل", "url": "https://www.khabarvarzeshi.com/news/567693/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D9%88%D8%B1%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D9%85-%D9%81%D9%82%D8%B7-%D9%85%D8%A7%D9%86%D8%AF%D9%87-%D8%B1%D8%B6%D8%A7%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C", "source": "خبرورزشی", "published_at": "2026-12-25T16:32:00Z", "summary": "مهدی تارتار، سرمربی پرسپولیس حضور مهدی طارمی و احمد نوراللهی را در لیست زمستانی نقل و انتقالات سرخ‌ها تایید کرد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://media.khabarvarzeshi.com/d/2026/12/25/4/459880.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "ویدیو| تارتار: طارمی و نوراللهی را می‌خواهم فقط مانده رضایت باشگاه‌های مقابل", "summary_fa": "مهدی تارتار، سرمربی پرسپولیس حضور مهدی طارمی و احمد نوراللهی را در لیست زمستانی نقل و انتقالات سرخ‌ها تایید کرد."}, {"id": "e15051921cd8f214", "title": "ادعای العربیه درباره مذاکرات پنهانی ایران و پاکستان", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316704-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%DB%8C%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D9%BE%D9%86%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86", "source": "دنیای اقتصاد", "published_at": "2026-12-25T16:30:12Z", "summary": "به ادعای العربیه، معاون وزیر خارجه ایران در پاکستان مذاکراتی غیرعلنی با شماری از مقام‌های دولتی و امنیتی این کشور انجام داد.", "category": "سیاست", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "ai", "title_fa": "ادعای العربیه درباره مذاکرات پنهانی ایران و پاکستان", "summary_fa": "به ادعای العربیه، معاون وزیر خارجه ایران در پاکستان مذاکراتی غیرعلنی با شماری از مقام‌های دولتی و امنیتی این کشور انجام داد."}, {"id": "be5128b025e7ce58", "title": "تارتار به باشگاه پرسپولیس لیست داد؟", "url": "https://www.isna.ir/news/1405100401682/%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%84%DB%8C%D8%B3%D8%AA-%D8%AF%D8%A7%D8%AF", "source": "ایسنا ورزشی", "published_at": "2026-12-25T16:30:00Z", "summary": "مدیر تیم فوتبال پرسپولیس درباره آخرین روند نقل و انتقالاتی باشگاه در پنجره نیم فصل توضیح داد.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/12/25/4/64106831.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "تارتار به باشگاه پرسپولیس لیست داد؟", "summary_fa": "مدیر تیم فوتبال پرسپولیس درباره آخرین روند نقل و انتقالاتی باشگاه در پنجره نیم فصل توضیح داد."}, {"id": "5dcd1b52f3434350", "title": "روزی که برق نزدیک به ۷۰۰ میلیون نفر قطع شد", "url": "https://www.zoomit.ir/zoomplus/473780-india-2012-largest-power-blackout", "source": "زومیت", "published_at": "2026-12-25T16:30:00Z", "summary": "در تابستان ۲۰۱۲، فروپاشی شبکه‌ی برق هند صدها میلیون نفر را بدون برق گذاشت و حرکت قطارها، فعالیت کارخانه‌ها و زندگی روزمره را مختل کرد.", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/electrical-engineer-power-lines-night-6af16d51354e588119e48711?w=1920&q=75", "status": "needs_review", "cat_by": "src", "title_fa": "روزی که برق نزدیک به ۷۰۰ میلیون نفر قطع شد", "summary_fa": "در تابستان ۲۰۱۲، فروپاشی شبکه‌ی برق هند صدها میلیون نفر را بدون برق گذاشت و حرکت قطارها، فعالیت کارخانه‌ها و زندگی روزمره را مختل کرد."}, {"id": "1520354a64632982", "title": "۵ برابر مقاوم‌تر از بتن؛ محققان پسماند پلاستیک را به بلوک‌های ساختمانی تبدیل کردند", "url": "https://digiato.com/interdisciplinary/plastic-waste-construction-blocks", "source": "دیجیاتو", "published_at": "2026-12-25T16:30:00Z", "summary": "پژوهشگران تولید انبوه بلوک‌هایی از پلاستیک بازیافتی را آغاز کرده‌اند که مقاومت کششی آن‌ها پنج برابر بتن معمولی است. The post ۵ برابر مقاوم‌تر از بتن؛ محققان پسماند پلاستیک را به بلوک‌های ساختمانی تبدیل کردند appeared first on دیجیاتو .", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "۵ برابر مقاوم‌تر از بتن؛ محققان پسماند پلاستیک را به بلوک‌های ساختمانی تبدیل کردند", "summary_fa": "پژوهشگران تولید انبوه بلوک‌هایی از پلاستیک بازیافتی را آغاز کرده‌اند که مقاومت کششی آن‌ها پنج برابر بتن معمولی است. The post ۵ برابر مقاوم‌تر از بتن؛ محققان پسماند پلاستیک را به بلوک‌های ساختمانی تبدیل کردند appeared first on دیجیاتو ."}, {"id": "2c9f0005c7fa2508", "title": "پیام تبریک وزیر کشور به مناسبت میلاد حضرت مسیح (ع)", "url": "https://www.isna.ir/news/1405100401685/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D9%88%D8%B2%DB%8C%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%85%D8%B3%DB%8C%D8%AD-%D8%B9", "source": "ایسنا سیاسی", "published_at": "2026-12-25T16:26:24Z", "summary": "وزیر کشور در پیامی میلاد حضرت مسیح (ع) را تبریک گفت.", "category": "سیاست", "src_cat": "سیاست", "image_url": "https://cdn.isna.ir/d/2026/12/23/4/64103902.jpg", "status": "needs_review", "cat_by": "src", "title_fa": "پیام تبریک وزیر کشور به مناسبت میلاد حضرت مسیح (ع)", "summary_fa": "وزیر کشور در پیامی میلاد حضرت مسیح (ع) را تبریک گفت."}, {"id": "fa71060ca6fcdfda", "title": "پایتخت کنگو زیر آب/ دست‌کم ۱۱۵ نفر جان باختند +فیلم", "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4316700-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%DA%A9%D9%86%DA%AF%D9%88-%D8%B2%DB%8C%D8%B1-%D8%A2%D8%A8-%D8%AF%D8%B3%D8%AA-%DA%A9%D9%85-%D9%86%D9%81%D8%B1-%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%D9%86%D8%AF-%D9%81%DB%8C%D9%84%D9%85", "source": "دنیای اقتصاد", "published_at": "2026-12-25T16:21:03Z", "summary": "در پی وقوع سیلاب در پایتخت جمهوری دموکراتیک کنگو حداقل ۱۱۵ نفر جان خود را از دست دادند.", "category": "اقتصاد، طلا و ارز", "src_cat": "اقتصاد، طلا و ارز", "image_url": null, "status": "needs_review", "cat_by": "src", "title_fa": "پایتخت کنگو زیر آب/ دست‌کم ۱۱۵ نفر جان باختند +فیلم", "summary_fa": "در پی وقوع سیلاب در پایتخت جمهوری دموکراتیک کنگو حداقل ۱۱۵ نفر جان خود را از دست دادند."}, {"id": "01c88001e697f874", "title": "دلایل جدایی عارف غلامی از استقلال", "url": "https://www.isna.ir/news/1405100401669/%D8%AF%D9%84%D8%A7%DB%8C%D9%84-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C-%D8%B9%D8%A7%D8%B1%D9%81-%D8%BA%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84", "source": "ایسنا ورزشی", "published_at": "2026-12-25T16:20:00Z", "summary": "عارف غلامی، مدافع چادرملو پس از شکست یک بر صفر برابر پرسپولیس در رابطه با جدایی از استقلال اظهار کرد: خیلی از بازیکنان آن دوره عملکرد فاجعه‌تری داشتند اما باقی ماندند.", "category": "فوتبال ایران", "src_cat": "فوتبال ایران", "image_url": "https://cdn.isna.ir/d/2026/11/26/4/64070552.jpg", "status": "needs_review", "cat_by": "kw", "title_fa": "دلایل جدایی عارف غلامی از استقلال", "summary_fa": "عارف غلامی، مدافع چادرملو پس از شکست یک بر صفر برابر پرسپولیس در رابطه با جدایی از استقلال اظهار کرد: خیلی از بازیکنان آن دوره عملکرد فاجعه‌تری داشتند اما باقی ماندند."}, {"id": "e0550820ae98b368", "title": "پشت پرده احیای گونه‌های منقرض‌شده؛ چرا این فناوری ناجی تنوع زیستی نیست؟", "url": "https://www.zoomit.ir/biology/473736-scientists-cannot-bring-back-extinct-animals-iucn-expert", "source": "زومیت", "published_at": "2026-12-25T16:20:00Z", "summary": "نویسنده‌ی دستورالعمل‌های اتحادیه‌ی بین‌المللی حفاظت از طبیعت می‌گوید فناوری امروز قادر به بازگرداندن گونه‌های منقرض‌شده نیست.", "category": "تکنولوژی و گوشی", "src_cat": "تکنولوژی و گوشی", "image_url": "https://api2.zoomit.ir/media/wolf-and-animal-skull-6b2ce765b51ea6ac50fc966f?w=1920&q=75", "status": "needs_review", "cat_by": "src", "title_fa": "پشت پرده احیای گونه‌های منقرض‌شده؛ چرا این فناوری ناجی تنوع زیستی نیست؟", "summary_fa": "نویسنده‌ی دستورالعمل‌های اتحادیه‌ی بین‌المللی حفاظت از طبیعت می‌گوید فناوری امروز قادر به بازگرداندن گونه‌های منقرض‌شده نیست."}], "slim": true}</script>
     <script type="application/json" id="fpl-fallback">{
   "overview": {
     "gw": 16,
@@ -2475,7 +2525,7 @@
         "pos": "GK",
         "pos_fa": "دروازه‌بان",
         "price": 5.0,
-        "selected_by": 5.8,
+        "selected_by": 5.7,
         "mine": false,
         "id": 82,
         "form": 4.4,
@@ -2689,7 +2739,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.5,
-        "selected_by": 4.7,
+        "selected_by": 4.6,
         "mine": false,
         "id": 579,
         "form": 2.8,
@@ -3001,7 +3051,7 @@
           }
         ],
         "news": "Shoulder injury - 75% chance of playing",
-        "news_fa": "آسیب دیدگی شانه - 75% احتمال بازی"
+        "news_fa": "آسیب دیدگی شانه - 75 درصد احتمال بازی"
       },
       {
         "name": "Brobbey",
@@ -4296,7 +4346,7 @@
           "pos": "DEF",
           "pos_fa": "مدافع",
           "price": 5.8,
-          "selected_by": 55.4,
+          "selected_by": 55.5,
           "mine": true,
           "id": 115,
           "form": 5.8,
@@ -4722,7 +4772,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 5.1,
-          "selected_by": 6.3,
+          "selected_by": 6.4,
           "mine": false,
           "id": 127,
           "form": 7.0,
@@ -4828,7 +4878,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 5.1,
-          "selected_by": 4.1,
+          "selected_by": 4.2,
           "mine": false,
           "id": 52,
           "form": 8.4,
@@ -4936,7 +4986,7 @@
           "pos": "FWD",
           "pos_fa": "مهاجم",
           "price": 15.9,
-          "selected_by": 78.8,
+          "selected_by": 78.7,
           "mine": true,
           "id": 411,
           "form": 8.4,
@@ -5148,7 +5198,7 @@
           "pos": "FWD",
           "pos_fa": "مهاجم",
           "price": 5.3,
-          "selected_by": 2.1,
+          "selected_by": 2.2,
           "mine": false,
           "id": 167,
           "form": 4.8,
@@ -5257,7 +5307,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 15.9,
-        "selected_by": 78.8,
+        "selected_by": 78.7,
         "mine": true,
         "id": 411,
         "form": 8.4,
@@ -5363,7 +5413,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.8,
-        "selected_by": 55.4,
+        "selected_by": 55.5,
         "mine": true,
         "id": 115,
         "form": 5.8,
@@ -5787,7 +5837,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.8,
-        "selected_by": 20.1,
+        "selected_by": 20.2,
         "mine": true,
         "id": 15,
         "form": 4.4,
@@ -6107,7 +6157,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.5,
-        "selected_by": 37.6,
+        "selected_by": 37.5,
         "mine": false,
         "id": 8,
         "form": 1.4,
@@ -6213,7 +6263,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.8,
-        "selected_by": 33.1,
+        "selected_by": 33.0,
         "mine": true,
         "id": 68,
         "form": 3.6,
@@ -6319,7 +6369,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.0,
-        "selected_by": 29.8,
+        "selected_by": 29.7,
         "mine": false,
         "id": 166,
         "form": 5.4,
@@ -6425,7 +6475,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.7,
-        "selected_by": 27.9,
+        "selected_by": 27.7,
         "mine": true,
         "id": 79,
         "form": 3.0,
@@ -7054,7 +7104,7 @@
             "bonus": 3
           }
         ],
-        "count": 447338
+        "count": 456038
       },
       {
         "name": "João Pedro",
@@ -7063,7 +7113,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.5,
-        "selected_by": 26.3,
+        "selected_by": 26.5,
         "mine": false,
         "id": 165,
         "form": 0.2,
@@ -7160,7 +7210,113 @@
             "bonus": 0
           }
         ],
-        "count": 412686
+        "count": 428606
+      },
+      {
+        "name": "Thiago",
+        "team": "BRE",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 7.9,
+        "selected_by": 11.0,
+        "mine": false,
+        "id": 106,
+        "form": 3.2,
+        "ep_next": 3.2,
+        "total_points": 46,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 17,
+            "opp": "IPS",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 18,
+            "opp": "COV",
+            "home": false,
+            "fdr": 2
+          },
+          {
+            "gw": 19,
+            "opp": "CRY",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 20,
+            "opp": "ARS",
+            "home": false,
+            "fdr": 5
+          },
+          {
+            "gw": 21,
+            "opp": "BHA",
+            "home": true,
+            "fdr": 4
+          }
+        ],
+        "recent": [
+          {
+            "gw": 12,
+            "opp": "MUN",
+            "home": false,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 13,
+            "opp": "ARS",
+            "home": true,
+            "points": 0,
+            "minutes": 0,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 14,
+            "opp": "MCI",
+            "home": true,
+            "points": 9,
+            "minutes": 90,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 15,
+            "opp": "FUL",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 16,
+            "opp": "NEW",
+            "home": true,
+            "points": 5,
+            "minutes": 80,
+            "goals": 0,
+            "assists": 1,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 306906
       },
       {
         "name": "Barnes",
@@ -7266,113 +7422,7 @@
             "bonus": 3
           }
         ],
-        "count": 298783
-      },
-      {
-        "name": "Thiago",
-        "team": "BRE",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_94-66.webp",
-        "pos": "FWD",
-        "pos_fa": "مهاجم",
-        "price": 7.9,
-        "selected_by": 10.8,
-        "mine": false,
-        "id": 106,
-        "form": 3.2,
-        "ep_next": 3.2,
-        "total_points": 46,
-        "status": "a",
-        "chance": 100,
-        "fixtures": [
-          {
-            "gw": 17,
-            "opp": "IPS",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 18,
-            "opp": "COV",
-            "home": false,
-            "fdr": 2
-          },
-          {
-            "gw": 19,
-            "opp": "CRY",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 20,
-            "opp": "ARS",
-            "home": false,
-            "fdr": 5
-          },
-          {
-            "gw": 21,
-            "opp": "BHA",
-            "home": true,
-            "fdr": 4
-          }
-        ],
-        "recent": [
-          {
-            "gw": 12,
-            "opp": "MUN",
-            "home": false,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 13,
-            "opp": "ARS",
-            "home": true,
-            "points": 0,
-            "minutes": 0,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 14,
-            "opp": "MCI",
-            "home": true,
-            "points": 9,
-            "minutes": 90,
-            "goals": 1,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
-          },
-          {
-            "gw": 15,
-            "opp": "FUL",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 16,
-            "opp": "NEW",
-            "home": true,
-            "points": 5,
-            "minutes": 80,
-            "goals": 0,
-            "assists": 1,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "count": 294984
+        "count": 303884
       },
       {
         "name": "O.Dango",
@@ -7381,7 +7431,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.4,
-        "selected_by": 5.2,
+        "selected_by": 5.3,
         "mine": false,
         "id": 95,
         "form": 7.8,
@@ -7478,7 +7528,7 @@
             "bonus": 0
           }
         ],
-        "count": 226676
+        "count": 235339
       }
     ],
     "transfers_out": [
@@ -7489,7 +7539,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.7,
-        "selected_by": 27.9,
+        "selected_by": 27.7,
         "mine": true,
         "id": 79,
         "form": 3.0,
@@ -7586,7 +7636,7 @@
             "bonus": 0
           }
         ],
-        "count": 578857
+        "count": 596500
       },
       {
         "name": "Tavernier",
@@ -7595,7 +7645,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.8,
-        "selected_by": 33.1,
+        "selected_by": 33.0,
         "mine": true,
         "id": 68,
         "form": 3.6,
@@ -7692,7 +7742,7 @@
             "bonus": 0
           }
         ],
-        "count": 470647
+        "count": 485513
       },
       {
         "name": "Isak",
@@ -7798,7 +7848,7 @@
             "bonus": 0
           }
         ],
-        "count": 305906
+        "count": 313470
       },
       {
         "name": "Calafiori",
@@ -7807,7 +7857,7 @@
         "pos": "DEF",
         "pos_fa": "مدافع",
         "price": 5.5,
-        "selected_by": 37.6,
+        "selected_by": 37.5,
         "mine": false,
         "id": 8,
         "form": 1.4,
@@ -7904,7 +7954,7 @@
             "bonus": 0
           }
         ],
-        "count": 264663
+        "count": 271588
       },
       {
         "name": "N.Jackson",
@@ -7913,7 +7963,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 7.0,
-        "selected_by": 29.8,
+        "selected_by": 29.7,
         "mine": false,
         "id": 166,
         "form": 5.4,
@@ -8010,18 +8060,18 @@
             "bonus": 0
           }
         ],
-        "count": 258610
+        "count": 267337
       }
     ]
   },
-  "generated_at": "2026-12-25T16:08:39.848504Z",
+  "generated_at": "2026-12-25T18:09:01.495446Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8240417,
+  "overall_rank": 8240414,
   "total_points": 754,
   "gw": 16,
   "gw_points": 73,
-  "gw_rank": 4759515,
+  "gw_rank": 4759512,
   "bank": 0.1,
   "team_value": 103.1,
   "next_gw": 17,
@@ -8159,7 +8209,7 @@
       "ep_next": 5.8,
       "total_points": 105,
       "gw_points": 14,
-      "selected_by": 55.4,
+      "selected_by": 55.5,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8607,7 +8657,7 @@
       "ep_next": 3.6,
       "total_points": 84,
       "gw_points": 3,
-      "selected_by": 33.1,
+      "selected_by": 33.0,
       "status": "a",
       "chance": null,
       "news": "",
@@ -8719,7 +8769,7 @@
       "ep_next": 4.4,
       "total_points": 77,
       "gw_points": 2,
-      "selected_by": 20.1,
+      "selected_by": 20.2,
       "status": "a",
       "chance": null,
       "news": "",
@@ -9055,7 +9105,7 @@
       "ep_next": 3.0,
       "total_points": 82,
       "gw_points": 2,
-      "selected_by": 27.9,
+      "selected_by": 27.7,
       "status": "a",
       "chance": null,
       "news": "",
@@ -9167,7 +9217,7 @@
       "ep_next": 8.4,
       "total_points": 114,
       "gw_points": 13,
-      "selected_by": 78.8,
+      "selected_by": 78.7,
       "status": "a",
       "chance": 100,
       "news": "",
@@ -9718,6 +9768,15 @@
   ],
   "player_news": [
     {
+      "id": "b8c07ec774ef376e",
+      "title": "انتخاب کاپیتان FPL GW17: آیا شما باید کاپیتان دی کویپر؟ - فانتزی فوتبال رفع",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNVIwOTc0a3lLYVVMTHdrSjB3blpQSjg0SUl2Y1labTdxVWtUSWtUeURTMlg4UFZpSXJDN1Bxc3F3T3RmZncxdTdTa0xTTkxzQXpfWnVwOTA5SjM5VWVrTkpxMVB6X2FQWV9WUG5VVmJtcjNBNzdDcmRtZUVkd1o0Qkx0bw?oc=5",
+      "players": [
+        "De Cuyper"
+      ],
+      "published_at": "2026-12-25T08:25:50Z"
+    },
+    {
       "id": "f55a77ede9721e05",
       "title": "رابرت بل، نوازنده و یکی از بنیانگذاران باس آبی نیل، در ۷۴ سالگی درگذشت",
       "url": "https://www.rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
@@ -9779,15 +9838,6 @@
         "Gabriel"
       ],
       "published_at": "2026-12-21T20:33:32Z"
-    },
-    {
-      "id": "6c382c8af2aba0c5",
-      "title": "یادداشت های FPL: شادی کاپیتان سه گانه هالند، پاداش Doku + تهدید گواردیول",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/21/fpl-notes-haaland-triple-captain-joy-doku-bonus-gvardiol-threat",
-      "players": [
-        "Haaland"
-      ],
-      "published_at": "2026-12-21T17:25:00Z"
     }
   ],
   "link": "https://fantasy.premierleague.com/entry/10441329/event/16",
@@ -9795,7 +9845,7 @@
     "gw": 16,
     "finished": true,
     "chip": null,
-    "generated_at": "2026-12-25T16:08:39.932552Z",
+    "generated_at": "2026-12-25T18:09:01.652138Z",
     "points": 73,
     "hit": 0,
     "average": 68,
@@ -12125,8 +12175,9 @@
   function playerChip(p, i) {
     var hurt = injured(p), red = p.chance != null ? +p.chance < 50 : p.status !== "d";
     var f = (p.fixtures || [])[0], key = pKey(p, i);
-    var label = esc(p.name) + (p.captain ? "، کاپیتان" : p.vice ? "، کمک‌کاپیتان" : "") + (hurt ? (red ? "، مصدوم" : "، نامطمئن") : "") + "، جزئیات";
-    var extra = (hurt ? '<i class="fp-st' + (red ? "" : " fp-st--d") + '" aria-hidden="true"></i>' : "") +
+    var pcd = pcOf(p.id);
+    var label = esc(p.name) + (p.captain ? "، کاپیتان" : p.vice ? "، کمک‌کاپیتان" : "") + (hurt ? (red ? "، مصدوم" : "، نامطمئن") : "") + (pcd ? (pcd > 0 ? "، احتمال افزایش قیمت" : "، احتمال کاهش قیمت") : "") + "، جزئیات";
+    var extra = (hurt ? '<i class="fp-st' + (red ? "" : " fp-st--d") + '" aria-hidden="true"></i>' : "") + pcBadge(p.id) +
       (p.captain ? '<span class="fp-cv fp-cv--c" aria-hidden="true">C</span>' : p.vice ? '<span class="fp-cv fp-cv--v" aria-hidden="true">V</span>' : "");
     return '<button type="button" class="fp-pl" data-p="' + esc(key) + '" aria-haspopup="dialog" aria-label="' + label + '" title="' + esc(p.name) + '">' +
       shirtHTML(p, "", extra) +
@@ -12177,6 +12228,7 @@
           '<span class="fp-rc__ic">' + ic.join(" ") + '</span><span class="fp-rc__mn">' + fa(+r.minutes || 0) + "′</span></div>";
       }).join("") + "</div>";
     }
+    h += v9Sheet(p._c ? p.eid : p.id);
     return p._c ? h + cExtra(p) : h;
   }
   var fpMod = $("fp-mod"), fpCard = fpMod.querySelector(".fp-mod__card"), fpOpen = false, fpLast = null, fpT = 0;
@@ -12278,7 +12330,7 @@
     news: '<rect x="4" y="5" width="16" height="14" rx="2.5"/><path d="M8 9h8M8 12.5h8M8 16h5"/>'
   };
   var HMAP = [["تحلیل هفته", "chart"], ["ترنسفر", "swap"], ["بررسی پست", "user"], ["ترکیب هفته", "pitch"], ["چیپ", "bolt"], ["برنامه", "cal"], ["لیگ", "trophy"],
-    ["پیش‌بینی بازیکنان", "user"], ["بهترین‌های هفته", "trophy"], ["مصدوم", "med"], ["تغییر قیمت", "chart"], ["پرطرفدارترین", "swap"], ["پیشنهاد کاپیتان", "star"], ["پیشنهاد تعویض", "swap"], ["خبرهای", "news"]];
+    ["پیش‌بینی بازیکنان", "user"], ["دقت", "chart"], ["آزمایش", "swap"], ["کاپیتان و", "star"], ["بهترین‌های هفته", "trophy"], ["مصدوم", "med"], ["تغییر قیمت", "chart"], ["پرطرفدارترین", "swap"], ["پیشنهاد کاپیتان", "star"], ["پیشنهاد تعویض", "swap"], ["خبرهای", "news"]];
   function fplHist(src) {
     var S = src || FPL, h = S && (S.history || (S.analysis && S.analysis.history));
     if (h && !Array.isArray(h) && Array.isArray(h.current)) h = h.current;
@@ -12446,6 +12498,7 @@
     if (o.highest != null) sum.push("بیشترین <b>" + num(o.highest, 0) + "</b>");
     h += '<div class="x-fpl__sec"><p class="x-wk__sum"><span>' + sum.join(" · ") + "</span>" +
       (o.finished === false ? '<span class="x-wk__tag">هفته در جریان</span>' : "") + "</p></div>";
+    h += v9Acc(o);
 
     var tb = o.top_by_pos || {}, POS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
     var rows = ["GK", "DEF", "MID", "FWD"].filter(function (k) { return arr(tb[k]).length; });
@@ -12750,9 +12803,9 @@
       return '<div class="x-lg__it" role="listitem"><button type="button" class="x-lg__r x-lg__g" data-lg="' + esc(String(m.entry)) + '" aria-expanded="' + op + '" aria-controls="' + id + '">' + cells + "</button>" +
         '<div class="x-lu' + (op ? " is-open" : "") + '" id="' + id + '"' + (op ? "" : " inert") + '><div><div class="x-lg__x">' + body + "</div></div></div></div>";
     }).join("") + "</div>";
-    h += '<p class="x-fpl__note">فاصله = اختلاف با صدر · بعدی = پیش‌بینی هفته‌ی بعد · روی ردیف هر رقیب بزن تا ترکیبش باز شود</p>';
+    h += '<p class="x-fpl__note">فاصله = اختلاف با صدر · بعدی = پیش‌بینی هفته‌ی بعد · روی ردیف هر رقیب بزن تا جزئیاتش باز شود</p>';
     var own = function (n) { return '<span class="x-lg__own" dir="ltr">' + en(n) + "/" + en(nr) + "</span>"; };
-    var rc = lg.rival_captains && typeof lg.rival_captains === "object" ? Object.keys(lg.rival_captains).map(function (k) { return [k, +lg.rival_captains[k] || 0]; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
+    var rc = !lg.ownership && lg.rival_captains && typeof lg.rival_captains === "object" ? Object.keys(lg.rival_captains).map(function (k) { return [k, +lg.rival_captains[k] || 0]; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
     if (rc.length) h += '<p class="x-lg__sub">کاپیتان رقبا</p><ul class="x-an__chips">' + rc.map(function (c) {
       return '<li class="x-an__chip x-an__chip--sh' + (me && me.captain === c[0] ? " is-mine" : "") + '"><span class="x-cb" aria-hidden="true">C</span>' + shT(c[0], "", "", "xxs") + nmE(c[0]) + own(c[1]) + "</li>";
     }).join("") + "</ul>" + (me && me.captain ? '<p class="x-fpl__note">کاپیتان تو: ' + nmE(me.captain) + "</p>" : "");
@@ -12761,7 +12814,7 @@
       return '<li class="x-an__chip x-an__chip--sh' + cls + '"' + (has(p.total5) ? ' title="5 هفته ' + en(p.total5, 1) + '"' : "") + ">" + shT(p.name, p.team, p.pos, "xxs") + nmE(p.name) + (p.team ? ' <span dir="ltr">' + esc(p.team) + "</span>" : "") + own(p.rivals_owning) +
         (has(p.pred_next) ? ' · <bdi dir="ltr">' + en(p.pred_next, 1) + "</bdi>" : "") + "</li>";
     };
-    var mine = arr(df.mine).filter(function (p) { return p && p.name; }), th = arr(df.threats).filter(function (p) { return p && p.name; });
+    var mine = lg.ownership ? [] : arr(df.mine).filter(function (p) { return p && p.name; }), th = lg.ownership ? [] : arr(df.threats).filter(function (p) { return p && p.name; });
     if (mine.length) h += '<p class="x-lg__sub">برگ برنده‌های من</p><ul class="x-an__chips">' + mine.map(function (p) { return dc(p, " is-up"); }).join("") + "</ul>";
     if (th.length) h += '<p class="x-lg__sub">تهدیدها</p><ul class="x-an__chips">' + th.map(function (p) { return dc(p, " is-down"); }).join("") + "</ul>";
     if (mine.length || th.length) h += '<p class="x-fpl__note">عدد کسری = چند رقیب این بازیکن را دارند · بعد از نقطه پیش‌بینی هفته‌ی بعد</p>';
@@ -13048,8 +13101,10 @@
     if (md === "friend") { var fr = faGet(), R = fr && fr.r; return R ? { optimizer: R.op, next_gw: R.gw, _lu: R.lu } : null; }
     return md === "owner" ? FPLAI : null;
   }
+  /* the old fixture table stays, folded under the plan */
+  function v9FxD(j) { return '<details class="v9-fxd"><summary>جدول بازی‌های 15 بازیکن</summary>' + fxPlan(j) + "</details>"; }
   function fplAiTab() {
-    var S = [["an", "تحلیل"], ["rec", "پیشنهاد"], ["lp", "لیگ و بازیکنان"]], j = FPLAI, h = "";
+    var S = [["an", "تحلیل"], ["rec", "پیشنهاد"], ["lp", "لیگ من"]], j = FPLAI, h = "";
     var grp = function (t) { return '<h3 class="x-ai__grp">' + t + "</h3>"; };
     h += '<div class="x-aiseg" role="group" aria-label="بخش‌های هوش">' + S.map(function (s) {
       return '<button type="button" data-aisec="' + s[0] + '" aria-pressed="' + (fplAiSec === s[0]) + '">' + s[1] + "</button>";
@@ -13065,10 +13120,10 @@
           h += grp("ترنسفر") + aiCard("ترنسفر", aiTransfers({ optimizer: R.op, next_gw: R.gw }));
           h += grp("ترکیب") + aiCard("ترکیب هفته‌ی بعد", aiLineup({ optimizer: R.op, next_gw: R.gw, _lu: R.lu }));
         } else h += '<div class="x-ai__card">' + soon + "</div>";
-        if (md === "friend") { h += grp("برنامه"); h += aiCard("برنامه‌ی بازی‌ها", fxPlan(j)); }
+        if (md === "friend") { h += grp("برنامه"); h += aiCard("برنامه‌ی چند هفته‌ای", v9Plan(R ? { optimizer: R.op, next_gw: R.gw, _lu: R.lu } : null) + v9FxD(j)); }
       } else {
         if (md === "friend") h += aiCard("لیگ", faLeagues());
-        h += aiCard("پیش‌بینی بازیکنان", j ? aiPlayers(j) : aiSoon());
+        else h += '<div class="x-ai__card">' + soon + "</div>";
       }
       return h + '<p class="x-ai__foot">پیش‌بینی‌ها با مدل آموزش‌دیده روی فصل‌های قبل؛ ممکن است فرم‌های داغ را کمتر نشان دهد.</p>';
     }
@@ -13085,10 +13140,12 @@
       h += aiCard("ترکیب هفته‌ی بعد", j ? aiLineup(j) : aiSoon());
       h += aiCard("چیپ‌ها", j ? aiChips(j.chips, j) : aiSoon());
       h += grp("برنامه");
-      h += aiCard("برنامه‌ی بازی‌ها", fxPlan(j));
+      h += aiCard("برنامه‌ی چند هفته‌ای", (j ? v9Plan(j) : aiSoon()) + v9FxD(j));
     } else {
+      V9LG = null;
       h += aiCard("لیگ", FA ? faLeague() : j ? aiLeague(j) : aiSoon());
-      h += aiCard("پیش‌بینی بازیکنان", j ? aiPlayers(j) : aiSoon());
+      var lgE = FA ? V9LG : j && j.league;
+      h += aiCard("کاپیتان و بازیکن متفاوت", lgE ? v9Eo(lgE) : aiSoon());
     }
     return h + '<p class="x-ai__foot">پیش‌بینی‌ها با مدل آموزش‌دیده روی فصل‌های قبل؛ ممکن است فرم‌های داغ را کمتر نشان دهد.</p>';
   }
@@ -13144,8 +13201,9 @@
       if (!r[1] && CB) s.fx = CB.raw.fx;
       CB = cbIndex(s); cbErr = false; cbBusy = false;
       try { localStorage.setItem(CB_KEY, JSON.stringify(s)); } catch (e) {}
-      if (fplTab === "clubs") renderFpl();
-    }, function () { cbBusy = false; if (!CB) { cbErr = true; if (fplTab === "clubs") renderFpl(); } });
+      if (fplTab === "clubs" || (fplTab === "team" && sbOn())) renderFpl();
+      if (fpOpen && fpKey === "sb") { var sr = $("sb-r"); if (sr) sr.innerHTML = sbRes(); }
+    }, function () { cbBusy = false; if (!CB) { cbErr = true; if (fplTab === "clubs") renderFpl(); if (fpOpen && fpKey === "sb") { var sr2 = $("sb-r"); if (sr2) sr2.innerHTML = sbRes(); } } });
   }
   /* minutes of the last 3 gameweeks (newest first) for the probable XI; slim map of ids that played */
   function cRecent() {
@@ -13221,12 +13279,8 @@
     if (has(e.expected_goals)) tl.push(t("xG", en(e.expected_goals, 2)));
     if (has(e.expected_assists)) tl.push(t("xA", en(e.expected_assists, 2)));
     h += '<h4>آمار فصل</h4><div class="fp-mod__tiles cx-tiles" dir="ltr">' + tl.join("") + "</div>";
-    h += "<h4>پیش‌بینی هوش</h4>";
-    if (a && arr(a.pred).length) {
-      h += '<div class="cx-pred" dir="ltr">' + arr(a.pred).slice(0, 5).map(function (v, i) {
-        return "<span><small>" + (gws[i] != null ? "GW " + en(gws[i]) : "") + "</small><b>" + en(v, 1) + "</b></span>";
-      }).join("") + "</div>" + (has(a.total5) ? '<p class="x-fpl__note">جمع ' + en(arr(a.pred).slice(0, 5).length) + " هفته: <bdi dir=\"ltr\">" + en(a.total5, 1) + "</bdi></p>" : "");
-    } else h += '<p class="x-fpl__note">پیش‌بینی FPL برای هفته‌ی بعد: <bdi dir="ltr">' + en(e.ep_next, 1) + "</bdi></p>";
+    /* the AI block (5 GWs, floor/ceiling, P(start)) is v9Sheet in playerPop */
+    if (!(a && arr(a.pred).length)) h += "<h4>پیش‌بینی هوش</h4>" + '<p class="x-fpl__note">پیش‌بینی FPL برای هفته‌ی بعد: <bdi dir="ltr">' + en(e.ep_next, 1) + "</bdi></p>";
     var kv = function (l, v) { return "<li><span>" + l + "</span><b>" + v + "</b></li>"; };
     h += '<h4>قیمت و مالکیت</h4><ul class="cx-kv">' + kv("قیمت", aiP(e.price)) + kv("تغییر این هفته", cDelta((+e.cost_change_event || 0) / 10)) +
       kv("از شروع فصل", cDelta((+e.cost_change_start || 0) / 10)) +
@@ -13250,9 +13304,16 @@
   function cRow(e, attr) {
     var c = e.club || {}, st = cSt(e);
     return '<li><button type="button" class="cx-row" ' + attr + '="' + e.id + '" aria-haspopup="dialog">' + shirtHTML({ team: c.short || "", shirt: cShirt(c.code, e.pos) }, "xs") +
-      '<span class="cx-row__m"><b dir="ltr">' + esc(e.web_name) + '</b><small dir="ltr">' + esc(c.short || "") + " · " + esc(e.pos) + "</small></span>" +
+      '<span class="cx-row__m"><b dir="ltr">' + esc(e.web_name) + '</b><small dir="ltr">' + esc(c.short || "") + " · " + esc(e.pos) + "</small>" + v9Bars(e.id) + "</span>" +
       (st ? '<span class="cx-bdg' + st.k + '">' + st.t + "</span>" : "") +
       '<span class="cx-row__v"><b>' + aiP(e.price) + '</b><small>پیش‌بینی <bdi dir="ltr">' + en(cPred(e), 1) + "</bdi></small></span></button></li>";
+  }
+  /* 5-GW prediction bars (moved here from the old «پیش‌بینی بازیکنان» list) */
+  function v9Bars(id) {
+    var a = v9A(id); if (!a || !arr(a.pred).length) return "";
+    var pr = v9Pr(a), g = v9Gws();
+    return '<span class="v9-bars" dir="ltr" title="' + pr.map(function (v, i) { return (g[i] != null ? "GW " + g[i] + ": " : "") + en(v, 1); }).join(" · ") + '" aria-label="پیش‌بینی 5 هفته ' + pr.map(function (v) { return en(v, 1); }).join("، ") + '">' +
+      pr.map(function (v) { return '<i' + (v ? "" : ' class="is-zero"') + ' style="height:' + Math.max(2, Math.round(Math.min(v, 10) / 10 * 14)) + 'px"></i>'; }).join("") + "<em>" + en(a.total5, 1) + "</em></span>";
   }
   function cBadge(t, lg) {
     return '<span class="cx-badge' + (lg ? " cx-badge--lg" : "") + '" aria-hidden="true"><img src="https://resources.premierleague.com/premierleague/badges/70/t' + esc(t.code) +
@@ -13384,6 +13445,18 @@
     if (t) { fpKey = "cmp"; fpBody(cmpView(+t.dataset.cpk)); fpCard.focus({ preventScroll: true }); return; }
     if (e.target.closest("[data-cpback]")) { var p = cPlayer(cmpA); if (p) { fpKey = p.id; fpBody(playerPop(p)); cES(cmpA); fpCard.focus({ preventScroll: true }); } }
   });
+  fpMod.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-sbk]");
+    if (!t || !SB || fpKey !== "sb") return;
+    var nid = +t.dataset.sbk;
+    sbApply(sbOut, nid); renderFpl();
+    fpLast = $("x-fpl").querySelector('.fp-pl[data-sb="' + nid + '"]') || fpLast;
+    closeFp();
+  });
+  fpMod.addEventListener("input", function (e) {
+    if (e.target.id !== "sb-q") return;
+    sbQ = e.target.value; var r = $("sb-r"); if (r) r.innerHTML = sbRes();
+  });
   fpMod.addEventListener("input", function (e) {
     if (e.target.id !== "cx-cmp-q") return;
     cmpQ = e.target.value; var r = $("cx-cmp-r"); if (r) r.innerHTML = cmpRes();
@@ -13420,6 +13493,406 @@
     if (e.target.closest("[data-clmore]")) { cShow += 40; var bx2 = $("x-cl-box"); if (bx2) bx2.innerHTML = cBox(); return true; }
     if (e.target.closest("[data-clretry]")) { cbTry = 0; cbErr = false; renderFpl(); return true; }
     return false;
+  }
+  /* ================= v90: price watch, transfer sandbox, multi-GW plan, league EO, prediction accuracy, floor/ceiling =================
+     All of it is computed on the device from fpl_ai.json players[] (pred, floor/ceiling, p_start, pc price estimate), so the owner and
+     friend ids get the same features; owner data = fpl_ai.json my_team / league, friend data = the device engine (FDATA.ai, LGA). */
+  function v9A(id) { return id != null && FPLAI ? cAi()[id] || null : null; }
+  function v9Pr(a) { var r = arr(a && a.pred).slice(0, 5).map(function (v) { return +v || 0; }); while (r.length < 5) r.push(0); return r; }
+  function v9Gws() { var g = arr(FPLAI && FPLAI.gws).slice(0, 5); return g; }
+  /* price estimate for tonight (fpl_ai.py price_moves): 1 rise, −1 fall */
+  function pcOf(id) { var a = v9A(id); return a && (+a.pc === 1 || +a.pc === -1) ? +a.pc : 0; }
+  function pcBadge(id) { var d = pcOf(id); return d ? '<span class="fp-pc ' + (d > 0 ? "is-up" : "is-down") + '" aria-hidden="true">' + (d > 0 ? "▲" : "▼") + "</span>" : ""; }
+  function pcTxt(id) {
+    var a = v9A(id); if (!a || !has(a.pc_p)) return "";
+    var d = +a.pc, p = Math.round(Math.min(+a.pc_p, 1) * 100);
+    return d > 0 ? '<span class="cx-d is-up">▲ احتمال افزایش قیمت امشب</span>' : d < 0 ? '<span class="cx-d is-down">▼ احتمال کاهش قیمت امشب</span>' :
+      "بعید است امشب تغییر کند" + (p >= 40 ? ' <small>(<bdi dir="ltr">' + en(p) + "%</bdi> تا آستانه)</small>" : "");
+  }
+  /* the active team: 15 with sell prices, bank, free transfers (owner: fpl_ai.json my_team; friend: device engine, else the lite squad) */
+  function v9Ctx() {
+    var md = fplMode(), T = fplTeam(), mt = null;
+    if (md === "owner" && FPLAI && !aiBad(FPLAI.my_team)) mt = FPLAI.my_team;
+    else if (md === "friend" && FDATA && FDATA.ai && !aiBad(FDATA.ai.my_team)) mt = FDATA.ai.my_team;
+    var src = mt && arr(mt.players).length === 15 ? mt.players : arr(T && T.squad), sq = [];
+    src.forEach(function (p) {
+      if (!p || p.id == null) return;
+      var a = v9A(p.id) || {}, pr = has(p.price) ? +p.price : has(a.price) ? +a.price : 0;
+      sq.push({ id: p.id, name: p.name || a.name, team: p.team || a.team, pos: p.pos || a.pos, price: pr, sell: has(p.sell_price) ? +p.sell_price : pr, pr: v9Pr(a) });
+    });
+    if (sq.length !== 15) return null;
+    var bank = mt && has(mt.bank) ? +mt.bank : T && has(T.bank) ? +T.bank : 0;
+    var ft = mt && has(mt.free_transfers) ? +mt.free_transfers : md === "friend" && T && has(T.ft) ? +T.ft : 1;
+    var R = FPLAI && FPLAI.rules, mx = R && has(R.max_ft) ? +R.max_ft : 5;
+    return { sq: sq, bank: bank, ft: Math.max(0, Math.min(mx, ft)), maxFt: mx, k: aiTid() + "|" + (FPLAI && FPLAI.generated_at) + "|" + sq.map(function (p) { return p.id; }).join(",") + "|" + bank + "|" + ft };
+  }
+  function v9Obj(id) { var a = v9A(id); return a ? { id: a.id, name: a.name, team: a.team, pos: a.pos, price: +a.price || 0, sell: +a.price || 0, pr: v9Pr(a) } : null; }
+  function v9Lu(sq, gi) { return aiBestLu(sq.map(function (p) { return { id: p.id, name: p.name, team: p.team, pos: p.pos, p: p.pr[gi] || 0 }; })); }
+  function v9Pts(sq, gi) { var l = v9Lu(sq, gi); return l ? +l.exp_points : 0; }
+  function v9ClubOk(sq, oi, c) { var n = 0; sq.forEach(function (p, i) { if (i !== oi && p.team === c.team) n++; }); return n < 3; }
+
+  /* ---------- player sheet: floor–ceiling for the next GW, P(start), 5-GW predictions with per-GW range ---------- */
+  function v9Sheet(id) {
+    var a = v9A(id); if (!a || !arr(a.pred).length) return "";
+    var g = v9Gws(), pr = v9Pr(a), fl = arr(a.floor_gw), ce = arr(a.ceiling_gw), ps = arr(a.p_start_gw), h = "<h4>پیش‌بینی هوش</h4>";
+    if (has(a.floor) && has(a.ceiling)) {
+      var lo = +a.floor, hi = Math.max(+a.ceiling, lo), mx = Math.max(10, Math.ceil(hi / 2) * 2), P = function (v) { return Math.max(0, Math.min(100, v / mx * 100)).toFixed(1) + "%"; };
+      h += '<div class="v9-rg"><div class="v9-rg__hd"><span>هفته‌ی بعد' + (g[0] != null ? ' <bdi dir="ltr">GW ' + en(g[0]) + "</bdi>" : "") + "</span><b>" + aiN(pr[0]) + "</b>" +
+        (has(a.p_start) ? '<span class="v9-rg__ps">احتمال فیکس <bdi dir="ltr">' + en(Math.round(+a.p_start * 100)) + "%</bdi></span>" : "") + "</div>" +
+        '<div class="v9-rg__bar" dir="ltr" role="img" aria-label="بازه‌ی محتمل ' + en(lo, 1) + " تا " + en(hi, 1) + " امتیاز، میانگین " + en(pr[0], 1) + '">' +
+        '<i class="v9-rg__band" style="left:' + P(lo) + ";width:calc(" + P(hi) + " - " + P(lo) + ')"></i><i class="v9-rg__dot" style="left:' + P(pr[0]) + '"></i></div>' +
+        '<div class="v9-rg__ax" dir="ltr"><span>' + en(lo, 1) + '</span><small>بازه‌ی محتمل (۱۰٪ بدترین تا ۱۰٪ بهترین)</small><span>' + en(hi, 1) + "</span></div></div>";
+    }
+    h += '<div class="cx-pred v9-pred" dir="ltr">' + pr.map(function (v, i) {
+      return "<span><small>" + (g[i] != null ? "GW " + en(g[i]) : "") + "</small><b>" + en(v, 1) + "</b>" +
+        (has(fl[i]) && has(ce[i]) ? '<em title="بازه">' + en(fl[i], 1) + "–" + en(ce[i], 1) + "</em>" : "") +
+        (has(ps[i]) ? '<em class="v9-ps">' + (+v ? en(Math.round(+ps[i] * 100)) + "%" : "—") + "</em>" : "") + "</span>";
+    }).join("") + "</div>" + '<p class="x-fpl__note">عدد درشت = میانگین پیش‌بینی · زیرش بازه‌ی محتمل و احتمال فیکس بودن' + (has(a.total5) ? " · جمع 5 هفته <bdi dir=\"ltr\">" + en(a.total5, 1) + "</bdi>" : "") + "</p>";
+    var pt = pcTxt(id);
+    if (pt) h += '<p class="x-fpl__note">قیمت (تخمین): ' + pt + "</p>";
+    return h;
+  }
+
+  /* ---------- «آزمایش انتقال» on «تیم من»: nothing is saved to FPL ---------- */
+  var SB = null, sbOut = null, sbQ = "";
+  function sbOn() { return !!SB && SB.t === aiTid() && SB.k0 === (FPLAI && FPLAI.generated_at); }
+  function sbStart() {
+    var C = v9Ctx(); if (!C) return false;
+    SB = { t: aiTid(), k0: FPLAI && FPLAI.generated_at, C: C, base: C.sq.slice(), sq: C.sq.slice(), bank: C.bank, moves: [] };
+    if (!CB) cLoad();
+    return true;
+  }
+  function sbApply(oid, nid) {
+    var oi = -1; SB.sq.forEach(function (p, i) { if (p.id === oid) oi = i; });
+    var c = SB.base.filter(function (p) { return p.id === nid; })[0] || v9Obj(nid);
+    if (oi < 0 || !c) return;
+    SB.sq[oi] = c; sbDerive();
+  }
+  /* moves and bank follow from the difference between the start 15 and the sandbox 15 (outs at sell price, ins at price) */
+  function sbDerive() {
+    var bi = {}, si = {}, used = {}, bank = SB.C.bank;
+    SB.base.forEach(function (p) { bi[p.id] = 1; }); SB.sq.forEach(function (p) { si[p.id] = 1; });
+    var outs = SB.base.filter(function (p) { return !si[p.id]; }), ins = SB.sq.filter(function (p) { return !bi[p.id]; });
+    SB.moves = outs.map(function (o) {
+      var c = ins.filter(function (x) { return x.pos === o.pos && !used[x.id]; })[0]; if (c) used[c.id] = 1;
+      bank += o.sell - (c ? c.price : 0);
+      return { o: o, i: c || o };
+    });
+    SB.bank = Math.round(bank * 10) / 10;
+  }
+  function sbBudget(o) { return Math.round((SB.bank + o.sell) * 10) / 10; }
+  function sbPick() {
+    var o = SB && SB.sq.filter(function (p) { return p.id === sbOut; })[0];
+    if (!o) return "";
+    var bud = sbBudget(o), oi = SB.sq.indexOf(o), ids = {};
+    SB.sq.forEach(function (p) { ids[p.id] = 1; });
+    var h = '<p class="fp-mod__nm" id="fp-mod-name">جایگزین برای <bdi dir="ltr">' + esc(o.name) + "</bdi></p>" +
+      '<p class="fp-mod__sub"><span>' + esc(AIPOS[o.pos] || o.pos) + "</span><span>بودجه " + aiP(bud) + "</span><span>حداکثر 3 بازیکن از هر تیم</span></p>" +
+      '<label class="x-search cx-q">' + CSRCH + '<input id="sb-q" type="search" aria-label="جستجوی جایگزین" placeholder="نام بازیکن (انگلیسی)…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" dir="auto" value="' + esc(sbQ) + '" /></label>';
+    return h + '<div id="sb-r">' + sbRes(o, oi, bud, ids) + "</div>";
+  }
+  function sbRes(o, oi, bud, ids) {
+    if (!o) { o = SB.sq.filter(function (p) { return p.id === sbOut; })[0]; if (!o) return ""; oi = SB.sq.indexOf(o); bud = sbBudget(o); ids = {}; SB.sq.forEach(function (p) { ids[p.id] = 1; }); }
+    if (!CB) return '<p class="x-ai__soon">' + (cbErr ? "سرور فانتزی در دسترس نیست" : "در حال بارگذاری بازیکنان…") + "</p>";
+    var rs = cFind(sbQ, o.pos, Math.max(bud, 0.05)).filter(function (e) {
+      if (ids[e.id] || e.status === "u" || e.status === "n") return false;
+      var c = { team: e.club ? e.club.short : "" }; return v9ClubOk(SB.sq, oi, c);
+    });
+    var t5 = function (e) { var a = v9A(e.id); return a ? +a.total5 || 0 : cPred(e); };
+    if (!sbQ) rs.sort(function (a, b) { return t5(b) - t5(a); });
+    rs = rs.slice(0, 30);
+    var back = SB.base.filter(function (p) { return p.id !== o.id && !ids[p.id] && p.pos === o.pos; });
+    return (back.length ? '<p class="x-plr__cap">برگرداندن</p><ul class="cx-list">' + back.map(function (p) { return CB.els[p.id] ? cRow(CB.els[p.id], "data-sbk") : ""; }).join("") + "</ul>" : "") +
+      '<p class="x-plr__cap">' + (sbQ ? "نتیجه‌ها" : "بهترین‌ها در بودجه · مرتب بر اساس جمع 5 هفته") + "</p>" +
+      (rs.length ? '<ul class="cx-list">' + rs.map(function (e) { return cRow(e, "data-sbk"); }).join("") + "</ul>" : '<p class="x-fpl__muted">بازیکنی در این بودجه پیدا نشد</p>');
+  }
+  function sbOpen(id, from) {
+    sbOut = id; sbQ = ""; clearTimeout(fpT);
+    fpKey = "sb"; $("fp-mod-body").innerHTML = sbPick();
+    fpLast = from || doc.activeElement;
+    if (!fpOpen) { fpOpen = true; lockScroll(); pushLayer("fp"); }
+    fpMod.hidden = false; void fpMod.offsetWidth; fpMod.classList.add("is-on");
+    fpCard.scrollTop = 0; fpCard.focus({ preventScroll: true });
+    if (!CB) cLoad();
+  }
+  /* squad-shaped record for a pitch chip (base squad record when the player was already in the team) */
+  function sbRec(id, T) {
+    var r = arr(T && T.squad).filter(function (p) { return p && p.id === id; })[0], c = {}, k;
+    if (r) { for (k in r) if (k !== "captain" && k !== "vice" && k !== "starter") c[k] = r[k]; return c; }
+    var cp = cPlayer(id), a = v9A(id) || {};
+    if (cp) { for (k in cp) c[k] = cp[k]; c.id = id; c._c = false; return c; }
+    return { id: id, name: a.name || "#" + id, team: a.team || "", pos: a.pos, price: a.price, shirt: fShirt(a.team, a.pos) };
+  }
+  function sbView(T) {
+    var gws = v9Gws(), lu = v9Lu(SB.sq, 0); if (!lu) return "";
+    var newId = {}; SB.moves.forEach(function (m) { newId[m.i.id] = 1; });
+    var chip = function (x, i) {
+      var r = sbRec(x.id, T); r.captain = lu.captain && lu.captain.id === x.id; r.vice = !r.captain && lu.vice && lu.vice.id === x.id;
+      var s = playerChip(r, i).replace('class="fp-pl"', 'class="fp-pl' + (newId[x.id] ? " is-sbnew" : "") + '" data-sb="' + x.id + '"');
+      return s.replace(/aria-label="([^"]*)، جزئیات"/, 'aria-label="$1، انتخاب جایگزین"');
+    };
+    var h = '<div class="fp-pitch is-sb" role="group" aria-label="ترکیب آزمایشی"><i class="fp-pitch__box fp-pitch__box--t" aria-hidden="true"></i><i class="fp-pitch__box fp-pitch__box--b" aria-hidden="true"></i>' +
+      '<button type="button" class="fp-sbb is-on" data-sbx="off">پایان آزمایش</button>' +
+      ["GK", "DEF", "MID", "FWD"].map(function (k) { var row = lu.xi.filter(function (p) { return p.pos === k; }); return row.length ? '<div class="fp-row">' + row.map(chip).join("") + "</div>" : ""; }).join("") + "</div>";
+    h += '<div class="fp-bench" role="group" aria-label="نیمکت"><p class="fp-bench__h">نیمکت</p><div class="fp-row">' + lu.bench.map(function (x, i) { return chip(x, 11 + i); }).join("") + "</div></div>";
+    var n = SB.moves.length, ft = SB.C.ft, hit = Math.max(0, n - ft) * 4, d1 = 0, d5 = 0;
+    for (var gi = 0; gi < Math.max(1, gws.length); gi++) { var d = v9Pts(SB.sq, gi) - v9Pts(SB.base, gi); if (gi === 0) d1 = d; d5 += d; }
+    d1 -= hit; d5 -= hit;
+    var c = '<section class="x-ai__card v9-sb" aria-label="آزمایش انتقال"><h4>آزمایش انتقال</h4>';
+    if (!n) c += '<p class="x-fpl__muted">روی هر بازیکن بزن و جایگزینش را انتخاب کن؛ ترکیب و کاپیتان خودکار چیده می‌شود.</p>';
+    else c += '<ul class="x-wk__list v9-mv">' + SB.moves.map(function (m) {
+      return '<li><div class="x-wk__row">' + nmSh(m.o.name, m.o.team, m.o.pos) + arwS() + nmSh(m.i.name, m.i.team, m.i.pos) + '<span class="x-an__sc">' + aiP(m.i.price) + "</span></div></li>";
+    }).join("") + "</ul>";
+    c += '<p class="x-wk__sum"><span>انتقال <b>' + aiN(n) + "</b> از " + aiN(ft) + " رایگان</span>" + (hit ? '<span class="cx-d is-down">جریمه <bdi dir="ltr">−' + en(hit) + "</bdi></span>" : "") +
+      "<span>بانک " + aiP(SB.bank) + "</span></p>";
+    if (n) c += '<div class="v9-dl"><div><small>هفته‌ی بعد' + (gws[0] != null ? ' <bdi dir="ltr">GW ' + en(gws[0]) + "</bdi>" : "") + "</small>" + gainP(Math.round(d1 * 10) / 10, 1, "تغییر") + "</div>" +
+      "<div><small>" + en(Math.max(1, gws.length)) + " هفته‌ی آینده</small>" + gainP(Math.round(d5 * 10) / 10, 1, "تغییر") + "</div>" +
+      "<div><small>کاپیتان</small><b>" + nmE(lu.captain ? lu.captain.name : "—") + "</b></div></div>" +
+      '<p class="x-fpl__note">نسبت به همین تیم بدون این انتقال‌ها (هر دو با بهترین ترکیب و کاپیتان خودکار)' + (hit ? "؛ جریمه کم شده" : "") + "</p>";
+    c += '<div class="v9-sb__ft"><button type="button" class="cx-btn" data-sbx="reset"' + (n ? "" : " disabled") + ">بازنشانی</button>" +
+      '<button type="button" class="cx-btn" data-sbx="off">پایان آزمایش</button></div><p class="x-fpl__note">فقط برای دیدن؛ چیزی در سایت فانتزی ذخیره نمی‌شود.</p></section>';
+    return h + c;
+  }
+
+  /* ---------- «هوش › پیشنهاد › برنامه»: 5-GW plan with free-transfer rollover, bank and hits (gain > 4 + margin), best GW per chip ---------- */
+  var V9PL = null, V9_ROLL = 1.5, V9_MARGIN = 2;
+  function v9Pool() {
+    var by = { GK: [], DEF: [], MID: [], FWD: [] };
+    arr(FPLAI && FPLAI.players).forEach(function (a) { if (a && a.id != null && by[a.pos]) by[a.pos].push(a); });
+    for (var k in by) by[k] = by[k].sort(function (x, y) { return (+y.total5 || 0) - (+x.total5 || 0); }).slice(0, 45).map(function (a) { return v9Obj(a.id); });
+    return by;
+  }
+  function v9Best(sq, bank, gi, W, pool) {
+    var val = function (s) { var t = 0; for (var k = gi; k < 5; k++) if (W[k - gi]) t += W[k - gi] * v9Pts(s, k); return t; };
+    var rem = function (p) { var t = 0; for (var k = gi; k < 5; k++) t += (W[k - gi] || 0) * p.pr[k]; return t; };
+    var base = val(sq), ids = {}, best = null;
+    sq.forEach(function (p) { ids[p.id] = 1; });
+    sq.forEach(function (o, oi) {
+      var ro = rem(o), bud = bank + o.sell + 1e-9;
+      var cs = pool[o.pos].filter(function (c) { return !ids[c.id] && c.price <= bud && rem(c) > ro + 0.3 && v9ClubOk(sq, oi, c); })
+        .sort(function (a, b) { return rem(b) - rem(a); }).slice(0, 6);
+      cs.forEach(function (c) {
+        var s2 = sq.slice(); s2[oi] = c;
+        var g = val(s2) - base;
+        if (!best || g > best.g) best = { oi: oi, o: o, c: c, g: g };
+      });
+    });
+    return best;
+  }
+  function v9PlanCalc(C, j) {
+    var gws = v9Gws(), W = [1, 0.9, 0.8, 0.7, 0.6], pool = v9Pool(), sq = C.sq.slice(), bank = C.bank, ft = C.ft, out = [];
+    var PO = j ? aiOpts(j) : null, cur = PO && PO.cur && !PO.cur.chip ? PO.cur : null;
+    for (var gi = 0; gi < gws.length; gi++) {
+      var mv = [], hits = 0, ft0 = ft, fixed = gi === 0 && !!cur;
+      if (fixed) {
+        arr(cur.p.moves).forEach(function (m) {
+          var oi = -1; sq.forEach(function (p, i) { if (m.out_id != null ? p.id === m.out_id : p.name === m.out && p.team === m.out_team) oi = i; });
+          var c = m.in_id != null ? v9Obj(m.in_id) : null;
+          if (!c) { var q = aiPlIdx(j).nt[m.in + "|" + m.in_team]; c = q ? v9Obj(q.id) : null; }
+          if (oi < 0 || !c) return;
+          bank = Math.round((bank + sq[oi].sell - c.price) * 10) / 10; mv.push({ o: sq[oi], c: c, g: has(m.gain3) ? +m.gain3 : null }); sq[oi] = c;
+        });
+        hits = Math.max(0, mv.length - ft);
+      } else {
+        for (var t = 0; t < 4; t++) {
+          var b = v9Best(sq, bank, gi, W, pool); if (!b) break;
+          var n = mv.length + 1, free = n <= ft, need = free ? (ft - mv.length >= C.maxFt ? 0.3 : V9_ROLL) : 4 + V9_MARGIN;
+          if (b.g <= need) break;
+          bank = Math.round((bank + b.o.sell - b.c.price) * 10) / 10; sq = sq.slice(); sq[b.oi] = b.c; mv.push({ o: b.o, c: b.c, g: b.g });
+          if (!free) hits++;
+        }
+      }
+      var lu = v9Lu(sq, gi);
+      out.push({ gw: gws[gi], ft: ft0, mv: mv, hits: hits, bank: bank, pts: lu ? +lu.exp_points - hits * 4 : null, cap: lu && lu.captain, bench: lu ? lu.bench.reduce(function (s, p) { return s + (+p.pred || 0); }, 0) : 0, sq: sq.slice(), fixed: fixed });
+      ft = Math.min(C.maxFt, ft - Math.min(mv.length, ft) + 1);
+    }
+    return out;
+  }
+  /* fixtures per club short name and GW (bootstrap when loaded, else the squad's own fixtures) */
+  function v9Fx() {
+    var o = {}, add = function (t, g) { if (!t || g == null) return; o[t] = o[t] || {}; o[t][+g] = (o[t][+g] || 0) + 1; };
+    if (CB) CB.tl.forEach(function (t) { o[t.short] = {}; arr(CB.tfx[t.id]).forEach(function (f) { add(t.short, f.gw); }); });
+    else [FPL, FDATA].forEach(function (S) { var seen = {}; arr(S && S.squad).forEach(function (p) { if (!p || seen[p.team]) return; seen[p.team] = 1; arr(p.fixtures).forEach(function (f) { add(p.team, f.gw); }); }); });
+    return o;
+  }
+  /* free-hit XI under a budget: best XI by pred, then cheapest-loss downgrades until it fits */
+  function v9FhXi(gi, budget, pool) {
+    var all = [];
+    for (var k in pool) all = all.concat(pool[k]);
+    var lu = aiBestLu(all.map(function (p) { return { id: p.id, name: p.name, team: p.team, pos: p.pos, p: p.pr[gi] }; })); if (!lu) return null;
+    var by = {}; all.forEach(function (p) { by[p.id] = p; });
+    var xi = lu.xi.map(function (x) { return by[x.id]; }), cost = function () { return xi.reduce(function (s, p) { return s + p.price; }, 0); }, guard = 0;
+    while (cost() > budget + 1e-9 && guard++ < 40) {
+      var inXi = {}, best = null; xi.forEach(function (p) { inXi[p.id] = 1; });
+      xi.forEach(function (p, i) {
+        pool[p.pos].forEach(function (c) {
+          if (inXi[c.id] || c.price >= p.price) return;
+          var r = (p.pr[gi] - c.pr[gi]) / (p.price - c.price);
+          if (!best || r < best.r) best = { i: i, c: c, r: r };
+        });
+      });
+      if (!best) break;
+      xi[best.i] = best.c;
+    }
+    var s = 0, mx = 0; xi.forEach(function (p) { s += p.pr[gi]; if (p.pr[gi] > mx) mx = p.pr[gi]; });
+    return s + mx;
+  }
+  function v9Chips(plan, j, C) {
+    var ch = j && !aiBad(j.chips) ? j.chips : null; if (!ch) return [];
+    var av = arr(ch.available).filter(function (c) { return c && c.name; }), fx = v9Fx(), pool = null, out = [];
+    var NM = { wildcard: "وایلدکارت", freehit: "فری‌هیت", bboost: "بنچ بوست", "3xc": "کاپیتان سه‌برابر" };
+    var ok = function (c, g) { return c.expires_gw == null || g <= +c.expires_gw; };
+    var dg = function (sq, g) { var d = 0, b = 0; sq.forEach(function (p) { var n = fx[p.team] ? fx[p.team][g] || 0 : null; if (n > 1) d++; else if (n === 0) b++; }); return { d: d, b: b }; };
+    var SH = {}; arr(ch.hints).forEach(function (x) { if (x && x.chip) SH[x.chip] = x; });
+    av.forEach(function (c) {
+      var best = null, sh = SH[c.name];
+      /* wildcard: the server/engine whole-squad optimisation beats the greedy proxy, so its gain is used for the next GW */
+      if (c.name === "wildcard" && sh && has(sh.gain3) && plan.length) {
+        out.push({ name: c.name, fa: c.name_fa || "وایلدکارت", gw: plan[0].gw, why: "سود ≈ " + enS(sh.gain3, 1) + " در 3 هفته نسبت به بهترین برنامه‌ی رایگان" + (has(sh.transfers) ? " · " + aiN(sh.transfers) + " تغییر" : ""), exp: c.expires_gw, worth: !!sh.worth });
+        return;
+      }
+      plan.forEach(function (P, gi) {
+        if (!ok(c, P.gw)) return;
+        var v = null, why = "", x = dg(P.sq, P.gw);
+        if (c.name === "bboost") { v = P.bench; why = "نیمکت ≈ " + aiN(v); }
+        else if (c.name === "3xc") { v = P.cap ? +P.cap.pred : 0; why = (P.cap ? nmE(P.cap.name) + " ≈ " + aiN(v) : ""); }
+        else if (c.name === "freehit") {
+          if (!pool) pool = v9Pool();
+          var val = C.sq.reduce(function (s, p) { return s + p.sell; }, 0) + C.bank, fh = v9FhXi(gi, val - 17.5, pool), mine = P.pts + P.hits * 4;
+          v = fh != null ? fh - mine : 0; why = "≈ " + enS(Math.round(v * 10) / 10, 1) + " نسبت به تیم برنامه";
+        } else if (c.name === "wildcard") {
+          var W = [1, 0.9, 0.8], g0 = 0, sq = P.sq.slice(), bank = P.bank, nn = 0;
+          if (!pool) pool = v9Pool();
+          for (var t = 0; t < 5; t++) { var b = v9Best(sq, bank, gi, W, pool); if (!b || b.g < 1) break; g0 += b.g; nn++; bank += b.o.sell - b.c.price; sq = sq.slice(); sq[b.oi] = b.c; }
+          v = g0 - 4 * Math.max(0, nn - P.ft); why = aiN(nn) + " تغییر مفید · سود ≈ " + enS(Math.round(g0 * 10) / 10, 1);
+        }
+        if (x.d) why += " · " + aiN(x.d) + " بازیکن دوبل";
+        if (x.b) why += " · " + aiN(x.b) + " بلنک";
+        if (v != null && (!best || v > best.v + 1e-9)) best = { gw: P.gw, v: v, why: why };
+      });
+      if (best) out.push({ name: c.name, fa: c.name_fa || NM[c.name] || c.name, gw: best.gw, why: best.why, exp: c.expires_gw,
+        worth: c.name === "bboost" ? best.v >= 12 : c.name === "3xc" ? best.v >= 9 : best.v >= 15 });
+    });
+    return out;
+  }
+  function v9Plan(j) {
+    var C = v9Ctx(); if (!C || !FPLAI || !v9Gws().length) return aiSoon();
+    var PO = j ? aiOpts(j) : null, key = C.k + "|" + (PO ? PO.sel : "") + "|" + (CB ? 1 : 0);
+    if (!V9PL || V9PL.k !== key) { var pl = v9PlanCalc(C, j); V9PL = { k: key, pl: pl, ch: v9Chips(pl, j, C) }; }
+    var pl = V9PL.pl, h = '<p class="x-fpl__note">قانون: حداکثر ' + aiN(C.maxFt) + " انتقال ذخیره؛ جریمه فقط وقتی سود بیشتر از " + aiN(4 + V9_MARGIN) + " باشد</p>";
+    h += '<ol class="x-wk__list v9-pl">' + pl.map(function (P, i) {
+      var mv = P.mv.length ? P.mv.map(function (m) { return '<span class="v9-pl__m">' + nmE(m.o.name) + " ← " + nmE(m.c.name) + (has(m.g) && !P.fixed ? " " + enS(Math.round(m.g * 10) / 10, 1) : "") + "</span>"; }).join("") :
+        '<span class="x-fpl__muted">' + (P.ft >= C.maxFt ? "انتقالی ارزش ندارد (سقف ذخیره پر است)" : "انتقال را ذخیره کن") + "</span>";
+      return '<li><div class="x-wk__row"><span class="x-wk__tag" dir="ltr">GW ' + en(P.gw) + "</span><span>رایگان <b>" + aiN(P.ft) + "</b></span>" +
+        (P.hits ? '<span class="cx-d is-down">جریمه <bdi dir="ltr">−' + en(P.hits * 4) + "</bdi></span>" : "") +
+        '<span class="x-an__sc">' + (has(P.pts) ? aiN(P.pts) : "") + "</span></div>" +
+        '<div class="v9-pl__b">' + mv + "</div>" +
+        '<p class="x-fpl__note">' + (P.fixed ? "طبق برنامه‌ی انتخاب‌شده در «ترنسفر» · " : "") + "کاپیتان " + nmE(P.cap ? P.cap.name : "—") + " · بانک " + aiP(P.bank) + "</p></li>";
+    }).join("") + "</ol>";
+    var ch = V9PL.ch;
+    if (ch.length) h += '<p class="x-lg__sub">بهترین هفته برای چیپ‌ها</p><ul class="x-wk__list">' + ch.map(function (c) {
+      return '<li><div class="x-wk__row"><b>' + esc(c.fa) + '</b><span class="x-wk__tag" dir="ltr">GW ' + en(c.gw) + "</span>" +
+        '<span class="x-ai__vd x-an__chip' + (c.worth ? " is-up" : "") + '">' + (c.worth ? "ارزش دارد" : "کم‌ارزش") + "</span></div>" +
+        '<p class="x-fpl__note">' + c.why + (c.exp != null ? ' · تا <bdi dir="ltr">GW ' + en(c.exp) + "</bdi>" : "") + "</p></li>";
+    }).join("") + "</ul>";
+    h += '<p class="x-fpl__note">عدد هر هفته = پیش‌بینی بهترین ترکیب با کاپیتان، منهای جریمه. بقیه‌ی هفته‌ها با پیش‌بینی فعلی حساب شده و بعد از هر هفته عوض می‌شود.</p>';
+    return h;
+  }
+
+  /* ---------- «لیگ من › کاپیتان و بازیکن متفاوت»: aggregate rival ownership only (no rival lineups) ---------- */
+  var V9LG = null;
+  function v9Eo(lg) {
+    if (aiBad(lg)) return aiSoon();
+    var own = lg.ownership && typeof lg.ownership === "object" ? lg.ownership : null, C = v9Ctx();
+    if (!own || !C) return '<p class="x-ai__soon">بعد از به‌روزرسانی بعدی داده‌ها آماده می‌شود</p>';
+    var nr = Math.max(1, has(lg.rivals) ? +lg.rivals : 1), mine = {}, lu = v9Lu(C.sq, 0), inXi = {};
+    C.sq.forEach(function (p) { mine[p.id] = p; });
+    if (lu) lu.xi.forEach(function (p) { inXi[p.id] = 1; });
+    var oc = function (id) { var r = own[id] || own[String(id)]; return r ? [+r[0] || 0, +r[1] || 0] : [0, 0]; };
+    var eo = function (id) { var r = oc(id); return (r[0] + r[1]) / nr; };
+    var cnt = function (id) { var r = oc(id); return '<span class="x-lg__own" dir="ltr">' + en(r[0]) + "/" + en(nr) + (r[1] ? " · C" + en(r[1]) : "") + "</span>"; };
+    var nm = function (id, a) { return shT(a.name, a.team, a.pos, "xxs") + nmE(a.name); };
+    var h = '<p class="x-fpl__note">از ' + aiN(nr) + " رقیب لیگ" + (lg.name ? ' <bdi dir="ltr">' + esc(lg.name) + "</bdi>" : "") + " · عدد کسری = چند رقیب دارند · C = چند نفر کاپیتانش کرده‌اند</p>";
+    /* template: owned by half the rivals or more */
+    var tpl = Object.keys(own).map(Number).filter(function (id) { return oc(id)[0] / nr >= 0.5 && v9A(id); }).sort(function (a, b) { return eo(b) - eo(a); }).slice(0, 8);
+    if (tpl.length) h += '<p class="x-lg__sub">بازیکن‌های قالب لیگ</p><ul class="x-an__chips">' + tpl.map(function (id) {
+      var a = v9A(id), m = !!mine[id];
+      return '<li class="x-an__chip x-an__chip--sh' + (m ? " is-mine" : " is-down") + '">' + nm(id, a) + cnt(id) + (m ? ' <span class="x-wk__mine">داری</span>' : ' <small>نداری</small>') + "</li>";
+    }).join("") + "</ul>";
+    var dif = C.sq.filter(function (p) { return inXi[p.id] && oc(p.id)[0] / nr <= 0.3; }).sort(function (a, b) { return b.pr[0] - a.pr[0]; });
+    if (dif.length) h += '<p class="x-lg__sub">بازیکن‌های متفاوت تو (در ترکیب)</p><ul class="x-an__chips">' + dif.map(function (p) {
+      return '<li class="x-an__chip x-an__chip--sh is-up">' + nm(p.id, p) + cnt(p.id) + ' · <bdi dir="ltr">' + en(p.pr[0], 1) + "</bdi></li>";
+    }).join("") + "</ul>";
+    /* captain: chase = most points gained on rivals (pred × (2 − EO)); protect = cover the rivals' favourite if close to the best */
+    var xs = C.sq.filter(function (p) { return inXi[p.id]; }).sort(function (a, b) { return b.pr[0] - a.pr[0]; });
+    if (xs.length) {
+      var top = xs[0].pr[0], chase = xs.filter(function (p) { return p.pr[0] >= top * 0.75; }).sort(function (a, b) { return b.pr[0] * (2 - Math.min(2, eo(b.id))) - a.pr[0] * (2 - Math.min(2, eo(a.id))); })[0];
+      var near = xs.filter(function (p) { return p.pr[0] >= top * 0.85; }), prot = near.slice().sort(function (a, b) { return (oc(b.id)[1] - oc(a.id)[1]) || (b.pr[0] - a.pr[0]); })[0];
+      var ms = arr(lg.managers), me = ms.filter(function (m) { return m && m.is_me; })[0], lead = me && +me.rank === 1;
+      var above = me ? ms.filter(function (m) { return m && +m.rank === +me.rank - 1; })[0] : null, gap = above && me ? (+above.total || 0) - (+me.total || 0) : null;
+      var row = function (lab, p, rec, why) {
+        return '<li' + (rec ? ' class="is-mine"' : "") + '><div class="x-wk__row"><b>' + lab + "</b>" + nm(p.id, p) + cnt(p.id) + '<span class="x-an__sc"><bdi dir="ltr">' + en(p.pr[0], 1) + "</bdi></span>" +
+          (rec ? '<span class="x-ai__rec">برای وضعیت تو</span>' : "") + '</div><p class="x-fpl__note">' + why + "</p></li>";
+      };
+      h += '<p class="x-lg__sub">پیشنهاد کاپیتان</p><ul class="x-wk__list v9-cap">' +
+        row("حفظ رتبه", prot, !!lead, "همان کاپیتانی که رقبا بیشتر انتخاب کرده‌اند؛ اگر خوب بازی کند از کسی عقب نمی‌افتی") +
+        (chase.id !== prot.id ? row("جبران فاصله", chase, !lead, "بیشترین امتیاز خالص نسبت به رقبا (پیش‌بینی × سهمی که رقبا از او ندارند)") : "") + "</ul>" +
+        (me ? '<p class="x-fpl__note">رتبه‌ی تو ' + aiN(me.rank) + (gap > 0 ? " · فاصله با نفر بالایی " + aiN(gap) : "") + "</p>" : "");
+    }
+    return h;
+  }
+
+  /* ---------- «هفته N › دقت پیش‌بینی»: last finished GW, the team's XI predicted vs actual + model MAE (data/fpl_pred_history.json) ---------- */
+  var PH = null, phBusy = false, phAt = 0, ACC = {};
+  function phLoad() {
+    if (phBusy || (PH && Date.now() - phAt < 18e5) || !window.fetch) return;
+    phBusy = true;
+    fetch("data/fpl_pred_history.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      phBusy = false; phAt = Date.now(); PH = j && j.gws && typeof j.gws === "object" ? j : { gws: {} }; if (fplTab === "week") renderFpl();
+    }, function () { phBusy = false; phAt = Date.now(); if (!PH) PH = { gws: {}, err: true }; if (fplTab === "week") renderFpl(); });
+  }
+  function accLoad(g) {
+    var k = FID + ":" + g, st = ACC[k];
+    if (st && (st.busy || st.ok || Date.now() - st.at < 6e4)) return st;
+    ACC[k] = { busy: true, at: Date.now() };
+    Promise.all([fj("/event/" + g + "/live/"), fj("/entry/" + FID + "/event/" + g + "/picks/").catch(function () { return null; })]).then(function (r) {
+      var pts = {}, mn = {};
+      arr(r[0] && r[0].elements).forEach(function (x) { if (x && x.stats) { pts[x.id] = +x.stats.total_points || 0; mn[x.id] = +x.stats.minutes || 0; } });
+      ACC[k] = { ok: true, at: Date.now(), pts: pts, mn: mn, picks: arr(r[1] && r[1].picks) };
+    }, function () { ACC[k] = { err: true, at: Date.now() }; }).then(function () { if (fplTab === "week") renderFpl(); });
+    return ACC[k];
+  }
+  function v9Acc(ov) {
+    if (fplMode() === "none") return "";
+    phLoad();
+    if (!PH) return aiCard("دقت پیش‌بینی", aiSoon());
+    var cur = +ov.gw, fin = ov.finished !== false, gs = Object.keys(PH.gws || {}).map(Number).filter(function (g) { return g < cur || (g === cur && fin); }).sort(function (a, b) { return b - a; });
+    if (!gs.length) {
+      var nx = FPLAI && has(FPLAI.next_gw) ? +FPLAI.next_gw : cur + 1;
+      return aiCard("دقت پیش‌بینی", '<p class="x-fpl__muted">پیش‌بینی‌ها از هفته‌ی <bdi dir="ltr">' + en(nx) + "</bdi> ذخیره می‌شوند؛ بعد از پایان آن هفته، پیش‌بینی و امتیاز واقعی تیمت اینجا مقایسه می‌شود.</p>");
+    }
+    var g = gs[0], S = PH.gws[g], P = S.p || {}, st = accLoad(g);
+    if (!st.ok) return aiCard("دقت پیش‌بینی", st.err ? '<p class="x-fid__off" role="status">سرور فانتزی در دسترس نیست</p>' : aiSoon());
+    var pv = function (id) { return +P[id] || 0; }, err = 0, n = 0, seen = {};
+    Object.keys(P).forEach(function (id) { seen[id] = 1; err += Math.abs(pv(id) - (st.pts[id] || 0)); n++; });
+    Object.keys(st.pts).forEach(function (id) { if (!seen[id] && (st.mn[id] || st.pts[id])) { err += Math.abs(st.pts[id]); n++; } });
+    var xi = st.picks.filter(function (p) { return p && +p.position <= 11; }).sort(function (a, b) { return a.position - b.position; });
+    var h = '<p class="x-wk__sum"><span>هفته <b dir="ltr">' + en(g) + "</b></span>" + (n ? "<span>خطای میانگین مدل <b dir=\"ltr\">" + en(err / n, 2) + '</b> <small>روی <bdi dir="ltr">' + en(n) + "</bdi> بازیکن</small></span>" : "") + "</p>";
+    if (xi.length) {
+      var tp = 0, ta = 0;
+      var rows = xi.map(function (k) {
+        var a = v9A(k.element) || {}, m = Math.max(1, +k.multiplier || 1), p = pv(k.element) * m, r = (st.pts[k.element] || 0) * m;
+        tp += p; ta += r;
+        var d = r - p;
+        return '<li><span class="v9-ac__n">' + shT(a.name, a.team, a.pos, "xxs") + nmE(a.name || "#" + k.element) + (k.is_captain ? ' <span class="x-cb" aria-label="کاپیتان">C</span>' : "") + "</span>" +
+          '<span dir="ltr">' + en(p, 1) + '</span><span dir="ltr"><b>' + en(r) + '</b></span><span class="cx-d ' + (d >= 0 ? "is-up" : "is-down") + '" dir="ltr">' + (d > 0 ? "+" : d < 0 ? "−" : "") + en(Math.abs(d), 1) + "</span></li>";
+      });
+      h += '<ul class="v9-ac" aria-label="پیش‌بینی و امتیاز واقعی ترکیب"><li class="v9-ac__hd" aria-hidden="true"><span>بازیکن</span><span>پیش‌بینی</span><span>واقعی</span><span>فرق</span></li>' + rows.join("") +
+        '<li class="v9-ac__t"><span>مجموع ترکیب</span><span dir="ltr">' + en(tp, 1) + '</span><span dir="ltr"><b>' + en(ta) + '</b></span><span class="cx-d ' + (ta - tp >= 0 ? "is-up" : "is-down") + '" dir="ltr">' + (ta - tp > 0 ? "+" : ta - tp < 0 ? "−" : "") + en(Math.abs(ta - tp), 1) + "</span></li></ul>";
+    } else h += '<p class="x-fpl__muted">ترکیب این هفته در دسترس نیست</p>';
+    var M = FPLAI && FPLAI.model;
+    h += '<p class="x-fpl__note">پیش‌بینی = آخرین نسخه قبل از ددلاین؛ امتیاز کاپیتان دو برابر' + (M && has(M.holdout_mae) ? " · خطای میانگین مدل در آزمون فصل قبل <bdi dir=\"ltr\">" + en(M.holdout_mae, 2) + "</bdi>" + (has(M.holdout_mae_fpl_xP) ? " (پیش‌بینی خود FPL <bdi dir=\"ltr\">" + en(M.holdout_mae_fpl_xP, 2) + "</bdi>)" : "") : "") + "</p>";
+    return aiCard("دقت پیش‌بینی", h);
   }
   function renderFpl() {
     var el = $("x-fpl");
@@ -13460,17 +13933,22 @@
       if (fErr) h += '<p class="x-fid__off" role="status">سرور فانتزی در دسترس نیست</p>';
       else if (!FDATA) h += '<p class="x-ai__soon">در حال بارگذاری…</p>';
     }
-    if (squad.length) {
+    if (squad.length && sbOn()) h += sbView(T);
+    else if (squad.length) {
       var idx = squad.map(function (p, i) { return { p: p, i: i }; });
       var st = idx.filter(function (o) { return o.p.starter; }), bn = idx.filter(function (o) { return !o.p.starter; });
       var chip = function (o) { return playerChip(o.p, o.i); };
       if (fplSel && !fplFind(fplSel)) fplSel = null;
       var odd = st.filter(function (o) { return ["GK", "DEF", "MID", "FWD"].indexOf(o.p.pos) < 0; });
-      h += '<div class="fp-pitch" role="group" aria-label="ترکیب اصلی"><i class="fp-pitch__box fp-pitch__box--t" aria-hidden="true"></i><i class="fp-pitch__box fp-pitch__box--b" aria-hidden="true"></i>' + ["GK", "DEF", "MID", "FWD"].map(function (pos) {
+      var sbok = md !== "none" && !!v9Ctx();
+      h += '<div class="fp-pitch' + (sbok ? " has-sbb" : "") + '" role="group" aria-label="ترکیب اصلی"><i class="fp-pitch__box fp-pitch__box--t" aria-hidden="true"></i><i class="fp-pitch__box fp-pitch__box--b" aria-hidden="true"></i>' +
+        (sbok ? '<button type="button" class="fp-sbb" data-sbx="on">آزمایش انتقال</button>' : "") + ["GK", "DEF", "MID", "FWD"].map(function (pos) {
         var row = st.filter(function (o) { return o.p.pos === pos; });
         return row.length ? '<div class="fp-row">' + row.map(chip).join("") + "</div>" : "";
       }).join("") + (odd.length ? '<div class="fp-row">' + odd.map(chip).join("") + "</div>" : "") + "</div>";
       if (bn.length) h += '<div class="fp-bench" role="group" aria-label="نیمکت"><p class="fp-bench__h">نیمکت</p><div class="fp-row">' + bn.map(chip).join("") + "</div></div>";
+      var pcu = squad.filter(function (p) { return pcOf(p.id) > 0; }).length, pcn = squad.filter(function (p) { return pcOf(p.id) < 0; }).length;
+      if (pcu || pcn) h += '<p class="fp-pcl">' + (pcu ? '<span class="is-up"><i>▲</i> ' + aiN(pcu) + " احتمال افزایش</span>" : "") + (pcu && pcn ? " · " : "") + (pcn ? '<span class="is-down"><i>▼</i> ' + aiN(pcn) + " احتمال کاهش</span>" : "") + " قیمت امشب (تخمین)</p>";
     }
     if (md === "friend" && FDATA) { var fsp = fplSpark(FDATA); if (fsp) h += '<div class="x-fpl__sec">' + fsp + "</div>"; }
 
@@ -13574,6 +14052,16 @@
       if (box) { box.classList.toggle("is-open", fplAnOpen); if (fplAnOpen) box.removeAttribute("inert"); else box.setAttribute("inert", ""); }
       return;
     }
+    var sx = e.target.closest("[data-sbx]");
+    if (sx) {
+      var sa = sx.dataset.sbx;
+      if (sa === "on") { if (sbStart()) { fplEnter = true; renderFpl(); var s1 = $("x-fpl").querySelector('.fp-sbb[data-sbx="off"]'); if (s1) s1.focus({ preventScroll: true }); } }
+      else if (sa === "reset") { if (SB) { SB.sq = SB.base.slice(); sbDerive(); renderFpl(); var s2 = $("x-fpl").querySelector('.v9-sb [data-sbx="off"]'); if (s2) s2.focus({ preventScroll: true }); } }
+      else { SB = null; renderFpl(); var s3 = $("x-fpl").querySelector('[data-sbx="on"]'); if (s3) s3.focus({ preventScroll: true }); }
+      return;
+    }
+    var sp = e.target.closest(".fp-pl[data-sb]");
+    if (sp && sbOn()) { sbOpen(+sp.dataset.sb, sp); return; }
     if (e.target.closest("[data-inj]")) { fplInjAll = !fplInjAll; renderFpl(); var ib = $("x-fpl").querySelector("[data-inj]"); if (ib) ib.focus(); return; }
     var w = e.target.closest("[data-w]"); if (w) { openFp(w.dataset.w, w); return; }
     var b = e.target.closest(".fp-pl"); if (!b) return;
@@ -13685,7 +14173,7 @@
   }
   /* other ids get the owner's full analysis on the device: assets/fpl-friend.js (port of collect_fpl.py + fpl_ai.py,
      same predictions from fpl_ai.json) and GLPK (assets/glpk.js, same MILP as the server); the lite builder above is the fallback */
-  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "89";
+  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "90";
   function fEngine() {
     if (!FENG) FENG = new Promise(function (res, rej) {
       if (window.FPLF) { res(window.FPLF); return; }
@@ -13753,6 +14241,7 @@
     var pick = ls.length > 1 ? '<div class="x-pf" role="group" aria-label="لیگ"><span class="x-pf__k">لیگ</span>' + ls.map(function (l) {
       return '<button type="button" data-lga="' + esc(String(l.id)) + '" aria-pressed="' + (+l.id === +sel) + '"><bdi dir="ltr">' + esc(l.name) + "</bdi></button>";
     }).join("") + "</div>" : "";
+    if (st && st.lg) V9LG = st.lg;
     var body = st && st.lg ? aiLeague({ league: st.lg }) : st && st.err ? '<p class="x-fid__off" role="status">سرور فانتزی در دسترس نیست</p>' : aiSoon();
     return pick + body + (st && st.lg && st.lg.partial ? '<p class="x-fpl__note">50 تیم اول جدول (و تیم تو) بررسی شد</p>' : "");
   }
