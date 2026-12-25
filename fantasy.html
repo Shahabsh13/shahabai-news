@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1f1a">
+  <title>Fantasy Hub · ShahabAI News</title>
+  <link rel="stylesheet" href="fantasy.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">S</span><span>ShahabAI News</span></a>
+      <a class="back-link" href="index.html">Back to news <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">FANTASY PREMIER LEAGUE</p>
+        <h1>Every team.<br><em>Every player.</em></h1>
+        <p class="hero-text">Browse all Premier League squads and find any team or player in seconds.</p>
+      </div>
+      <div class="hero-stat"><strong id="player-count">—</strong><span>players indexed</span></div>
+    </section>
+
+    <section class="toolbar" aria-label="Fantasy search and filters">
+      <label class="search-box" for="fantasy-search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="fantasy-search" type="search" autocomplete="off" placeholder="Search a team or player…">
+        <kbd>/</kbd>
+      </label>
+      <div class="view-switch" role="group" aria-label="View mode">
+        <button class="view-button active" data-view="teams" type="button">Teams</button>
+        <button class="view-button" data-view="players" type="button">Players</button>
+      </div>
+    </section>
+
+    <section class="results-head">
+      <div>
+        <p class="section-kicker" id="results-kicker">PREMIER LEAGUE</p>
+        <h2 id="results-title">All teams</h2>
+      </div>
+      <span class="result-count" id="result-count">—</span>
+    </section>
+
+    <section id="team-grid" class="team-grid" aria-live="polite"></section>
+    <section id="player-grid" class="player-grid" aria-live="polite" hidden></section>
+    <p id="empty-state" class="empty-state" hidden>No teams or players match your search.</p>
+  </main>
+
+  <div class="modal-backdrop" id="squad-modal" hidden>
+    <section class="squad-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-button" id="modal-close" type="button" aria-label="Close">×</button>
+      <div class="modal-heading">
+        <div class="club-badge large" id="modal-badge">—</div>
+        <div><p class="section-kicker">SQUAD</p><h2 id="modal-title">Team</h2><p class="modal-meta" id="modal-meta">—</p></div>
+      </div>
+      <div class="position-tabs" role="tablist" aria-label="Squad positions">
+        <button class="position-tab active" type="button" data-position="ALL">All</button>
+        <button class="position-tab" type="button" data-position="GK">GK</button>
+        <button class="position-tab" type="button" data-position="DEF">DEF</button>
+        <button class="position-tab" type="button" data-position="MID">MID</button>
+        <button class="position-tab" type="button" data-position="FWD">FWD</button>
+      </div>
+      <div id="squad-list" class="squad-list"></div>
+    </section>
+  </div>
+
+  <script src="fantasy.js"></script>
+</body>
+</html>
