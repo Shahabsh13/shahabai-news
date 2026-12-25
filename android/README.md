@@ -1,20 +1,19 @@
-# دستیار خبری — Android app
+# دستیار خبری — Android app (1.0)
 
-Step 1 (prototype): sign in to Fantasy Premier League inside a WebView and read the
-pending team (`/api/my-team/{entry}/`) before the deadline.
+The news site (https://shahabsh13.github.io/shahabai-news/) full screen in a WebView, plus:
 
-- Kotlin, single Activity (`ir.shahab.newsassistant.MainActivity`), minSdk 24, targetSdk 35.
-- `app/src/main/assets/fpl_hook.js` — captures the FPL token: reads
-  `localStorage["oidc.user:https://account.premierleague.com/as:bfcbaf69-aade-4c1b-8f00-c1cb8a193030"].access_token`
-  (fallback cookie `ACCESS_TOKEN`) and sniffs the `X-API-Authorization: Bearer …` header the
-  FPL SPA adds to `/api/` calls (fetch + XHR). Injected at document start
-  (`WebViewCompat.addDocumentStartJavaScript`, FPL origin only) and again after page load.
-- `app/src/main/assets/fpl_read_team.js` — `/api/me/` → entry, `/api/my-team/{entry}/` with the header,
-  `/api/entry/{id}/` + `/api/bootstrap-static/` for names.
-- Bridge: `WebViewCompat.addWebMessageListener` named `HarkBridge`, allowed origin
-  `https://fantasy.premierleague.com` only. Token kept in process memory only.
-- Launcher icon: adaptive vector icon (`res/drawable/ic_launcher_*.xml`), with a monochrome layer.
+- **FPL sign-in** (`FplSession.kt`): a full-screen FPL WebView; the step-1 hook (`assets/fpl_hook.js`) captures the
+  bearer token (`X-API-Authorization`), the screen closes, and the token is kept encrypted with an Android Keystore
+  AES-GCM key (`TokenStore.kt`). `/api/me/` + `/api/my-team/{entry}/` are fetched natively; when the token is expired
+  or refused, FPL is loaded in a hidden WebView so its oidc client can renew, and the request is repeated from inside it.
+- **Bridge for the site**: `window.NewsApp` (`assets/newsapp_bridge.js`), injected only on `https://shahabsh13.github.io`
+  (document-start script + `addWebMessageListener("NewsAppBridge")`): `isApp()`, `state()`, `login()`, `logout()`,
+  `getTeam()`, `setTheme()`, `setNotify()`, `setNotifyCats()`; native answers via `window.__newsAppPush` + `newsapp` event.
+- **Notifications** (`Notify.kt`, `NotifyLogic.kt`): WorkManager every 15 min (network required) polls `data/notify.json`
+  (written by `scripts/split_news.py`), same kinds as the site's web push: new news in the active categories (≤3 each,
+  else a summary), FPL deadline ~2 h before, stale-news alert. Seen ids in SharedPreferences; no FCM.
+- **Update check** (`UpdateLogic.kt`): once a day, GitHub latest release `app-v1.0.N` vs versionCode N → dialog «نسخه‌ی جدید اپ».
 
-Build: CI (`.github/workflows/android.yml`) runs the JS tests, `gradle assembleDebug`,
-and publishes a prerelease `app-proto-<run>` with the APK. Locally: `cd android && gradle assembleDebug`
-(Gradle 8.10+, JDK 17, Android SDK 35). JS tests: `python3 android/tests/test_fpl_hook.py`.
+Build: CI only (`.github/workflows/android.yml`): JS tests → Kotlin unit tests → keystore from the
+`shahab-app-signing` Cloudflare worker (GitHub OIDC, main + this workflow only) → `assembleRelease` → apksigner/aapt →
+release `app-v1.0.<run>` with `news-assistant.apk` (stable link: `releases/latest/download/news-assistant.apk`).

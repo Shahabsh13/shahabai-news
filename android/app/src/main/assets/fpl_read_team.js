@@ -71,4 +71,23 @@
       post({ type: 'error', step: 'exception', detail: String(e && e.message || e) });
     }
   };
+
+  /* app 1.0: raw /api/me/ + /api/my-team/{entry}/ for the news site (native passes it on). */
+  window.__hkRawTeam = async function (token, rid) {
+    try {
+      token = token || window.__hkToken || null;
+      if (!token) { post({ type: 'raw', rid: rid, ok: false, step: 'token', status: 0 }); return; }
+      var me = await getJson('/api/me/', token);
+      var entry = me.data && me.data.player && me.data.player.entry;
+      if (me.status !== 200 || !entry) { post({ type: 'raw', rid: rid, ok: false, step: 'me', status: me.status }); return; }
+      var team = await getJson('/api/my-team/' + entry + '/', token);
+      if (team.status !== 200 || !team.data || !team.data.picks) { post({ type: 'raw', rid: rid, ok: false, step: 'my-team', status: team.status }); return; }
+      var pl = me.data.player;
+      post({ type: 'raw', rid: rid, ok: true, token: token,
+        me: { entry: entry, first_name: pl.first_name || '', last_name: pl.last_name || '' },
+        team: { picks: team.data.picks, chips: team.data.chips || [], transfers: team.data.transfers || null } });
+    } catch (e) {
+      post({ type: 'raw', rid: rid, ok: false, step: 'exception', status: 0, detail: String(e && e.message || e) });
+    }
+  };
 })();

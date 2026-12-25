@@ -1,345 +1,303 @@
 package ir.shahab.newsassistant
 
+import android.Manifest
 import android.annotation.SuppressLint
+import android.app.AlertDialog
+import android.content.Context
 import android.content.Intent
 import android.graphics.Color
-import android.graphics.Typeface
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
-import android.util.Log
-import android.view.Gravity
+import android.os.Handler
+import android.os.Looper
+import android.os.Message
 import android.view.View
 import android.view.ViewGroup
-import android.webkit.CookieManager
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebSettings
-import android.webkit.WebStorage
 import android.webkit.WebView
 import android.webkit.WebViewClient
-import android.widget.Button
 import android.widget.FrameLayout
-import android.widget.LinearLayout
-import android.widget.TextView
 import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.webkit.ScriptHandler
 import androidx.webkit.WebViewCompat
 import androidx.webkit.WebViewFeature
+import org.json.JSONArray
 import org.json.JSONObject
+import java.util.concurrent.Executors
 
 /**
- * Step 1 prototype: sign in to Fantasy Premier League inside a WebView,
- * capture the bearer token the FPL web app uses (X-API-Authorization),
- * and read the pending team from /api/my-team/{entry}/.
- *
- * The token lives only in this process's memory. Nothing leaves the device
- * except the requests FPL's own site would make.
+ * «دستیار خبری» 1.0: the news site full screen in a WebView, plus what a browser can't do —
+ * FPL sign-in (FplSession), native notifications (Notify) and an update check (UpdateLogic).
+ * The site talks to the app through window.NewsApp (assets/newsapp_bridge.js), injected only on the site's origin.
  */
-class MainActivity : ComponentActivity() {
+class MainActivity : ComponentActivity(), FplSession.Host {
 
     companion object {
-        private const val TAG = "HarkFPL"
-        private const val FPL_ORIGIN = "https://fantasy.premierleague.com"
-        private const val FPL_HOME = "$FPL_ORIGIN/"
-        private const val FALLBACK_ENTRY = 10441329L
+        const val SITE = NotifyLogic.SITE
+        const val SITE_ORIGIN = "https://shahabsh13.github.io"
+        private const val SITE_PATH = "/shahabai-news"
+        const val EXTRA_URL = "url"
+        const val APK_URL = "https://github.com/Shahabsh13/shahabai-news/releases/latest/download/news-assistant.apk"
+        private const val RELEASE_API = "https://api.github.com/repos/Shahabsh13/shahabai-news/releases/latest"
     }
 
+    private lateinit var root: FrameLayout
     private lateinit var web: WebView
-    private lateinit var resultView: WebView
-    private lateinit var status: TextView
+    private lateinit var fpl: FplSession
+    private val ui = Handler(Looper.getMainLooper())
+    private val io = Executors.newSingleThreadExecutor()
+    private val prefs by lazy { getSharedPreferences("app", Context.MODE_PRIVATE) }
+    private var bridgeScript: ScriptHandler? = null
+    private val bridgeJs by lazy { assets.open("newsapp_bridge.js").bufferedReader().use { it.readText() } }
+    @Volatile private var siteUrl = ""
+    private var pendingNotifyOn = false
 
-    @Volatile private var token: String? = null
-    @Volatile private var tokenSource: String? = null
-    @Volatile private var currentUrl: String = ""
-    private var autoReadDone = false
-    private var docStartSupported = false
-
-    private val hookJs by lazy { assets.open("fpl_hook.js").bufferedReader().use { it.readText() } }
-    private val readJs by lazy { assets.open("fpl_read_team.js").bufferedReader().use { it.readText() } }
+    private val askNotify = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (pendingNotifyOn || !prefs.getBoolean("notifyAsked", false)) {
+            Notify.setOn(this, granted)
+            if (granted) Notify.post(this, NotifyLogic.Msg(NotifyLogic.CH_SYS, "دستیار خبری", "اعلان‌ها فعال شد ✅", SITE, "test"))
+        }
+        prefs.edit().putBoolean("notifyAsked", true).apply()
+        pendingNotifyOn = false
+        pushNotify()
+    }
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val dark = prefs.getBoolean("dark", false)
+        val paper = Color.parseColor(if (dark) "#131614" else "#F6F4EF")
 
-        val paper = Color.parseColor("#F7F4EE")
-        val ink = Color.parseColor("#1F2421")
-        val accent = Color.parseColor("#4E5F42")
+        // edge-to-edge on every version; the root's padding + colour paints behind the bars
+        WindowCompat.setDecorFitsSystemWindows(window, false)
+        @Suppress("DEPRECATION") run { window.statusBarColor = Color.TRANSPARENT; window.navigationBarColor = Color.TRANSPARENT }
 
-        val root = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setBackgroundColor(paper)
-            layoutDirection = View.LAYOUT_DIRECTION_RTL
-        }
-        val bar = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
-            setPadding(dp(10), dp(6), dp(10), dp(6))
-        }
-        status = TextView(this).apply {
-            text = "وارد حساب FPL شوید"
-            setTextColor(ink)
-            textSize = 13f
-            typeface = Typeface.DEFAULT_BOLD
-        }
-        val readBtn = Button(this).apply {
-            text = "خواندن تیم"
-            setTextColor(Color.WHITE)
-            setBackgroundColor(accent)
-            setOnClickListener { readTeam() }
-        }
-        val logoutBtn = Button(this).apply {
-            text = "خروج/ورود مجدد"
-            setOnClickListener { logout() }
-        }
-        bar.addView(status, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        bar.addView(readBtn, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(6) })
-        bar.addView(logoutBtn, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(6) })
-
-        val stack = FrameLayout(this)
-        web = WebView(this)
-        resultView = WebView(this).apply { visibility = View.GONE }
-        stack.addView(web, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
-        stack.addView(resultView, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
-
-        root.addView(bar, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
-        root.addView(stack, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
+        root = FrameLayout(this).apply { setBackgroundColor(paper) }
+        web = WebView(this).apply { setBackgroundColor(paper) }
+        root.addView(web, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
+        fpl = FplSession(this, this)
+        root.addView(fpl.buildOverlay(Color.parseColor("#F6F4EF"), Color.parseColor("#1F2421"), Color.parseColor("#4E5F42")),
+            FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
         setContentView(root)
-
-        // Edge-to-edge is forced on targetSdk 35: keep content clear of system bars and the keyboard.
         ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
-            val b = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
+            val b = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime() or WindowInsetsCompat.Type.displayCutout())
             v.setPadding(b.left, b.top, b.right, b.bottom)
             WindowInsetsCompat.CONSUMED
         }
+        applyBars(dark, paper)
 
-        setupWebView()
+        setupWeb()
+        Notify.channels(this)
+        Notify.schedule(this)
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
                 when {
-                    resultView.visibility == View.VISIBLE -> resultView.visibility = View.GONE
+                    fpl.loginVisible -> fpl.back()
                     web.canGoBack() -> web.goBack()
-                    else -> { isEnabled = false; onBackPressedDispatcher.onBackPressed() }
+                    else -> { isEnabled = false; onBackPressedDispatcher.onBackPressed(); isEnabled = true }
                 }
             }
         })
 
-        web.loadUrl(FPL_HOME)
+        val start = intent?.getStringExtra(EXTRA_URL)?.takeIf { isSiteUrl(it) } ?: SITE
+        if (savedInstanceState == null) web.loadUrl(start) else web.restoreState(savedInstanceState)
+
+        // first launch: ask for notifications (Android 13+); on older versions they are simply on
+        if (!prefs.getBoolean("notifyAsked", false)) {
+            if (Build.VERSION.SDK_INT >= 33 && !Notify.hasPermission(this)) ui.postDelayed({ askNotify.launch(Manifest.permission.POST_NOTIFICATIONS) }, 1500)
+            else { prefs.edit().putBoolean("notifyAsked", true).apply(); Notify.setOn(this, true) }
+        }
+        ui.postDelayed({ checkUpdate() }, 5000)
     }
 
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        web.saveState(outState)
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        intent.getStringExtra(EXTRA_URL)?.takeIf { isSiteUrl(it) }?.let { web.loadUrl(it) }
+    }
+
+    private fun isSiteUrl(u: String): Boolean = try {
+        val x = Uri.parse(u); x.scheme == "https" && x.host == "shahabsh13.github.io" && (x.path ?: "").startsWith(SITE_PATH)
+    } catch (e: Exception) { false }
+
+    // ---------- site WebView ----------
     @SuppressLint("SetJavaScriptEnabled", "JavascriptInterface")
-    private fun setupWebView() {
+    private fun setupWeb() {
         val s = web.settings
         s.javaScriptEnabled = true
         s.domStorageEnabled = true
         s.databaseEnabled = true
-        s.loadWithOverviewMode = true
-        s.useWideViewPort = true
         s.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
-        // Chrome-like UA: drop the WebView markers that some login pages dislike.
-        s.userAgentString = s.userAgentString
-            .replace("; wv)", ")")
-            .replace(Regex("Version/\\d+(\\.\\d+)* "), "")
+        s.setSupportMultipleWindows(true)
+        s.javaScriptCanOpenWindowsAutomatically = true
+        s.userAgentString = s.userAgentString + " NewsAssistantApp/" + BuildConfig.VERSION_NAME
 
-        val cm = CookieManager.getInstance()
-        cm.setAcceptCookie(true)
-        cm.setAcceptThirdPartyCookies(web, true)
-
-        val allowed = setOf(FPL_ORIGIN)
+        val allowed = setOf(SITE_ORIGIN)
         if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
-            // Exposed only to fantasy.premierleague.com frames.
-            WebViewCompat.addWebMessageListener(web, "HarkBridge", allowed) { _, message, sourceOrigin, isMainFrame, _ ->
-                if (isMainFrame && sourceOrigin.toString().trimEnd('/') == FPL_ORIGIN) {
-                    message.data?.let { handleMessage(it) }
-                }
+            WebViewCompat.addWebMessageListener(web, "NewsAppBridge", allowed) { _, message, origin, isMainFrame, _ ->
+                if (isMainFrame && origin.toString().trimEnd('/') == SITE_ORIGIN) message.data?.let { onSiteMessage(it) }
             }
         } else {
-            // Old WebView fallback: same JS API, origin checked against the last known URL.
             web.addJavascriptInterface(object {
                 @JavascriptInterface
-                fun postMessage(msg: String) {
-                    if (currentUrl.startsWith(FPL_ORIGIN)) runOnUiThread { handleMessage(msg) }
-                }
-            }, "HarkBridge")
+                fun postMessage(msg: String) { if (isSiteUrl(siteUrl)) ui.post { onSiteMessage(msg) } }
+            }, "NewsAppBridge")
         }
-        if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
-            WebViewCompat.addDocumentStartJavaScript(web, hookJs + "\n" + readJs, allowed)
-            docStartSupported = true
-        }
+        registerBridge()
 
-        web.webChromeClient = WebChromeClient()
+        web.webChromeClient = object : WebChromeClient() {
+            // target=_blank / window.open: the URL goes to the browser
+            override fun onCreateWindow(view: WebView, isDialog: Boolean, isUserGesture: Boolean, resultMsg: Message): Boolean {
+                val tmp = WebView(this@MainActivity)
+                tmp.webViewClient = object : WebViewClient() {
+                    override fun shouldOverrideUrlLoading(v: WebView, r: WebResourceRequest): Boolean { openOutside(r.url); v.destroy(); return true }
+                    override fun onPageStarted(v: WebView, url: String, favicon: android.graphics.Bitmap?) { openOutside(Uri.parse(url)); v.stopLoading(); v.destroy() }
+                }
+                (resultMsg.obj as WebView.WebViewTransport).webView = tmp
+                resultMsg.sendToTarget()
+                return true
+            }
+        }
         web.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
-                val uri = request.url
-                val scheme = uri.scheme ?: return true
-                if (scheme == "http" || scheme == "https") return false
-                // intent:, mailto: etc. go to the system
-                return try { startActivity(Intent(Intent.ACTION_VIEW, uri)); true } catch (e: Exception) { true }
+                if (!request.isForMainFrame) return false
+                val u = request.url.toString()
+                if (isSiteUrl(u)) return false
+                openOutside(request.url); return true
             }
-
-            override fun onPageStarted(view: WebView, url: String, favicon: android.graphics.Bitmap?) {
-                currentUrl = url
-            }
-
-            override fun doUpdateVisitedHistory(view: WebView, url: String, isReload: Boolean) {
-                currentUrl = url
-                if (url.startsWith(FPL_ORIGIN)) injectLate(view)
-            }
-
+            override fun onPageStarted(view: WebView, url: String, favicon: android.graphics.Bitmap?) { siteUrl = url }
+            override fun doUpdateVisitedHistory(view: WebView, url: String, isReload: Boolean) { siteUrl = url }
             override fun onPageFinished(view: WebView, url: String) {
-                currentUrl = url
-                if (url.startsWith(FPL_ORIGIN)) injectLate(view)
-                if (token == null) {
-                    setStatus(
-                        if (Uri.parse(url).host?.startsWith("account.") == true) "در حال ورود… (ایمیل و رمز)"
-                        else "وارد حساب FPL شوید"
-                    )
+                siteUrl = url
+                // old WebView without document-start scripts: inject now (the site listens for the "newsapp" event)
+                if (bridgeScript == null && isSiteUrl(url)) view.evaluateJavascript(bridgeSource(), null)
+                pushState()
+            }
+        }
+    }
+
+    private fun openOutside(u: Uri) {
+        try { startActivity(Intent(Intent.ACTION_VIEW, u).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } catch (e: Exception) {}
+    }
+
+    private fun stateJson(): JSONObject = JSONObject()
+        .put("fpl", fpl.stateJson())
+        .put("notify", JSONObject().put("on", Notify.isOn(this)).put("perm", Notify.permState(this)))
+        .put("version", BuildConfig.VERSION_NAME)
+
+    private fun bridgeSource(): String = bridgeJs
+        .replace("__NA_STATE__", stateJson().toString())
+        .replace("__NA_VERSION__", BuildConfig.VERSION_NAME)
+
+    /** document-start copy of the bridge carries the current state, so the site knows it at first paint */
+    private fun registerBridge() {
+        if (!WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) return
+        bridgeScript?.remove()
+        bridgeScript = WebViewCompat.addDocumentStartJavaScript(web, bridgeSource(), setOf(SITE_ORIGIN))
+    }
+
+    private fun push(o: JSONObject) {
+        if (!isSiteUrl(siteUrl)) return
+        val js = o.toString().replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+        web.evaluateJavascript("window.__newsAppPush&&window.__newsAppPush($js)", null)
+    }
+
+    private fun pushState() {
+        registerBridge()
+        push(JSONObject().put("type", "state").put("state", stateJson()))
+    }
+
+    private fun pushNotify() {
+        registerBridge()
+        push(JSONObject().put("type", "notify").put("on", Notify.isOn(this)).put("perm", Notify.permState(this)).put("state", stateJson()))
+    }
+
+    private fun onSiteMessage(raw: String) {
+        val m = try { JSONObject(raw) } catch (e: Exception) { return }
+        when (m.optString("cmd")) {
+            "hello" -> pushState()
+            "login" -> fpl.login()
+            "logout" -> fpl.logout()
+            "getTeam" -> fpl.getTeam(m.optString("rid"))
+            "theme" -> {
+                val dark = m.optBoolean("dark")
+                val bg = try { Color.parseColor(m.optString("bg")) } catch (e: Exception) { Color.parseColor(if (dark) "#131614" else "#F6F4EF") }
+                prefs.edit().putBoolean("dark", dark).apply()
+                applyBars(dark, bg)
+            }
+            "notify" -> {
+                m.optJSONArray("cats")?.let { Notify.setCats(this, jsonList(it)) }
+                val on = m.optBoolean("on")
+                if (on && !Notify.hasPermission(this) && Build.VERSION.SDK_INT >= 33) {
+                    pendingNotifyOn = true
+                    askNotify.launch(Manifest.permission.POST_NOTIFICATIONS)
+                } else {
+                    val was = Notify.isOn(this)
+                    Notify.setOn(this, on)
+                    if (on && !was) Notify.post(this, NotifyLogic.Msg(NotifyLogic.CH_SYS, "دستیار خبری", "اعلان‌ها فعال شد ✅", SITE, "test"))
+                    pushNotify()
                 }
             }
+            "notifyCats" -> m.optJSONArray("cats")?.let { Notify.setCats(this, jsonList(it)) }
         }
     }
 
-    /** Fallback / re-scan after load (idempotent in the hook). */
-    private fun injectLate(view: WebView) {
-        view.evaluateJavascript(hookJs + "\n" + readJs, null)
+    private fun jsonList(a: JSONArray): List<String> = (0 until a.length()).map { a.optString(it) }.filter { it.isNotBlank() }
+
+    private fun applyBars(dark: Boolean, bg: Int) {
+        root.setBackgroundColor(bg)
+        web.setBackgroundColor(bg)
+        val c = WindowCompat.getInsetsController(window, root)
+        c.isAppearanceLightStatusBars = !dark
+        c.isAppearanceLightNavigationBars = !dark
     }
 
-    private fun handleMessage(raw: String) {
-        val msg = try { JSONObject(raw) } catch (e: Exception) { return }
-        when (msg.optString("type")) {
-            "hooked" -> Log.d(TAG, "hook installed on ${msg.optString("href")}")
-            "token" -> {
-                val t = msg.optString("token")
-                if (t.isNotBlank()) {
-                    val first = token == null
-                    token = t
-                    tokenSource = msg.optString("source")
-                    // never log the token itself
-                    Log.d(TAG, "token captured via $tokenSource (len ${t.length})")
-                    setStatus("✓ توکن دریافت شد (${tokenSource})")
-                    if (first && !autoReadDone) { autoReadDone = true; readTeam() }
-                }
-            }
-            "result" -> showResult(msg)
-            "error" -> showError(msg)
+    // ---------- FplSession.Host ----------
+    override fun onFplState() = pushState()
+    override fun onFplLogin(ok: Boolean) { push(JSONObject().put("type", "login").put("ok", ok).put("state", stateJson())) }
+    override fun onFplTeam(rid: String, res: JSONObject) { push(res.put("type", "team").put("rid", rid).put("state", stateJson())) }
+
+    // ---------- update check (once a day) ----------
+    private fun checkUpdate() {
+        val now = System.currentTimeMillis()
+        if (!UpdateLogic.shouldCheck(prefs.getLong("updLast", 0L), now)) return
+        io.execute {
+            val body = Notify.httpGet(RELEASE_API, mapOf("Accept" to "application/vnd.github+json")) ?: return@execute
+            val tag = try { JSONObject(body).optString("tag_name") } catch (e: Exception) { return@execute }
+            prefs.edit().putLong("updLast", now).apply()
+            if (UpdateLogic.isNewer(tag, BuildConfig.VERSION_CODE)) ui.post { showUpdate(tag) }
         }
     }
 
-    private fun readTeam() {
-        if (!currentUrl.startsWith(FPL_ORIGIN)) {
-            setStatus("اول وارد fantasy.premierleague.com شوید")
-            return
-        }
-        setStatus("در حال خواندن تیم…")
-        val tok = token?.let { JSONObject.quote(it) } ?: "null"
-        web.evaluateJavascript(
-            "(function(){ if(!window.__hkReadTeam){ $readJs } window.__hkReadTeam($tok, $FALLBACK_ENTRY); })();",
-            null
-        )
+    private fun showUpdate(tag: String) {
+        if (isFinishing) return
+        val v = tag.removePrefix("app-v")
+        AlertDialog.Builder(this, R.style.DialogTheme)
+            .setTitle("نسخه‌ی جدید اپ")
+            .setMessage("نسخه‌ی $v آماده است (الان ${BuildConfig.VERSION_NAME}). فایل نصب در مرورگر دانلود می‌شود.")
+            .setPositiveButton("دانلود") { _, _ -> openOutside(Uri.parse(APK_URL)) }
+            .setNegativeButton("بعداً", null)
+            .show()
     }
-
-    private fun logout() {
-        token = null
-        tokenSource = null
-        autoReadDone = false
-        resultView.visibility = View.GONE
-        CookieManager.getInstance().removeAllCookies(null)
-        CookieManager.getInstance().flush()
-        WebStorage.getInstance().deleteAllData()
-        web.clearCache(false)
-        web.clearHistory()
-        setStatus("خارج شدید — دوباره وارد شوید")
-        web.loadUrl(FPL_HOME)
-    }
-
-    private fun setStatus(s: String) = runOnUiThread { status.text = s }
-
-    private fun esc(s: String) = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-    private fun showError(msg: JSONObject) {
-        val step = msg.optString("step")
-        val st = msg.optInt("status", 0)
-        setStatus("خطا در $step ($st)")
-        renderHtml(
-            "<h2>خطا</h2><p>مرحله: <b>${esc(step)}</b> — وضعیت HTTP: $st</p>" +
-                "<p>توکن: ${if (token != null) "دارد (${esc(tokenSource ?: "")})" else "ندارد"}</p>" +
-                "<pre>${esc(msg.optJSONObject("detail")?.toString(2) ?: msg.optString("detail"))}</pre>" +
-                "<p>اگر خطای 401/403 است: «خروج/ورود مجدد» را بزنید و دوباره با ایمیل و رمز وارد شوید.</p>"
-        )
-    }
-
-    private fun showResult(r: JSONObject) {
-        val picks = r.optJSONArray("picks")
-        val tr = r.optJSONObject("transfers")
-        val sb = StringBuilder()
-        sb.append("<h2>${esc(r.optString("teamName", "تیم من"))}</h2>")
-        sb.append("<p class=m>کد تیم: <b>${r.optLong("entry")}</b> (${esc(r.optString("entrySource"))})")
-        r.optJSONObject("player")?.let { sb.append(" — ${esc(it.optString("first_name"))} ${esc(it.optString("last_name"))}") }
-        r.optJSONObject("nextEvent")?.let { sb.append("<br>هفته بعد: GW${it.optInt("id")} — مهلت ${esc(it.optString("deadline"))} (UTC)") }
-        sb.append("</p>")
-        if (tr != null) {
-            sb.append("<div class=t>بانک: <b>${"%.1f".format(tr.optInt("bank") / 10.0)}</b> | ")
-            sb.append("ارزش تیم: <b>${"%.1f".format(tr.optInt("value") / 10.0)}</b> | ")
-            sb.append("نقل‌وانتقال انجام‌شده: <b>${tr.optInt("made")}</b> از <b>${if (tr.isNull("limit")) "∞" else tr.optInt("limit").toString()}</b> | ")
-            sb.append("هزینه: <b>${tr.optInt("cost")}</b> امتیاز | وضعیت: ${esc(tr.optString("status"))}</div>")
-        }
-        sb.append("<table><tr><th>#</th><th>بازیکن</th><th>پست</th><th>تیم</th><th>id</th><th>نقش</th></tr>")
-        if (picks != null) for (i in 0 until picks.length()) {
-            val p = picks.getJSONObject(i)
-            val pos = p.optInt("position")
-            if (pos == 12) sb.append("<tr><td colspan=6 class=b>نیمکت (به ترتیب)</td></tr>")
-            val role = when {
-                p.optBoolean("is_captain") -> "کاپیتان (C)"
-                p.optBoolean("is_vice_captain") -> "معاون (V)"
-                pos > 11 -> "نیمکت ${pos - 11}"
-                else -> ""
-            }
-            sb.append("<tr${if (pos > 11) " class=bench" else ""}><td>$pos</td><td dir=ltr>${esc(p.optString("name"))}</td>")
-            sb.append("<td>${esc(p.optString("pos"))}</td><td>${esc(p.optString("team"))}</td><td>${p.optInt("element")}</td><td>$role</td></tr>")
-        }
-        sb.append("</table>")
-        r.optJSONArray("chips")?.let { c ->
-            val list = (0 until c.length()).map { c.getJSONObject(it) }
-                .joinToString("، ") { "${it.optString("name")}: ${it.optString("status")}" }
-            if (list.isNotBlank()) sb.append("<p class=m>چیپ‌ها: ${esc(list)}</p>")
-        }
-        sb.append("<p class=m>منبع: /api/my-team (تیم در انتظار، قبل از مهلت). توکن فقط در حافظهٔ برنامه است.</p>")
-        setStatus("✓ تیم خوانده شد (${picks?.length() ?: 0} بازیکن)")
-        renderHtml(sb.toString())
-    }
-
-    private fun renderHtml(body: String) = runOnUiThread {
-        val html = """
-            <!doctype html><html dir="rtl" lang="fa"><head><meta charset="utf-8">
-            <meta name="viewport" content="width=device-width,initial-scale=1">
-            <style>
-              body{font-family:sans-serif;background:#F7F4EE;color:#1F2421;margin:14px;line-height:1.6}
-              h2{color:#4E5F42;margin:4px 0 8px}
-              .m{color:#5B615C;font-size:13px}
-              .t{background:#E4E9DC;border-radius:10px;padding:8px 10px;font-size:14px;margin:8px 0}
-              table{width:100%;border-collapse:collapse;font-size:14px;background:#FFFDF9;border-radius:10px}
-              th,td{padding:6px 5px;border-bottom:1px solid #EFEBE3;text-align:right}
-              th{color:#4E5F42}
-              tr.bench td{color:#5B615C}
-              td.b{background:#EFEBE3;font-weight:bold}
-              pre{white-space:pre-wrap;direction:ltr;text-align:left;background:#EFEBE3;padding:8px;border-radius:8px}
-              button{margin-top:12px}
-            </style></head><body>$body
-            <p class=m>برای بازگشت به سایت FPL دکمهٔ بازگشت را بزنید.</p></body></html>
-        """.trimIndent()
-        resultView.loadDataWithBaseURL(null, html, "text/html", "utf-8", null)
-        resultView.visibility = View.VISIBLE
-    }
-
-    private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
     override fun onDestroy() {
-        token = null
+        fpl.destroy()
         web.destroy()
-        resultView.destroy()
+        io.shutdown()
         super.onDestroy()
     }
 }

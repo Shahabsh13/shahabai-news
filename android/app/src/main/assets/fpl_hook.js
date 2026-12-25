@@ -26,14 +26,14 @@
       if (b && b.postMessage) b.postMessage(JSON.stringify(obj));
     } catch (e) {}
   }
-  function sendToken(raw, source) {
+  function sendToken(raw, source, exp) {
     if (!raw) return;
     var tok = String(raw).replace(/^\s*Bearer\s+/i, '').trim();
     if (tok.length < 20 || tok === 'undefined' || tok === 'null') return;
     window.__hkToken = tok;
     if (tok === lastSent) return;
     lastSent = tok;
-    post({ type: 'token', token: tok, source: source });
+    post({ type: 'token', token: tok, source: source, exp: exp || 0 });
   }
 
   // (a) storage / cookie
@@ -45,7 +45,7 @@
           var u = JSON.parse(localStorage.getItem(k) || 'null');
           if (u && u.access_token) {
             var exp = u.expires_at ? u.expires_at * 1000 : 0;
-            if (!exp || exp > Date.now()) { sendToken(u.access_token, 'localStorage'); return true; }
+            if (!exp || exp > Date.now()) { sendToken(u.access_token, 'localStorage', u.expires_at || 0); return true; }
           }
         }
       }
@@ -55,7 +55,7 @@
         var sk = sessionStorage.key(j);
         if (sk && sk.indexOf('oidc.user:') === 0) {
           var su = JSON.parse(sessionStorage.getItem(sk) || 'null');
-          if (su && su.access_token) { sendToken(su.access_token, 'sessionStorage'); return true; }
+          if (su && su.access_token && (!su.expires_at || su.expires_at * 1000 > Date.now())) { sendToken(su.access_token, 'sessionStorage', su.expires_at || 0); return true; }
         }
       }
     } catch (e) {}

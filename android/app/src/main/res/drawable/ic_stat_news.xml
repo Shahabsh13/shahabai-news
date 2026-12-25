@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="1.9" android:scaleY="1.9" android:translateX="-0.5" android:translateY="1">
+    <!-- back sheet: a thin edge peeking out bottom-left -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M34.5,41V72.5A3.5,3.5 0,0 0 38,76H64" />
+    <!-- front page with content cut out -->
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M42,31h28a4,4 0,0 1,4 4v34a4,4 0,0 1,-4 4h-28a4,4 0,0 1,-4 -4v-34a4,4 0,0 1,4 -4z
+        M45,37h15a1.5,1.5 0,0 1,0 3h-15a1.5,1.5 0,0 1,0 -3z
+        M45.5,45h10a1.5,1.5 0,0 1,1.5 1.5v9a1.5,1.5 0,0 1,-1.5 1.5h-10a1.5,1.5 0,0 1,-1.5 -1.5v-9a1.5,1.5 0,0 1,1.5 -1.5z
+        M60,45.5h9a1,1 0,0 1,0 2h-9a1,1 0,0 1,0 -2zM60,50h9a1,1 0,0 1,0 2h-9a1,1 0,0 1,0 -2zM60,54.5h6a1,1 0,0 1,0 2h-6a1,1 0,0 1,0 -2zM45,61h24a1,1 0,0 1,0 2h-24a1,1 0,0 1,0 -2zM45,65.5h17a1,1 0,0 1,0 2h-17a1,1 0,0 1,0 -2z
+        M68,38.5m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0" />
+    </group>
+</vector>

@@ -1,4 +1,4 @@
-name: Android app (prototype APK)
+name: Android app (release APK)
 
 on:
   workflow_dispatch:
@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write   # GitHub OIDC token → signing worker hands out the release keystore
 
 concurrency:
   group: android-build
@@ -19,6 +20,8 @@ jobs:
   apk:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      VERSION_NAME: 1.0.${{ github.run_number }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -40,33 +43,58 @@ jobs:
           python -m playwright install --with-deps chromium >/dev/null
           python android/tests/test_fpl_hook.py
 
-      - name: Build debug APK
+      - name: Kotlin unit tests (notifications, update check)
         working-directory: android
-        run: gradle --no-daemon assembleDebug
+        run: gradle --no-daemon testReleaseUnitTest
 
-      - name: Inspect APK (aapt dump badging)
+      - name: Release keystore (signing worker, GitHub OIDC)
         run: |
-          APK=android/app/build/outputs/apk/debug/app-debug.apk
-          AAPT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)aapt
-          "$AAPT" dump badging "$APK" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label|application-label-fa|application-icon-160|launchable-activity|uses-permission)" || true
-          ls -l "$APK"
-          sha256sum "$APK"
-          cp "$APK" "news-assistant-proto-${{ github.run_number }}.apk"
+          set -euo pipefail
+          TOK=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=shahab-app-signing" | jq -r .value)
+          curl -fsS -X POST -H "Authorization: Bearer $TOK" https://shahab-app-signing.shahab-shahroodbari.workers.dev/keystore -o "$RUNNER_TEMP/ks.json"
+          SP=$(jq -r .store_pass "$RUNNER_TEMP/ks.json"); KP=$(jq -r .key_pass "$RUNNER_TEMP/ks.json")
+          echo "::add-mask::$SP"; echo "::add-mask::$KP"
+          jq -r .keystore "$RUNNER_TEMP/ks.json" | base64 -d > "$RUNNER_TEMP/release.p12"
+          {
+            echo "NA_KEYSTORE=$RUNNER_TEMP/release.p12"
+            echo "NA_STORE_PASS=$SP"
+            echo "NA_KEY_ALIAS=$(jq -r .key_alias "$RUNNER_TEMP/ks.json")"
+            echo "NA_KEY_PASS=$KP"
+          } >> "$GITHUB_ENV"
+          rm -f "$RUNNER_TEMP/ks.json"
+          keytool -list -v -storetype PKCS12 -keystore "$RUNNER_TEMP/release.p12" -storepass "$SP" | grep -E "Alias name|SHA256:" 
+
+      - name: Build signed release APK
+        working-directory: android
+        run: gradle --no-daemon assembleRelease
+
+      - name: Verify signature + inspect APK
+        run: |
+          set -euo pipefail
+          APK=android/app/build/outputs/apk/release/app-release.apk
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)
+          "$BT"apksigner verify --print-certs "$APK" | grep -E "Signer #1 certificate (DN|SHA-256)"
+          "$BT"aapt dump badging "$APK" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label|application-icon-160|launchable-activity|uses-permission)" || true
+          ls -l "$APK"; sha256sum "$APK"
+          cp "$APK" news-assistant.apk
+          rm -f "$RUNNER_TEMP/release.p12"
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: news-assistant-proto-${{ github.run_number }}
-          path: news-assistant-proto-${{ github.run_number }}.apk
+          name: news-assistant-${{ env.VERSION_NAME }}
+          path: news-assistant.apk
 
-      - name: Publish prerelease
+      - name: Publish release (latest)
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: app-proto-${{ github.run_number }}
+          tag_name: app-v${{ env.VERSION_NAME }}
           target_commitish: ${{ github.sha }}
-          name: دستیار خبری — نمونهٔ اولیه ${{ github.run_number }}
-          prerelease: true
+          name: دستیار خبری ${{ env.VERSION_NAME }}
+          prerelease: false
+          make_latest: true
           body: |
-            Prototype APK (debug-signed) — step 1: FPL sign-in inside a WebView and reading the pending team.
+            دستیار خبری — اپ اندروید ${{ env.VERSION_NAME }}
+            دانلود: https://github.com/Shahabsh13/shahabai-news/releases/latest/download/news-assistant.apk
             Commit ${{ github.sha }}.
-          files: news-assistant-proto-${{ github.run_number }}.apk
+          files: news-assistant.apk
