@@ -2,7 +2,8 @@
 
 Runs after scripts/collect_fpl.py (reads data/fpl.json for the squad with pending transfers,
 bank and free transfers) and writes data/fpl_ai.json. Needs: lightgbm, pulp (numpy via lightgbm).
-Model: models/fpl_points.txt, trained by scripts/train_fpl_model.py.
+Model: two-stage bundle models/fpl_<part>.txt (scripts/fpl_model.py), trained by
+scripts/train_fpl_model.py and refreshed weekly by scripts/retrain_fpl_model.py.
 """
 from __future__ import annotations
 import json, math, re, sys, time
@@ -12,12 +13,13 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fpl_features import FEATURES, player_gw_base, fixture_row, to_vector  # noqa: E402
+from fpl_features import FEATURES_V2, player_gw_base, fixture_row, to_vector  # noqa: E402
+import fpl_model  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FPL_JSON = ROOT / "data" / "fpl.json"
 OUT = ROOT / "data" / "fpl_ai.json"
-MODEL = ROOT / "models" / "fpl_points.txt"
+MODELS = ROOT / "models"
 META = ROOT / "models" / "fpl_points_meta.json"
 API = "https://fantasy.premierleague.com/api/"
 ENTRY_ID = 10441329
@@ -90,7 +92,6 @@ def availability(e, events_by_id, gws):
 
 
 def predict_all(bs, fixtures, lives, nxt, gws):
-    import lightgbm as lgb
     import numpy as np
     els = bs["elements"]
     team_of = {e["id"]: e["team"] for e in els}
@@ -148,18 +149,73 @@ def predict_all(bs, fixtures, lives, nxt, gws):
             fl = tfx.get((e["team"], g), [])
             for home, fdr, ofdr, opp in fl:
                 b = dict(base, gw=g, nfix=len(fl))
-                rows.append(to_vector(fixture_row(b, home, fdr, ofdr, tf[e["team"]], tf[opp], t)))
+                rows.append(to_vector(fixture_row(b, home, fdr, ofdr, tf[e["team"]], tf[opp], t), FEATURES_V2))
                 keys.append((e["id"], g))
-    booster = lgb.Booster(model_file=str(MODEL))
-    pr = booster.predict(np.array(rows, dtype=np.float32)) if rows else []
-    raw = {}
-    for (pid, g), v in zip(keys, pr):
-        raw[(pid, g)] = raw.get((pid, g), 0.0) + max(0.0, float(v))
-    pred = {}
+    bundle = fpl_model.load(MODELS)
+    missing = [p for p in fpl_model.MAIN if p not in bundle]
+    if missing:
+        raise SystemExit(f"model parts missing: {missing}")
+    r = fpl_model.predict(bundle, np.array(rows, dtype=np.float32)) if rows else {}
+    # per (player, GW): sum fixtures; DGW floor/ceiling combine per-fixture spreads in quadrature
+    agg = {}
+    for i, k in enumerate(keys):
+        a = agg.setdefault(k, {"xp": 0.0, "np": 1.0, "n60": 1.0, "ns": 1.0, "lo2": 0.0, "hi2": 0.0, "q": False})
+        xp = max(0.0, float(r["xp"][i]))
+        a["xp"] += xp
+        a["np"] *= 1 - float(r["p_play"][i])
+        a["n60"] *= 1 - float(r["p60"][i])
+        if "p_start" in r:
+            a["ns"] *= 1 - float(r["p_start"][i])
+        if "q10" in r and "q90" in r:
+            a["q"] = True
+            a["lo2"] += max(0.0, xp - float(r["q10"][i])) ** 2
+            a["hi2"] += max(0.0, float(r["q90"][i]) - xp) ** 2
+    pred, extra = {}, {}
     for e in els:
         av = availability(e, ev_by, gws)
-        pred[e["id"]] = [round(raw.get((e["id"], g), 0.0) * a, 2) for g, a in zip(gws, av)]
-    return pred, len(rows)
+        pr, fl, ce, ps, p6, pp = [], [], [], [], [], []
+        for g, a in zip(gws, av):
+            x = agg.get((e["id"], g))
+            if not x:
+                pr.append(0.0); fl.append(0.0); ce.append(0.0); ps.append(0.0); p6.append(0.0); pp.append(0.0)
+                continue
+            m = x["xp"]
+            lo = max(0.0, m - math.sqrt(x["lo2"])) if x["q"] else None
+            hi = m + math.sqrt(x["hi2"]) if x["q"] else None
+            if x["q"] and a < 1.0:
+                lo, hi = _avail_quantiles(lo, hi, a)
+            pr.append(round(m * a, 2))
+            pp.append(round((1 - x["np"]) * a, 3))
+            p6.append(round((1 - x["n60"]) * a, 3))
+            ps.append(round((1 - x["ns"]) * a, 3) if "p_start" in r else None)
+            fl.append(None if lo is None else round(min(lo, m * a), 1))
+            ce.append(None if hi is None else round(max(hi, m * a), 1))
+        pred[e["id"]] = pr
+        extra[e["id"]] = {"floor_gw": fl, "ceiling_gw": ce, "p_start_gw": ps, "p_60_gw": p6, "p_play_gw": pp}
+    return pred, extra, len(rows)
+
+
+def _avail_quantiles(lo, hi, a):
+    """p10/p90 after an availability factor a (prob. the player is available at all): mixture of a
+    point mass at 0 (1-a) and the model's distribution (a). Uses linear interpolation between the
+    model's p10 and p90 for the needed level; approximate."""
+    if a <= 0.1:
+        return 0.0, 0.0
+    lo2 = 0.0 if (1 - a) >= 0.1 else lo
+    lvl = 1 - 0.1 / a     # level of the model distribution that is the mixture's p90
+    hi2 = lo if lvl <= 0.1 else lo + (hi - lo) * (lvl - 0.1) / 0.8
+    return lo2, hi2
+
+
+EXTRA_KEYS = ("p_start", "p_60", "p_play", "floor", "ceiling", "floor_gw", "ceiling_gw", "p_start_gw")
+
+
+def _extra_fields(x):
+    """Added (backward-compatible) per-player fields; scalars are for the next GW (gws[0])."""
+    f = lambda k: x[k][0] if x[k] else None
+    return {"p_start": f("p_start_gw"), "p_60": f("p_60_gw"), "p_play": f("p_play_gw"),
+            "floor": f("floor_gw"), "ceiling": f("ceiling_gw"),
+            "floor_gw": x["floor_gw"], "ceiling_gw": x["ceiling_gw"], "p_start_gw": x["p_start_gw"]}
 
 
 # ------------------------------------------------------------------ lineup helpers
@@ -248,7 +304,7 @@ def main():
     gws = [g for g in range(nxt_id, nxt_id + HORIZON) if g <= 38]
     past = [g for g in range(max(1, nxt_id - 8), nxt_id) if g in ev_by]
     lives = dict(zip(past, pmap(lambda g: get(f"event/{g}/live/"), past)))
-    pred, nrows = predict_all(bs, fixtures, lives, nxt_id, gws)
+    pred, extra, nrows = predict_all(bs, fixtures, lives, nxt_id, gws)
     teams = {t["id"]: t["short_name"] for t in bs["teams"]}
     els = {e["id"]: e for e in bs["elements"]}
 
@@ -256,7 +312,8 @@ def main():
         e = els[pid]
         return {"id": pid, "name": e["web_name"], "team": teams[e["team"]], "team_id": e["team"],
                 "pos": POS[e["element_type"]], "price": e["now_cost"] / 10, "cost": e["now_cost"],
-                "own": fnum(e["selected_by_percent"]), "pred": pred[pid], "ep_next": fnum(e["ep_next"])}
+                "own": fnum(e["selected_by_percent"]), "pred": pred[pid], "ep_next": fnum(e["ep_next"]),
+                **_extra_fields(extra[pid])}
 
     allp = [pinfo(pid) for pid in els]
     w = OPT_WEIGHTS[:len(gws)]
@@ -269,10 +326,16 @@ def main():
     try:
         meta = json.loads(META.read_text())
         v = meta.get("validation", {})
-        out["model"] = {"type": "LightGBM", "trained_on": meta.get("trained_on"), "trained_at": meta.get("trained_at"),
+        out["model"] = {"type": "LightGBM", "structure": "two-stage: P(play), P(60+) x points-given-minutes; "
+                        "quantile p10/p90 for floor/ceiling", "parts": meta.get("parts"),
+                        "trained_on": meta.get("trained_on"), "trained_at": meta.get("trained_at"),
                         "holdout": v.get("holdout"), "holdout_mae": v.get("all_players", {}).get("mae_model"),
                         "holdout_mae_fpl_xP": v.get("all_players", {}).get("mae_fpl_xP"),
-                        "holdout_mae_form": v.get("all_players", {}).get("mae_form"), "rows_predicted": nrows}
+                        "holdout_mae_form": v.get("all_players", {}).get("mae_form"),
+                        "holdout_mae_prev_model": v.get("baseline_single_regressor_v1", {}).get("all_players", {}).get("mae_model"),
+                        "holdout_rmse": v.get("all_players", {}).get("rmse_model"),
+                        "holdout_q90_coverage": v.get("aux", {}).get("q90", {}).get("share_y_at_or_below_q"),
+                        "rows_predicted": nrows}
         rt = meta.get("retrain")
         if rt:
             out["model"].update({k: rt.get(k) for k in ("trained_at", "last_trained_gw", "seasons", "rows",
@@ -281,7 +344,8 @@ def main():
     except Exception:
         out["model"] = {"type": "LightGBM", "rows_predicted": nrows}
     out["players"] = [{"id": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"], "price": p["price"],
-                       "own": p["own"], "pred": p["pred"], "total5": round(p["total5"], 1)}
+                       "own": p["own"], "pred": p["pred"], "total5": round(p["total5"], 1),
+                       **{k: p[k] for k in EXTRA_KEYS}}
                       for p in sorted(allp, key=lambda p: -p["total5"])]
 
     # ---------------- my team
@@ -344,7 +408,7 @@ def my_team(fpl, by_id, allp, els, gws, w):
     players = [{"id": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"], "price": p["price"],
                 "sell_price": sell[p["id"]] / 10, "sell_price_known": known[p["id"]],
                 "pred": p["pred"], "total5": p["total5"], "score3": round(p["score3"], 2),
-                "ep_next": p["ep_next"], "own": p["own"]} for p in squad]
+                "ep_next": p["ep_next"], "own": p["own"], **{k: p[k] for k in EXTRA_KEYS}} for p in squad]
     positions = {}
     for pos in SQUAD_N:
         mine = sorted([p for p in squad if p["pos"] == pos], key=lambda p: -p["score3"])

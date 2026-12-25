@@ -18,6 +18,8 @@ FEATURES = (
        "home", "fdr", "opp_fdr",
        "team_xg6", "team_xga6", "opp_xg6", "opp_xga6"]
 )
+# v2: last-GW minutes/starts (rotation signal for the two-stage minutes model)
+FEATURES_V2 = FEATURES + ["minutes_r1", "starts_r1"]
 
 
 def _mean(hist, t, n, key):
@@ -53,6 +55,8 @@ def player_gw_base(pos, price, sel_rank, hist, t, pts_season, min_season, rules2
             r3 = r6 = None  # defensive contribution scoring only exists from 2025-26
         row[f"{s}_r3"] = r3
         row[f"{s}_r6"] = r6
+    row["minutes_r1"] = _mean(hist, t, 1, "minutes")
+    row["starts_r1"] = _mean(hist, t, 1, "starts")
     played = [hist.get(g, {}) for g in range(t - 6, t) if g >= 1]
     row["starts_rate6"] = sum(1 for h in played if h.get("starts", 0) > 0) / 6
     row["mins60_rate6"] = sum(1 for h in played if h.get("minutes", 0) >= 60) / 6
@@ -70,5 +74,6 @@ def fixture_row(base, home, fdr, opp_fdr, team_tf, opp_tf, t):
     return row
 
 
-def to_vector(row):
-    return [float("nan") if row.get(k) is None else float(row[k]) for k in FEATURES]
+def to_vector(row, features=None):
+    return [float("nan") if row.get(k) is None else float(row[k]) for k in (features or FEATURES)]
+

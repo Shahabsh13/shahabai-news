@@ -1,4 +1,14 @@
 {
+ "model": "two-stage",
+ "parts": [
+  "p_play",
+  "p60",
+  "pts60",
+  "ptssub",
+  "p_start",
+  "q10",
+  "q90"
+ ],
  "features": [
   "pos",
   "price",
@@ -39,7 +49,9 @@
   "team_xg6",
   "team_xga6",
   "opp_xg6",
-  "opp_xga6"
+  "opp_xga6",
+  "minutes_r1",
+  "starts_r1"
  ],
  "trained_on": [
   "2022-23",
@@ -49,18 +61,114 @@
   "2026-27"
  ],
  "rows": 120757,
- "rounds": 700,
- "params": {
-  "objective": "regression",
-  "learning_rate": 0.03,
-  "num_leaves": 31,
-  "min_data_in_leaf": 200,
-  "feature_fraction": 0.8,
-  "bagging_fraction": 0.8,
-  "bagging_freq": 1,
-  "lambda_l2": 5.0,
-  "verbose": -1,
-  "seed": 7
+ "spec": {
+  "p_play": {
+   "params": {
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "binary"
+   },
+   "rounds": 700
+  },
+  "p60": {
+   "params": {
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "binary"
+   },
+   "rounds": 700
+  },
+  "pts60": {
+   "params": {
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "regression"
+   },
+   "rounds": 700
+  },
+  "ptssub": {
+   "params": {
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "regression"
+   },
+   "rounds": 350
+  },
+  "p_start": {
+   "params": {
+    "learning_rate": 0.06,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "binary"
+   },
+   "rounds": 300
+  },
+  "q10": {
+   "params": {
+    "learning_rate": 0.06,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "quantile",
+    "alpha": 0.1
+   },
+   "rounds": 300
+  },
+  "q90": {
+   "params": {
+    "learning_rate": 0.06,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 5.0,
+    "verbose": -1,
+    "seed": 7,
+    "objective": "quantile",
+    "alpha": 0.9
+   },
+   "rounds": 300
+  }
  },
  "validation": {
   "train_seasons": [
@@ -69,85 +177,139 @@
    "2024-25"
   ],
   "holdout": "2025-26",
+  "model": "two-stage v2",
   "all_players": {
    "n": 28648,
-   "mae_model": 0.9719,
+   "mae_model": 0.9513,
    "mae_fpl_xP": 1.0635,
    "mae_form": 1.0376,
-   "rmse_model": 1.9573,
+   "rmse_model": 1.9319,
    "rmse_fpl_xP": 2.4116,
-   "corr_model": 0.5722,
+   "corr_model": 0.5874,
    "corr_fpl_xP": 0.3408
   },
   "regulars_min6>=45": {
    "n": 7267,
-   "mae_model": 2.2342,
+   "mae_model": 2.1973,
    "mae_fpl_xP": 2.7536,
    "mae_form": 2.5715,
-   "rmse_model": 3.0886,
+   "rmse_model": 3.0503,
    "rmse_fpl_xP": 4.0571,
-   "corr_model": 0.2873,
+   "corr_model": 0.3216,
    "corr_fpl_xP": 0.179
+  },
+  "aux": {
+   "p_play": {
+    "brier": 0.0836,
+    "logloss": 0.2779,
+    "mean_pred": 0.3886,
+    "mean_true": 0.3853
+   },
+   "p60": {
+    "brier": 0.0784,
+    "logloss": 0.2521,
+    "mean_pred": 0.262,
+    "mean_true": 0.2616
+   },
+   "p_start": {
+    "brier": 0.0755,
+    "logloss": 0.2456,
+    "mean_pred": 0.2801,
+    "mean_true": 0.2801
+   },
+   "q10": {
+    "share_y_below_q": 0.0525,
+    "share_y_at_or_below_q": 0.5588,
+    "pinball": 0.1174
+   },
+   "q90": {
+    "share_y_below_q": 0.9061,
+    "share_y_at_or_below_q": 0.9061,
+    "pinball": 0.3253
+   }
+  },
+  "baseline_single_regressor_v1": {
+   "all_players": {
+    "n": 28648,
+    "mae_model": 0.9719,
+    "mae_fpl_xP": 1.0635,
+    "mae_form": 1.0376,
+    "rmse_model": 1.9573,
+    "rmse_fpl_xP": 2.4116,
+    "corr_model": 0.5722,
+    "corr_fpl_xP": 0.3408
+   },
+   "regulars_min6>=45": {
+    "n": 7267,
+    "mae_model": 2.2342,
+    "mae_fpl_xP": 2.7536,
+    "mae_form": 2.5715,
+    "rmse_model": 3.0886,
+    "rmse_fpl_xP": 4.0571,
+    "corr_model": 0.2873,
+    "corr_fpl_xP": 0.179
+   }
   }
  },
- "trained_at": "2026-12-22T16:11:44+03:30",
+ "trained_at": "2026-12-25T21:23:13+03:30",
  "top_features": [
   [
-   "minutes_r3",
-   1813875
-  ],
-  [
-   "ict_r3",
-   746061
-  ],
-  [
-   "pts_season",
-   306090
-  ],
-  [
-   "sel_rank",
-   185590
-  ],
-  [
-   "total_points_r3",
-   170167
-  ],
-  [
    "price",
-   129757
-  ],
-  [
-   "fdr",
-   103267
+   228997
   ],
   [
    "opp_xga6",
-   101512
+   147775
   ],
   [
-   "min_season",
-   95321
+   "fdr",
+   125526
+  ],
+  [
+   "team_xga6",
+   106650
   ],
   [
    "team_xg6",
-   77333
+   105680
   ],
   [
    "opp_xg6",
-   76758
+   99114
+  ],
+  [
+   "sel_rank",
+   93045
+  ],
+  [
+   "opp_fdr",
+   72399
   ],
   [
    "gw",
-   68812
+   67072
+  ],
+  [
+   "xgc_r3",
+   66713
+  ],
+  [
+   "pts_season",
+   60592
+  ],
+  [
+   "dc_r6",
+   59180
   ]
  ],
+ "availability": "Historical status/chance_of_playing/news are not in the training data (vaastav CSVs and element-summary only have per-GW stats), so availability is applied after the model in scripts/fpl_ai.py: p_play, p60, p_start and xp are multiplied by the FPL availability factor (0 for u/n, 'expected back' date gate, chance_of_playing_next_round ramping +25%/GW). Not calibrated on history.",
  "current_season": "2026-27",
  "current_season_through_gw": 16,
  "current_season_rows": 10026,
  "current_season_weight": 2.5,
  "last_trained_gw": 16,
  "retrain": {
-  "trained_at": "2026-12-22T16:11:44+03:30",
+  "trained_at": "2026-12-25T21:23:13+03:30",
   "last_trained_gw": 16,
   "seasons": [
    "2022-23",
@@ -164,11 +326,12 @@
    16
   ],
   "recent_n": 2048,
-  "recent_mae": 1.1449,
-  "prev_mae": 1.1495,
+  "recent_mae": 1.1292,
+  "prev_mae": 1.1308,
   "tolerance": 0.01,
   "swapped": true,
+  "gate_metric": "player-GW MAE of two-stage xp",
   "source_current_season": "FPL API element-summary",
-  "runtime_s": 24
+  "runtime_s": 170
  }
 }

@@ -9,7 +9,9 @@ Usage:
   python scripts/train_fpl_model.py                       # validate on last season, then fit on all
   python scripts/train_fpl_model.py --seasons 2022-23 2023-24 2024-25 2025-26 --holdout 2025-26
 
-Writes models/fpl_points.txt (LightGBM text model) and models/fpl_points_meta.json.
+Writes the two-stage bundle models/fpl_<part>.txt (scripts/fpl_model.py) and
+models/fpl_points_meta.json. PARAMS/ROUNDS below are the old single regressor (v1 features),
+kept only as the --baseline comparison.
 """
 from __future__ import annotations
 import argparse, json, math, sys, time, urllib.request
@@ -21,7 +23,9 @@ import pandas as pd
 import lightgbm as lgb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fpl_features import FEATURES, STATS, player_gw_base, fixture_row, to_vector, _mean  # noqa: E402
+import fpl_model  # noqa: E402
+from fpl_features import (FEATURES, FEATURES_V2, STATS,  # noqa: E402
+                          player_gw_base, fixture_row, to_vector, _mean)
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/{s}/{f}"
@@ -52,7 +56,8 @@ def season_rows(cache: Path, season: str):
 
 def rows_from_frames(season: str, teams, fx, gw):
     """Feature rows from merged_gw-shaped frames (vaastav CSVs, or the live-API rebuild in
-    scripts/fpl_current_season.py). Only information from GWs < t enters a row for GW t."""
+    scripts/fpl_current_season.py). Only information from GWs < t enters a row for GW t.
+    Rows carry FEATURES_V2; meta = (season, element, gw, xP, form4, minutes_r6, minutes, starts)."""
     gw = gw[gw["position"].isin(["GK", "DEF", "MID", "FWD"])].copy()
     name2id = dict(zip(teams["name"], teams["id"]))
     gw["team_id"] = gw["team"].map(name2id)
@@ -100,10 +105,10 @@ def rows_from_frames(season: str, teams, fx, gw):
         base = player_gw_base(r.position, r.value / 10, selr.get((t, el), 0.5), H, t, pts_s, min_s,
                               rules25, nfix.get((team, t), 1))
         row = fixture_row(base, home, hd if home else ad, ad if home else hd, tf[team], tf[opp], t)
-        X.append(to_vector(row))
+        X.append(to_vector(row, FEATURES_V2))
         y.append(float(r.total_points))
         meta.append((season, el, t, float(r.xP) if not pd.isna(r.xP) else 0.0, _mean(H, t, 4, "total_points"),
-                     row["minutes_r6"]))
+                     row["minutes_r6"], float(r.minutes), float(r.starts)))
     return X, y, meta
 
 
@@ -130,12 +135,40 @@ def evaluate(pred, y, meta):
     return res
 
 
+def aux_metrics(r, y, meta):
+    """Calibration of the classifiers and coverage of the quantiles at fixture-row level."""
+    y = np.asarray(y, dtype=np.float64)
+    mins = np.array([m[6] for m in meta]); st = np.array([m[7] for m in meta])
+    out = {}
+    for part, t in (("p_play", mins > 0), ("p60", mins >= 60), ("p_start", st > 0)):
+        if part in r:
+            p = np.clip(r[part], 1e-6, 1 - 1e-6); t = t.astype(float)
+            out[part] = {"brier": round(float(np.mean((p - t) ** 2)), 4),
+                         "logloss": round(float(-np.mean(t * np.log(p) + (1 - t) * np.log(1 - p))), 4),
+                         "mean_pred": round(float(p.mean()), 4), "mean_true": round(float(t.mean()), 4)}
+    for part, a in (("q10", 0.1), ("q90", 0.9)):
+        if part in r:
+            q = r[part]
+            out[part] = {"share_y_below_q": round(float(np.mean(y < q)), 4),
+                         "share_y_at_or_below_q": round(float(np.mean(y <= q)), 4),
+                         "pinball": round(float(np.mean(np.maximum(a * (y - q), (a - 1) * (y - q)))), 4)}
+    return out
+
+
+def stack(data, seasons):
+    X = np.array(sum((data[s][0] for s in seasons), []), dtype=np.float32)
+    y = np.array(sum((data[s][1] for s in seasons), []), dtype=np.float32)
+    m = sum((data[s][2] for s in seasons), [])
+    return X, y, m
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seasons", nargs="+", default=["2022-23", "2023-24", "2024-25", "2025-26"])
     ap.add_argument("--holdout", default="2025-26")
     ap.add_argument("--cache", default=str(ROOT / ".fpl_cache"))
     ap.add_argument("--out", default=str(ROOT / "models"))
+    ap.add_argument("--baseline", action="store_true", help="also score the old single regressor (v1 features)")
     a = ap.parse_args()
     cache = Path(a.cache)
     t0 = time.time()
@@ -145,26 +178,37 @@ def main():
     report = {}
     if a.holdout in data:
         tr = [s for s in a.seasons if s != a.holdout]
-        Xtr = np.array(sum((data[s][0] for s in tr), []), dtype=np.float32)
-        ytr = np.array(sum((data[s][1] for s in tr), []), dtype=np.float32)
-        m = lgb.train(PARAMS, lgb.Dataset(Xtr, ytr, feature_name=FEATURES), ROUNDS)
-        Xh, yh, mh = data[a.holdout]
-        ph = m.predict(np.array(Xh, dtype=np.float32))
-        report = {"train_seasons": tr, "holdout": a.holdout, **evaluate(ph, yh, mh)}
+        Xtr, ytr, mtr = stack(data, tr)
+        Xh, yh, mh = stack(data, [a.holdout])
+        b = fpl_model.fit(Xtr, ytr, [m[6] for m in mtr], [m[7] for m in mtr], FEATURES_V2, log=print)
+        r = fpl_model.predict(b, Xh)
+        report = {"train_seasons": tr, "holdout": a.holdout, "model": "two-stage v2",
+                  **evaluate(r["xp"], yh, mh), "aux": aux_metrics(r, yh, mh)}
+        if a.baseline:
+            idx = [FEATURES_V2.index(f) for f in FEATURES]
+            m1 = lgb.train(PARAMS, lgb.Dataset(Xtr[:, idx], ytr, feature_name=FEATURES), ROUNDS)
+            report["baseline_single_regressor_v1"] = evaluate(m1.predict(Xh[:, idx]), yh, mh)
         print(json.dumps(report, indent=1))
 
-    X = np.array(sum((data[s][0] for s in a.seasons), []), dtype=np.float32)
-    y = np.array(sum((data[s][1] for s in a.seasons), []), dtype=np.float32)
-    model = lgb.train(PARAMS, lgb.Dataset(X, y, feature_name=FEATURES), ROUNDS)
-    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    model.save_model(str(out / "fpl_points.txt"))
-    imp = sorted(zip(FEATURES, model.feature_importance("gain")), key=lambda x: -x[1])
-    meta = {"features": FEATURES, "trained_on": a.seasons, "rows": int(len(y)), "rounds": ROUNDS,
-            "params": PARAMS, "validation": report, "trained_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-            "top_features": [[k, round(float(v))] for k, v in imp[:12]]}
+    X, y, m = stack(data, a.seasons)
+    bundle = fpl_model.fit(X, y, [r[6] for r in m], [r[7] for r in m], FEATURES_V2, log=print)
+    out = Path(a.out)
+    fpl_model.save(bundle, out)
+    meta = {"model": "two-stage", "parts": fpl_model.PARTS, "features": FEATURES_V2, "trained_on": a.seasons,
+            "rows": int(len(y)), "spec": {k: {"params": p, "rounds": n} for k, (p, n) in fpl_model.SPEC.items()},
+            "validation": report, "trained_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "top_features": fpl_model.importance(bundle, FEATURES_V2),
+            "availability": AVAILABILITY_NOTE}
     (out / "fpl_points_meta.json").write_text(json.dumps(meta, indent=1))
-    print("saved", out / "fpl_points.txt", f"{(out / 'fpl_points.txt').stat().st_size/1024:.0f} KB",
+    print("saved bundle", {p: f"{fpl_model.path(out, p).stat().st_size/1024:.0f} KB" for p in bundle},
           f"total {time.time()-t0:.0f}s")
+
+
+AVAILABILITY_NOTE = ("Historical status/chance_of_playing/news are not in the training data (vaastav CSVs and "
+                     "element-summary only have per-GW stats), so availability is applied after the model in "
+                     "scripts/fpl_ai.py: p_play, p60, p_start and xp are multiplied by the FPL availability "
+                     "factor (0 for u/n, 'expected back' date gate, chance_of_playing_next_round ramping +25%/GW). "
+                     "Not calibrated on history.")
 
 
 if __name__ == "__main__":
