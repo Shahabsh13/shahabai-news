@@ -37,9 +37,10 @@ def iran():
             "week": max((r["p"] for r in rows), default=0), "updated_at": iso(upd) if upd else None}
 
 
-def espn(code, name):
-    d = get(f"https://site.api.espn.com/apis/v2/sports/soccer/{code}/standings")
-    entries = d["children"][0]["standings"]["entries"]
+def espn(code, name, entries=None):
+    if entries is None:
+        d = get(f"https://site.api.espn.com/apis/v2/sports/soccer/{code}/standings")
+        entries = d["children"][0]["standings"]["entries"]
     rows = []
     for e in entries:
         s = {(x.get("abbreviation") or x["name"]): x.get("value") for x in e["stats"]}
@@ -55,16 +56,49 @@ def espn(code, name):
             "week": max((r["p"] for r in rows), default=0), "updated_at": None}
 
 
+# continental league phases: ESPN slug, Persian title, zones by rank (from, to, colour, Persian label)
+UEFA_Z = [(1, 8, "#81D6AC", "صعود مستقیم به یک‌هشتم"), (9, 24, "#B5E7CE", "پلی‌آف حذفی"), (25, 36, "#FF7F84", "حذف")]
+ACL_Z = [(1, 8, "#81D6AC", "صعود به یک‌هشتم"), (9, 16, "#FF7F84", "حذف")]
+CUPS = [("uefa.champions", "لیگ قهرمانان اروپا", UEFA_Z), ("uefa.europa", "لیگ اروپا", UEFA_Z),
+        ("uefa.europa.conf", "لیگ کنفرانس اروپا", UEFA_Z)]
+ACL_REG = {"west": "غرب", "east": "شرق"}
+
+
+def zoned(lg, zones):
+    for r in lg["rows"]:
+        z = next((z for z in zones if z[0] <= r["rank"] <= z[1]), None)
+        r["zone"] = {"color": z[2], "label": z[3]} if z else None
+    return lg
+
+
+def cup(code, name, zones):
+    return [zoned(espn(code, name), zones)]
+
+
+def acl():
+    d = get("https://site.api.espn.com/apis/v2/sports/soccer/afc.champions/standings")
+    out = {}
+    for c in d.get("children") or []:
+        reg = next((k for k in ACL_REG if k in (c.get("name") or "").lower()), None)
+        if reg and c["standings"]["entries"]:
+            out[reg] = zoned(espn("afc.champions." + reg, "لیگ نخبگان آسیا · " + ACL_REG[reg], c["standings"]["entries"]), ACL_Z)
+    if not out:
+        raise ValueError("no ACL regions")
+    return [out[k] for k in ("west", "east") if k in out]
+
+
 def main():
     now = datetime.now(timezone.utc).isoformat()
     out, errors = [], []
-    for fn, args in [(iran, ())] + [(espn, a) for a in ESPN]:
+    jobs = [(iran, ())] + [(espn, a) for a in ESPN] + [(cup, a) for a in CUPS] + [(acl, ())]
+    for fn, args in jobs:
         try:
-            lg = fn(*args)
-            lg["updated_at"] = lg["updated_at"] or now
-            out.append(lg)
+            res = fn(*args)
+            for lg in res if isinstance(res, list) else [res]:
+                lg["updated_at"] = lg["updated_at"] or now
+                out.append(lg)
         except Exception as e:
-            errors.append(f"{args[0] if args else 'irn'}: {e}")
+            errors.append(f"{args[0] if args else fn.__name__}: {e}")
     if not out:
         raise SystemExit("no standings")
     json.dump({"generated_at": now, "leagues": out, "errors": errors},
