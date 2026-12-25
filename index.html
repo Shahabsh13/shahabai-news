@@ -1157,6 +1157,13 @@
       .x-ai__pk { display: flex; width: 100%; min-height: 32px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
       .x-ai__pk:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 4px; border-radius: 6px; }
       .x-ai__ck { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 18px; height: 18px; border: 1.5px solid var(--x-rule); border-radius: 50%; }
+      .v94-chv { flex: none; margin-inline-start: auto; position: relative; min-height: 30px; padding: 0 11px; border: 1px solid var(--x-accent); border-radius: 999px; background: none; font: inherit; font-size: 12px; font-weight: 600; color: var(--x-accent); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .14s var(--x-ease), color .14s var(--x-ease); }
+      .x-ai__lups { scroll-margin-top: 120px; }
+      .v94-chv::after { content: ""; position: absolute; inset: -7px -3px; }
+      .v94-chv[aria-pressed="true"] { background: var(--x-accent); color: var(--x-paper); }
+      .v94-chv:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; }
+      .x-wk__list > li.is-sel { background: var(--x-accent-soft); border-radius: 10px; }
+      @media (prefers-reduced-motion: reduce) { .v94-chv { transition: none; } }
       .x-wk__list > li.x-ai__chp { cursor: pointer; border-radius: 10px; -webkit-tap-highlight-color: transparent; transition: background-color .14s var(--x-ease); }
       .x-wk__list > li.x-ai__chp.is-sel { background: var(--x-accent-soft); box-shadow: inset 0 0 0 1px var(--x-accent); border-top-color: transparent; }
       .x-wk__list > li.x-ai__chp.is-sel + li { border-top-color: transparent; }
@@ -12721,6 +12728,16 @@
   }
   var fplTab = "team", fplInjAll = false;
   function arr(v) { return Array.isArray(v) ? v : []; }
+  /* «تحلیل هفته» lives in «هفته N» next to «دقت پیش‌بینی» (v94): owner = fpl.json analysis, friend = engine analysis or the light faAn */
+  function fplWkAn() {
+    var md = fplMode(), an = "";
+    if (md === "owner") an = fplAn(FPL && FPL.analysis, FPL);
+    else if (md === "friend") {
+      if (fAi()) an = fplAn(FDATA && FDATA.analysis, FDATA);
+      else { var fr = faGet(), R = fr && fr.r; an = R ? faAn(R) : '<p class="x-ai__soon">' + (fr ? "داده‌ی کافی برای تحلیل این تیم نیست" : "در حال آماده‌سازی…") + "</p>"; }
+    }
+    return an ? '<div class="x-ai__card">' + an + "</div>" : "";
+  }
   function fplWeek(o) {
     var h = "", mineTag = ' <span class="x-wk__mine">در تیم تو</span>';
     FPW = {}; fpwN = 0;
@@ -12739,6 +12756,7 @@
     h += '<div class="x-fpl__sec"><p class="x-wk__sum"><span>' + sum.join(" · ") + "</span>" +
       (o.finished === false ? '<span class="x-wk__tag">هفته در جریان</span>' : "") + "</p></div>";
     h += v9Acc(o);
+    h += fplWkAn();
 
     var tb = o.top_by_pos || {}, POS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
     var rows = ["GK", "DEF", "MID", "FWD"].filter(function (k) { return arr(tb[k]).length; });
@@ -12791,8 +12809,8 @@
     return h;
   }
   /* «هوش»: analysis (fpl.json) + transfers, lineup and chips (fpl_ai.json); English digits */
-  var FPLAI = null, fplAiBusy = false, fplAiSec = "an", AISEC_KEY = "fplAiSec";
-  try { var aiS0 = localStorage.getItem(AISEC_KEY); if (aiS0 === "an" || aiS0 === "rec" || aiS0 === "lp") fplAiSec = aiS0; } catch (e) {}
+  var FPLAI = null, fplAiBusy = false, fplAiSec = "rec", AISEC_KEY = "fplAiSec";
+  try { var aiS0 = localStorage.getItem(AISEC_KEY); if (aiS0 === "rec" || aiS0 === "lp") fplAiSec = aiS0; } catch (e) {}
   var AIPOS = { GK: "دروازه‌بان", DEF: "مدافع", MID: "هافبک", FWD: "مهاجم" };
   function aiBad(o) { return !o || typeof o !== "object" || !!o.error; }
   function aiP(v) { return '<bdi dir="ltr">£' + (has(v) ? (+v).toFixed(1) : "—") + "</bdi>"; }
@@ -13289,7 +13307,7 @@
         if (faKey() !== k) return;
         var r = null; try { r = faCalc(FDATA); } catch (e) {}
         FAR = { k: k, r: r };
-        if (fplTab === "ai") renderFpl();
+        if (fplTab === "ai" || fplTab === "week") renderFpl();
       };
       if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 800 }); else setTimeout(run, 30);
     }
@@ -13344,7 +13362,8 @@
   /* the old fixture table stays, folded under the plan */
   function v9FxD(j) { return '<details class="v9-fxd"><summary>جدول بازی‌های 15 بازیکن</summary>' + fxPlan(j) + "</details>"; }
   function fplAiTab() {
-    var S = [["an", "تحلیل"], ["rec", "پیشنهاد"], ["lp", "لیگ من"]], j = FPLAI, h = "";
+    var S = [["rec", "پیشنهاد"], ["lp", "لیگ من"]], j = FPLAI, h = "";
+    if (fplAiSec !== "rec" && fplAiSec !== "lp") fplAiSec = "rec";
     var grp = function (t) { return '<h3 class="x-ai__grp">' + t + "</h3>"; };
     h += '<div class="x-aiseg" role="group" aria-label="بخش‌های هوش">' + S.map(function (s) {
       return '<button type="button" data-aisec="' + s[0] + '" aria-pressed="' + (fplAiSec === s[0]) + '">' + s[1] + "</button>";
@@ -13354,8 +13373,7 @@
       /* owner-only analysis stays hidden for other ids; the players list and (with a team) the fixture planner stay */
       var fr = md === "friend" ? faGet() : null, R = fr && fr.r;
       var soon = '<p class="x-ai__soon">' + (md === "friend" ? (fr ? "داده‌ی کافی برای تحلیل این تیم نیست" : "در حال آماده‌سازی…") : "برای تحلیل، اول در «تیم من» تیم فانتزی‌ت رو وصل کن") + "</p>";
-      if (fplAiSec === "an") h += '<div class="x-ai__card">' + (R ? faAn(R) : soon) + "</div>";
-      else if (fplAiSec === "rec") {
+      if (fplAiSec === "rec") {
         if (R) {
           if (sbOn()) return h + sbView();
           h += grp("ترنسفر") + aiCard("ترنسفر", aiTransfers({ optimizer: R.op, next_gw: R.gw }) + sbBtn());
@@ -13370,17 +13388,13 @@
     }
     var TA = FA ? FDATA : FPL;
     if (FA) j = FA;
-    if (fplAiSec === "an") {
-      var an = fplAn(TA && TA.analysis, TA);
-      h += an ? '<div class="x-ai__card">' + an + "</div>" : aiCard("تحلیل هفته", aiSoon());
-    } else if (fplAiSec === "rec") {
+    if (fplAiSec === "rec") {
       if (sbOn()) return h + sbView();
       h += grp("ترنسفر");
       h += aiCard("ترنسفر", j ? aiTransfers(j) + sbBtn() : aiSoon());
       h += aiCard("بررسی پست‌ها", j ? aiPositions(j.my_team) : aiSoon());
       h += grp("ترکیب");
       h += aiCard("ترکیب هفته‌ی بعد", j ? aiLineup(j) : aiSoon());
-      h += aiCard("چیپ‌ها", j ? aiChips(j.chips, j) : aiSoon());
       h += grp("برنامه");
       h += aiCard("برنامه‌ی چند هفته‌ای", (j ? v9Plan(j) : aiSoon()) + v9FxD(j));
     } else {
@@ -14136,11 +14150,20 @@
         '<p class="x-fpl__note">' + (P.fixed ? "طبق برنامه‌ی انتخاب‌شده در «ترنسفر» · " : "") + "کاپیتان " + nmE(P.cap ? P.cap.name : "—") + " · بانک " + aiP(P.bank) + "</p></li>";
     }).join("") + "</ol>";
     var ch = V9PL.ch;
-    if (ch.length) h += '<p class="x-lg__sub">بهترین هفته برای چیپ‌ها</p><ul class="x-wk__list">' + ch.map(function (c) {
-      return '<li><div class="x-wk__row"><b>' + esc(c.fa) + '</b><span class="x-wk__tag" dir="ltr">GW ' + en(c.gw) + "</span>" +
-        '<span class="x-ai__vd x-an__chip' + (c.worth ? " is-up" : "") + '">' + (c.worth ? "ارزش دارد" : "کم‌ارزش") + "</span></div>" +
+    /* the only chips list (v94): best GW per chip; wildcard / free hit rows keep the v89 view-only lineup button */
+    var CK = { wildcard: "wc", freehit: "fh" }, vw = 0;
+    if (ch.length) h += '<p class="x-lg__sub">چیپ‌ها · بهترین هفته</p><ul class="x-wk__list">' + ch.map(function (c) {
+      var k = CK[c.name], ok = !!PO && !!k && PO.o.some(function (o) { return o.k === k; }), sl = ok && PO.sel === k;
+      if (ok) vw++;
+      return '<li' + (sl ? ' class="is-sel"' : "") + '><div class="x-wk__row"><b>' + esc(c.fa) + '</b><span class="x-wk__tag" dir="ltr">GW ' + en(c.gw) + "</span>" +
+        '<span class="x-ai__vd x-an__chip' + (c.worth ? " is-up" : "") + '">' + (c.worth ? "ارزش دارد" : "کم‌ارزش") + "</span>" +
+        (ok ? '<button type="button" class="v94-chv" data-aiplan="' + k + '" data-aiw="c" aria-pressed="' + sl + '" aria-label="' + esc(c.fa + "؛ ترکیب پیشنهادی این چیپ را در «ترکیب هفته‌ی بعد» نشان بده") + '">' + (sl ? "در حال نمایش" : "دیدن ترکیب") + "</button>" : "") + "</div>" +
         '<p class="x-fpl__note">' + c.why + (c.exp != null ? ' · تا <bdi dir="ltr">GW ' + en(c.exp) + "</bdi>" : "") + "</p></li>";
     }).join("") + "</ul>";
+    else if (j && !aiBad(j.chips)) h += '<p class="x-lg__sub">چیپ‌ها</p><p class="x-fpl__muted">چیپی در دسترس نیست</p>';
+    var cxn = j && !aiBad(j.chips) ? j.chips.expiry_note_fa : "";
+    if (cxn) h += '<p class="x-fpl__note">' + esc(cxn) + "</p>";
+    if (vw) h += '<p class="x-fpl__note">«دیدن ترکیب» تیم پیشنهادی وایلدکارت/فری‌هیت را فقط برای دیدن در «ترکیب هفته‌ی بعد» نشان می‌دهد</p>';
     h += '<p class="x-fpl__note">عدد هر هفته = پیش‌بینی بهترین ترکیب با کاپیتان، منهای جریمه. بقیه‌ی هفته‌ها با پیش‌بینی فعلی حساب شده و بعد از هر هفته عوض می‌شود.</p>';
     return h;
   }
@@ -14295,26 +14318,6 @@
     }
     if (md === "friend" && FDATA) { var fsp = fplSpark(FDATA); if (fsp) h += '<div class="x-fpl__sec">' + fsp + "</div>"; }
 
-    var cp = T.captain_pick;
-    if (cp && cp.name) {
-      var cur = squad.filter(function (p) { return p.captain; })[0];
-      h += '<div class="x-fpl__sec"><h4>پیشنهاد کاپیتان</h4><p class="x-fpl__line">' + esc(cp.name) + (cp.team ? " <small>(" + esc(cp.team) + ")</small>" : "") + "</p>" +
-        (cp.reason ? '<p class="x-fpl__muted">' + esc(cp.reason) + "</p>" : "") +
-        (cur && cur.name !== cp.name ? '<p class="x-fpl__note">کاپیتان فعلی: ' + esc(cur.name) + "</p>" : "") + "</div>";
-    }
-
-    var sell = Array.isArray(T.sell) ? T.sell : [];
-    if (sell.length) {
-      h += '<div class="x-fpl__sec"><h4>پیشنهاد تعویض</h4>' + sell.map(function (s) {
-        var reps = (s.replacements || []).slice(0, 3);
-        return '<div class="x-fpl__sell"><p class="x-fpl__line">' + esc(s.name) + " <small>(" + esc(s.team) + ")</small> ← <small>" + esc(s.reason || "") + "</small></p>" +
-          (s.news_fa ? '<p class="x-fpl__note">' + esc(s.news_fa) + "</p>" : "") +
-          (reps.length ? '<ul class="x-fpl__reps">' + reps.map(function (r) {
-            return "<li><b>" + esc(r.name) + '</b><span class="x-fpl__tm">' + esc(r.team) + '</span><span class="x-fpl__v">' + gbp(r.price) + " · پیش‌بینی " + num(r.ep_next, 1) + "</span></li>";
-          }).join("") + "</ul>" : "") + "</div>";
-      }).join("") + "</div>";
-    }
-
     var pn = (Array.isArray(T.player_news) ? T.player_news : []).filter(function (n) { return n && n.title; }).slice(0, 5);
     if (pn.length) {
       h += '<div class="x-fpl__sec"><h4>خبرهای بازیکنان تو</h4><ul class="x-fpl__news">' + pn.map(function (n) {
@@ -14344,6 +14347,7 @@
         var w_ = pk.dataset.aiw || "t";
         aiPlanSet(PO.gw, pk.dataset.aiplan); aiPlanFade = true; renderFpl();
         var nk = $("x-fpl").querySelector('button[data-aiplan="' + pk.dataset.aiplan + '"][data-aiw="' + w_ + '"]'); if (nk) nk.focus({ preventScroll: true });
+        if (w_ === "c") { var lus = $("x-fpl").querySelector(".x-ai__lups"); if (lus) { var sp = lus.querySelector('[aria-pressed="true"]'); if (sp) sp.scrollIntoView({ block: "nearest", inline: "nearest" }); lus.scrollIntoView({ behavior: "smooth", block: "start" }); } }
       }
       return;
     }
@@ -14521,7 +14525,7 @@
   }
   /* other ids get the owner's full analysis on the device: assets/fpl-friend.js (port of collect_fpl.py + fpl_ai.py,
      same predictions from fpl_ai.json) and GLPK (assets/glpk.js, same MILP as the server); the lite builder above is the fallback */
-  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "93";
+  var FENG = null, FGLPK = null, FBLD = null, LGA = {}, lgaSel = null, FV = "94";
   function fEngine() {
     if (!FENG) FENG = new Promise(function (res, rej) {
       if (window.FPLF) { res(window.FPLF); return; }
