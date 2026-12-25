@@ -16,12 +16,16 @@ def main():
         it = dict(it)
         body_fa = it.pop("body_fa", None)
         body = it.pop("body", None)
+        sum3 = it.pop("sum3", None)   # 3-line summary lives with the body to keep lite small
         iid = str(it.get("id") or "")
         text = body_fa or body
         if iid and text:
             rec = {"fa": body_fa} if body_fa else {}
             if body and not body_fa:
                 rec["en"] = body
+            if sum3:
+                rec["sum3"] = sum3
+                it["has_sum3"] = True
             shards.setdefault(iid[:2], {})[iid] = rec
             it["has_body"] = True
         items.append(it)

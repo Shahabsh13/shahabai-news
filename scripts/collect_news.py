@@ -284,7 +284,7 @@ def main():
     merged = {}
     for item in list(previous.values()) + collected:
         old = merged.get(item["url"]) or previous.get(item["url"]) or {}
-        for key in ("title_fa", "summary_fa", "body", "body_fa", "body_tried", "cat_by", "src_cat"):
+        for key in ("title_fa", "summary_fa", "body", "body_fa", "body_tried", "cat_by", "src_cat", "cat_conf", "sum3"):
             if old.get(key) and not item.get(key):
                 item[key] = old[key]
         if old.get("cat_by") and item.get("cat_by") == old.get("cat_by"):
@@ -340,6 +340,13 @@ def main():
         if time.monotonic() - started > ENRICH_BUDGET_SEC:
             break
         enrich(item)
+
+    # News AI pass: story clusters, importance/top, 3-line summaries, tax alerts (additive fields).
+    try:
+        from news_ai import run as news_ai_run
+        news_ai_run(unique, now)
+    except Exception as exc:
+        print("news_ai skipped:", exc)
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps({

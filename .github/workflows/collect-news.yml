@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -31,9 +31,16 @@ jobs:
         with:
           path: ~/.cache/fastembed
           key: fastembed-minilm-l12-v1
+      - name: Cache story embeddings (clusters / summaries)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/news-emb
+          key: news-emb-${{ github.run_id }}
+          restore-keys: news-emb-
       - name: Collect recent RSS items
         env:
           FASTEMBED_CACHE_PATH: ~/.cache/fastembed
+          NEWS_EMB_CACHE: ~/.cache/news-emb/emb.npz
         run: |
           pip install --quiet trafilatura fastembed
           python scripts/collect_news.py
