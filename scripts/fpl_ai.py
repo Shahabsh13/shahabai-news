@@ -381,8 +381,8 @@ def _moves(chosen, squad, by_id, sell):
         i = next((x for x in ins if x["pos"] == o["pos"]), None)
         if i:
             ins.remove(i)
-        mv.append({"out": o["name"], "out_team": o["team"], "sell_price": sell[o["id"]] / 10,
-                   "in": i["name"] if i else None, "in_team": i["team"] if i else None,
+        mv.append({"out": o["name"], "out_team": o["team"], "out_id": o["id"], "sell_price": sell[o["id"]] / 10,
+                   "in": i["name"] if i else None, "in_team": i["team"] if i else None, "in_id": i["id"] if i else None,
                    "in_price": i["price"] if i else None,
                    "gain3": round(i["score3"] - o["score3"], 2) if i else None})
     return mv
@@ -429,12 +429,15 @@ def run_optimizer(allp, squad, sell, bank, ft_left, by_id, gws, w):
     else:
         why = (f"{rec['transfers']} انتقال" + (f" با {rec['hit_cost']}- امتیاز جریمه" if rec["hits"] else " رایگان")
                + f"؛ سود خالص پیش‌بینی‌شده {rec['gain_vs_roll']} امتیاز (وزنی، {len(w)} هفته)")
-    new_squad = [by_id[i] for i in rec["_squad"]]
+    # the lineup is for the no-hit plan: the site defaults to it and lets the user pick another plan (lineup rebuilt on the device)
+    lu_plan = best_free if rec["hits"] else rec
+    new_squad = [by_id[i] for i in lu_plan["_squad"]]
     res = {"horizon": gws[:len(w)], "weights": w, "free_transfers": ft_left, "bank": bank / 10,
            "plans": [{k: v for k, v in p.items() if k != "_squad"} for p in plans],
            "recommended": {"transfers": rec["transfers"], "hits": rec["hits"], "moves": rec["moves"],
                            "gain_vs_roll": rec["gain_vs_roll"], "reason_fa": why},
-           "next_gw_lineup": lineup(new_squad, 0)}
+           "next_gw_lineup": lineup(new_squad, 0),
+           "lineup_plan": {"transfers": lu_plan["transfers"], "hits": lu_plan["hits"]}}
     if rec["hits"]:
         res["recommended"]["net_vs_best_free"] = round(rec["net_weighted"] - best_free["net_weighted"], 2)
         res["safe_alternative"] = {"transfers": best_free["transfers"], "moves": best_free["moves"],
@@ -489,6 +492,7 @@ def chip_hints(bs, fpl, squad, allp, sell, bank, by_id, gws, w, opt):
                 gain = round(r["xi_weighted"] - best_ft, 2)
                 wc = next(a for a in avail if a["name"] == "wildcard")
                 hints.append({"chip": "wildcard", "gain3": gain, "worth": gain >= 15, "transfers": len(r["squad"] - ids),
+                              "squad": sorted(r["squad"]),   # the chip's 15 (ids); the site shows its lineup when the chip is tapped
                               "expires_gw": wc["expires_gw"],
                               "note_fa": f"وایلدکارت نسبت به بهترین برنامه با انتقال رایگان ≈ {gain} امتیاز وزنی در ۳ هفته سود دارد"
                               + ("؛ ارزش استفاده دارد" if gain >= 15 else "؛ فعلاً لازم نیست")
@@ -499,7 +503,7 @@ def chip_hints(bs, fpl, squad, allp, sell, bank, by_id, gws, w, opt):
             r = optimize(c1, ids, sell, bank, [1.0], k=None)
             if r:
                 gain = round(r["xi_weighted"] - cur, 2)
-                hints.append({"chip": "freehit", "gw": gws[0], "gain": gain, "worth": gain >= 15,
+                hints.append({"chip": "freehit", "gw": gws[0], "gain": gain, "worth": gain >= 15, "squad": sorted(r["squad"]),
                               "note_fa": f"فری‌هیت در هفته {gws[0]} ≈ {gain} امتیاز بیشتر"
                               + ("؛ ارزشش را دارد" if gain >= 15 else "؛ برای هفته بلنک/دوبل نگهش دار")})
     soon = [a for a in avail if a["expires_gw"] - nxt <= 5]

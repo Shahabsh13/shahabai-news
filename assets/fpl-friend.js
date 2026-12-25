@@ -385,7 +385,7 @@
     return outs.map(function (o) {
       var j = -1; for (var q = 0; q < ins.length; q++) if (ins[q].pos === o.pos) { j = q; break; }
       var i = j >= 0 ? ins.splice(j, 1)[0] : null;
-      return { out: o.name, out_team: o.team, sell_price: sell[o.id] / 10, "in": i ? i.name : null, in_team: i ? i.team : null,
+      return { out: o.name, out_team: o.team, out_id: o.id, sell_price: sell[o.id] / 10, "in": i ? i.name : null, in_team: i ? i.team : null, in_id: i ? i.id : null,
         in_price: i ? i.price : null, gain3: i ? rnd(i.score3 - o.score3, 2) : null };
     });
   }
@@ -455,7 +455,9 @@
       var res = { horizon: gws.slice(0, w.length), weights: w, free_transfers: ftLeft, bank: bank / 10,
         plans: plans.map(function (p) { var c = {}; for (var k in p) if (k !== "_squad") c[k] = p[k]; return c; }),
         recommended: { transfers: rec.transfers, hits: rec.hits, moves: rec.moves, gain_vs_roll: rec.gain_vs_roll, reason_fa: why },
-        next_gw_lineup: lineup(keys(rec._squad).map(function (i) { return byId[i]; }), 0) };
+        /* lineup for the no-hit plan (the site defaults to it; other plans are rebuilt on the device) */
+        next_gw_lineup: lineup(keys((rec.hits ? bestFree : rec)._squad).map(function (i) { return byId[i]; }), 0),
+        lineup_plan: { transfers: (rec.hits ? bestFree : rec).transfers, hits: (rec.hits ? bestFree : rec).hits } };
       if (rec.hits) {
         res.recommended.net_vs_best_free = rnd(rec.net_weighted - bestFree.net_weighted, 2);
         res.safe_alternative = { transfers: bestFree.transfers, moves: bestFree.moves, gain_vs_roll: bestFree.gain_vs_roll,
@@ -498,7 +500,7 @@
         return optimize(solve, cands, ids, sell, bank, w, null).then(function (r) {
           if (!r) return;
           var gain = rnd(r.xi_weighted - bestFt, 2), wc = avail.filter(function (a) { return a.name === "wildcard"; })[0];
-          hints.push({ chip: "wildcard", gain3: gain, worth: gain >= 15, transfers: keys(r.squad).filter(function (i) { return !ids[i]; }).length, expires_gw: wc.expires_gw,
+          hints.push({ chip: "wildcard", gain3: gain, worth: gain >= 15, transfers: keys(r.squad).filter(function (i) { return !ids[i]; }).length, squad: keys(r.squad).sort(function (a, b) { return a - b; }), expires_gw: wc.expires_gw,
             note_fa: "وایلدکارت نسبت به بهترین برنامه با انتقال رایگان ≈ " + pf(gain) + " امتیاز وزنی در ۳ هفته سود دارد" + (gain >= 15 ? "؛ ارزش استفاده دارد" : "؛ فعلاً لازم نیست")
               + (wc.expires_gw - gws[0] <= 6 ? " (تا هفته " + wc.expires_gw + " منقضی می‌شود)" : "") });
         });
@@ -508,7 +510,7 @@
         return optimize(solve, c1, ids, sell, bank, [1.0], null).then(function (r) {
           if (!r) return;
           var gain = rnd(r.xi_weighted - cur, 2);
-          hints.push({ chip: "freehit", gw: gws[0], gain: gain, worth: gain >= 15, note_fa: "فری‌هیت در هفته " + gws[0] + " ≈ " + pf(gain) + " امتیاز بیشتر" + (gain >= 15 ? "؛ ارزشش را دارد" : "؛ برای هفته بلنک/دوبل نگهش دار") });
+          hints.push({ chip: "freehit", gw: gws[0], gain: gain, worth: gain >= 15, squad: keys(r.squad).sort(function (a, b) { return a - b; }), note_fa: "فری‌هیت در هفته " + gws[0] + " ≈ " + pf(gain) + " امتیاز بیشتر" + (gain >= 15 ? "؛ ارزشش را دارد" : "؛ برای هفته بلنک/دوبل نگهش دار") });
         });
       });
     }
