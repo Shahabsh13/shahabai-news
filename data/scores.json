@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T13:38:07.953001Z",
+ "generated_at": "2026-12-26T14:08:09.917141Z",
  "window": {
   "from": "2026-12-21T00:00:00Z",
-  "to": "2026-12-28T13:38:07.953001Z"
+  "to": "2026-12-28T14:08:09.917141Z"
  },
  "leagues": [
   {
@@ -3090,8 +3090,8 @@
      "league": "eng.1",
      "date": "2026-12-26T12:30Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Aston Villa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -3129,6 +3129,66 @@
        "type": "yellow",
        "team": "home",
        "player": "Matty Cash"
+      },
+      {
+       "minute": "59'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Boubacar Kamara"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Noah Okafor",
+       "player_out": "Ilia Gruev"
+      },
+      {
+       "minute": "62'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Daniel James",
+       "player_out": "Melvin Bard"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Aaron Wan-Bissaka",
+       "player_out": "Matty Cash"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ibrahim Mbaye",
+       "player_out": "Emiliano Buendía"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lukas Nmecha",
+       "player_out": "Harry Wilson"
+      },
+      {
+       "minute": "75'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Ross Barkley"
+      },
+      {
+       "minute": "77'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Brian Madjo",
+       "player_out": "Nicolas Jackson"
+      },
+      {
+       "minute": "78'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Noah Okafor"
       }
      ],
      "images": [],
@@ -3152,7 +3212,8 @@
          "name": "Matty Cash",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Ian Maatsen",
@@ -3194,13 +3255,15 @@
          "name": "Nicolas Jackson",
          "num": "11",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Emiliano Buendía",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Johan Manzambi",
@@ -3220,13 +3283,15 @@
          "name": "Brian Madjo",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Aaron Wan-Bissaka",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marco Bizot",
@@ -3262,7 +3327,8 @@
          "name": "Ibrahim Mbaye",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -3285,7 +3351,8 @@
          "name": "Melvin Bard",
          "num": "26",
          "pos": "LM",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Tarik Muharemovic",
@@ -3309,7 +3376,8 @@
          "name": "Ilia Gruev",
          "num": "44",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Ao Tanaka",
@@ -3333,7 +3401,8 @@
          "name": "Harry Wilson",
          "num": "10",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -3341,7 +3410,8 @@
          "name": "Daniel James",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Callum Mills",
@@ -3365,7 +3435,8 @@
          "name": "Lukas Nmecha",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joe Rodon",
@@ -3389,7 +3460,8 @@
          "name": "Noah Okafor",
          "num": "19",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
