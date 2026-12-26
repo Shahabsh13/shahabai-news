@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T19:08:08.231932Z",
+ "generated_at": "2026-12-26T19:38:01.194583Z",
  "window": {
   "from": "2026-12-21T00:00:00Z",
-  "to": "2026-12-28T19:08:08.231932Z"
+  "to": "2026-12-28T19:38:01.194583Z"
  },
  "leagues": [
   {
@@ -5095,9 +5095,9 @@
      "id": "eng.1-401878733",
      "league": "eng.1",
      "date": "2026-12-26T17:30Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Hull City",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
@@ -5164,13 +5164,60 @@
        "type": "yellow",
        "team": "home",
        "player": "Regan Slater"
+      },
+      {
+       "minute": "82'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Milos Kerkez"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Federico Chiesa",
+       "player_out": "Rio Ngumoha"
+      },
+      {
+       "minute": "83'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Kostas Tsimikas",
+       "player_out": "Milos Kerkez"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Christos Mouzakitis",
+       "player_out": "Regan Slater"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Joe Gelhardt",
+       "player_out": "Mohamed Belloumi"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Lewis Koumas",
+       "player_out": "Víctor Muñoz"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Lucas Gourna-Douath"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878733",
      "lang": "en",
-     "attendance": null,
+     "attendance": 24470,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -5225,7 +5272,8 @@
          "name": "Regan Slater",
          "num": "27",
          "pos": "LM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Ilyas Ansah",
@@ -5238,7 +5286,8 @@
          "name": "Mohamed Belloumi",
          "num": "10",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Sorba Thomas",
@@ -5279,7 +5328,8 @@
          "name": "Joe Gelhardt",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Herrington",
@@ -5291,7 +5341,8 @@
          "name": "Christos Mouzakitis",
          "num": "36",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Dillon Phillips",
@@ -5327,7 +5378,8 @@
          "name": "Milos Kerkez",
          "num": "6",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Trey Nyoni",
@@ -5369,13 +5421,15 @@
          "name": "Rio Ngumoha",
          "num": "73",
          "pos": "RF",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Víctor Muñoz",
          "num": "23",
          "pos": "LF",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -5383,13 +5437,15 @@
          "name": "Kostas Tsimikas",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lewis Koumas",
          "num": "67",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Luke Chambers",
@@ -5408,7 +5464,8 @@
          "name": "Federico Chiesa",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Giovanni Leoni",
