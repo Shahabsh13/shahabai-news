@@ -8,7 +8,10 @@
  *   NewsApp.getTeam() → Promise<{ok:true, me:{entry,first_name,last_name}, team:{picks,chips,transfers}, at}
  *                               | {ok:false, error:"notlogged"|"expired"|"network"|"server"|"timeout"}>
  *   NewsApp.setTheme(dark, bg)        status bar colour
- *   NewsApp.setNotify(on, cats) / setNotifyCats(cats)   native notifications (event {type:"notify", on, perm})
+ *   NewsApp.setNotify(on, cats) / setNotifyCats(cats)   native notifications (event {type:"notify", on, perm, state})
+ *   (1.0.4) state().notify also has last {at, ok, n, err}, alerts {deadline, lineup, pStatus, pPrice, pLive}, exact, xiaomi;
+ *   state().online.  NewsApp.setAlerts(obj) / checkNow() / openSettings("xiaomi"|"autostart"|"battery"|"exact"|"notifications"|"app")
+ *   event {type:"net", online} when the connection comes or goes.
  * __NA_STATE__ and __NA_VERSION__ are filled in by the app.
  */
 (function () {
@@ -20,6 +23,7 @@
   window.__newsAppPush = function (m) {
     if (!m || typeof m !== 'object') return;
     if (m.state) st = m.state;
+    if (m.type === 'net' && st) st.online = !!m.online;
     if (m.type === 'team' && m.rid && wait[m.rid]) { var f = wait[m.rid]; delete wait[m.rid]; f(m); }
     emit(m);
   };
@@ -40,7 +44,10 @@
     },
     setTheme: function (dark, bg) { send({ cmd: 'theme', dark: !!dark, bg: String(bg || '') }); },
     setNotify: function (on, cats) { send({ cmd: 'notify', on: !!on, cats: Array.isArray(cats) ? cats : [] }); },
-    setNotifyCats: function (cats) { send({ cmd: 'notifyCats', cats: Array.isArray(cats) ? cats : [] }); }
+    setNotifyCats: function (cats) { send({ cmd: 'notifyCats', cats: Array.isArray(cats) ? cats : [] }); },
+    setAlerts: function (a) { var o = {}; ['deadline', 'lineup', 'pStatus', 'pPrice', 'pLive'].forEach(function (k) { if (a && k in a) o[k] = !!a[k]; }); send({ cmd: 'alerts', alerts: o }); },
+    checkNow: function () { send({ cmd: 'checkNow' }); },
+    openSettings: function (what) { send({ cmd: 'openSettings', what: String(what || 'app') }); }
   };
   send({ cmd: 'hello' });
 })();

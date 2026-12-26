@@ -309,6 +309,7 @@ class FplSession(private val act: Activity, private val host: Host) {
         if (r.optBoolean("ok")) {
             store.expired = false
             r.optJSONObject("me")?.optLong("entry")?.let { if (it > 0) store.entry = it }
+            try { FplData.saveTeam(act, r) } catch (e: Exception) {}   // 1.0.4: squad for lineup warnings / player alerts
         }
         host.onFplTeam(rid, r)
         host.onFplState()

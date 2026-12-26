@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «دستیار خبری» home-screen widget: deadline countdown, live GW points, top headline (RTL, English digits) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:background="@drawable/widget_bg"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layoutDirection="rtl">
+        <TextView
+            android:id="@+id/w_gw"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="start"
+            android:textDirection="rtl"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/w_accent"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:text="ددلاین فانتزی" />
+        <TextView
+            android:id="@+id/w_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textDirection="rtl"
+            android:maxLines="1"
+            android:textColor="@color/w_ink"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:text="—" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/w_deadline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:textDirection="rtl"
+        android:maxLines="1"
+        android:textColor="@color/w_ink2"
+        android:textSize="12sp"
+        android:text="" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal"
+        android:layoutDirection="rtl"
+        android:gravity="center_vertical">
+        <TextView
+            android:id="@+id/w_ptsl"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="start"
+            android:textDirection="rtl"
+            android:maxLines="1"
+            android:textColor="@color/w_ink2"
+            android:textSize="12sp"
+            android:text="امتیاز زنده" />
+        <TextView
+            android:id="@+id/w_pts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/w_accent"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="—" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        android:src="@drawable/widget_rule"
+        android:scaleType="fitXY"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/w_news"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="start|top"
+        android:textDirection="rtl"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:lineSpacingMultiplier="1.1"
+        android:textColor="@color/w_ink"
+        android:textSize="13sp"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/w_upd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:textDirection="rtl"
+        android:maxLines="1"
+        android:textColor="@color/w_ink2"
+        android:textSize="10sp"
+        android:text="" />
+</LinearLayout>

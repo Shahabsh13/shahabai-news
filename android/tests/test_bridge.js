@@ -1,0 +1,30 @@
+// node android/tests/test_bridge.js — window.NewsApp bridge (assets/newsapp_bridge.js) with a mocked native side
+'use strict';
+const fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert');
+const src = fs.readFileSync(path.join(__dirname, '../app/src/main/assets/newsapp_bridge.js'), 'utf8');
+const state = { fpl: { loggedIn: false }, notify: { on: true, perm: 'granted', last: { at: 1, ok: true, n: 2 }, alerts: { deadline: true, lineup: true, pStatus: true, pPrice: false, pLive: true }, exact: false, xiaomi: true }, online: true };
+const js = src.split('__NA_STATE__').join(JSON.stringify(state)).split('__NA_VERSION__').join('1.0.4');
+const sent = [], events = [];
+class CustomEvent { constructor(t, o) { this.type = t; this.detail = o && o.detail; } }
+const win = { NewsAppBridge: { postMessage: m => sent.push(JSON.parse(m)) }, dispatchEvent: e => events.push(e) };
+win.window = win;
+vm.runInNewContext(js, { window: win, CustomEvent, JSON, Promise, setTimeout, Date });
+let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
+const A = win.NewsApp;
+ok(A && A.isApp() && A.version === '1.0.4', 'NewsApp present');
+ok(sent[0].cmd === 'hello', 'hello on load');
+ok(A.state().notify.alerts.pPrice === false && A.state().notify.exact === false && A.state().notify.xiaomi === true, 'state carries 1.0.4 notify fields');
+A.setAlerts({ deadline: false, pLive: 0, bogus: true });
+let m = sent[sent.length - 1];
+ok(m.cmd === 'alerts' && JSON.stringify(m.alerts) === JSON.stringify({ deadline: false, pLive: false }), 'setAlerts sends known keys only, as booleans');
+A.checkNow(); ok(sent[sent.length - 1].cmd === 'checkNow', 'checkNow');
+A.openSettings('xiaomi'); m = sent[sent.length - 1]; ok(m.cmd === 'openSettings' && m.what === 'xiaomi', 'openSettings');
+A.openSettings(); ok(sent[sent.length - 1].what === 'app', 'openSettings default');
+win.__newsAppPush({ type: 'net', online: false });
+ok(A.state().online === false && events[events.length - 1].detail.type === 'net', 'net event updates state + fires newsapp');
+win.__newsAppPush({ type: 'notify', on: true, state: Object.assign({}, state, { notify: Object.assign({}, state.notify, { last: { at: 5, ok: false, n: 0, err: 'network' } }) }) });
+ok(A.state().notify.last.err === 'network', 'notify push replaces state');
+A.setNotify(true, ['a']); ok(sent[sent.length - 1].cmd === 'notify' && sent[sent.length - 1].on === true, 'setNotify unchanged');
+const p = A.getTeam(); const rid = sent[sent.length - 1].rid;
+win.__newsAppPush({ type: 'team', rid, ok: true });
+p.then(r => { ok(r.ok === true, 'getTeam resolves'); console.log('bridge tests: ' + n + ' passed'); });

@@ -5,6 +5,10 @@ import android.annotation.SuppressLint
 import android.app.AlertDialog
 import android.content.Context
 import android.content.Intent
+import android.content.SharedPreferences
+import android.net.ConnectivityManager
+import android.net.Network
+import android.net.NetworkCapabilities
 import android.graphics.Color
 import android.net.Uri
 import android.os.Build
@@ -16,6 +20,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
+import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
 import android.webkit.WebSettings
 import android.webkit.WebView
@@ -60,11 +65,16 @@ class MainActivity : ComponentActivity(), FplSession.Host {
     private val bridgeJs by lazy { assets.open("newsapp_bridge.js").bufferedReader().use { it.readText() } }
     @Volatile private var siteUrl = ""
     private var pendingNotifyOn = false
+    private var cacheFallbackTried = false
+    private val notifyPrefsListener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+        if (key == Notify.KEY_LAST) ui.post { pushNotify() }
+    }
+    private var netCb: ConnectivityManager.NetworkCallback? = null
 
     private val askNotify = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (pendingNotifyOn || !prefs.getBoolean("notifyAsked", false)) {
             Notify.setOn(this, granted)
-            if (granted) Notify.post(this, NotifyLogic.Msg(NotifyLogic.CH_SYS, "دستیار خبری", "اعلان‌ها فعال شد ✅", SITE, "test"))
+            if (granted) { Notify.post(this, NotifyLogic.Msg(NotifyLogic.CH_SYS, "دستیار خبری", "اعلان‌ها فعال شد ✅", SITE, "test")); showXiaomiCard() }
         }
         prefs.edit().putBoolean("notifyAsked", true).apply()
         pendingNotifyOn = false
@@ -98,10 +108,13 @@ class MainActivity : ComponentActivity(), FplSession.Host {
         setupWeb()
         Notify.channels(this)
         Notify.schedule(this)
+        Deadlines.reschedule(this)
+        watchNetwork()
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
                 when {
+                    PhoneSettings.closeCard(root) -> {}
                     fpl.loginVisible -> fpl.back()
                     web.canGoBack() -> web.goBack()
                     else -> { isEnabled = false; onBackPressedDispatcher.onBackPressed(); isEnabled = true }
@@ -110,6 +123,8 @@ class MainActivity : ComponentActivity(), FplSession.Host {
         })
 
         val start = intent?.getStringExtra(EXTRA_URL)?.takeIf { isSiteUrl(it) } ?: SITE
+        // offline (or VPN off): open from what the WebView / service worker already saved
+        if (!online()) web.settings.cacheMode = WebSettings.LOAD_CACHE_ELSE_NETWORK
         if (savedInstanceState == null) web.loadUrl(start) else web.restoreState(savedInstanceState)
 
         // first launch: ask for notifications (Android 13+); on older versions they are simply on
@@ -118,6 +133,52 @@ class MainActivity : ComponentActivity(), FplSession.Host {
             else { prefs.edit().putBoolean("notifyAsked", true).apply(); Notify.setOn(this, true) }
         }
         ui.postDelayed({ checkUpdate() }, 5000)
+        if (Notify.isOn(this)) ui.postDelayed({ showXiaomiCard() }, 2500)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        Notify.p(this).registerOnSharedPreferenceChangeListener(notifyPrefsListener)
+        // start / back in the foreground: one check now (news, FPL, widget); at most every 2 min
+        Notify.checkNow(this)
+        try { Deadlines.reschedule(this) } catch (e: Exception) {}   // e.g. back from the exact-alarm setting
+        try { Widget.update(this) } catch (e: Exception) {}
+        pushNotify()
+    }
+
+    override fun onPause() {
+        Notify.p(this).unregisterOnSharedPreferenceChangeListener(notifyPrefsListener)
+        super.onPause()
+    }
+
+    private fun showXiaomiCard(force: Boolean = false) {
+        if (isFinishing) return
+        PhoneSettings.showCard(this, root, prefs.getBoolean("dark", false), force)
+    }
+
+    // ---------- offline ----------
+    private fun online(): Boolean = try {
+        val cm = getSystemService(ConnectivityManager::class.java)
+        val c = cm?.getNetworkCapabilities(cm.activeNetwork)
+        c != null && c.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+    } catch (e: Exception) { true }
+
+    private fun watchNetwork() {
+        try {
+            val cm = getSystemService(ConnectivityManager::class.java) ?: return
+            val cb = object : ConnectivityManager.NetworkCallback() {
+                override fun onAvailable(network: Network) { ui.post { netChanged(true) } }
+                override fun onLost(network: Network) { ui.post { netChanged(online()) } }
+            }
+            cm.registerDefaultNetworkCallback(cb); netCb = cb
+        } catch (e: Exception) {}
+    }
+
+    private fun netChanged(on: Boolean) {
+        if (isFinishing) return
+        if (on) { web.settings.cacheMode = WebSettings.LOAD_DEFAULT; cacheFallbackTried = false; Notify.checkNow(this) }
+        else web.settings.cacheMode = WebSettings.LOAD_CACHE_ELSE_NETWORK
+        push(JSONObject().put("type", "net").put("online", on))
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -127,7 +188,11 @@ class MainActivity : ComponentActivity(), FplSession.Host {
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        intent.getStringExtra(EXTRA_URL)?.takeIf { isSiteUrl(it) }?.let { web.loadUrl(it) }
+        intent.getStringExtra(EXTRA_URL)?.takeIf { isSiteUrl(it) }?.let {
+            // the widget's plain tap only brings the app forward
+            if (it == SITE && isSiteUrl(siteUrl)) return
+            web.loadUrl(it)
+        }
     }
 
     private fun isSiteUrl(u: String): Boolean = try {
@@ -181,6 +246,14 @@ class MainActivity : ComponentActivity(), FplSession.Host {
             }
             override fun onPageStarted(view: WebView, url: String, favicon: android.graphics.Bitmap?) { siteUrl = url }
             override fun doUpdateVisitedHistory(view: WebView, url: String, isReload: Boolean) { siteUrl = url }
+            override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
+                // main page failed (no internet / VPN off, no service-worker copy yet): retry from the WebView cache once
+                if (!request.isForMainFrame || !isSiteUrl(request.url.toString()) || cacheFallbackTried) return
+                cacheFallbackTried = true
+                view.settings.cacheMode = WebSettings.LOAD_CACHE_ONLY
+                ui.post { view.loadUrl(request.url.toString()) }
+                ui.postDelayed({ if (online()) view.settings.cacheMode = WebSettings.LOAD_DEFAULT else view.settings.cacheMode = WebSettings.LOAD_CACHE_ELSE_NETWORK }, 4000)
+            }
             override fun onPageFinished(view: WebView, url: String) {
                 siteUrl = url
                 // old WebView without document-start scripts: inject now (the site listens for the "newsapp" event)
@@ -196,8 +269,17 @@ class MainActivity : ComponentActivity(), FplSession.Host {
 
     private fun stateJson(): JSONObject = JSONObject()
         .put("fpl", fpl.stateJson())
-        .put("notify", JSONObject().put("on", Notify.isOn(this)).put("perm", Notify.permState(this)))
+        .put("notify", notifyJson())
+        .put("online", online())
         .put("version", BuildConfig.VERSION_NAME)
+
+    /** notifications: on / permission, last background check, alert toggles, exact alarms, Xiaomi phone */
+    private fun notifyJson(): JSONObject = JSONObject()
+        .put("on", Notify.isOn(this)).put("perm", Notify.permState(this))
+        .put("last", Notify.lastJson(this) ?: JSONObject.NULL)
+        .put("alerts", Notify.alertsJson(this))
+        .put("exact", Deadlines.exactAllowed(this))
+        .put("xiaomi", PhoneSettings.isXiaomi())
 
     private fun bridgeSource(): String = bridgeJs
         .replace("__NA_STATE__", stateJson().toString())
@@ -248,11 +330,17 @@ class MainActivity : ComponentActivity(), FplSession.Host {
                 } else {
                     val was = Notify.isOn(this)
                     Notify.setOn(this, on)
-                    if (on && !was) Notify.post(this, NotifyLogic.Msg(NotifyLogic.CH_SYS, "دستیار خبری", "اعلان‌ها فعال شد ✅", SITE, "test"))
+                    if (on && !was) { Notify.post(this, NotifyLogic.Msg(NotifyLogic.CH_SYS, "دستیار خبری", "اعلان‌ها فعال شد ✅", SITE, "test")); showXiaomiCard() }
                     pushNotify()
                 }
             }
             "notifyCats" -> m.optJSONArray("cats")?.let { Notify.setCats(this, jsonList(it)) }
+            "alerts" -> { m.optJSONObject("alerts")?.let { Notify.setAlerts(this, it) }; pushNotify() }
+            "checkNow" -> { Notify.checkNow(this, true); pushNotify() }
+            "openSettings" -> when (val w = m.optString("what")) {
+                "xiaomi" -> showXiaomiCard(true)
+                else -> PhoneSettings.open(this, w)
+            }
         }
     }
 
@@ -295,6 +383,7 @@ class MainActivity : ComponentActivity(), FplSession.Host {
     }
 
     override fun onDestroy() {
+        try { netCb?.let { getSystemService(ConnectivityManager::class.java)?.unregisterNetworkCallback(it) } } catch (e: Exception) {}
         fpl.destroy()
         web.destroy()
         io.shutdown()

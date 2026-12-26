@@ -12,7 +12,7 @@ class NotifyLogicTest {
     private fun item(id: String, cat: String = "فوتبال جهان", min: Int = 0) =
         Item(id, "عنوان $id", cat, "2026-12-26T08:%02d:00Z".format(min))
     private fun feed(items: List<Item>, gen: Long = now - 10 * 60_000L, gw: Int? = null, dl: Long = 0L) = Feed(gen, items, gw, dl)
-    private fun st(seen: List<String> = emptyList(), cats: Set<String> = emptySet(), fpl: Set<String> = emptySet(), stale: Long = 0L) = State(seen, cats, fpl, stale)
+    private fun st(seen: List<String> = emptyList(), cats: Set<String> = emptySet(), stale: Long = 0L) = State(seen, cats, stale)
 
     @Test fun parseIsoFormats() {
         assertEquals(1798282800000L, NotifyLogic.parseIso("2026-12-26T11:00:00Z"))
@@ -23,10 +23,25 @@ class NotifyLogicTest {
         assertEquals(0L, NotifyLogic.parseIso(null))
     }
 
-    @Test fun firstRunIsSilentAndRecordsEverything() {
-        val p = NotifyLogic.plan(feed(listOf(item("a"), item("b"))), st(), now)
+    @Test fun firstRunShowsOnlyTheNewestOfTheLast30Minutes() {
+        // now = 09:00Z; items at 08:00, 08:35, 08:40, 08:45, 08:50 → the newest 3 inside 30 min (08:50, 08:45, 08:40)
+        val items = listOf(item("old", min = 0).copy(pub = "2026-12-26T08:00:00Z"), item("a", min = 35), item("b", min = 40), item("c", min = 45), item("d", min = 50))
+        val p = NotifyLogic.plan(feed(items), st(), now)
+        assertEquals(listOf("d", "c", "b"), p.msgs.map { it.tag })
+        assertEquals(listOf("old", "a", "b", "c", "d"), p.seen)
+        assertEquals(3, p.newsCount)
+    }
+
+    @Test fun firstRunWithNothingRecentIsSilent() {
+        val p = NotifyLogic.plan(feed(listOf(item("a", min = 10), item("b", min = 20))), st(), now)
         assertTrue(p.msgs.isEmpty())
         assertEquals(listOf("a", "b"), p.seen)
+    }
+
+    @Test fun firstRunRespectsCategories() {
+        val items = listOf(item("a", "فوتبال جهان", 50), item("b", "مالیات و حسابداری", 45))
+        val p = NotifyLogic.plan(feed(items), st(cats = setOf("مالیات و حسابداری")), now)
+        assertEquals(listOf("b"), p.msgs.map { it.tag })
     }
 
     @Test fun upToThreeNewItemsOneEachNewestFirst() {
@@ -46,8 +61,8 @@ class NotifyLogicTest {
         assertEquals(1, p.msgs.size)
         val m = p.msgs[0]
         assertEquals("batch", m.tag)
-        assertEquals("۴ خبر تازه در دستیار خبری", m.title)
-        assertEquals("عنوان d\nفوتبال جهان ۳، هوش مصنوعی ۱", m.body)
+        assertEquals("4 خبر تازه در دستیار خبری", m.title)
+        assertEquals("عنوان d\nفوتبال جهان 3، هوش مصنوعی 1", m.body)
         assertEquals(NotifyLogic.SITE, m.url)
     }
 
@@ -73,28 +88,11 @@ class NotifyLogicTest {
         assertEquals("a", p.seen[0])
     }
 
-    @Test fun fplDeadlineOncePerGameweekInsideTheWindow() {
-        val dl = NotifyLogic.parseIso("2026-12-26T11:00:00Z")
-        val early = NotifyLogic.plan(feed(listOf(item("a")), gw = 17, dl = dl), st(seen = listOf("a")), dl - 3 * 3_600_000L)
-        assertTrue(early.msgs.isEmpty())
-        val t = dl - (2 * 60 + 5) * 60_000L
-        val p = NotifyLogic.plan(feed(listOf(item("a")), gw = 17, dl = dl), st(seen = listOf("a")), t)
-        assertEquals(1, p.msgs.size)
-        assertEquals("ددلاین فانتزی هفته ۱۷", p.msgs[0].title)
-        assertEquals("۲ ساعت و ۵ دقیقه مونده، ساعت ۱۴:۳۰. تیم و کاپیتانت رو چک کن.", p.msgs[0].body)
-        assertEquals(NotifyLogic.SITE + "?fpl=1", p.msgs[0].url)
-        assertEquals(NotifyLogic.CH_FPL, p.msgs[0].channel)
-        val again = NotifyLogic.plan(feed(listOf(item("a")), gw = 17, dl = dl), st(seen = listOf("a"), fpl = p.fplSent), t + 15 * 60_000L)
-        assertTrue(again.msgs.isEmpty())
-        val after = NotifyLogic.plan(feed(listOf(item("a")), gw = 17, dl = dl), st(seen = listOf("a")), dl + 60_000L)
-        assertTrue(after.msgs.isEmpty())
-    }
-
     @Test fun staleNewsAtMostEverySixHours() {
         val gen = now - 4 * 3_600_000L
         val p = NotifyLogic.plan(feed(listOf(item("a")), gen = gen), st(seen = listOf("a")), now)
         assertEquals(listOf("stale"), p.msgs.map { it.tag })
-        assertEquals("۴ ساعته خبر تازه‌ای جمع نشده. آخرین آپدیت: ساعت ۰۸:۳۰", p.msgs[0].body)
+        assertEquals("4 ساعته خبر تازه‌ای جمع نشده. آخرین آپدیت: ساعت 08:30", p.msgs[0].body)
         val q = NotifyLogic.plan(feed(listOf(item("a")), gen = gen), st(seen = listOf("a"), stale = p.staleLastMs), now + 2 * 3_600_000L)
         assertTrue(q.msgs.isEmpty())
         val r = NotifyLogic.plan(feed(listOf(item("a")), gen = gen), st(seen = listOf("a"), stale = p.staleLastMs), now + 6 * 3_600_000L)

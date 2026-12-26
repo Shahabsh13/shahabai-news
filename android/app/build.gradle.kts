@@ -3,8 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-// CI: versionCode = run number of android.yml, versionName 1.0.<run>
-val runNo = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
+// App version: bump both for each release; CI tags it app-v<appVersionName> (the update check reads the last number).
+// Up to 1.0.3 the version was the CI run number; fixed numbers since 1.0.4.
+val appVersionCode = 4
+val appVersionName = "1.0.4"
 // Release keystore comes from the signing worker (GitHub OIDC) in CI; never in the repo.
 val ksPath: String? = System.getenv("NA_KEYSTORE")
 val hasKs = ksPath != null && file(ksPath).exists()
@@ -17,8 +19,8 @@ android {
         applicationId = "ir.shahab.newsassistant"
         minSdk = 24
         targetSdk = 35
-        versionCode = runNo
-        versionName = "1.0.$runNo"
+        versionCode = appVersionCode
+        versionName = appVersionName
     }
 
     signingConfigs {

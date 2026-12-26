@@ -5,34 +5,39 @@ import java.util.Locale
 import java.util.TimeZone
 
 /**
- * Which notifications to show, from data/notify.json (unit-tested, no Android types).
+ * Which news notifications to show, from data/notify.json (unit-tested, no Android types).
  * Mirrors the site's web push (push/worker.js):
  *  - new news in the user's active categories: ≤3 → one each (title = category, tap → ?n=<id>),
  *    more → one summary «N خبر تازه در دستیار خبری» with the top 3 categories;
- *  - FPL deadline: once per gameweek, when 0 < time left ≤ 150 min;
  *  - stale news: news older than 3 h, at most every 6 h.
- * The first run after notifications are turned on only records what is there (no flood).
+ * The first check after notifications are turned on shows only the newest 1–3 items of the last 30 minutes
+ * (no flood, but not silent). FPL deadline reminders are local alarms since 1.0.4 (Deadlines / FplLogic).
+ * English digits (1.0.4).
  */
 object NotifyLogic {
     const val SITE = "https://shahabsh13.github.io/shahabai-news/"
     const val SEEN_CAP = 600
+    const val FIRST_WINDOW_MS = 30 * 60_000L
 
     data class Item(val id: String, val title: String, val cat: String, val pub: String)
     data class Feed(val generatedMs: Long, val items: List<Item>, val fplGw: Int?, val fplDeadlineMs: Long)
-    data class State(val seen: List<String>, val cats: Set<String>, val fplSent: Set<String>, val staleLastMs: Long)
+    data class State(val seen: List<String>, val cats: Set<String>, val staleLastMs: Long)
     data class Msg(val channel: String, val title: String, val body: String, val url: String, val tag: String)
-    data class Plan(val msgs: List<Msg>, val seen: List<String>, val fplSent: Set<String>, val staleLastMs: Long)
+    data class Plan(val msgs: List<Msg>, val seen: List<String>, val staleLastMs: Long, val newsCount: Int)
 
     const val CH_NEWS = "news"
-    const val CH_FPL = "fpl"
+    const val CH_DEADLINE = "deadline"
+    const val CH_LINEUP = "lineup"
+    const val CH_PLAYERS = "players"
     const val CH_SYS = "system"
 
-    fun fa(n: Any): String = n.toString().map { c -> if (c in '0'..'9') "۰۱۲۳۴۵۶۷۸۹"[c - '0'] else c }.joinToString("")
+    /** digits as they are (English) — kept as a function so copy stays in one style */
+    fun fa(n: Any): String = n.toString()
 
     fun tehHM(ms: Long): String {
         val f = SimpleDateFormat("HH:mm", Locale.US)
         f.timeZone = TimeZone.getTimeZone("Asia/Tehran")
-        return fa(f.format(java.util.Date(ms)))
+        return f.format(java.util.Date(ms))
     }
 
     /** ISO 8601 (Z, ±hh:mm, optional fraction) → epoch ms; 0 when unreadable */
@@ -62,33 +67,20 @@ object NotifyLogic {
 
     fun plan(feed: Feed, st: State, nowMs: Long): Plan {
         val msgs = ArrayList<Msg>()
-        // news
-        val ids = feed.items.map { it.id }
         val seenSet = st.seen.toHashSet()
-        if (st.seen.isNotEmpty()) {
-            val fresh = feed.items.filter { it.id !in seenSet }.sortedByDescending { it.pub }
-            val mine = fresh.filter { st.cats.isEmpty() || it.cat in st.cats }
-            msgs += newsMsgs(mine)
+        val mine: List<Item> = if (st.seen.isNotEmpty()) {
+            feed.items.filter { it.id !in seenSet }.sortedByDescending { it.pub }
+                .filter { st.cats.isEmpty() || it.cat in st.cats }
+        } else {
+            // first check: newest 1–3 of the last 30 minutes
+            feed.items.filter { val t = parseIso(it.pub); t > 0 && nowMs - t <= FIRST_WINDOW_MS && t <= nowMs + 5 * 60_000L }
+                .filter { st.cats.isEmpty() || it.cat in st.cats }
+                .sortedByDescending { parseIso(it.pub) }.take(3)
         }
+        msgs += newsMsgs(mine)
         val seen = LinkedHashSet<String>()
-        ids.forEach { seen.add(it) }
+        feed.items.forEach { seen.add(it.id) }
         st.seen.forEach { if (seen.size < SEEN_CAP) seen.add(it) }
-        // FPL deadline, ~2 h before (once per GW)
-        val fplSent = st.fplSent.toMutableSet()
-        if (feed.fplDeadlineMs > 0) {
-            val left = feed.fplDeadlineMs - nowMs
-            val key = "fpl" + (feed.fplGw ?: feed.fplDeadlineMs)
-            if (left > 0 && left <= 150 * 60_000L && key !in fplSent) {
-                fplSent.add(key)
-                val h = left / 3_600_000L
-                val m = Math.round((left % 3_600_000L) / 60_000.0)
-                val rem = (if (h > 0) fa(h) + " ساعت" else "") + (if (h > 0 && m > 0) " و " else "") + (if (m > 0) fa(m) + " دقیقه" else "")
-                msgs += Msg(CH_FPL, "ددلاین فانتزی هفته " + fa(feed.fplGw ?: ""), rem + " مونده، ساعت " + tehHM(feed.fplDeadlineMs) + ". تیم و کاپیتانت رو چک کن.",
-                    SITE + "?fpl=1", key)
-            }
-            // keep the set small: only recent gameweek keys
-            while (fplSent.size > 6) fplSent.remove(fplSent.first())
-        }
         // stale news
         var staleLast = st.staleLastMs
         if (feed.generatedMs > 0) {
@@ -99,6 +91,6 @@ object NotifyLogic {
                 msgs += Msg(CH_SYS, "خبرها آپدیت نشده", fa(age / 3_600_000L) + " ساعته خبر تازه‌ای جمع نشده. آخرین آپدیت: ساعت " + tehHM(feed.generatedMs), SITE, "stale")
             }
         }
-        return Plan(msgs, seen.toList(), fplSent, staleLast)
+        return Plan(msgs, seen.toList(), staleLast, mine.size)
     }
 }
