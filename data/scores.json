@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T18:38:10.712660Z",
+ "generated_at": "2026-12-26T19:08:08.231932Z",
  "window": {
   "from": "2026-12-21T00:00:00Z",
-  "to": "2026-12-28T18:38:10.712660Z"
+  "to": "2026-12-28T19:08:08.231932Z"
  },
  "leagues": [
   {
@@ -5096,12 +5096,12 @@
      "league": "eng.1",
      "date": "2026-12-26T17:30Z",
      "status": "live",
-     "status_text": "50'",
-     "minute": "50'",
+     "status_text": "80'",
+     "minute": "80'",
      "home": {
       "name": "Hull City",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Liverpool",
@@ -5123,6 +5123,47 @@
        "team": "away",
        "player": "Alexis Mac Allister",
        "assist": "Dominik Szoboszlai"
+      },
+      {
+       "minute": "54'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Paddy McNair",
+       "player_out": "Nobel Mendy because of an injury"
+      },
+      {
+       "minute": "60'",
+       "type": "goal",
+       "team": "home",
+       "player": "John Egan",
+       "assist": "Sorba Thomas"
+      },
+      {
+       "minute": "71'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Florian Wirtz",
+       "player_out": "Jeremie Frimpong"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jens Hjertø-Dahl",
+       "player_out": "Matt Crooks"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohamed-Ali Cho",
+       "player_out": "Ilyas Ansah"
+      },
+      {
+       "minute": "77'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Regan Slater"
       }
      ],
      "images": [],
@@ -5152,7 +5193,8 @@
          "name": "Nobel Mendy",
          "num": "32",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Lucas Gourna-Douath",
@@ -5176,7 +5218,8 @@
          "name": "Matt Crooks",
          "num": "25",
          "pos": "RM",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Regan Slater",
@@ -5188,7 +5231,8 @@
          "name": "Ilyas Ansah",
          "num": "28",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Mohamed Belloumi",
@@ -5214,19 +5258,22 @@
          "name": "Mohamed-Ali Cho",
          "num": "50",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Paddy McNair",
          "num": "17",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jens Hjerto Dahl",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Joe Gelhardt",
@@ -5273,7 +5320,8 @@
          "name": "Jeremie Frimpong",
          "num": "30",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Milos Kerkez",
@@ -5353,7 +5401,8 @@
          "name": "Florian Wirtz",
          "num": "7",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Federico Chiesa",
