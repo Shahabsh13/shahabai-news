@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T14:08:09.917141Z",
+ "generated_at": "2026-12-26T14:38:08.945086Z",
  "window": {
   "from": "2026-12-21T00:00:00Z",
-  "to": "2026-12-28T14:08:09.917141Z"
+  "to": "2026-12-28T14:38:08.945086Z"
  },
  "leagues": [
   {
@@ -3089,9 +3089,9 @@
      "id": "eng.1-401878737",
      "league": "eng.1",
      "date": "2026-12-26T12:30Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Aston Villa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -3189,13 +3189,27 @@
        "type": "yellow",
        "team": "away",
        "player": "Noah Okafor"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Matteo Ruggeri",
+       "player_out": "Ian Maatsen"
+      },
+      {
+       "minute": "90'+2'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "George Hemmings",
+       "player_out": "John McGinn"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878737",
      "lang": "en",
-     "attendance": null,
+     "attendance": 36701,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -3219,7 +3233,8 @@
          "name": "Ian Maatsen",
          "num": "22",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Ross Barkley",
@@ -3243,7 +3258,8 @@
          "name": "John McGinn",
          "num": "7",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Boubacar Kamara",
@@ -3277,7 +3293,8 @@
          "name": "George Hemmings",
          "num": "53",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Brian Madjo",
@@ -3321,7 +3338,8 @@
          "name": "Matteo Ruggeri",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ibrahim Mbaye",
