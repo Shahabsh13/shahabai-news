@@ -227,7 +227,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 5.7,
-        "selected_by": 5.6,
+        "selected_by": 5.5,
         "mine": false,
         "id": 464,
         "form": 0.3,
@@ -1083,7 +1083,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.4,
-        "selected_by": 2.4,
+        "selected_by": 2.3,
         "mine": false,
         "id": 223,
         "form": 5.8,
@@ -1711,7 +1711,7 @@
               "opp": "LEE",
               "home": true,
               "points": 1,
-              "minutes": 37,
+              "minutes": 49,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -1935,6 +1935,112 @@
       ],
       "DEF": [
         {
+          "name": "Maatsen",
+          "team": "AVL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
+          "pos": "DEF",
+          "pos_fa": "مدافع",
+          "price": 4.4,
+          "selected_by": 0.6,
+          "mine": false,
+          "id": 36,
+          "form": 3.5,
+          "ep_next": 3.5,
+          "total_points": 39,
+          "status": "a",
+          "chance": 100,
+          "fixtures": [
+            {
+              "gw": 18,
+              "opp": "LIV",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 19,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 20,
+              "opp": "EVE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 21,
+              "opp": "MUN",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 22,
+              "opp": "FUL",
+              "home": false,
+              "fdr": 2
+            }
+          ],
+          "recent": [
+            {
+              "gw": 13,
+              "opp": "EVE",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "CRY",
+              "home": true,
+              "points": 0,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "COV",
+              "home": false,
+              "points": 8,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 16,
+              "opp": "CHE",
+              "home": false,
+              "points": 8,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 17,
+              "opp": "LEE",
+              "home": true,
+              "points": 2,
+              "minutes": 45,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 1
+            }
+          ],
+          "points": 2
+        },
+        {
           "name": "Mings",
           "team": "AVL",
           "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
@@ -2031,113 +2137,7 @@
               "opp": "LEE",
               "home": true,
               "points": 1,
-              "minutes": 37,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 1
-        },
-        {
-          "name": "Maatsen",
-          "team": "AVL",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
-          "pos": "DEF",
-          "pos_fa": "مدافع",
-          "price": 4.4,
-          "selected_by": 0.6,
-          "mine": false,
-          "id": 36,
-          "form": 3.3,
-          "ep_next": 3.3,
-          "total_points": 38,
-          "status": "a",
-          "chance": 100,
-          "fixtures": [
-            {
-              "gw": 18,
-              "opp": "LIV",
-              "home": true,
-              "fdr": 4
-            },
-            {
-              "gw": 19,
-              "opp": "BOU",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 20,
-              "opp": "EVE",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 21,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 22,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 2
-            }
-          ],
-          "recent": [
-            {
-              "gw": 13,
-              "opp": "EVE",
-              "home": true,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "CRY",
-              "home": true,
-              "points": 0,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "COV",
-              "home": false,
-              "points": 8,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 16,
-              "opp": "CHE",
-              "home": false,
-              "points": 8,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 17,
-              "opp": "LEE",
-              "home": true,
-              "points": 1,
-              "minutes": 33,
+              "minutes": 45,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2243,7 +2243,7 @@
               "opp": "LEE",
               "home": true,
               "points": 1,
-              "minutes": 33,
+              "minutes": 45,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2261,7 +2261,7 @@
           "pos": "MID",
           "pos_fa": "هافبک",
           "price": 6.2,
-          "selected_by": 9.1,
+          "selected_by": 9.2,
           "mine": false,
           "id": 53,
           "form": 6.7,
@@ -2351,7 +2351,7 @@
               "opp": "LEE",
               "home": true,
               "points": 6,
-              "minutes": 37,
+              "minutes": 50,
               "goals": 0,
               "assists": 1,
               "cs": 0,
@@ -2359,112 +2359,6 @@
             }
           ],
           "points": 6
-        },
-        {
-          "name": "McGinn",
-          "team": "AVL",
-          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
-          "pos": "MID",
-          "pos_fa": "هافبک",
-          "price": 5.3,
-          "selected_by": 3.2,
-          "mine": false,
-          "id": 45,
-          "form": 2.5,
-          "ep_next": 2.5,
-          "total_points": 60,
-          "status": "a",
-          "chance": null,
-          "fixtures": [
-            {
-              "gw": 18,
-              "opp": "LIV",
-              "home": true,
-              "fdr": 4
-            },
-            {
-              "gw": 19,
-              "opp": "BOU",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 20,
-              "opp": "EVE",
-              "home": false,
-              "fdr": 3
-            },
-            {
-              "gw": 21,
-              "opp": "MUN",
-              "home": true,
-              "fdr": 2
-            },
-            {
-              "gw": 22,
-              "opp": "FUL",
-              "home": false,
-              "fdr": 2
-            }
-          ],
-          "recent": [
-            {
-              "gw": 13,
-              "opp": "EVE",
-              "home": true,
-              "points": 2,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 14,
-              "opp": "CRY",
-              "home": true,
-              "points": 2,
-              "minutes": 77,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            },
-            {
-              "gw": 15,
-              "opp": "COV",
-              "home": false,
-              "points": 6,
-              "minutes": 90,
-              "goals": 0,
-              "assists": 1,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 16,
-              "opp": "CHE",
-              "home": false,
-              "points": 2,
-              "minutes": 87,
-              "goals": 0,
-              "assists": 0,
-              "cs": 1,
-              "bonus": 0
-            },
-            {
-              "gw": 17,
-              "opp": "LEE",
-              "home": true,
-              "points": 1,
-              "minutes": 36,
-              "goals": 0,
-              "assists": 0,
-              "cs": 0,
-              "bonus": 0
-            }
-          ],
-          "points": 2
         },
         {
           "name": "Buendía",
@@ -2563,7 +2457,113 @@
               "opp": "LEE",
               "home": true,
               "points": 1,
-              "minutes": 33,
+              "minutes": 45,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            }
+          ],
+          "points": 1
+        },
+        {
+          "name": "McGinn",
+          "team": "AVL",
+          "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
+          "pos": "MID",
+          "pos_fa": "هافبک",
+          "price": 5.3,
+          "selected_by": 3.2,
+          "mine": false,
+          "id": 45,
+          "form": 2.3,
+          "ep_next": 2.3,
+          "total_points": 59,
+          "status": "a",
+          "chance": null,
+          "fixtures": [
+            {
+              "gw": 18,
+              "opp": "LIV",
+              "home": true,
+              "fdr": 4
+            },
+            {
+              "gw": 19,
+              "opp": "BOU",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 20,
+              "opp": "EVE",
+              "home": false,
+              "fdr": 3
+            },
+            {
+              "gw": 21,
+              "opp": "MUN",
+              "home": true,
+              "fdr": 2
+            },
+            {
+              "gw": 22,
+              "opp": "FUL",
+              "home": false,
+              "fdr": 2
+            }
+          ],
+          "recent": [
+            {
+              "gw": 13,
+              "opp": "EVE",
+              "home": true,
+              "points": 2,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 14,
+              "opp": "CRY",
+              "home": true,
+              "points": 2,
+              "minutes": 77,
+              "goals": 0,
+              "assists": 0,
+              "cs": 0,
+              "bonus": 0
+            },
+            {
+              "gw": 15,
+              "opp": "COV",
+              "home": false,
+              "points": 6,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 1,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 16,
+              "opp": "CHE",
+              "home": false,
+              "points": 2,
+              "minutes": 87,
+              "goals": 0,
+              "assists": 0,
+              "cs": 1,
+              "bonus": 0
+            },
+            {
+              "gw": 17,
+              "opp": "LEE",
+              "home": true,
+              "points": 1,
+              "minutes": 45,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2671,7 +2671,7 @@
               "opp": "LEE",
               "home": true,
               "points": 8,
-              "minutes": 36,
+              "minutes": 45,
               "goals": 1,
               "assists": 0,
               "cs": 0,
@@ -2777,7 +2777,7 @@
               "opp": "AVL",
               "home": false,
               "points": 1,
-              "minutes": 37,
+              "minutes": 49,
               "goals": 0,
               "assists": 0,
               "cs": 0,
@@ -2904,7 +2904,7 @@
         "pos": "MID",
         "pos_fa": "هافبک",
         "price": 6.2,
-        "selected_by": 9.1,
+        "selected_by": 9.2,
         "mine": false,
         "id": 53,
         "form": 6.7,
@@ -2994,14 +2994,120 @@
             "opp": "LEE",
             "home": true,
             "points": 6,
-            "minutes": 37,
+            "minutes": 50,
             "goals": 0,
             "assists": 1,
             "cs": 0,
             "bonus": 2
           }
         ],
-        "count": 5791
+        "count": 9106
+      },
+      {
+        "name": "N.Jackson",
+        "team": "AVL",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 7.0,
+        "selected_by": 29.0,
+        "mine": false,
+        "id": 166,
+        "form": 5.8,
+        "ep_next": 5.8,
+        "total_points": 91,
+        "status": "a",
+        "chance": null,
+        "fixtures": [
+          {
+            "gw": 18,
+            "opp": "LIV",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 19,
+            "opp": "BOU",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 20,
+            "opp": "EVE",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 21,
+            "opp": "MUN",
+            "home": true,
+            "fdr": 2
+          },
+          {
+            "gw": 22,
+            "opp": "FUL",
+            "home": false,
+            "fdr": 2
+          }
+        ],
+        "recent": [
+          {
+            "gw": 13,
+            "opp": "EVE",
+            "home": true,
+            "points": 2,
+            "minutes": 73,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 14,
+            "opp": "CRY",
+            "home": true,
+            "points": 1,
+            "minutes": 59,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 15,
+            "opp": "COV",
+            "home": false,
+            "points": 20,
+            "minutes": 90,
+            "goals": 3,
+            "assists": 1,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 16,
+            "opp": "CHE",
+            "home": false,
+            "points": 2,
+            "minutes": 87,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 17,
+            "opp": "LEE",
+            "home": true,
+            "points": 8,
+            "minutes": 45,
+            "goals": 1,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          }
+        ],
+        "count": 8630
       },
       {
         "name": "João Pedro",
@@ -3107,219 +3213,7 @@
             "bonus": 0
           }
         ],
-        "count": 5551
-      },
-      {
-        "name": "N.Jackson",
-        "team": "AVL",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_7-66.webp",
-        "pos": "FWD",
-        "pos_fa": "مهاجم",
-        "price": 7.0,
-        "selected_by": 29.0,
-        "mine": false,
-        "id": 166,
-        "form": 5.8,
-        "ep_next": 5.8,
-        "total_points": 91,
-        "status": "a",
-        "chance": null,
-        "fixtures": [
-          {
-            "gw": 18,
-            "opp": "LIV",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 19,
-            "opp": "BOU",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 20,
-            "opp": "EVE",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 21,
-            "opp": "MUN",
-            "home": true,
-            "fdr": 2
-          },
-          {
-            "gw": 22,
-            "opp": "FUL",
-            "home": false,
-            "fdr": 2
-          }
-        ],
-        "recent": [
-          {
-            "gw": 13,
-            "opp": "EVE",
-            "home": true,
-            "points": 2,
-            "minutes": 73,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 14,
-            "opp": "CRY",
-            "home": true,
-            "points": 1,
-            "minutes": 59,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 15,
-            "opp": "COV",
-            "home": false,
-            "points": 20,
-            "minutes": 90,
-            "goals": 3,
-            "assists": 1,
-            "cs": 1,
-            "bonus": 3
-          },
-          {
-            "gw": 16,
-            "opp": "CHE",
-            "home": false,
-            "points": 2,
-            "minutes": 87,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 17,
-            "opp": "LEE",
-            "home": true,
-            "points": 8,
-            "minutes": 36,
-            "goals": 1,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
-          }
-        ],
-        "count": 5363
-      },
-      {
-        "name": "Calvert-Lewin",
-        "team": "LEE",
-        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_2-66.webp",
-        "pos": "FWD",
-        "pos_fa": "مهاجم",
-        "price": 6.5,
-        "selected_by": 30.5,
-        "mine": false,
-        "id": 346,
-        "form": 6.0,
-        "ep_next": 6.0,
-        "total_points": 84,
-        "status": "a",
-        "chance": 100,
-        "fixtures": [
-          {
-            "gw": 18,
-            "opp": "HUL",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 19,
-            "opp": "EVE",
-            "home": true,
-            "fdr": 3
-          },
-          {
-            "gw": 20,
-            "opp": "MCI",
-            "home": true,
-            "fdr": 4
-          },
-          {
-            "gw": 21,
-            "opp": "TOT",
-            "home": false,
-            "fdr": 3
-          },
-          {
-            "gw": 22,
-            "opp": "CHE",
-            "home": true,
-            "fdr": 3
-          }
-        ],
-        "recent": [
-          {
-            "gw": 13,
-            "opp": "MCI",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          },
-          {
-            "gw": 14,
-            "opp": "IPS",
-            "home": true,
-            "points": 13,
-            "minutes": 90,
-            "goals": 2,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 3
-          },
-          {
-            "gw": 15,
-            "opp": "LIV",
-            "home": false,
-            "points": 2,
-            "minutes": 90,
-            "goals": 0,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 0
-          },
-          {
-            "gw": 16,
-            "opp": "FUL",
-            "home": true,
-            "points": 11,
-            "minutes": 90,
-            "goals": 2,
-            "assists": 0,
-            "cs": 1,
-            "bonus": 3
-          },
-          {
-            "gw": 17,
-            "opp": "AVL",
-            "home": false,
-            "points": 1,
-            "minutes": 37,
-            "goals": 0,
-            "assists": 0,
-            "cs": 0,
-            "bonus": 0
-          }
-        ],
-        "count": 3593
+        "count": 7407
       },
       {
         "name": "Barnes",
@@ -3425,7 +3319,113 @@
             "bonus": 0
           }
         ],
-        "count": 3428
+        "count": 4681
+      },
+      {
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "shirt": "https://fantasy.premierleague.com/dist/img/shirts/standard/shirt_2-66.webp",
+        "pos": "FWD",
+        "pos_fa": "مهاجم",
+        "price": 6.5,
+        "selected_by": 30.5,
+        "mine": false,
+        "id": 346,
+        "form": 6.0,
+        "ep_next": 6.0,
+        "total_points": 84,
+        "status": "a",
+        "chance": 100,
+        "fixtures": [
+          {
+            "gw": 18,
+            "opp": "HUL",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 19,
+            "opp": "EVE",
+            "home": true,
+            "fdr": 3
+          },
+          {
+            "gw": 20,
+            "opp": "MCI",
+            "home": true,
+            "fdr": 4
+          },
+          {
+            "gw": 21,
+            "opp": "TOT",
+            "home": false,
+            "fdr": 3
+          },
+          {
+            "gw": 22,
+            "opp": "CHE",
+            "home": true,
+            "fdr": 3
+          }
+        ],
+        "recent": [
+          {
+            "gw": 13,
+            "opp": "MCI",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          },
+          {
+            "gw": 14,
+            "opp": "IPS",
+            "home": true,
+            "points": 13,
+            "minutes": 90,
+            "goals": 2,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 3
+          },
+          {
+            "gw": 15,
+            "opp": "LIV",
+            "home": false,
+            "points": 2,
+            "minutes": 90,
+            "goals": 0,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 0
+          },
+          {
+            "gw": 16,
+            "opp": "FUL",
+            "home": true,
+            "points": 11,
+            "minutes": 90,
+            "goals": 2,
+            "assists": 0,
+            "cs": 1,
+            "bonus": 3
+          },
+          {
+            "gw": 17,
+            "opp": "AVL",
+            "home": false,
+            "points": 1,
+            "minutes": 49,
+            "goals": 0,
+            "assists": 0,
+            "cs": 0,
+            "bonus": 0
+          }
+        ],
+        "count": 4429
       }
     ],
     "transfers_out": [
@@ -3533,7 +3533,7 @@
             "bonus": 0
           }
         ],
-        "count": 4924
+        "count": 7088
       },
       {
         "name": "Tavernier",
@@ -3639,7 +3639,7 @@
             "bonus": 0
           }
         ],
-        "count": 3418
+        "count": 5029
       },
       {
         "name": "Isak",
@@ -3745,7 +3745,7 @@
             "bonus": 0
           }
         ],
-        "count": 2943
+        "count": 4067
       },
       {
         "name": "Barry",
@@ -3851,7 +3851,7 @@
             "bonus": 0
           }
         ],
-        "count": 2115
+        "count": 2957
       },
       {
         "name": "Mateta",
@@ -3860,7 +3860,7 @@
         "pos": "FWD",
         "pos_fa": "مهاجم",
         "price": 6.4,
-        "selected_by": 2.4,
+        "selected_by": 2.3,
         "mine": false,
         "id": 223,
         "form": 5.8,
@@ -3957,18 +3957,18 @@
             "bonus": 0
           }
         ],
-        "count": 2060
+        "count": 2796
       }
     ]
   },
-  "generated_at": "2026-12-26T13:08:36.217408Z",
+  "generated_at": "2026-12-26T13:38:58.602990Z",
   "entry_id": 10441329,
   "team_name": "Red Devils",
-  "overall_rank": 8271521,
+  "overall_rank": 8271577,
   "total_points": 754,
   "gw": 17,
   "gw_points": 0,
-  "gw_rank": 10480226,
+  "gw_rank": 10480497,
   "bank": 1.6,
   "team_value": 103.1,
   "next_gw": 18,
@@ -4159,7 +4159,7 @@
               "fdr": 2
             }
           ],
-          "selected_by": 9.1
+          "selected_by": 9.2
         },
         {
           "name": "O.Dango",
@@ -4568,7 +4568,7 @@
           "opp": "AVL",
           "home": false,
           "points": 0,
-          "minutes": 37,
+          "minutes": 49,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -4680,7 +4680,7 @@
           "opp": "AVL",
           "home": false,
           "points": 0,
-          "minutes": 37,
+          "minutes": 49,
           "goals": 0,
           "assists": 0,
           "cs": 0,
@@ -4705,7 +4705,7 @@
       "ep_next": 3.0,
       "total_points": 85,
       "gw_points": 0,
-      "selected_by": 31.1,
+      "selected_by": 31.2,
       "status": "a",
       "chance": null,
       "news": "",
@@ -6005,7 +6005,7 @@
     "gw": 17,
     "finished": false,
     "chip": null,
-    "generated_at": "2026-12-26T13:08:36.333404Z",
+    "generated_at": "2026-12-26T13:38:58.734368Z",
     "points": 0,
     "hit": 0,
     "average": 0,
@@ -6192,7 +6192,7 @@
         "team": "LEE",
         "pos": "DEF",
         "points": 0,
-        "minutes": 36
+        "minutes": 50
       }
     ],
     "flops": [
@@ -6283,7 +6283,7 @@
             "MCI(H)"
           ],
           "reason": "کمترین پیش‌بینی در پستش ← Calvert-Lewin با فرم 6.0 و پیش‌بینی 6.0",
-          "gain": 6.11,
+          "gain": 6.12,
           "hit": -4,
           "worth_hit": true
         },
@@ -6303,7 +6303,7 @@
             "MCI(H)"
           ],
           "reason": "کمترین پیش‌بینی در پستش ← Trafford با فرم 4.5 و پیش‌بینی 4.5",
-          "gain": 3.55,
+          "gain": 3.56,
           "hit": -4,
           "worth_hit": false
         }
