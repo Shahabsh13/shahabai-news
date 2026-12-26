@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T16:38:11.697583Z",
+ "generated_at": "2026-12-26T17:08:11.558544Z",
  "window": {
   "from": "2026-12-21T00:00:00Z",
-  "to": "2026-12-28T16:38:11.697583Z"
+  "to": "2026-12-28T17:08:11.558544Z"
  },
  "leagues": [
   {
@@ -3489,9 +3489,9 @@
      "id": "eng.1-401879197",
      "league": "eng.1",
      "date": "2026-12-26T15:00Z",
-     "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Everton",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
@@ -3570,14 +3570,32 @@
        "team": "home",
        "player_in": "Charly Alcaraz",
        "player_out": "Hayden Hackney"
+      },
+      {
+       "minute": "82'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Dan Ballard",
+       "player_out": "Habib Diarra"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "home",
+       "player": "James Tarkowski"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1226/r1764342_1296x729_16-9.jpg",
+       "caption": "Sadiki"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401879197",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 0,
+     "headline": "Everton's woes continue after 2-0 home defeat to Sunderland",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -3756,7 +3774,8 @@
          "name": "Habib Diarra",
          "num": "19",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Jules Ahoka",
@@ -3802,7 +3821,8 @@
          "name": "Danny Ballard",
          "num": "5",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tom Proctor",
@@ -3848,9 +3868,9 @@
      "id": "eng.1-401878734",
      "league": "eng.1",
      "date": "2026-12-26T15:00Z",
-     "status": "live",
-     "status_text": "80'",
-     "minute": "80'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Fulham",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
@@ -3859,7 +3879,7 @@
      "away": {
       "name": "Brighton & Hove Albion",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "score": 3
+      "score": 4
      },
      "round": null,
      "venue": "Craven Cottage",
@@ -3951,14 +3971,58 @@
        "team": "home",
        "player_in": "Hugo Larsson",
        "player_out": "Alex Iwobi"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Yankuba Minteh",
+       "player_out": "Maxim De Cuyper"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mats Wieffer",
+       "player_out": "Chema Andrés"
+      },
+      {
+       "minute": "83'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mats Wieffer"
+      },
+      {
+       "minute": "85'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Gonzalo García"
+      },
+      {
+       "minute": "90'",
+       "type": "goal",
+       "team": "away",
+       "player": "Yasin Ayari",
+       "assist": null
+      },
+      {
+       "minute": "90'+3'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Calvin Bassey"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1226/r1764337_1296x729_16-9.jpg",
+       "caption": "Jack Hinshelwood"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878734",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 0,
+     "headline": "Fulham's worries deepen after home thrashing to Brighton",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -4147,7 +4211,8 @@
          "name": "Chema Andrés",
          "num": "14",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Charalambos Kostoulas",
@@ -4166,7 +4231,8 @@
          "name": "Maxim De Cuyper",
          "num": "29",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -4187,7 +4253,8 @@
          "name": "Yankuba Minteh",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jaouen Hadjam",
@@ -4212,7 +4279,8 @@
          "name": "Mats Wieffer",
          "num": "27",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Costinha",
@@ -4235,9 +4303,9 @@
      "id": "eng.1-401879196",
      "league": "eng.1",
      "date": "2026-12-26T15:00Z",
-     "status": "live",
-     "status_text": "79'",
-     "minute": "79'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Ipswich Town",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -4312,13 +4380,27 @@
        "team": "home",
        "player_in": "Jaden Philogene",
        "player_out": "Jack Clarke"
+      },
+      {
+       "minute": "87'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jacob Greaves",
+       "player_out": "Leif Davis"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Gustavo Nunes",
+       "player_out": "Jaidon Anthony"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401879196",
      "lang": "en",
-     "attendance": null,
+     "attendance": 28362,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -4341,7 +4423,8 @@
          "name": "Leif Davis",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Sasa Lukic",
@@ -4420,7 +4503,8 @@
          "name": "Jacob Greaves",
          "num": "24",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jaden Philogene",
@@ -4528,7 +4612,8 @@
          "name": "Jaidon Anthony",
          "num": "19",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -4568,7 +4653,8 @@
          "name": "Gustavo Nunes",
          "num": "39",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "El Hadji Malick Diouf",
@@ -4598,9 +4684,9 @@
      "id": "eng.1-401878731",
      "league": "eng.1",
      "date": "2026-12-26T15:00Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Tottenham Hotspur",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
@@ -4666,14 +4752,67 @@
        "type": "yellow",
        "team": "away",
        "player": "Amine Adli"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Ryan Christie",
+       "player_out": "Alex Scott"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Julio Soler",
+       "player_out": "Adrien Truffert"
+      },
+      {
+       "minute": "81'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Dejan Kulusevski",
+       "player_out": "Mohammed Kudus"
+      },
+      {
+       "minute": "83'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Pedro Porro"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Álvaro Rodríguez",
+       "player_out": "Adam Smith"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Conor Gallagher",
+       "player_out": "Sandro Tonali"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Archie Gray",
+       "player_out": "Pedro Porro"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1226/r1764327_1296x729_16-9.jpg",
+       "caption": "James Maddison of Tottenham Hotspur"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878731",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 0,
+     "headline": "James Maddison on target again as Spurs get crucial win against Bournemouth",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -4689,7 +4828,8 @@
          "name": "Pedro Porro",
          "num": "23",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Destiny Udogie",
@@ -4719,13 +4859,15 @@
          "name": "Mohammed Kudus",
          "num": "20",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Sandro Tonali",
          "num": "16",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Dominic Solanke",
@@ -4753,7 +4895,8 @@
          "name": "Conor Gallagher",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Andy Robertson",
@@ -4765,7 +4908,8 @@
          "name": "Archie Gray",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Lucas Bergvall",
@@ -4785,7 +4929,8 @@
          "name": "Dejan Kulusevski",
          "num": "21",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Marcos Senesi",
@@ -4820,19 +4965,22 @@
          "name": "Adam Smith",
          "num": "15",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Adrien Truffert",
          "num": "3",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Alex Scott",
          "num": "8",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "James Hill",
@@ -4890,7 +5038,8 @@
          "name": "Álvaro Rodríguez",
          "num": "30",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Michele Di Gregorio",
@@ -4915,13 +5064,15 @@
          "name": "Ryan Christie",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Julio Soler",
          "num": "6",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Amine Adli",
