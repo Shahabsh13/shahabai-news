@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T15:08:09.755059Z",
+ "generated_at": "2026-12-27T15:38:08.841016Z",
  "window": {
   "from": "2026-12-22T00:00:00Z",
-  "to": "2026-12-29T15:08:09.755059Z"
+  "to": "2026-12-29T15:38:08.841016Z"
  },
  "leagues": [
   {
@@ -5530,17 +5530,17 @@
      "league": "eng.1",
      "date": "2026-12-27T14:00Z",
      "status": "live",
-     "status_text": "51'",
-     "minute": "51'",
+     "status_text": "81'",
+     "minute": "81'",
      "home": {
       "name": "Coventry City",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Chelsea",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "score": 1
+      "score": 3
      },
      "round": null,
      "venue": "Coventry Building Society Arena",
@@ -5551,6 +5551,82 @@
        "team": "away",
        "player": "João Pedro",
        "assist": "Malo Gusto"
+      },
+      {
+       "minute": "50'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Malo Gusto"
+      },
+      {
+       "minute": "56'",
+       "type": "goal",
+       "team": "away",
+       "player": "João Pedro",
+       "assist": "Cole Palmer"
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Brandon Thomas-Asante",
+       "player_out": "Sidiki Cherif"
+      },
+      {
+       "minute": "62'",
+       "type": "goal",
+       "team": "away",
+       "player": "João Pedro",
+       "assist": "Morgan Rogers"
+      },
+      {
+       "minute": "66'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Danny Welbeck",
+       "player_out": "João Pedro because of an injury"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Caleb Yirenkyi",
+       "player_out": "Victor Torp"
+      },
+      {
+       "minute": "74'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Jay Dasilva",
+       "player_out": "Aurèle Amenda"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Ephron Mason-Clark",
+       "player_out": "Yann Gboho"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Wesley Fofana",
+       "player_out": "Malo Gusto"
+      },
+      {
+       "minute": "75'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Roméo Lavia",
+       "player_out": "Moisés Caicedo"
+      },
+      {
+       "minute": "76'",
+       "type": "goal",
+       "team": "home",
+       "player": "Ephron Mason-Clark",
+       "assist": "Brandon Thomas-Asante"
       }
      ],
      "images": [],
@@ -5598,13 +5674,15 @@
          "name": "Aurèle Amenda",
          "num": "24",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Victor Torp",
          "num": "29",
          "pos": "CM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Gustavo Hamer",
@@ -5616,7 +5694,8 @@
          "name": "Sidiki Cherif",
          "num": "49",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Tatsuhiro Sakamoto",
@@ -5628,7 +5707,8 @@
          "name": "Yann Gboho",
          "num": "34",
          "pos": "CF-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -5636,7 +5716,8 @@
          "name": "Brandon Thomas-Asante",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jack Rudoni",
@@ -5672,19 +5753,22 @@
          "name": "Ephron Mason-Clark",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jay Da Silva",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Caleb Yirenkyi",
          "num": "8",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -5701,7 +5785,8 @@
          "name": "Malo Gusto",
          "num": "27",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Pep Chavarría",
@@ -5713,7 +5798,8 @@
          "name": "Moisés Caicedo",
          "num": "25",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Josh Acheampong",
@@ -5743,7 +5829,8 @@
          "name": "João Pedro",
          "num": "9",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Morgan Rogers",
@@ -5769,7 +5856,8 @@
          "name": "Danny Welbeck",
          "num": "18",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Estêvão",
@@ -5793,7 +5881,8 @@
          "name": "Romeo Lavia",
          "num": "45",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Reggie Watson",
@@ -5811,7 +5900,8 @@
          "name": "Wesley Fofana",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
@@ -6969,18 +7059,18 @@
      "id": "por.1-401885351",
      "league": "por.1",
      "date": "2026-12-27T15:30Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "4'",
+     "minute": "4'",
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Estrela",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Estádio de São Miguel",
@@ -6988,7 +7078,296 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885351",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Lucas França",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Edgar Antunes",
+         "num": "98",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Guilherme Romão",
+         "num": "5",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Djé",
+         "num": "8",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Pedro Pacheco",
+         "num": "4",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Emanuel Moreira",
+         "num": "21",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Brenner",
+         "num": "10",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Pedro Ferreira",
+         "num": "6",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Fernando",
+         "num": "7",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "João Gonçalves",
+         "num": "17",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Sorriso",
+         "num": "99",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Daniel Borges",
+         "num": "41",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Afonso Duarte",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Vitinho",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Henrique Silva",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Gonçalo Paciência",
+         "num": "9",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Leo Jacó",
+         "num": "73",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Neneca",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ythallo",
+         "num": "19",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Welinton Torrão",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Kamika",
+         "num": "85",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Frederico Silva",
+         "num": "25",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tiago Ribeiro",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Leo Linck",
+         "num": "24",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Luan Patrick",
+         "num": "30",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Rafa Soares",
+         "num": "55",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Kevin Höög Jansson",
+         "num": "6",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Stefan Lekovic",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Bernardo Schappo",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Tom Moustier",
+         "num": "28",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Joan Jordán",
+         "num": "19",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Leandro Antonetti",
+         "num": "37",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Lovro Zvonarek",
+         "num": "14",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Ianis Stoica",
+         "num": "10",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Emerson Vanga",
+         "num": "71",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Bénito",
+         "num": "93",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Santiago Serra",
+         "num": "78",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "David Grilo",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Si-Woo Yang",
+         "num": "41",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Alisson Souza",
+         "num": "80",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Lucas Mincarelli",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Diogo Pinto",
+         "num": "51",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Vuk Pavićević",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Henrique Poniewas",
+         "num": "72",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Atanas Chernev",
+         "num": "79",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "por.1-401885354",
