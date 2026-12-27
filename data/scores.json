@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T17:08:12.761982Z",
+ "generated_at": "2026-12-27T17:38:09.584342Z",
  "window": {
   "from": "2026-12-22T00:00:00Z",
-  "to": "2026-12-29T17:08:12.761982Z"
+  "to": "2026-12-29T17:38:09.584342Z"
  },
  "leagues": [
   {
@@ -5963,12 +5963,12 @@
      "league": "eng.1",
      "date": "2026-12-27T16:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Manchester United",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Nottingham Forest",
@@ -5983,6 +5983,26 @@
        "type": "yellow",
        "team": "home",
        "player": "Bruno Fernandes"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Neco Williams",
+       "player_out": "Daniel Muñoz"
+      },
+      {
+       "minute": "47'",
+       "type": "goal",
+       "team": "home",
+       "player": "Youri Tielemans",
+       "assist": null
+      },
+      {
+       "minute": "49'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Liam Delap"
       }
      ],
      "images": [],
@@ -6015,8 +6035,8 @@
          "place": 3
         },
         {
-         "name": "Youri Tielemans",
-         "num": "18",
+         "name": "Kobbie Mainoo",
+         "num": "37",
          "pos": "LM",
          "place": 4
         },
@@ -6039,8 +6059,8 @@
          "place": 7
         },
         {
-         "name": "Kobbie Mainoo",
-         "num": "37",
+         "name": "Youri Tielemans",
+         "num": "18",
          "pos": "RM",
          "place": 8
         },
@@ -6133,7 +6153,8 @@
          "name": "Daniel Muñoz",
          "num": "27",
          "pos": "RM",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Luca Netz",
@@ -6213,7 +6234,8 @@
          "name": "Neco Williams",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Callum Hudson-Odoi",
@@ -6403,8 +6425,8 @@
      "league": "afc.champions",
      "date": "2026-12-27T16:00Z",
      "status": "live",
-     "status_text": "46'",
-     "minute": "46'",
+     "status_text": "77'",
+     "minute": "77'",
      "home": {
       "name": "Al Nassr",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
@@ -6413,7 +6435,7 @@
      "away": {
       "name": "Al Wasl",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
-      "score": 1
+      "score": 2
      },
      "round": null,
      "venue": "Al-Awwal Park",
@@ -6449,6 +6471,27 @@
        "team": "home",
        "player_in": "Hayder Abdulkareem",
        "player_out": "Kingsley Coman because of an injury"
+      },
+      {
+       "minute": "66'",
+       "type": "goal",
+       "team": "away",
+       "player": "Mehdi Taremi",
+       "assist": "Nicolás Giménez"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohammed Marran",
+       "player_out": "Saad Haqawi"
+      },
+      {
+       "minute": "68'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulrahman Sufyani",
+       "player_out": "Abdulrahman Ghareeb"
       }
      ],
      "images": [],
@@ -6521,13 +6564,15 @@
          "name": "Saad Haqawi",
          "num": "60",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Abdulrahman Ghareeb",
          "num": "29",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -6565,7 +6610,8 @@
          "name": "Abdulrahman Sufyani",
          "num": "96",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Hayder Abdulkareem",
@@ -6578,7 +6624,8 @@
          "name": "Mohammed Maran",
          "num": "16",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -7682,13 +7729,13 @@
      "id": "por.1-401885351",
      "league": "por.1",
      "date": "2026-12-27T15:30Z",
-     "status": "live",
-     "status_text": "78'",
-     "minute": "78'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Estrela",
@@ -7790,13 +7837,47 @@
        "team": "home",
        "player_in": "Kamika",
        "player_out": "Guilherme Romão because of an injury"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Gonçalo Paciência",
+       "player_out": "Fernando"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tiago Ribeiro",
+       "player_out": "João Vasconcelos"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Henrique Poniewas",
+       "player_out": "Leandro Antonetti"
+      },
+      {
+       "minute": "85'",
+       "type": "own_goal",
+       "team": "home",
+       "player": "Luan Patrick"
+      },
+      {
+       "minute": "86'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Vitinho",
+       "player_out": "Sorriso"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885351",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -7857,19 +7938,22 @@
          "name": "Fernando",
          "num": "7",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "João Gonçalves",
          "num": "17",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Sorriso",
          "num": "99",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -7889,7 +7973,8 @@
          "name": "Vitinho",
          "num": "22",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Henrique Silva",
@@ -7901,7 +7986,8 @@
          "name": "Gonçalo Paciência",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Leo Jacó",
@@ -7945,7 +8031,8 @@
          "name": "Tiago Ribeiro",
          "num": "20",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       },
@@ -8007,7 +8094,8 @@
          "name": "Leandro Antonetti",
          "num": "37",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Lovro Zvonarek",
@@ -8086,7 +8174,8 @@
          "name": "Henrique Poniewas",
          "num": "72",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Atanas Chernev",
