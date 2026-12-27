@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T15:38:08.841016Z",
+ "generated_at": "2026-12-27T16:08:12.708499Z",
  "window": {
   "from": "2026-12-22T00:00:00Z",
-  "to": "2026-12-29T15:38:08.841016Z"
+  "to": "2026-12-29T16:08:12.708499Z"
  },
  "leagues": [
   {
@@ -5529,9 +5529,9 @@
      "id": "eng.1-401878736",
      "league": "eng.1",
      "date": "2026-12-27T14:00Z",
-     "status": "live",
-     "status_text": "81'",
-     "minute": "81'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Coventry City",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
@@ -5627,14 +5627,61 @@
        "team": "home",
        "player": "Ephron Mason-Clark",
        "assist": "Brandon Thomas-Asante"
+      },
+      {
+       "minute": "81'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Maxence Lacroix"
+      },
+      {
+       "minute": "82'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Gustavo Hamer"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Romeo Lavia"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Valentín Barco",
+       "player_out": "Jordan Henderson"
+      },
+      {
+       "minute": "90'+3'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Geovany Quenda",
+       "player_out": "Cole Palmer"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Caleb Yirenkyi"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "url": "https://a.espncdn.com/photo/2026/1227/r1764585_1296x729_16-9.jpg",
+       "caption": "Joao Pedro"
+      },
+      {
+       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
+       "caption": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line"
+      }
+     ],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878736",
      "lang": "en",
-     "attendance": null,
-     "headline": null,
+     "attendance": 0,
+     "headline": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
      "detail_ok": true,
      "lineups": {
       "home": {
@@ -5817,13 +5864,15 @@
          "name": "Cole Palmer",
          "num": "10",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Jordan Henderson",
          "num": "14",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "João Pedro",
@@ -5850,7 +5899,8 @@
          "name": "Geovany Quenda",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Danny Welbeck",
@@ -5875,7 +5925,8 @@
          "name": "Valentín Barco",
          "num": "4",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Romeo Lavia",
@@ -6085,18 +6136,18 @@
      "id": "afc.champions-401912622",
      "league": "afc.champions",
      "date": "2026-12-27T16:00Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "7'",
+     "minute": "7'",
      "home": {
       "name": "Al Nassr",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Al Wasl",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "Al-Awwal Park",
@@ -6104,7 +6155,278 @@
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401912622",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Raghid Al-Najjar",
+         "num": "36",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Aiman Yahya",
+         "num": "23",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Abdulrahman Ghareeb",
+         "num": "29",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Saad Haqawi",
+         "num": "60",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Awad Aman",
+         "num": "70",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Salem Al Najdi",
+         "num": "83",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Kingsley Coman",
+         "num": "21",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Abdullah Al-Khaibari",
+         "num": "17",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Abdullah Al-Hamdan",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Sami Al-Najei",
+         "num": "14",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Majed Qasheesh",
+         "num": "50",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Abdulhadi Al-Alwan",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Al Otaibi",
+         "num": "53",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saad Al Nasser",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yassine Gays Munsif Sallem",
+         "num": "46",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rakan Al Ghamdi",
+         "num": "56",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abdulrahman Sufyani",
+         "num": "96",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Hayder Abdulkareem",
+         "num": "8",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mohammed Maran",
+         "num": "16",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Mohamed Ali",
+         "num": "32",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Pedro Malheiro",
+         "num": "79",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Hugo",
+         "num": "16",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Abdulrasaq Ridwan Popoola",
+         "num": "5",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Adryelson",
+         "num": "34",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Gabriel Vareta",
+         "num": "25",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Brahian Palacios",
+         "num": "30",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Cameron Puertas",
+         "num": "21",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Mehdi Taremi",
+         "num": "9",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Nicolás Gimenez",
+         "num": "31",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Serginho",
+         "num": "19",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Renato Tapia",
+         "num": "13",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yann Llahona",
+         "num": "99",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Malek Janeer",
+         "num": "18",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Saldanha",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Soufiane Bouftini",
+         "num": "4",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Siaka Sidibe",
+         "num": "6",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Ali Saleh Amro",
+         "num": "7",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "João Alves",
+         "num": "83",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Dinko Horkas",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Rodrigo",
+         "num": "14",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Sasa Ivkovic",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Abou Konate",
+         "num": "38",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     }
    ],
    "order": 4
@@ -7060,8 +7382,8 @@
      "league": "por.1",
      "date": "2026-12-27T15:30Z",
      "status": "live",
-     "status_text": "4'",
-     "minute": "4'",
+     "status_text": "34'",
+     "minute": "34'",
      "home": {
       "name": "Santa Clara",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
@@ -7074,7 +7396,20 @@
      },
      "round": null,
      "venue": "Estádio de São Miguel",
-     "events": [],
+     "events": [
+      {
+       "minute": "12'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Pedro Pacheco"
+      },
+      {
+       "minute": "25'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Emanuel Moreira"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401885351",
@@ -7229,7 +7564,7 @@
        ]
       },
       "away": {
-       "formation": "4-2-3-1",
+       "formation": "3-4-3",
        "start": [
         {
          "name": "Leo Linck",
@@ -7238,45 +7573,45 @@
          "place": 1
         },
         {
-         "name": "Luan Patrick",
-         "num": "30",
-         "pos": "RB",
+         "name": "Tom Moustier",
+         "num": "28",
+         "pos": "RM",
          "place": 2
         },
         {
          "name": "Rafa Soares",
          "num": "55",
-         "pos": "LB",
-         "place": 3
-        },
-        {
-         "name": "Kevin Höög Jansson",
-         "num": "6",
          "pos": "LM",
-         "place": 4
-        },
-        {
-         "name": "Stefan Lekovic",
-         "num": "5",
-         "pos": "CD-R",
-         "place": 5
+         "place": 3
         },
         {
          "name": "Bernardo Schappo",
          "num": "4",
          "pos": "CD-L",
+         "place": 4
+        },
+        {
+         "name": "Stefan Lekovic",
+         "num": "5",
+         "pos": "CD",
+         "place": 5
+        },
+        {
+         "name": "Luan Patrick",
+         "num": "30",
+         "pos": "CD-R",
          "place": 6
         },
         {
-         "name": "Tom Moustier",
-         "num": "28",
-         "pos": "AM-R",
+         "name": "Kevin Höög Jansson",
+         "num": "6",
+         "pos": "CM-R",
          "place": 7
         },
         {
          "name": "Joan Jordán",
          "num": "19",
-         "pos": "RM",
+         "pos": "CM-L",
          "place": 8
         },
         {
@@ -7288,13 +7623,13 @@
         {
          "name": "Lovro Zvonarek",
          "num": "14",
-         "pos": "AM",
+         "pos": "CF-R",
          "place": 10
         },
         {
          "name": "Ianis Stoica",
          "num": "10",
-         "pos": "AM-L",
+         "pos": "CF-L",
          "place": 11
         }
        ],
