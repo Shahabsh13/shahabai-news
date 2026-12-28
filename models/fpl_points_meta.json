@@ -307,10 +307,10 @@
  "current_season_through_gw": 16,
  "current_season_rows": 10026,
  "current_season_weight": 2.5,
- "last_trained_gw": 16,
+ "last_trained_gw": 17,
  "retrain": {
-  "trained_at": "2026-12-25T21:23:13+03:30",
-  "last_trained_gw": 16,
+  "trained_at": "2026-12-28T16:09:15+03:30",
+  "last_trained_gw": 17,
   "seasons": [
    "2022-23",
    "2023-24",
@@ -318,20 +318,20 @@
    "2025-26",
    "2026-27"
   ],
-  "rows": 120757,
-  "current_season_rows": 10026,
+  "rows": 121448,
+  "current_season_rows": 10717,
   "recent_gws": [
-   14,
    15,
-   16
+   16,
+   17
   ],
-  "recent_n": 2048,
-  "recent_mae": 1.1292,
-  "prev_mae": 1.1308,
+  "recent_n": 2060,
+  "recent_mae": 1.116,
+  "prev_mae": 0.9659,
   "tolerance": 0.01,
-  "swapped": true,
+  "swapped": false,
   "gate_metric": "player-GW MAE of two-stage xp",
   "source_current_season": "FPL API element-summary",
-  "runtime_s": 170
+  "runtime_s": 27
  }
 }
