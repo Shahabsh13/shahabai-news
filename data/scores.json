@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T19:08:10.294492Z",
+ "generated_at": "2026-12-28T19:38:10.869527Z",
  "window": {
   "from": "2026-12-23T00:00:00Z",
-  "to": "2026-12-30T19:08:10.294492Z"
+  "to": "2026-12-30T19:38:10.869527Z"
  },
  "leagues": [
   {
@@ -7976,8 +7976,8 @@
      "league": "por.1",
      "date": "2026-12-28T18:00Z",
      "status": "live",
-     "status_text": "52'",
-     "minute": "52'",
+     "status_text": "82'",
+     "minute": "82'",
      "home": {
       "name": "Maritimo",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
@@ -7986,7 +7986,7 @@
      "away": {
       "name": "Braga",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-      "score": 0
+      "score": 2
      },
      "round": null,
      "venue": "Estádio do Marítimo",
@@ -8011,6 +8011,79 @@
        "team": "away",
        "player_in": "Fran Navarro",
        "player_out": "Gabri Martínez"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Maxime Dominguez"
+      },
+      {
+       "minute": "53'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gabriel Silva",
+       "assist": null
+      },
+      {
+       "minute": "58'",
+       "type": "goal",
+       "team": "away",
+       "player": "Gabriel Silva",
+       "assist": "Mario Dorgeles"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Maurice Boakye",
+       "player_out": "Martín Tejón"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Raphael Guzzo",
+       "player_out": "Maxime Dominguez"
+      },
+      {
+       "minute": "65'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Raphael Guzzo"
+      },
+      {
+       "minute": "68'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Demir Ege Tiknaz"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Tomás Tavares",
+       "player_out": "Samuel Bamba"
+      },
+      {
+       "minute": "72'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Nathanael Ogbeta",
+       "player_out": "Igor Julião"
+      },
+      {
+       "minute": "76'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Flinto Costa",
+       "player_out": "Gabriel Silva"
+      },
+      {
+       "minute": "78'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Romain Correia"
       }
      ],
      "images": [],
@@ -8034,7 +8107,8 @@
          "name": "Igor Julião",
          "num": "2",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Paulo Henrique",
@@ -8070,7 +8144,8 @@
          "name": "Maxime Dominguez",
          "num": "8",
          "pos": "RM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Adrián Butzke",
@@ -8082,13 +8157,15 @@
          "name": "Martín Tejón",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Samuel Bamba",
          "num": "27",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -8114,7 +8191,8 @@
          "name": "Maurice Boakye",
          "num": "90",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Rodrigo Andrade",
@@ -8138,7 +8216,8 @@
          "name": "Raphael Guzzo",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Gábor Szalai",
@@ -8150,13 +8229,15 @@
          "name": "Tomas Tavares",
          "num": "15",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Nathanael Ogbeta",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fran Vieites",
@@ -8209,7 +8290,8 @@
          "name": "Gabriel Silva",
          "num": "11",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "João Moutinho",
@@ -8275,7 +8357,8 @@
          "name": "Flinto Augusto Patrão Da Costa",
          "num": "98",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fran Navarro",
@@ -8324,12 +8407,12 @@
      "league": "por.1",
      "date": "2026-12-28T18:45Z",
      "status": "live",
-     "status_text": "22'",
-     "minute": "22'",
+     "status_text": "HT",
+     "minute": "45'+3'",
      "home": {
       "name": "Gil Vicente",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Arouca",
@@ -8345,6 +8428,13 @@
        "team": "away",
        "player": "Alfonso Trezza",
        "assist": "Barbero"
+      },
+      {
+       "minute": "29'",
+       "type": "goal",
+       "team": "home",
+       "player": "Andreas Lausen",
+       "assist": null
       }
      ],
      "images": [],
