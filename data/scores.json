@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T14:08:13.187700Z",
+ "generated_at": "2026-12-31T14:38:09.901754Z",
  "window": {
   "from": "2026-12-26T00:00:00Z",
-  "to": "2027-01-02T14:08:13.187700Z"
+  "to": "2027-01-02T14:38:09.901754Z"
  },
  "leagues": [
   {
@@ -9946,12 +9946,12 @@
      "league": "ksa.1",
      "date": "2026-12-31T13:10Z",
      "status": "live",
-     "status_text": "HT",
-     "minute": "45'+3'",
+     "status_text": "69'",
+     "minute": "69'",
      "home": {
       "name": "Al Ettifaq",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Al Fayha",
@@ -9967,6 +9967,53 @@
        "team": "home",
        "player": "Jordan Larsson",
        "assist": null
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Moussa Dembélé",
+       "player_out": "Sultan Ali Harun"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Yasir Shammari",
+       "player_out": "Jordan Larsson"
+      },
+      {
+       "minute": "52'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mohammed Al Baqawi"
+      },
+      {
+       "minute": "55'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Khalid Al-Ghannam"
+      },
+      {
+       "minute": "56'",
+       "type": "goal",
+       "team": "home",
+       "player": "Moussa Dembélé",
+       "assist": null
+      },
+      {
+       "minute": "57'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Radhi Al-Otaibi",
+       "player_out": "Turki Al Madani"
+      },
+      {
+       "minute": "64'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jason",
+       "player_out": "Nawaf Al-Harthi"
       }
      ],
      "images": [],
@@ -9996,7 +10043,8 @@
          "name": "Turki Al Madani",
          "num": "39",
          "pos": "LB",
-         "place": 3
+         "place": 3,
+         "out": true
         },
         {
          "name": "Álvaro Medrán",
@@ -10020,7 +10068,8 @@
          "name": "Jordan Larsson",
          "num": "17",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Abdoulaye Kanté",
@@ -10032,7 +10081,8 @@
          "name": "Sultan Ali Harun",
          "num": "99",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Bersant Celina",
@@ -10052,13 +10102,15 @@
          "name": "Yasir Shammari",
          "num": "58",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Radhi Al-Otaibi",
          "num": "61",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdullah Madu",
@@ -10076,7 +10128,8 @@
          "name": "Moussa Dembélé",
          "num": "9",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Meshal Alaeli",
@@ -10171,7 +10224,8 @@
          "name": "Nawaf Al-Harthi",
          "num": "7",
          "pos": "CM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10203,7 +10257,8 @@
          "name": "Jason",
          "num": "23",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Abdulraouf Al Dakheel",
