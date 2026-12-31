@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T17:08:07.644889Z",
+ "generated_at": "2026-12-31T17:38:10.339507Z",
  "window": {
   "from": "2026-12-26T00:00:00Z",
-  "to": "2027-01-02T17:08:07.644889Z"
+  "to": "2027-01-02T17:38:10.339507Z"
  },
  "leagues": [
   {
@@ -10365,9 +10365,9 @@
      "id": "ksa.1-401900842",
      "league": "ksa.1",
      "date": "2026-12-31T15:10Z",
-     "status": "live",
-     "status_text": "90'+6'",
-     "minute": "90'+6'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Kholood",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
@@ -10486,13 +10486,40 @@
        "type": "yellow",
        "team": "away",
        "player": "Jaser Muneer Shleaah Ateeq"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Mohammed Al Rashdi",
+       "player_out": "Ramzi Solan"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Rakan Jaman",
+       "player_out": "Coba da Costa"
+      },
+      {
+       "minute": "90'+6'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdullah Al-Shanqiti",
+       "player_out": "Amir Sayoud"
+      },
+      {
+       "minute": "90'+7'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Mory Konaté"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900842",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -10509,7 +10536,8 @@
          "name": "Ramzi Solan",
          "num": "15",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Shaquille Pinas",
@@ -10565,7 +10593,8 @@
          "name": "Coba da Costa",
          "num": "11",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10573,7 +10602,8 @@
          "name": "Rakan Jaman",
          "num": "52",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ibrahem Barabaa",
@@ -10597,7 +10627,8 @@
          "name": "Mohammed Al Rashdi",
          "num": "67",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Guga",
@@ -10691,7 +10722,8 @@
          "name": "Amir Sayoud",
          "num": "10",
          "pos": "AM",
-         "place": 10
+         "place": 10,
+         "out": true
         },
         {
          "name": "Elton Acolatse",
@@ -10731,7 +10763,8 @@
          "name": "Abdullah Al-Shanqiti",
          "num": "13",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mohammed Turki Al Hamdani",
@@ -10769,12 +10802,12 @@
      "league": "ksa.1",
      "date": "2026-12-31T17:00Z",
      "status": "live",
-     "status_text": "6'",
-     "minute": "6'",
+     "status_text": "36'",
+     "minute": "36'",
      "home": {
       "name": "Al Ittihad",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Al Taawoun",
@@ -10783,7 +10816,15 @@
      },
      "round": null,
      "venue": "Prince Abdullah Al-Faisal Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "29'",
+       "type": "goal",
+       "team": "home",
+       "player": "Youssef En-Nesyri",
+       "assist": null
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900843",
@@ -10977,14 +11018,14 @@
          "place": 9
         },
         {
-         "name": "Nedim Bajrami",
-         "num": "10",
+         "name": "Parfait Guiagon",
+         "num": "8",
          "pos": "AM",
          "place": 10
         },
         {
-         "name": "Parfait Guiagon",
-         "num": "8",
+         "name": "Nedim Bajrami",
+         "num": "10",
          "pos": "AM-L",
          "place": 11
         }
