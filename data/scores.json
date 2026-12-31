@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T14:38:09.901754Z",
+ "generated_at": "2026-12-31T15:08:11.420886Z",
  "window": {
   "from": "2026-12-26T00:00:00Z",
-  "to": "2027-01-02T14:38:09.901754Z"
+  "to": "2027-01-02T15:08:11.420886Z"
  },
  "leagues": [
   {
@@ -9945,9 +9945,9 @@
      "id": "ksa.1-401900844",
      "league": "ksa.1",
      "date": "2026-12-31T13:10Z",
-     "status": "live",
-     "status_text": "69'",
-     "minute": "69'",
+     "status": "finished",
+     "status_text": "FT",
+     "minute": null,
      "home": {
       "name": "Al Ettifaq",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
@@ -9956,7 +9956,7 @@
      "away": {
       "name": "Al Fayha",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Prince Mohammed Bin Fahd Stadium",
@@ -10014,13 +10014,74 @@
        "team": "away",
        "player_in": "Jason",
        "player_out": "Nawaf Al-Harthi"
+      },
+      {
+       "minute": "76'",
+       "type": "red",
+       "team": "away",
+       "player": "Orlando Mosquera"
+      },
+      {
+       "minute": "78'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdulelah Hawsawi",
+       "player_out": "Khalid Al-Ghannam"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Abdulraouf Al Dakheel",
+       "player_out": "Yago Souza"
+      },
+      {
+       "minute": "79'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Turki Al Jaadi",
+       "player_out": "Mohammed Al Baqawi"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Albaraa Addawi",
+       "player_out": "Ali Al Hussain"
+      },
+      {
+       "minute": "89'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Mansor Faiez Al-Beshe",
+       "player_out": "Omar Colley"
+      },
+      {
+       "minute": "90'+1'",
+       "type": "goal",
+       "team": "away",
+       "player": "Fashion Sakala",
+       "assist": null
+      },
+      {
+       "minute": "90'+2'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Abdoulaye Kanté"
+      },
+      {
+       "minute": "90'+4'",
+       "type": "sub",
+       "team": "home",
+       "player_in": "Abdullah Madu",
+       "player_out": "Álvaro Medrán"
       }
      ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401900844",
      "lang": "en",
-     "attendance": null,
+     "attendance": 0,
      "headline": null,
      "detail_ok": true,
      "lineups": {
@@ -10050,7 +10111,8 @@
          "name": "Álvaro Medrán",
          "num": "10",
          "pos": "LM",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Pedro Henrique",
@@ -10094,7 +10156,8 @@
          "name": "Khalid Al-Ghannam",
          "num": "7",
          "pos": "AM-L",
-         "place": 11
+         "place": 11,
+         "out": true
         }
        ],
        "subs": [
@@ -10116,7 +10179,8 @@
          "name": "Abdullah Madu",
          "num": "3",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ahmad Al-Harbi",
@@ -10141,7 +10205,8 @@
          "name": "Abdulelah Hawsawi",
          "num": "77",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Meshal Sibyani",
@@ -10170,7 +10235,8 @@
          "name": "Yago Souza",
          "num": "40",
          "pos": "RB",
-         "place": 2
+         "place": 2,
+         "out": true
         },
         {
          "name": "Rayan Enad",
@@ -10182,7 +10248,8 @@
          "name": "Omar Colley",
          "num": "25",
          "pos": "CD-L",
-         "place": 4
+         "place": 4,
+         "out": true
         },
         {
          "name": "Ziyad Al Sahafi",
@@ -10194,7 +10261,8 @@
          "name": "Mohammed Al Baqawi",
          "num": "22",
          "pos": "CD-R",
-         "place": 6
+         "place": 6,
+         "out": true
         },
         {
          "name": "Alfa Semedo",
@@ -10206,7 +10274,8 @@
          "name": "Ali Al Hussain",
          "num": "6",
          "pos": "CM",
-         "place": 8
+         "place": 8,
+         "out": true
         },
         {
          "name": "Fashion Sakala",
@@ -10251,7 +10320,8 @@
          "name": "Albaraa Addawi",
          "num": "29",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Jason",
@@ -10264,13 +10334,15 @@
          "name": "Abdulraouf Al Dakheel",
          "num": "1",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Mansor Faiez Al-Beshe",
          "num": "14",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Fahad Majed Mohammed Alhubayshi",
@@ -10282,7 +10354,8 @@
          "name": "Turki Al Jaadi",
          "num": "12",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         }
        ]
       }
