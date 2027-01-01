@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T20:38:21.463878Z",
+ "generated_at": "2027-01-01T21:08:05.568313Z",
  "window": {
   "from": "2026-12-27T00:00:00Z",
-  "to": "2027-01-03T20:38:21.463878Z"
+  "to": "2027-01-03T21:08:05.568313Z"
  },
  "leagues": [
   {
@@ -6065,12 +6065,12 @@
      "league": "eng.1",
      "date": "2027-01-01T20:00Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "48'",
+     "minute": "48'",
      "home": {
       "name": "Leeds United",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Everton",
@@ -6093,6 +6093,33 @@
        "team": "home",
        "player": "Sean Longstaff",
        "assist": "Ao Tanaka"
+      },
+      {
+       "minute": "45'",
+       "type": "goal",
+       "team": "home",
+       "player": "Dominic Calvert-Lewin",
+       "assist": null
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Thierno Barry",
+       "player_out": "Brennan Johnson"
+      },
+      {
+       "minute": "45'",
+       "type": "sub",
+       "team": "away",
+       "player_in": "Jack Grealish",
+       "player_out": "Merlin Röhl"
+      },
+      {
+       "minute": "46'",
+       "type": "yellow",
+       "team": "away",
+       "player": "Vitaliy Mykolenko"
       }
      ],
      "images": [],
@@ -6273,7 +6300,8 @@
          "name": "Merlin Röhl",
          "num": "34",
          "pos": "AM-R",
-         "place": 7
+         "place": 7,
+         "out": true
         },
         {
          "name": "Harrison Armstrong",
@@ -6285,7 +6313,8 @@
          "name": "Brennan Johnson",
          "num": "22",
          "pos": "F",
-         "place": 9
+         "place": 9,
+         "out": true
         },
         {
          "name": "Kiernan Dewsbury-Hall",
@@ -6335,7 +6364,8 @@
          "name": "Thierno Barry",
          "num": "11",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Tyler Dibling",
@@ -6347,7 +6377,8 @@
          "name": "Jack Grealish",
          "num": "10",
          "pos": "SUB",
-         "place": 0
+         "place": 0,
+         "in": true
         },
         {
          "name": "Ainsley Maitland-Niles",
