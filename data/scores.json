@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T12:08:06.380058Z",
+ "generated_at": "2027-01-02T12:38:05.900769Z",
  "window": {
   "from": "2026-12-28T00:00:00Z",
-  "to": "2027-01-04T12:08:06.380058Z"
+  "to": "2027-01-04T12:38:05.900769Z"
  },
  "leagues": [
   {
@@ -4623,26 +4623,293 @@
      "id": "eng.1-401878728",
      "league": "eng.1",
      "date": "2027-01-02T12:30Z",
-     "status": "scheduled",
-     "status_text": "Scheduled",
-     "minute": null,
+     "status": "live",
+     "status_text": "10'",
+     "minute": "10'",
      "home": {
       "name": "Brighton & Hove Albion",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "score": null
+      "score": 1
      },
      "away": {
       "name": "Manchester United",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "score": null
+      "score": 0
      },
      "round": null,
      "venue": "American Express Stadium",
-     "events": [],
+     "events": [
+      {
+       "minute": "9'",
+       "type": "goal",
+       "team": "home",
+       "player": "Maxim De Cuyper",
+       "assist": null
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401878728",
-     "lang": "en"
+     "lang": "en",
+     "attendance": null,
+     "headline": null,
+     "detail_ok": true,
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "start": [
+        {
+         "name": "Bart Verbruggen",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Ferdi Kadioglu",
+         "num": "24",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Olivier Boscagli",
+         "num": "21",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Chema Andrés",
+         "num": "14",
+         "pos": "LM",
+         "place": 4
+        },
+        {
+         "name": "Luka Vuskovic",
+         "num": "44",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Pascal Struijk",
+         "num": "4",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Diego Gómez",
+         "num": "25",
+         "pos": "AM-R",
+         "place": 7
+        },
+        {
+         "name": "Pascal Gross",
+         "num": "13",
+         "pos": "RM",
+         "place": 8
+        },
+        {
+         "name": "Charalambos Kostoulas",
+         "num": "19",
+         "pos": "F",
+         "place": 9
+        },
+        {
+         "name": "Jack Hinshelwood",
+         "num": "8",
+         "pos": "AM",
+         "place": 10
+        },
+        {
+         "name": "Maxim De Cuyper",
+         "num": "29",
+         "pos": "AM-L",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Ibrahim Osman",
+         "num": "15",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yasin Ayari",
+         "num": "26",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jason Steele",
+         "num": "23",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Mats Wieffer",
+         "num": "27",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Michael Svoboda",
+         "num": "30",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Georginio Rutter",
+         "num": "10",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Yankuba Minteh",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Jaouen Hadjam",
+         "num": "3",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Costinha",
+         "num": "20",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      },
+      "away": {
+       "formation": "4-4-2",
+       "start": [
+        {
+         "name": "Senne Lammens",
+         "num": "1",
+         "pos": "G",
+         "place": 1
+        },
+        {
+         "name": "Noussair Mazraoui",
+         "num": "3",
+         "pos": "RB",
+         "place": 2
+        },
+        {
+         "name": "Patrick Dorgu",
+         "num": "13",
+         "pos": "LB",
+         "place": 3
+        },
+        {
+         "name": "Youri Tielemans",
+         "num": "18",
+         "pos": "CM-R",
+         "place": 4
+        },
+        {
+         "name": "Harry Maguire",
+         "num": "5",
+         "pos": "CD-R",
+         "place": 5
+        },
+        {
+         "name": "Lisandro Martínez",
+         "num": "6",
+         "pos": "CD-L",
+         "place": 6
+        },
+        {
+         "name": "Diogo Dalot",
+         "num": "2",
+         "pos": "RM",
+         "place": 7
+        },
+        {
+         "name": "Kobbie Mainoo",
+         "num": "37",
+         "pos": "CM-L",
+         "place": 8
+        },
+        {
+         "name": "Marcus Rashford",
+         "num": "9",
+         "pos": "CF-L",
+         "place": 9
+        },
+        {
+         "name": "Bryan Mbeumo",
+         "num": "19",
+         "pos": "CF-R",
+         "place": 10
+        },
+        {
+         "name": "Bruno Fernandes",
+         "num": "8",
+         "pos": "LM",
+         "place": 11
+        }
+       ],
+       "subs": [
+        {
+         "name": "Shea Lacey",
+         "num": "31",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Victor Osezele Musa Aigbomian",
+         "num": "53",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Daniel Armer",
+         "num": "57",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tom Heaton",
+         "num": "22",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Karl Darlow",
+         "num": "12",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Amad Diallo",
+         "num": "16",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Joshua Zirkzee",
+         "num": "11",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Tyler Fletcher",
+         "num": "39",
+         "pos": "SUB",
+         "place": 0
+        },
+        {
+         "name": "Harry Amass",
+         "num": "41",
+         "pos": "SUB",
+         "place": 0
+        }
+       ]
+      }
+     }
     },
     {
      "id": "eng.1-401879185",
@@ -5119,12 +5386,12 @@
      "league": "ita.1",
      "date": "2027-01-02T11:30Z",
      "status": "live",
-     "status_text": "38'",
-     "minute": "38'",
+     "status_text": "50'",
+     "minute": "50'",
      "home": {
       "name": "Cagliari",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Genoa",
@@ -5153,6 +5420,13 @@
        "type": "yellow",
        "team": "home",
        "player": "Adam Obert"
+      },
+      {
+       "minute": "47'",
+       "type": "goal",
+       "team": "home",
+       "player": "Alessandro Sugamele",
+       "assist": "Alessandro Romano"
       }
      ],
      "images": [],
