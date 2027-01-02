@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T11:38:06.125949Z",
+ "generated_at": "2027-01-02T12:08:06.380058Z",
  "window": {
   "from": "2026-12-28T00:00:00Z",
-  "to": "2027-01-04T11:38:06.125949Z"
+  "to": "2027-01-04T12:08:06.380058Z"
  },
  "leagues": [
   {
@@ -5119,21 +5119,42 @@
      "league": "ita.1",
      "date": "2027-01-02T11:30Z",
      "status": "live",
-     "status_text": "10'",
-     "minute": "10'",
+     "status_text": "38'",
+     "minute": "38'",
      "home": {
       "name": "Cagliari",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Genoa",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-      "score": 0
+      "score": 1
      },
      "round": null,
      "venue": "Unipol Domus",
-     "events": [],
+     "events": [
+      {
+       "minute": "24'",
+       "type": "goal",
+       "team": "away",
+       "player": "Djibril Sow",
+       "assist": "Hamed Traoré"
+      },
+      {
+       "minute": "28'",
+       "type": "goal",
+       "team": "home",
+       "player": "Alessandro Sugamele",
+       "assist": "Michel Adopo"
+      },
+      {
+       "minute": "32'",
+       "type": "yellow",
+       "team": "home",
+       "player": "Adam Obert"
+      }
+     ],
      "images": [],
      "videos": [],
      "link": "https://www.espn.com/soccer/match/_/gameId/401875057",
@@ -5143,7 +5164,7 @@
      "detail_ok": true,
      "lineups": {
       "home": {
-       "formation": "3-5-2",
+       "formation": "4-3-2-1",
        "start": [
         {
          "name": "Elia Caprile",
@@ -5152,63 +5173,63 @@
          "place": 1
         },
         {
-         "name": "Alessandro Sugamele",
-         "num": "35",
-         "pos": "RM",
+         "name": "Zé Pedro",
+         "num": "2",
+         "pos": "RB",
          "place": 2
         },
         {
          "name": "Adam Obert",
          "num": "33",
-         "pos": "LM",
+         "pos": "LB",
          "place": 3
         },
         {
-         "name": "Juan Rodríguez",
-         "num": "15",
-         "pos": "CD-L",
+         "name": "Harry Winks",
+         "num": "6",
+         "pos": "CM",
          "place": 4
         },
         {
          "name": "Alessandro Deiola",
          "num": "14",
-         "pos": "CD",
+         "pos": "CD-R",
          "place": 5
         },
         {
-         "name": "Zé Pedro",
-         "num": "2",
-         "pos": "CD-R",
+         "name": "Juan Rodríguez",
+         "num": "15",
+         "pos": "CD-L",
          "place": 6
         },
         {
-         "name": "Michel Adopo",
-         "num": "8",
-         "pos": "CM-R",
+         "name": "Jacopo Fazzini",
+         "num": "10",
+         "pos": "CM-L",
          "place": 7
         },
         {
          "name": "Alessandro Romano",
          "num": "4",
-         "pos": "CM-L",
+         "pos": "CM-R",
          "place": 8
         },
         {
-         "name": "Jacopo Fazzini",
-         "num": "10",
-         "pos": "CF-L",
+         "name": "Alessandro Sugamele",
+         "num": "35",
+         "pos": "F",
          "place": 9
         },
         {
-         "name": "Daniel Maldini",
-         "num": "70",
+         "name": "Michel Adopo",
+         "num": "8",
          "pos": "CF-R",
          "place": 10
         },
         {
-         "name": "Harry Winks",
-         "num": "6",
-         "pos": "AM",
+         "name": "Daniel Maldini",
+         "num": "70",
+         "pos": "CF-L",
          "place": 11
         }
        ],
@@ -11302,7 +11323,7 @@
  "errors": [
   {
    "league": "irn",
-   "error": "<urlopen error timed out>"
+   "error": "The read operation timed out"
   }
  ]
 }
